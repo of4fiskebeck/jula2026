@@ -1,0 +1,24 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owns(uid) { return request.auth != null && request.auth.uid == uid; }
+    function validName(n) { return n is string && n.size() >= 2 && n.size() <= 60; }
+    function letter(l) { return l in ['J','E','P','I']; }
+    match /quizUsers/{uid} {
+      allow get: if owns(uid);
+      allow create, update: if owns(uid) && request.resource.data.keys().hasOnly(['name']) && validName(request.resource.data.name);
+      match /results/{gameId} {
+        allow get, list: if owns(uid);
+        allow create, update: if owns(uid) && exists(/databases/$(database)/documents/quizUsers/$(uid))
+          && request.resource.data.keys().hasOnly(['name','letter','position','categories','won','winner','finishedAt'])
+          && validName(request.resource.data.name)
+          && letter(request.resource.data.letter) && letter(request.resource.data.winner)
+          && request.resource.data.position is int && request.resource.data.position >= 0 && request.resource.data.position <= 24
+          && request.resource.data.categories is int && request.resource.data.categories >= 0 && request.resource.data.categories <= 6
+          && request.resource.data.won is bool && request.resource.data.won == (request.resource.data.letter == request.resource.data.winner)
+          && (request.resource.data.won ? (request.resource.data.position == 24 && request.resource.data.categories == 6) : request.resource.data.position < 24)
+          && request.resource.data.finishedAt is int && request.resource.data.finishedAt > 0;
+      }
+    }
+  }
+}
