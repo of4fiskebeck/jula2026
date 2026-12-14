@@ -1,0 +1,7 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {fresh,reader,advance,draw,allowed} from '../public/game.js';import {questions,categories} from '../public/questions.js';
+const make=()=>fresh(['J','E','P','I']);
+test('right-hand reader and next turn',()=>{const s=make();assert.equal(reader(s).id,'E');advance(s,false,0);assert.equal(s.players[0].pos,0);assert.equal(s.turn,1);assert.equal(reader(s).id,'P')});
+test('correct gives step and badge once',()=>{const s=make();advance(s,true,0);s.turn=0;advance(s,true,0);assert.equal(s.players[0].pos,2);assert.deepEqual(s.players[0].earned,[0])});
+test('finish requires all six',()=>{const s=make();s.players[0].pos=22;s.players[0].earned=[0,1,2,3,4];advance(s,true,0);s.turn=0;assert.equal(s.players[0].pos,23);assert.equal(allowed(s,0),false);assert.equal(allowed(s,5),true);advance(s,true,5);assert.equal(s.winner,'J');assert.equal(s.players[0].pos,24)});
+test('draw no repeats until exhausted',()=>{const s=make();const seen=new Set();for(let i=0;i<24;i++){draw(s,0,questions);assert.ok(!seen.has(s.current.id));seen.add(s.current.id);s.current=null}draw(s,0,questions);assert.ok(seen.has(s.current.id))});
+test('question bank complete',()=>{assert.equal(categories.length,6);assert.equal(questions.length,144);assert.equal(new Set(questions.map(q=>q.id)).size,144);for(let c=0;c<6;c++)assert.equal(questions.filter(q=>q.category===c).length,24);for(const q of questions){assert.equal(new Set(q.options).size,4);assert.ok(q.options.includes(q.answer))}});
