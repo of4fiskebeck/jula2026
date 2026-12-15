@@ -19,6 +19,10 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/firebase/emulators
+          key: firestore-emulator-v14-${{ runner.os }}
       - run: npm test
       - run: npm install --no-save --package-lock=false firebase@10.14.1 @firebase/rules-unit-testing@3 firebase-tools@14
       - run: npx firebase emulators:exec --only firestore --project demo-jula2026 "node scripts/firestore-check.mjs"

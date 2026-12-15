@@ -35,3 +35,6 @@ Produksjonsfeilen kan skyldes ulike versjoner av hosting og Firestore-regler. El
 - Produksjonens aktive regler er ikke verifisert. Nyere klient sender kategoristatistikk og serverTimestamp ved registrering.
 - Regelvurderingen er avgrenset til eksisterende spillfase før faseavhengige vilkår evalueres. Samme innlogging, medlemskap, leserrolle, stats, bonussteg og tidskrav beholdes. Ingen generell skrivetillatelse lagt til.
 - Emulatorregresjoner utvidet med avvisning av duplikatregistrering og manipulert kategoristatistikk. CI kjører Node-tester og Firestore-emulator på et demo-prosjekt, uten produksjonsnøkler. Resultat må kontrolleres i Actions; lokal emulator ikke tilgjengelig.
+
+## Confirmed emulator failure: expression budget
+Actions run 49523394808: 40/40 Node tests passed, but legitimate answer registration exceeded Firestore's 1000-expression budget. The mark transition now skips structural validation of unchanged fields, retaining exact field allowlists, reader authorization, pause/round checks, score and category deltas, and server timestamp. Category counters use exact list comparisons. Additional emulator assertions deny changes to host, names, history, pause state and round during marking. Emulator rerun required before declaring fixed.

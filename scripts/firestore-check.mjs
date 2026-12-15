@@ -27,6 +27,10 @@ try{
      const badCategory={...next,scores:{...next.scores,[id]:{...next.scores[id],categoryRight:[99,0,0,0,0,0]}}};
      await assertFails(setDoc(ref(reader),{...badCategory,markedAt:serverTimestamp()}));
    }
+   for(const altered of [{...next,host:'reader1'},{...next,names:{...next.names,[id]:'Changed'}},{...next,history:['9999']},{...next,paused:true},{...next,round:next.round+1}]){
+     await assertFails(setDoc(ref(reader),{...altered,markedAt:serverTimestamp()}));
+   }
+   console.log('Testing valid mark:',{n,legacy,ok});
    await assertSucceeds(markAs(reader,'reader1',ok));
    await assertFails(setDoc(ref(reader),{...next,markedAt:serverTimestamp()}));
    const stored=(await getDoc(ref(reader))).data();

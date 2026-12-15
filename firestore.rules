@@ -110,7 +110,11 @@ service cloud.firestore {
           : !after.keys().hasAny(['right','wrong','streak','best']);
       }
       function countListTransition(before,after,c,add) {
-        return validCountList(after) && after[0] == before[0] + (add && c == 0 ? 1 : 0) && after[1] == before[1] + (add && c == 1 ? 1 : 0) && after[2] == before[2] + (add && c == 2 ? 1 : 0) && after[3] == before[3] + (add && c == 3 ? 1 : 0) && after[4] == before[4] + (add && c == 4 ? 1 : 0) && after[5] == before[5] + (add && c == 5 ? 1 : 0);
+        // Exact list equality checks all six entries, size and order in one comparison.
+        return !add ? after == before : after == [
+          before[0] + (c == 0 ? 1 : 0), before[1] + (c == 1 ? 1 : 0),
+          before[2] + (c == 2 ? 1 : 0), before[3] + (c == 3 ? 1 : 0),
+          before[4] + (c == 4 ? 1 : 0), before[5] + (c == 5 ? 1 : 0)];
       }
       function categoryTransition(before,after,c,ok) {
         return before.keys().hasAll(['categoryRight','categoryWrong']) ?
@@ -162,10 +166,19 @@ service cloud.firestore {
           (member(old) && (pauseValid(old,d) || (!old.get('paused',false) &&
             (old.phase == 'move' ? moveValid(old,d) :
               old.phase == 'choose' ? chooseValid(old,d) :
-              old.phase == 'question' ? scoreValid(old,d) :
+              old.phase == 'question' ? false :
               old.phase == 'feedback' ? (undoValid(old,d) || nextValid(old,d)) : false))));
       }
-      allow update: if signed() && basic(request.resource.data) && request.resource.data.round == resource.data.round + 1
+      // Marking preserves the room's established membership, names, order, history,
+      // difficulty and other structural fields via scoreValid's affectedKeys allowlist.
+      // Avoid revalidating those unchanged fields: Firestore caps evaluation at 1000 expressions.
+      function isMark(old,d) { return old.phase == 'question' && d.phase == 'feedback'; }
+      allow update: if signed() && isMark(resource.data,request.resource.data)
+        && !resource.data.get('paused',false)
+        && request.resource.data.round == resource.data.round + 1
+        && scoreValid(resource.data,request.resource.data);
+      allow update: if signed() && !isMark(resource.data,request.resource.data)
+        && basic(request.resource.data) && request.resource.data.round == resource.data.round + 1
         && phaseUpdate(resource.data,request.resource.data);
     }
     match /quizUsers/{uid} {
