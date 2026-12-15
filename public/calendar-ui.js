@@ -33,3 +33,6 @@ export function bonusMoveMarkup(from,to,pending,mode){
 
 export function feedbackAnswerMarkup(q,pending){return q?'<div class="feedback-answer" data-feedback-answer'+(pending?' hidden':'')+'><small>RIKTIG SVAR</small><strong>'+escape(q.answer)+'</strong></div>':'';}
 export function settleFeedbackAnswer(root,pending){for(const el of root.querySelectorAll('[data-feedback-answer]'))el.hidden=pending;}
+
+// Keep the result on the feedback screen for three seconds after the answer is locked.
+export function wrongFeedbackReady(lockedAt,now=Date.now()){return Number.isFinite(lockedAt)&&lockedAt>0&&now>=lockedAt+6000;}
