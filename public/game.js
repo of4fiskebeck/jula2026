@@ -1,5 +1,6 @@
 export const ids=['J','E','P','I'];
-export const fresh=order=>({version:1,players:order.map(id=>({id,pos:0,earned:[]})),turn:0,used:[],current:null,winner:null});
+export const validOrder=order=>Array.isArray(order)&&order.length>=2&&order.length<=4&&new Set(order).size===order.length&&order.every(id=>ids.includes(id));
+export const fresh=order=>{if(!validOrder(order))throw new Error('Velg 2–4 ulike brikker');return ({version:1,players:order.map(id=>({id,pos:0,earned:[]})),turn:0,used:[],current:null,winner:null})};
 export const player=s=>s.players[s.turn];
 export const reader=s=>s.players[(s.turn+1)%s.players.length];
 export const allowed=(s,c)=>!(player(s).pos===23&&player(s).earned.length<6&&player(s).earned.includes(c));
