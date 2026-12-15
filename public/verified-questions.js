@@ -1,15465 +1,15873 @@
 export const verifiedQuestions = [
- {
-  "id": "144",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken dato er julaften i Norge?",
-  "answer": "24. desember",
-  "options": [
-   "24. desember",
-   "23. desember",
-   "25. desember",
-   "26. desember"
-  ],
-  "source": "jul",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "145",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken begivenhet minnes kristne i julen?",
-  "answer": "Jesu fødsel",
-  "options": [
-   "Jesu fødsel",
-   "Jesu dåp",
-   "Jesu himmelfart",
-   "Pinse"
-  ],
-  "source": "jul",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "146",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken dato er første juledag?",
-  "answer": "25. desember",
-  "options": [
-   "25. desember",
-   "24. desember",
-   "26. desember",
-   "31. desember"
-  ],
-  "source": "jul",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "147",
-  "category": 0,
-  "difficulty": 1,
-  "question": "I hvilket århundre ble mange av dagens juletradisjoner vanlige?",
-  "answer": "1800-tallet",
-  "options": [
-   "1800-tallet",
-   "1500-tallet",
-   "1600-tallet",
-   "1900-tallet"
-  ],
-  "source": "jul",
-  "locator": "Juletradisjoner",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "148",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Når åpnes julegavene vanligvis i Norden?",
-  "answer": "Om kvelden på julaften",
-  "options": [
-   "Om kvelden på julaften",
-   "Om morgenen 1. januar",
-   "På luciadagen",
-   "På første søndag i advent"
-  ],
-  "source": "jul",
-  "locator": "Juletradisjoner",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "149",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Fra hvilket århundre er den tyske juletreskikken kjent?",
-  "answer": "1500-tallet",
-  "options": [
-   "1500-tallet",
-   "1200-tallet",
-   "1700-tallet",
-   "1900-tallet"
-  ],
-  "source": "jul",
-  "locator": "Juletradisjoner",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "150",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken norrøn form ligger bak ordet jul?",
-  "answer": "jól",
-  "options": [
-   "jól",
-   "jarn",
-   "vetr",
-   "sumar"
-  ],
-  "source": "jul",
-  "locator": "Faktaboks: Etymologi",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "151",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken britisk avis publiserte illustrasjonen av Victoria og Albert ved juletreet i 1848?",
-  "answer": "Illustrated London News",
-  "options": [
-   "Illustrated London News",
-   "The Guardian",
-   "The Times Literary Supplement",
-   "Daily Telegraph"
-  ],
-  "source": "jul",
-  "locator": "Juletradisjoner",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "152",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva er vanlig å sette øverst i juletreet i dag?",
-  "answer": "En stjerne",
-  "options": [
-   "En stjerne",
-   "En klokke",
-   "En kurv",
-   "En krans"
-  ],
-  "source": "tree",
-  "locator": "Juletrepynt",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "153",
-  "category": 0,
-  "difficulty": 0,
-  "question": "På hvilken dato er tjuende dag jul?",
-  "answer": "13. januar",
-  "options": [
-   "13. januar",
-   "6. januar",
-   "1. januar",
-   "20. januar"
-  ],
-  "source": "tree",
-  "locator": "Å ta ned juletreet",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "154",
-  "category": 0,
-  "difficulty": 1,
-  "question": "På hvilket torg i London står julegranen fra Oslo?",
-  "answer": "Trafalgar Square",
-  "options": [
-   "Trafalgar Square",
-   "Leicester Square",
-   "Piccadilly Circus",
-   "Parliament Square"
-  ],
-  "source": "tree",
-  "locator": "Offentlige juletrær",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "155",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken dato er trettende dag jul?",
-  "answer": "6. januar",
-  "options": [
-   "6. januar",
-   "13. januar",
-   "3. januar",
-   "10. januar"
-  ],
-  "source": "tree",
-  "locator": "Å ta ned juletreet",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "156",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Siden hvilket år har Oslo sendt en julegran til London?",
-  "answer": "1947",
-  "options": [
-   "1947",
-   "1945",
-   "1952",
-   "1960"
-  ],
-  "source": "tree",
-  "locator": "Offentlige juletrær",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "157",
-  "category": 0,
-  "difficulty": 2,
-  "question": "I hvilken amerikansk by ble et moderne offentlig utendørs juletre satt opp i 1912?",
-  "answer": "New York",
-  "options": [
-   "New York",
-   "Boston",
-   "Chicago",
-   "Philadelphia"
-  ],
-  "source": "tree",
-  "locator": "Offentlige juletrær",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "158",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken dansk dikter beskrev skikken med å gå rundt juletreet i 1818?",
-  "answer": "Bernhard Severin Ingemann",
-  "options": [
-   "Bernhard Severin Ingemann",
-   "Adam Oehlenschläger",
-   "H.C. Andersen",
-   "N.F.S. Grundtvig"
-  ],
-  "source": "tree",
-  "locator": "Å gå rundt juletreet",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "159",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva kalles den trearmede lysestaken som tidligere kunne stå på toppen av treet?",
-  "answer": "Trekongelys",
-  "options": [
-   "Trekongelys",
-   "Adventsstake",
-   "Primstav",
-   "Julekrone"
-  ],
-  "source": "tree",
-  "locator": "Juletrepynt",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "160",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken organisasjon overtok julegrantradisjonen på Universitetsplassen i Oslo i 1919?",
-  "answer": "Frelsesarmeen",
-  "options": [
-   "Frelsesarmeen",
-   "Røde Kors",
-   "Norsk Folkehjelp",
-   "Kirkens Nødhjelp"
-  ],
-  "source": "tree",
-  "locator": "Offentlige juletrær",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "161",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken måned feires luciadagen?",
-  "answer": "Desember",
-  "options": [
-   "Desember",
-   "November",
-   "Januar",
-   "Februar"
-  ],
-  "source": "lucia",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "162",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva heter bakverket som særlig forbindes med luciadagen?",
-  "answer": "Lussekatter",
-  "options": [
-   "Lussekatter",
-   "Krumkaker",
-   "Goro",
-   "Berlinerkranser"
-  ],
-  "source": "lucia",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "163",
-  "category": 0,
-  "difficulty": 1,
-  "question": "I hvilket land oppstod den moderne luciafeiringen på 1920-tallet?",
-  "answer": "Sverige",
-  "options": [
-   "Sverige",
-   "Danmark",
-   "Italia",
-   "Norge"
-  ],
-  "source": "lucia",
-  "locator": "Bakgrunn for luciafeiringen",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "164",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilken by skal helgenen Lucia ha kommet fra ifølge legenden?",
-  "answer": "Siracusa",
-  "options": [
-   "Siracusa",
-   "Napoli",
-   "Firenze",
-   "Verona"
-  ],
-  "source": "lucia",
-  "locator": "Den hellige Lucia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "165",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hva heter skikkelsen fra nordisk folketro som forbindes med lussinatten?",
-  "answer": "Lussi",
-  "options": [
-   "Lussi",
-   "Huldra",
-   "Nøkken",
-   "Draugen"
-  ],
-  "source": "lucia",
-  "locator": "Bakgrunn for luciafeiringen",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "166",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken romersk keiser regjerte da Lucia ifølge legenden ble drept i 303?",
-  "answer": "Diokletian",
-  "options": [
-   "Diokletian",
-   "Augustus",
-   "Nero",
-   "Trajan"
-  ],
-  "source": "lucia",
-  "locator": "Den hellige Lucia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "167",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvem malte den svenske akvarellen Lucedagen på Koberg fra 1848?",
-  "answer": "Fritz von Dardel",
-  "options": [
-   "Fritz von Dardel",
-   "Carl Larsson",
-   "Anders Zorn",
-   "Bruno Liljefors"
-  ],
-  "source": "lucia",
-  "locator": "Moderne luciafeiring",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "168",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvor mange luker har en vanlig julekalender?",
-  "answer": "24",
-  "options": [
-   "24",
-   "12",
-   "25",
-   "31"
-  ],
-  "source": "calendar",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "169",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken type frø er hovedingrediensen i marsipan?",
-  "answer": "Mandel",
-  "options": [
-   "Mandel",
-   "Hasselnøtt",
-   "Valnøtt",
-   "Pistasj"
-  ],
-  "source": "marzipan",
-  "locator": "Fremstilling",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "170",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilket dyr kommer pinnekjøtt fra?",
-  "answer": "Sau",
-  "options": [
-   "Sau",
-   "Gris",
-   "Storfe",
-   "Hjort"
-  ],
-  "source": "pinne",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "171",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilket krydder gir tradisjonelle lussekatter gul farge?",
-  "answer": "Safran",
-  "options": [
-   "Safran",
-   "Kanel",
-   "Nellik",
-   "Pepper"
-  ],
-  "source": "lussekatter",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "172",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket evangelium inneholder fortellingen som vanligvis kalles juleevangeliet?",
-  "answer": "Lukas",
-  "options": [
-   "Lukas",
-   "Markus",
-   "Johannes",
-   "Apostlenes gjerninger"
-  ],
-  "source": "gospel",
-  "locator": "Innledning: Lukas 2,1–20",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "173",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvor mange slag julekaker skulle man tradisjonelt bake?",
-  "answer": "Sju",
-  "options": [
-   "Sju",
-   "Tre",
-   "Fem",
-   "Tolv"
-  ],
-  "source": "cakes",
-  "locator": "De sju slagene",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "174",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Fra hvilket år er den østtysk-tsjekkoslovakiske filmen Tre nøtter til Askepott?",
-  "answer": "1973",
-  "options": [
-   "1973",
-   "1963",
-   "1983",
-   "1993"
-  ],
-  "source": "askepott",
-  "locator": "Faktaboks: Premiere",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "175",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvem skrev teaterstykket Reisen til julestjernen?",
-  "answer": "Sverre Brandt",
-  "options": [
-   "Sverre Brandt",
-   "Henrik Ibsen",
-   "Alf Prøysen",
-   "Thorbjørn Egner"
-  ],
-  "source": "julestjerne",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "176",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvem grunnla Sølvguttene i 1940?",
-  "answer": "Torstein Grythe",
-  "options": [
-   "Torstein Grythe",
-   "Egil Hovland",
-   "Knut Nystedt",
-   "Arne Nordheim"
-  ],
-  "source": "solvgutt",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "177",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Fra hvilket år er den norske filmen Tante Pose?",
-  "answer": "1940",
-  "options": [
-   "1940",
-   "1930",
-   "1950",
-   "1960"
-  ],
-  "source": "pose",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "178",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hva består sukat hovedsakelig av?",
-  "answer": "Syltet sitrusskall",
-  "options": [
-   "Syltet sitrusskall",
-   "Tørket eple",
-   "Knuste mandler",
-   "Kandisert ingefær"
-  ],
-  "source": "sukat",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "179",
-  "category": 0,
-  "difficulty": 3,
-  "question": "I hvilket år hadde teaterstykket Reisen til julestjernen urpremiere?",
-  "answer": "1924",
-  "options": [
-   "1924",
-   "1914",
-   "1934",
-   "1944"
-  ],
-  "source": "julestjerne",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "180",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken forfatter skrev eventyret som balletten Nøtteknekkeren bygger løselig på?",
-  "answer": "E. T. A. Hoffmann",
-  "options": [
-   "E. T. A. Hoffmann",
-   "Brødrene Grimm",
-   "Charles Perrault",
-   "H.C. Andersen"
-  ],
-  "source": "nutcracker",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "181",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilket dyr er konge i tittelen på E. T. A. Hoffmanns eventyr om Nøtteknekkeren?",
-  "answer": "Mus",
-  "options": [
-   "Mus",
-   "Rotte",
-   "Katt",
-   "Rev"
-  ],
-  "source": "nutcracker",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "182",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Norge?",
-  "answer": "Oslo",
-  "options": [
-   "Oslo",
-   "Stockholm",
-   "København",
-   "Helsingfors"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Norge",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "183",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Sverige?",
-  "answer": "Stockholm",
-  "options": [
-   "Stockholm",
-   "Paris",
-   "Berlin",
-   "Roma"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Sverige",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "184",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Danmark?",
-  "answer": "København",
-  "options": [
-   "København",
-   "Madrid",
-   "London",
-   "Athen"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Danmark",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "185",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Finland?",
-  "answer": "Helsingfors",
-  "options": [
-   "Helsingfors",
-   "Reykjavík",
-   "Tokyo",
-   "Canberra"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Finland",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "186",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Frankrike?",
-  "answer": "Paris",
-  "options": [
-   "Paris",
-   "Ottawa",
-   "Washington, D.C.",
-   "Lisboa"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Frankrike",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "187",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Tyskland?",
-  "answer": "Berlin",
-  "options": [
-   "Berlin",
-   "Dublin",
-   "Brussel",
-   "Wien"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Tyskland",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "188",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Italia?",
-  "answer": "Roma",
-  "options": [
-   "Roma",
-   "Warszawa",
-   "Praha",
-   "Budapest"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Italia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "189",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Spania?",
-  "answer": "Madrid",
-  "options": [
-   "Madrid",
-   "București",
-   "Kyiv",
-   "Amsterdam"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Spania",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "190",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Storbritannia?",
-  "answer": "London",
-  "options": [
-   "London",
-   "Tallinn",
-   "Riga",
-   "Sofia"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Storbritannia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "191",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Hellas?",
-  "answer": "Athen",
-  "options": [
-   "Athen",
-   "Zagreb",
-   "Beograd",
-   "Bangkok"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Hellas",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "192",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Island?",
-  "answer": "Reykjavík",
-  "options": [
-   "Reykjavík",
-   "Seoul",
-   "Hanoi",
-   "Brasília"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Island",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "193",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Japan?",
-  "answer": "Tokyo",
-  "options": [
-   "Tokyo",
-   "Havanna",
-   "Santiago",
-   "Bogotá"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Japan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "194",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Australia?",
-  "answer": "Canberra",
-  "options": [
-   "Canberra",
-   "Kairo",
-   "Nairobi",
-   "Rabat"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Australia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "195",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Canada?",
-  "answer": "Ottawa",
-  "options": [
-   "Ottawa",
-   "Bratislava",
-   "Ljubljana",
-   "Tirana"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Canada",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "196",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i USA?",
-  "answer": "Washington, D.C.",
-  "options": [
-   "Washington, D.C.",
-   "Podgorica",
-   "Skopje",
-   "Chișinău"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – USA",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "197",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Portugal?",
-  "answer": "Lisboa",
-  "options": [
-   "Lisboa",
-   "Sarajevo",
-   "Jerevan",
-   "Baku"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Portugal",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "198",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Irland?",
-  "answer": "Dublin",
-  "options": [
-   "Dublin",
-   "Astana",
-   "Tasjkent",
-   "Dhaka"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Irland",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "199",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er hovedstaden i Belgia?",
-  "answer": "Brussel",
-  "options": [
-   "Brussel",
-   "Amman",
-   "Beirut",
-   "Quito"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Belgia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "200",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Østerrike?",
-  "answer": "Wien",
-  "options": [
-   "Wien",
-   "Montevideo",
-   "Caracas",
-   "San José"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Østerrike",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "201",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Polen?",
-  "answer": "Warszawa",
-  "options": [
-   "Warszawa",
-   "Addis Abeba",
-   "Abuja",
-   "Accra"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Polen",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "202",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Tsjekkia?",
-  "answer": "Praha",
-  "options": [
-   "Praha",
-   "Dakar",
-   "Dodoma",
-   "Kampala"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Tsjekkia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "203",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Ungarn?",
-  "answer": "Budapest",
-  "options": [
-   "Budapest",
-   "Lusaka",
-   "Harare",
-   "Thimphu"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Ungarn",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "204",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Romania?",
-  "answer": "București",
-  "options": [
-   "București",
-   "Bandar Seri Begawan",
-   "Bisjkek",
-   "Dusjanbe"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Romania",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "205",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Ukraina?",
-  "answer": "Kyiv",
-  "options": [
-   "Kyiv",
-   "Asjkhabad",
-   "Vientiane",
-   "Malé"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Ukraina",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "206",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Nederland?",
-  "answer": "Amsterdam",
-  "options": [
-   "Amsterdam",
-   "Manama",
-   "Porto-Novo",
-   "Ouagadougou"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Nederland",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "207",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Estland?",
-  "answer": "Tallinn",
-  "options": [
-   "Tallinn",
-   "Gitega",
-   "Yaoundé",
-   "Praia"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Estland",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "208",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Latvia?",
-  "answer": "Riga",
-  "options": [
-   "Riga",
-   "N'Djamena",
-   "Moroni",
-   "Asmara"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Latvia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "209",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Bulgaria?",
-  "answer": "Sofia",
-  "options": [
-   "Sofia",
-   "Libreville",
-   "Banjul",
-   "Conakry"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Bulgaria",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "210",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Kroatia?",
-  "answer": "Zagreb",
-  "options": [
-   "Zagreb",
-   "Bissau",
-   "Maseru",
-   "Monrovia"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Kroatia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "211",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Serbia?",
-  "answer": "Beograd",
-  "options": [
-   "Beograd",
-   "Antananarivo",
-   "Lilongwe",
-   "Nouakchott"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Serbia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "212",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Thailand?",
-  "answer": "Bangkok",
-  "options": [
-   "Bangkok",
-   "Port Louis",
-   "Maputo",
-   "Windhoek"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Thailand",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "213",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Sør-Korea?",
-  "answer": "Seoul",
-  "options": [
-   "Seoul",
-   "Niamey",
-   "Kigali",
-   "São Tomé"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Sør-Korea",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "214",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Vietnam?",
-  "answer": "Hanoi",
-  "options": [
-   "Hanoi",
-   "Victoria",
-   "Freetown",
-   "Mogadishu"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Vietnam",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "215",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Brasil?",
-  "answer": "Brasília",
-  "options": [
-   "Brasília",
-   "Juba",
-   "Lomé",
-   "Paramaribo"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Brasil",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "216",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Cuba?",
-  "answer": "Havanna",
-  "options": [
-   "Havanna",
-   "Georgetown",
-   "Roseau",
-   "Basseterre"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Cuba",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "217",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Chile?",
-  "answer": "Santiago",
-  "options": [
-   "Santiago",
-   "Castries",
-   "Kingstown",
-   "Port of Spain"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Chile",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "218",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Colombia?",
-  "answer": "Bogotá",
-  "options": [
-   "Bogotá",
-   "Majuro",
-   "Port Moresby",
-   "Apia"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Colombia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "219",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Egypt?",
-  "answer": "Kairo",
-  "options": [
-   "Kairo",
-   "Honiara",
-   "Nukuʻalofa",
-   "Funafuti"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Egypt",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "220",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Kenya?",
-  "answer": "Nairobi",
-  "options": [
-   "Nairobi",
-   "Warszawa",
-   "Praha",
-   "Budapest"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Kenya",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "221",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva er hovedstaden i Marokko?",
-  "answer": "Rabat",
-  "options": [
-   "Rabat",
-   "București",
-   "Kyiv",
-   "Amsterdam"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Marokko",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "222",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Slovakia?",
-  "answer": "Bratislava",
-  "options": [
-   "Bratislava",
-   "Baku",
-   "Astana",
-   "Tasjkent"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Slovakia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "223",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Slovenia?",
-  "answer": "Ljubljana",
-  "options": [
-   "Ljubljana",
-   "Dhaka",
-   "Amman",
-   "Beirut"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Slovenia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "224",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Albania?",
-  "answer": "Tirana",
-  "options": [
-   "Tirana",
-   "Quito",
-   "Montevideo",
-   "Caracas"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Albania",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "225",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Montenegro?",
-  "answer": "Podgorica",
-  "options": [
-   "Podgorica",
-   "San José",
-   "Addis Abeba",
-   "Abuja"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Montenegro",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "226",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Nord-Makedonia?",
-  "answer": "Skopje",
-  "options": [
-   "Skopje",
-   "Accra",
-   "Dakar",
-   "Dodoma"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Nord-Makedonia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "227",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Moldova?",
-  "answer": "Chișinău",
-  "options": [
-   "Chișinău",
-   "Kampala",
-   "Lusaka",
-   "Harare"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Moldova",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "228",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Bosnia-Hercegovina?",
-  "answer": "Sarajevo",
-  "options": [
-   "Sarajevo",
-   "Wien",
-   "Warszawa",
-   "Praha"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Bosnia-Hercegovina",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "229",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Armenia?",
-  "answer": "Jerevan",
-  "options": [
-   "Jerevan",
-   "Budapest",
-   "București",
-   "Kyiv"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Armenia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "230",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Aserbajdsjan?",
-  "answer": "Baku",
-  "options": [
-   "Baku",
-   "Amsterdam",
-   "Tallinn",
-   "Riga"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Aserbajdsjan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "231",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Kasakhstan?",
-  "answer": "Astana",
-  "options": [
-   "Astana",
-   "Sofia",
-   "Zagreb",
-   "Beograd"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Kasakhstan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "232",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Usbekistan?",
-  "answer": "Tasjkent",
-  "options": [
-   "Tasjkent",
-   "Bangkok",
-   "Seoul",
-   "Hanoi"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Usbekistan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "233",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Bangladesh?",
-  "answer": "Dhaka",
-  "options": [
-   "Dhaka",
-   "Brasília",
-   "Havanna",
-   "Santiago"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Bangladesh",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "234",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Jordan?",
-  "answer": "Amman",
-  "options": [
-   "Amman",
-   "Bogotá",
-   "Kairo",
-   "Nairobi"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Jordan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "235",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Libanon?",
-  "answer": "Beirut",
-  "options": [
-   "Beirut",
-   "Rabat",
-   "Thimphu",
-   "Bandar Seri Begawan"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Libanon",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "236",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Ecuador?",
-  "answer": "Quito",
-  "options": [
-   "Quito",
-   "Bisjkek",
-   "Dusjanbe",
-   "Asjkhabad"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Ecuador",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "237",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Uruguay?",
-  "answer": "Montevideo",
-  "options": [
-   "Montevideo",
-   "Vientiane",
-   "Malé",
-   "Manama"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Uruguay",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "238",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Venezuela?",
-  "answer": "Caracas",
-  "options": [
-   "Caracas",
-   "Porto-Novo",
-   "Ouagadougou",
-   "Gitega"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Venezuela",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "239",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Costa Rica?",
-  "answer": "San José",
-  "options": [
-   "San José",
-   "Yaoundé",
-   "Praia",
-   "N'Djamena"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Costa Rica",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "240",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Etiopia?",
-  "answer": "Addis Abeba",
-  "options": [
-   "Addis Abeba",
-   "Moroni",
-   "Asmara",
-   "Libreville"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Etiopia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "241",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Nigeria?",
-  "answer": "Abuja",
-  "options": [
-   "Abuja",
-   "Banjul",
-   "Conakry",
-   "Bissau"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Nigeria",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "242",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Ghana?",
-  "answer": "Accra",
-  "options": [
-   "Accra",
-   "Maseru",
-   "Monrovia",
-   "Antananarivo"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Ghana",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "243",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Senegal?",
-  "answer": "Dakar",
-  "options": [
-   "Dakar",
-   "Lilongwe",
-   "Nouakchott",
-   "Port Louis"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Senegal",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "244",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Tanzania?",
-  "answer": "Dodoma",
-  "options": [
-   "Dodoma",
-   "Maputo",
-   "Windhoek",
-   "Niamey"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Tanzania",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "245",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Uganda?",
-  "answer": "Kampala",
-  "options": [
-   "Kampala",
-   "Kigali",
-   "São Tomé",
-   "Victoria"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Uganda",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "246",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Zambia?",
-  "answer": "Lusaka",
-  "options": [
-   "Lusaka",
-   "Freetown",
-   "Mogadishu",
-   "Juba"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Zambia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "247",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva er hovedstaden i Zimbabwe?",
-  "answer": "Harare",
-  "options": [
-   "Harare",
-   "Lomé",
-   "Paramaribo",
-   "Georgetown"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Zimbabwe",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "248",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Bhutan?",
-  "answer": "Thimphu",
-  "options": [
-   "Thimphu",
-   "Zagreb",
-   "Beograd",
-   "Bangkok"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Bhutan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "249",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Brunei?",
-  "answer": "Bandar Seri Begawan",
-  "options": [
-   "Bandar Seri Begawan",
-   "Seoul",
-   "Hanoi",
-   "Brasília"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Brunei",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "250",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Kirgisistan?",
-  "answer": "Bisjkek",
-  "options": [
-   "Bisjkek",
-   "Havanna",
-   "Santiago",
-   "Bogotá"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Kirgisistan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "251",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Tadsjikistan?",
-  "answer": "Dusjanbe",
-  "options": [
-   "Dusjanbe",
-   "Kairo",
-   "Nairobi",
-   "Rabat"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Tadsjikistan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "252",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Turkmenistan?",
-  "answer": "Asjkhabad",
-  "options": [
-   "Asjkhabad",
-   "Oslo",
-   "Stockholm",
-   "København"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Turkmenistan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "253",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Laos?",
-  "answer": "Vientiane",
-  "options": [
-   "Vientiane",
-   "Helsingfors",
-   "Paris",
-   "Berlin"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Laos",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "254",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Maldivene?",
-  "answer": "Malé",
-  "options": [
-   "Malé",
-   "Roma",
-   "Madrid",
-   "London"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Maldivene",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "255",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Bahrain?",
-  "answer": "Manama",
-  "options": [
-   "Manama",
-   "Athen",
-   "Reykjavík",
-   "Tokyo"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Bahrain",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "256",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Benin?",
-  "answer": "Porto-Novo",
-  "options": [
-   "Porto-Novo",
-   "Canberra",
-   "Ottawa",
-   "Washington, D.C."
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Benin",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "257",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Burkina Faso?",
-  "answer": "Ouagadougou",
-  "options": [
-   "Ouagadougou",
-   "Lisboa",
-   "Dublin",
-   "Brussel"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Burkina Faso",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "258",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Burundi?",
-  "answer": "Gitega",
-  "options": [
-   "Gitega",
-   "Bisjkek",
-   "Dusjanbe",
-   "Asjkhabad"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Burundi",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "259",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Kamerun?",
-  "answer": "Yaoundé",
-  "options": [
-   "Yaoundé",
-   "Vientiane",
-   "Malé",
-   "Manama"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Kamerun",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "260",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Kapp Verde?",
-  "answer": "Praia",
-  "options": [
-   "Praia",
-   "Porto-Novo",
-   "Ouagadougou",
-   "Gitega"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Kapp Verde",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "261",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Tsjad?",
-  "answer": "N'Djamena",
-  "options": [
-   "N'Djamena",
-   "Yaoundé",
-   "Praia",
-   "Moroni"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Tsjad",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "262",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Komorene?",
-  "answer": "Moroni",
-  "options": [
-   "Moroni",
-   "Asmara",
-   "Libreville",
-   "Banjul"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Komorene",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "263",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Eritrea?",
-  "answer": "Asmara",
-  "options": [
-   "Asmara",
-   "Conakry",
-   "Bissau",
-   "Maseru"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Eritrea",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "264",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Gabon?",
-  "answer": "Libreville",
-  "options": [
-   "Libreville",
-   "Monrovia",
-   "Antananarivo",
-   "Lilongwe"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Gabon",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "265",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Gambia?",
-  "answer": "Banjul",
-  "options": [
-   "Banjul",
-   "Nouakchott",
-   "Port Louis",
-   "Maputo"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Gambia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "266",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Guinea?",
-  "answer": "Conakry",
-  "options": [
-   "Conakry",
-   "Windhoek",
-   "Niamey",
-   "Kigali"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Guinea",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "267",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Guinea-Bissau?",
-  "answer": "Bissau",
-  "options": [
-   "Bissau",
-   "São Tomé",
-   "Victoria",
-   "Freetown"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Guinea-Bissau",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "268",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Lesotho?",
-  "answer": "Maseru",
-  "options": [
-   "Maseru",
-   "Mogadishu",
-   "Juba",
-   "Lomé"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Lesotho",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "269",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Liberia?",
-  "answer": "Monrovia",
-  "options": [
-   "Monrovia",
-   "Paramaribo",
-   "Georgetown",
-   "Roseau"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Liberia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "270",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Madagaskar?",
-  "answer": "Antananarivo",
-  "options": [
-   "Antananarivo",
-   "Basseterre",
-   "Castries",
-   "Kingstown"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Madagaskar",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "271",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Malawi?",
-  "answer": "Lilongwe",
-  "options": [
-   "Lilongwe",
-   "Port of Spain",
-   "Majuro",
-   "Port Moresby"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Malawi",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "272",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Mauritania?",
-  "answer": "Nouakchott",
-  "options": [
-   "Nouakchott",
-   "Apia",
-   "Honiara",
-   "Nukuʻalofa"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Mauritania",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "273",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Mauritius?",
-  "answer": "Port Louis",
-  "options": [
-   "Port Louis",
-   "Funafuti",
-   "Port Vila",
-   "Bratislava"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Mauritius",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "274",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Mosambik?",
-  "answer": "Maputo",
-  "options": [
-   "Maputo",
-   "Ljubljana",
-   "Tirana",
-   "Podgorica"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Mosambik",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "275",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Namibia?",
-  "answer": "Windhoek",
-  "options": [
-   "Windhoek",
-   "Skopje",
-   "Chișinău",
-   "Sarajevo"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Namibia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "276",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Niger?",
-  "answer": "Niamey",
-  "options": [
-   "Niamey",
-   "Jerevan",
-   "Baku",
-   "Astana"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Niger",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "277",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Rwanda?",
-  "answer": "Kigali",
-  "options": [
-   "Kigali",
-   "Tasjkent",
-   "Dhaka",
-   "Amman"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Rwanda",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "278",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i São Tomé og Príncipe?",
-  "answer": "São Tomé",
-  "options": [
-   "São Tomé",
-   "Beirut",
-   "Quito",
-   "Montevideo"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – São Tomé og Príncipe",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "279",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Seychellene?",
-  "answer": "Victoria",
-  "options": [
-   "Victoria",
-   "Caracas",
-   "San José",
-   "Addis Abeba"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Seychellene",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "280",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Sierra Leone?",
-  "answer": "Freetown",
-  "options": [
-   "Freetown",
-   "Abuja",
-   "Accra",
-   "Dakar"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Sierra Leone",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "281",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Somalia?",
-  "answer": "Mogadishu",
-  "options": [
-   "Mogadishu",
-   "Dodoma",
-   "Kampala",
-   "Lusaka"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Somalia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "282",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Sør-Sudan?",
-  "answer": "Juba",
-  "options": [
-   "Juba",
-   "Harare",
-   "Wien",
-   "Warszawa"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Sør-Sudan",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "283",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Togo?",
-  "answer": "Lomé",
-  "options": [
-   "Lomé",
-   "Praha",
-   "Budapest",
-   "București"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Togo",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "284",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Surinam?",
-  "answer": "Paramaribo",
-  "options": [
-   "Paramaribo",
-   "Kyiv",
-   "Amsterdam",
-   "Tallinn"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Surinam",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "285",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Guyana?",
-  "answer": "Georgetown",
-  "options": [
-   "Georgetown",
-   "Riga",
-   "Sofia",
-   "Zagreb"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Guyana",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "286",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Dominica?",
-  "answer": "Roseau",
-  "options": [
-   "Roseau",
-   "Beograd",
-   "Bangkok",
-   "Seoul"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Dominica",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "287",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Saint Kitts og Nevis?",
-  "answer": "Basseterre",
-  "options": [
-   "Basseterre",
-   "Hanoi",
-   "Brasília",
-   "Havanna"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Saint Kitts og Nevis",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "288",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Saint Lucia?",
-  "answer": "Castries",
-  "options": [
-   "Castries",
-   "Santiago",
-   "Bogotá",
-   "Kairo"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Saint Lucia",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "289",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Saint Vincent og Grenadinene?",
-  "answer": "Kingstown",
-  "options": [
-   "Kingstown",
-   "Nairobi",
-   "Rabat",
-   "Oslo"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Saint Vincent og Grenadinene",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "290",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Trinidad og Tobago?",
-  "answer": "Port of Spain",
-  "options": [
-   "Port of Spain",
-   "Stockholm",
-   "København",
-   "Helsingfors"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Trinidad og Tobago",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "291",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Marshalløyene?",
-  "answer": "Majuro",
-  "options": [
-   "Majuro",
-   "Paris",
-   "Berlin",
-   "Roma"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Marshalløyene",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "292",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Papua Ny-Guinea?",
-  "answer": "Port Moresby",
-  "options": [
-   "Port Moresby",
-   "Madrid",
-   "London",
-   "Athen"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Papua Ny-Guinea",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "293",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Samoa?",
-  "answer": "Apia",
-  "options": [
-   "Apia",
-   "Reykjavík",
-   "Tokyo",
-   "Canberra"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Samoa",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "294",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Salomonøyene?",
-  "answer": "Honiara",
-  "options": [
-   "Honiara",
-   "Ottawa",
-   "Washington, D.C.",
-   "Lisboa"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Salomonøyene",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "295",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Tonga?",
-  "answer": "Nukuʻalofa",
-  "options": [
-   "Nukuʻalofa",
-   "Thimphu",
-   "Bandar Seri Begawan",
-   "Bisjkek"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Tonga",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "296",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Tuvalu?",
-  "answer": "Funafuti",
-  "options": [
-   "Funafuti",
-   "Dusjanbe",
-   "Asjkhabad",
-   "Vientiane"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Tuvalu",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "297",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hva er hovedstaden i Vanuatu?",
-  "answer": "Port Vila",
-  "options": [
-   "Port Vila",
-   "Malé",
-   "Manama",
-   "Porto-Novo"
-  ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Vanuatu",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "298",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1903?",
-  "answer": "Bjørnstjerne Bjørnson",
-  "options": [
-   "Bjørnstjerne Bjørnson",
-   "Knut Hamsun",
-   "Sigrid Undset",
-   "Jon Fosse"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1903",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "299",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1920?",
-  "answer": "Knut Hamsun",
-  "options": [
-   "Knut Hamsun",
-   "Selma Lagerlöf",
-   "Rudyard Kipling",
-   "George Bernard Shaw"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1920",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "300",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1928?",
-  "answer": "Sigrid Undset",
-  "options": [
-   "Sigrid Undset",
-   "Thomas Mann",
-   "Hermann Hesse",
-   "William Faulkner"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1928",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "301",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2023?",
-  "answer": "Jon Fosse",
-  "options": [
-   "Jon Fosse",
-   "Bertrand Russell",
-   "Jean-Paul Sartre",
-   "Pablo Neruda"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2023",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "302",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1909?",
-  "answer": "Selma Lagerlöf",
-  "options": [
-   "Selma Lagerlöf",
-   "Sigrid Undset",
-   "Jon Fosse",
-   "Sully Prudhomme"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1909",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "303",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1907?",
-  "answer": "Rudyard Kipling",
-  "options": [
-   "Rudyard Kipling",
-   "Theodor Mommsen",
-   "Rabindranath Tagore",
-   "William Butler Yeats"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1907",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "304",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1925?",
-  "answer": "George Bernard Shaw",
-  "options": [
-   "George Bernard Shaw",
-   "Sinclair Lewis",
-   "Eugene O'Neill",
-   "Pearl Buck"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1925",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "305",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1929?",
-  "answer": "Thomas Mann",
-  "options": [
-   "Thomas Mann",
-   "Gabriela Mistral",
-   "T. S. Eliot",
-   "Samuel Beckett"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1929",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "306",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1946?",
-  "answer": "Hermann Hesse",
-  "options": [
-   "Hermann Hesse",
-   "Aleksandr Solzjenitsyn",
-   "José Saramago",
-   "Günter Grass"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1946",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "307",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1949?",
-  "answer": "William Faulkner",
-  "options": [
-   "William Faulkner",
-   "Harold Pinter",
-   "Orhan Pamuk",
-   "Doris Lessing"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1949",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "308",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1950?",
-  "answer": "Bertrand Russell",
-  "options": [
-   "Bertrand Russell",
-   "Mario Vargas Llosa",
-   "Alice Munro",
-   "Kazuo Ishiguro"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1950",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "309",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur i 1964, men ønsket ikke å motta den?",
-  "answer": "Jean-Paul Sartre",
-  "options": [
-   "Jean-Paul Sartre",
-   "Henryk Sienkiewicz",
-   "Giosuè Carducci",
-   "Rudolf Eucken"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1964",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "310",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1971?",
-  "answer": "Pablo Neruda",
-  "options": [
-   "Pablo Neruda",
-   "Paul Heyse",
-   "Maurice Maeterlinck",
-   "Gerhart Hauptmann"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1971",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "311",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1982?",
-  "answer": "Gabriel García Márquez",
-  "options": [
-   "Gabriel García Márquez",
-   "Romain Rolland",
-   "Verner von Heidenstam",
-   "Carl Spitteler"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1982",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "312",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2016?",
-  "answer": "Bob Dylan",
-  "options": [
-   "Bob Dylan",
-   "Anatole France",
-   "Jacinto Benavente",
-   "Władysław Stanisław Reymont"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2016",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "313",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1901?",
-  "answer": "Sully Prudhomme",
-  "options": [
-   "Sully Prudhomme",
-   "Ivan Bunin",
-   "Luigi Pirandello",
-   "Roger Martin du Gard"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1901",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "314",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1902?",
-  "answer": "Theodor Mommsen",
-  "options": [
-   "Theodor Mommsen",
-   "Frans Eemil Sillanpää",
-   "Johannes Vilhelm Jensen",
-   "André Gide"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1902",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "315",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1913?",
-  "answer": "Rabindranath Tagore",
-  "options": [
-   "Rabindranath Tagore",
-   "Pär Lagerkvist",
-   "Miguel Ángel Asturias",
-   "Yasunari Kawabata"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1913",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "316",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1923?",
-  "answer": "William Butler Yeats",
-  "options": [
-   "William Butler Yeats",
-   "Heinrich Böll",
-   "Patrick White",
-   "Eugenio Montale"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1923",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "317",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1930?",
-  "answer": "Sinclair Lewis",
-  "options": [
-   "Sinclair Lewis",
-   "Saul Bellow",
-   "Vicente Aleixandre",
-   "Isaac Bashevis Singer"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1930",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "318",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1936?",
-  "answer": "Eugene O'Neill",
-  "options": [
-   "Eugene O'Neill",
-   "Odysseas Elytis",
-   "Czesław Miłosz",
-   "Elias Canetti"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1936",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "319",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1938?",
-  "answer": "Pearl Buck",
-  "options": [
-   "Pearl Buck",
-   "William Golding",
-   "Jaroslav Seifert",
-   "Gao Xingjian"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1938",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "320",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1945?",
-  "answer": "Gabriela Mistral",
-  "options": [
-   "Gabriela Mistral",
-   "V. S. Naipaul",
-   "Imre Kertész",
-   "J. M. Coetzee"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1945",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "321",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1948?",
-  "answer": "T. S. Eliot",
-  "options": [
-   "T. S. Eliot",
-   "Elfriede Jelinek",
-   "J. M. G. Le Clézio",
-   "Herta Müller"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1948",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "322",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1969?",
-  "answer": "Samuel Beckett",
-  "options": [
-   "Samuel Beckett",
-   "Tomas Tranströmer",
-   "Mo Yan",
-   "Patrick Modiano"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1969",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "323",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1970?",
-  "answer": "Aleksandr Solzjenitsyn",
-  "options": [
-   "Aleksandr Solzjenitsyn",
-   "Svetlana Aleksijevitsj",
-   "Olga Tokarczuk",
-   "Peter Handke"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1970",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "324",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1998?",
-  "answer": "José Saramago",
-  "options": [
-   "José Saramago",
-   "Louise Glück",
-   "Bjørnstjerne Bjørnson",
-   "Knut Hamsun"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1998",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "325",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1999?",
-  "answer": "Günter Grass",
-  "options": [
-   "Günter Grass",
-   "Sully Prudhomme",
-   "Theodor Mommsen",
-   "Rabindranath Tagore"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1999",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "326",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2005?",
-  "answer": "Harold Pinter",
-  "options": [
-   "Harold Pinter",
-   "William Butler Yeats",
-   "Sinclair Lewis",
-   "Eugene O'Neill"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2005",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "327",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2006?",
-  "answer": "Orhan Pamuk",
-  "options": [
-   "Orhan Pamuk",
-   "Pearl Buck",
-   "Gabriela Mistral",
-   "T. S. Eliot"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2006",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "328",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2007?",
-  "answer": "Doris Lessing",
-  "options": [
-   "Doris Lessing",
-   "Samuel Beckett",
-   "Aleksandr Solzjenitsyn",
-   "José Saramago"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2007",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "329",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2010?",
-  "answer": "Mario Vargas Llosa",
-  "options": [
-   "Mario Vargas Llosa",
-   "Günter Grass",
-   "Harold Pinter",
-   "Orhan Pamuk"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2010",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "330",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2013?",
-  "answer": "Alice Munro",
-  "options": [
-   "Alice Munro",
-   "Doris Lessing",
-   "Mario Vargas Llosa",
-   "Kazuo Ishiguro"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2013",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "331",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2017?",
-  "answer": "Kazuo Ishiguro",
-  "options": [
-   "Kazuo Ishiguro",
-   "Selma Lagerlöf",
-   "Rudyard Kipling",
-   "George Bernard Shaw"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2017",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "332",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1905?",
-  "answer": "Henryk Sienkiewicz",
-  "options": [
-   "Henryk Sienkiewicz",
-   "Pär Lagerkvist",
-   "Miguel Ángel Asturias",
-   "Yasunari Kawabata"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1905",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "333",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1906?",
-  "answer": "Giosuè Carducci",
-  "options": [
-   "Giosuè Carducci",
-   "Heinrich Böll",
-   "Patrick White",
-   "Eugenio Montale"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1906",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "334",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1908?",
-  "answer": "Rudolf Eucken",
-  "options": [
-   "Rudolf Eucken",
-   "Saul Bellow",
-   "Vicente Aleixandre",
-   "Isaac Bashevis Singer"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1908",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "335",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1910?",
-  "answer": "Paul Heyse",
-  "options": [
-   "Paul Heyse",
-   "Odysseas Elytis",
-   "Czesław Miłosz",
-   "Elias Canetti"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1910",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "336",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1911?",
-  "answer": "Maurice Maeterlinck",
-  "options": [
-   "Maurice Maeterlinck",
-   "William Golding",
-   "Jaroslav Seifert",
-   "Gao Xingjian"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1911",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "337",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1912?",
-  "answer": "Gerhart Hauptmann",
-  "options": [
-   "Gerhart Hauptmann",
-   "V. S. Naipaul",
-   "Imre Kertész",
-   "J. M. Coetzee"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1912",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "338",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1915?",
-  "answer": "Romain Rolland",
-  "options": [
-   "Romain Rolland",
-   "Elfriede Jelinek",
-   "J. M. G. Le Clézio",
-   "Herta Müller"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1915",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "339",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1916?",
-  "answer": "Verner von Heidenstam",
-  "options": [
-   "Verner von Heidenstam",
-   "Tomas Tranströmer",
-   "Mo Yan",
-   "Patrick Modiano"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1916",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "340",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1919?",
-  "answer": "Carl Spitteler",
-  "options": [
-   "Carl Spitteler",
-   "Svetlana Aleksijevitsj",
-   "Olga Tokarczuk",
-   "Peter Handke"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1919",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "341",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1921?",
-  "answer": "Anatole France",
-  "options": [
-   "Anatole France",
-   "Louise Glück",
-   "Sully Prudhomme",
-   "Theodor Mommsen"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1921",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "342",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1922?",
-  "answer": "Jacinto Benavente",
-  "options": [
-   "Jacinto Benavente",
-   "Rabindranath Tagore",
-   "William Butler Yeats",
-   "Sinclair Lewis"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1922",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "343",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1924?",
-  "answer": "Władysław Stanisław Reymont",
-  "options": [
-   "Władysław Stanisław Reymont",
-   "Eugene O'Neill",
-   "Pearl Buck",
-   "Gabriela Mistral"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1924",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "344",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1926?",
-  "answer": "Grazia Deledda",
-  "options": [
-   "Grazia Deledda",
-   "T. S. Eliot",
-   "Samuel Beckett",
-   "Aleksandr Solzjenitsyn"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1926",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "345",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1927?",
-  "answer": "Henri Bergson",
-  "options": [
-   "Henri Bergson",
-   "José Saramago",
-   "Günter Grass",
-   "Harold Pinter"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1927",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "346",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1931?",
-  "answer": "Erik Axel Karlfeldt",
-  "options": [
-   "Erik Axel Karlfeldt",
-   "Orhan Pamuk",
-   "Doris Lessing",
-   "Mario Vargas Llosa"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1931",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "347",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1932?",
-  "answer": "John Galsworthy",
-  "options": [
-   "John Galsworthy",
-   "Alice Munro",
-   "Kazuo Ishiguro",
-   "Selma Lagerlöf"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1932",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "348",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1933?",
-  "answer": "Ivan Bunin",
-  "options": [
-   "Ivan Bunin",
-   "Rudyard Kipling",
-   "George Bernard Shaw",
-   "Thomas Mann"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1933",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "349",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1934?",
-  "answer": "Luigi Pirandello",
-  "options": [
-   "Luigi Pirandello",
-   "Hermann Hesse",
-   "William Faulkner",
-   "Bertrand Russell"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1934",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "350",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1937?",
-  "answer": "Roger Martin du Gard",
-  "options": [
-   "Roger Martin du Gard",
-   "Jean-Paul Sartre",
-   "Pablo Neruda",
-   "Gabriel García Márquez"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1937",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "351",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1939?",
-  "answer": "Frans Eemil Sillanpää",
-  "options": [
-   "Frans Eemil Sillanpää",
-   "Bob Dylan",
-   "Bjørnstjerne Bjørnson",
-   "Knut Hamsun"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1939",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "352",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1944?",
-  "answer": "Johannes Vilhelm Jensen",
-  "options": [
-   "Johannes Vilhelm Jensen",
-   "Henryk Sienkiewicz",
-   "Giosuè Carducci",
-   "Rudolf Eucken"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1944",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "353",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1947?",
-  "answer": "André Gide",
-  "options": [
-   "André Gide",
-   "Paul Heyse",
-   "Maurice Maeterlinck",
-   "Gerhart Hauptmann"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1947",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "354",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1951?",
-  "answer": "Pär Lagerkvist",
-  "options": [
-   "Pär Lagerkvist",
-   "Romain Rolland",
-   "Verner von Heidenstam",
-   "Carl Spitteler"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1951",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "355",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1967?",
-  "answer": "Miguel Ángel Asturias",
-  "options": [
-   "Miguel Ángel Asturias",
-   "Anatole France",
-   "Jacinto Benavente",
-   "Władysław Stanisław Reymont"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1967",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "356",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1968?",
-  "answer": "Yasunari Kawabata",
-  "options": [
-   "Yasunari Kawabata",
-   "Grazia Deledda",
-   "Henri Bergson",
-   "Erik Axel Karlfeldt"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1968",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "357",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1972?",
-  "answer": "Heinrich Böll",
-  "options": [
-   "Heinrich Böll",
-   "John Galsworthy",
-   "Ivan Bunin",
-   "Luigi Pirandello"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1972",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "358",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1973?",
-  "answer": "Patrick White",
-  "options": [
-   "Patrick White",
-   "Roger Martin du Gard",
-   "Frans Eemil Sillanpää",
-   "Johannes Vilhelm Jensen"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1973",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "359",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1975?",
-  "answer": "Eugenio Montale",
-  "options": [
-   "Eugenio Montale",
-   "André Gide",
-   "Pär Lagerkvist",
-   "Miguel Ángel Asturias"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1975",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "360",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1976?",
-  "answer": "Saul Bellow",
-  "options": [
-   "Saul Bellow",
-   "Yasunari Kawabata",
-   "Heinrich Böll",
-   "Patrick White"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1976",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "361",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1977?",
-  "answer": "Vicente Aleixandre",
-  "options": [
-   "Vicente Aleixandre",
-   "Eugenio Montale",
-   "Saul Bellow",
-   "Isaac Bashevis Singer"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1977",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "362",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1978?",
-  "answer": "Isaac Bashevis Singer",
-  "options": [
-   "Isaac Bashevis Singer",
-   "Odysseas Elytis",
-   "Czesław Miłosz",
-   "Elias Canetti"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1978",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "363",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1979?",
-  "answer": "Odysseas Elytis",
-  "options": [
-   "Odysseas Elytis",
-   "William Golding",
-   "Jaroslav Seifert",
-   "Gao Xingjian"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1979",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "364",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1980?",
-  "answer": "Czesław Miłosz",
-  "options": [
-   "Czesław Miłosz",
-   "V. S. Naipaul",
-   "Imre Kertész",
-   "J. M. Coetzee"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1980",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "365",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1981?",
-  "answer": "Elias Canetti",
-  "options": [
-   "Elias Canetti",
-   "Elfriede Jelinek",
-   "J. M. G. Le Clézio",
-   "Herta Müller"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1981",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "366",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1983?",
-  "answer": "William Golding",
-  "options": [
-   "William Golding",
-   "Tomas Tranströmer",
-   "Mo Yan",
-   "Patrick Modiano"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1983",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "367",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1984?",
-  "answer": "Jaroslav Seifert",
-  "options": [
-   "Jaroslav Seifert",
-   "Svetlana Aleksijevitsj",
-   "Olga Tokarczuk",
-   "Peter Handke"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 1984",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "368",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2000?",
-  "answer": "Gao Xingjian",
-  "options": [
-   "Gao Xingjian",
-   "Louise Glück",
-   "Sully Prudhomme",
-   "Theodor Mommsen"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2000",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "369",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2001?",
-  "answer": "V. S. Naipaul",
-  "options": [
-   "V. S. Naipaul",
-   "Rabindranath Tagore",
-   "William Butler Yeats",
-   "Sinclair Lewis"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2001",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "370",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2002?",
-  "answer": "Imre Kertész",
-  "options": [
-   "Imre Kertész",
-   "Eugene O'Neill",
-   "Pearl Buck",
-   "Gabriela Mistral"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2002",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "371",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2003?",
-  "answer": "J. M. Coetzee",
-  "options": [
-   "J. M. Coetzee",
-   "T. S. Eliot",
-   "Samuel Beckett",
-   "Aleksandr Solzjenitsyn"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2003",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "372",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2004?",
-  "answer": "Elfriede Jelinek",
-  "options": [
-   "Elfriede Jelinek",
-   "José Saramago",
-   "Günter Grass",
-   "Harold Pinter"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2004",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "373",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2008?",
-  "answer": "J. M. G. Le Clézio",
-  "options": [
-   "J. M. G. Le Clézio",
-   "Orhan Pamuk",
-   "Doris Lessing",
-   "Mario Vargas Llosa"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2008",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "374",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2009?",
-  "answer": "Herta Müller",
-  "options": [
-   "Herta Müller",
-   "Alice Munro",
-   "Kazuo Ishiguro",
-   "Selma Lagerlöf"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2009",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "375",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2011?",
-  "answer": "Tomas Tranströmer",
-  "options": [
-   "Tomas Tranströmer",
-   "Rudyard Kipling",
-   "George Bernard Shaw",
-   "Thomas Mann"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2011",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "376",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2012?",
-  "answer": "Mo Yan",
-  "options": [
-   "Mo Yan",
-   "Hermann Hesse",
-   "William Faulkner",
-   "Bertrand Russell"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2012",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "377",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2014?",
-  "answer": "Patrick Modiano",
-  "options": [
-   "Patrick Modiano",
-   "Jean-Paul Sartre",
-   "Pablo Neruda",
-   "Gabriel García Márquez"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2014",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "378",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2015?",
-  "answer": "Svetlana Aleksijevitsj",
-  "options": [
-   "Svetlana Aleksijevitsj",
-   "Bob Dylan",
-   "Bjørnstjerne Bjørnson",
-   "Knut Hamsun"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2015",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "379",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2018?",
-  "answer": "Olga Tokarczuk",
-  "options": [
-   "Olga Tokarczuk",
-   "Henryk Sienkiewicz",
-   "Giosuè Carducci",
-   "Rudolf Eucken"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2018",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "380",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2019?",
-  "answer": "Peter Handke",
-  "options": [
-   "Peter Handke",
-   "Paul Heyse",
-   "Maurice Maeterlinck",
-   "Gerhart Hauptmann"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2019",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "381",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2020?",
-  "answer": "Louise Glück",
-  "options": [
-   "Louise Glück",
-   "Romain Rolland",
-   "Verner von Heidenstam",
-   "Carl Spitteler"
-  ],
-  "source": "nobel",
-  "locator": "Prisvinnere – 2020",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "382",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvilken konge begynte sin regjeringstid i Norge i 1905?",
-  "answer": "Haakon VII",
-  "options": [
-   "Haakon VII",
-   "Olav V",
-   "Harald V",
-   "Oscar II"
-  ],
-  "source": "kings",
-  "locator": "Kongerekken",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "383",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvem ble norsk konge i 1957?",
-  "answer": "Olav V",
-  "options": [
-   "Olav V",
-   "Haakon VII",
-   "Harald V",
-   "Oscar II"
-  ],
-  "source": "kings",
-  "locator": "Kongerekken",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "384",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilken konge var kjent som Hårfagre?",
-  "answer": "Harald I",
-  "options": [
-   "Harald I",
-   "Harald II",
-   "Olav I",
-   "Magnus I"
-  ],
-  "source": "kings",
-  "locator": "Kongerekken",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "385",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilket tilnavn hadde Eirik Haraldsson?",
-  "answer": "Blodøks",
-  "options": [
-   "Blodøks",
-   "Lagabøte",
-   "Krokrygg",
-   "Herdebrei"
-  ],
-  "source": "kings",
-  "locator": "Kongerekken",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "386",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilken norsk konge etterfulgte Carl II i 1818?",
-  "answer": "Carl III Johan",
-  "options": [
-   "Carl III Johan",
-   "Oscar I",
-   "Christian Frederik",
-   "Carl IV"
-  ],
-  "source": "kings",
-  "locator": "Kongerekken",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "387",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilken konge hadde tilnavnet Lagabøte?",
-  "answer": "Magnus VI",
-  "options": [
-   "Magnus VI",
-   "Håkon V",
-   "Eirik II",
-   "Magnus VII"
-  ],
-  "source": "kings",
-  "locator": "Kongerekken",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "388",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilken regent var kjent som Erik av Pommern?",
-  "answer": "Eirik III",
-  "options": [
-   "Eirik III",
-   "Eirik II",
-   "Christian I",
-   "Carl I"
-  ],
-  "source": "kings",
-  "locator": "Kongerekken",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "389",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvilken baglerkonge regjerte fra 1207 til 1217?",
-  "answer": "Filippus Simonsson",
-  "options": [
-   "Filippus Simonsson",
-   "Erling Steinvegg",
-   "Guttorm Sigurdsson",
-   "Håkon III"
-  ],
-  "source": "kings",
-  "locator": "Kongerekken",
-  "reviewed": "2026-12-15",
-  "reserve": true
- },
- {
-  "id": "390",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvem regjerte som norsk konge i 1204 før Inge II Bårdsson?",
-  "answer": "Guttorm Sigurdsson",
-  "options": [
-   "Guttorm Sigurdsson",
-   "Håkon IV Håkonsson",
-   "Magnus VI Lagabøte",
-   "Eirik II Magnusson"
-  ],
-  "source": "kings",
-  "locator": "Kongerekken",
-  "reviewed": "2026-12-15",
-  "reserve": true
- },
- {
-  "id": "391",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1997 (utdelingen året etter)?",
-  "answer": "Titanic",
-  "options": [
-   "Titanic",
-   "Forrest Gump",
-   "Gladiator",
-   "Braveheart"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1997",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "392",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1994 (utdelingen året etter)?",
-  "answer": "Forrest Gump",
-  "options": [
-   "Forrest Gump",
-   "The English Patient",
-   "A Beautiful Mind",
-   "Chicago"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1994",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "393",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2000 (utdelingen året etter)?",
-  "answer": "Gladiator",
-  "options": [
-   "Gladiator",
-   "Slumdog Millionaire",
-   "The King's Speech",
-   "Argo"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2000",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "394",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1995 (utdelingen året etter)?",
-  "answer": "Braveheart",
-  "options": [
-   "Braveheart",
-   "The Sound of Music",
-   "Titanic",
-   "Forrest Gump"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1995",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "395",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1996 (utdelingen året etter)?",
-  "answer": "The English Patient",
-  "options": [
-   "The English Patient",
-   "Gladiator",
-   "Shakespeare in Love",
-   "American Beauty"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1996",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "396",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2001 (utdelingen året etter)?",
-  "answer": "A Beautiful Mind",
-  "options": [
-   "A Beautiful Mind",
-   "No Country for Old Men",
-   "The Hurt Locker",
-   "The Artist"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2001",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "397",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2002 (utdelingen året etter)?",
-  "answer": "Chicago",
-  "options": [
-   "Chicago",
-   "Ordinary People",
-   "Chariots of Fire",
-   "Terms of Endearment"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2002",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "398",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2008 (utdelingen året etter)?",
-  "answer": "Slumdog Millionaire",
-  "options": [
-   "Slumdog Millionaire",
-   "Out of Africa",
-   "Platoon",
-   "The Last Emperor"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2008",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "399",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2010 (utdelingen året etter)?",
-  "answer": "The King's Speech",
-  "options": [
-   "The King's Speech",
-   "Rain Man",
-   "Driving Miss Daisy",
-   "Lawrence of Arabia"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2010",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "400",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2012 (utdelingen året etter)?",
-  "answer": "Argo",
-  "options": [
-   "Argo",
-   "My Fair Lady",
-   "Oliver!",
-   "Midnight Cowboy"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2012",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "401",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2013 (utdelingen året etter)?",
-  "answer": "12 Years a Slave",
-  "options": [
-   "12 Years a Slave",
-   "Patton",
-   "The French Connection",
-   "Casablanca"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2013",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "402",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1984 (utdelingen året etter)?",
-  "answer": "Amadeus",
-  "options": [
-   "Amadeus",
-   "Mrs. Miniver",
-   "Going My Way",
-   "The Lost Weekend"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1984",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "403",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1982 (utdelingen året etter)?",
-  "answer": "Gandhi",
-  "options": [
-   "Gandhi",
-   "The Best Years of Our Lives",
-   "Gentleman's Agreement",
-   "Hamlet"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1982",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "404",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1965 (utdelingen året etter)?",
-  "answer": "The Sound of Music",
-  "options": [
-   "The Sound of Music",
-   "All the King's Men",
-   "All About Eve",
-   "An American in Paris"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1965",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "405",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1998 (utdelingen året etter)?",
-  "answer": "Shakespeare in Love",
-  "options": [
-   "Shakespeare in Love",
-   "Titanic",
-   "Forrest Gump",
-   "Gladiator"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1998",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "406",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1999 (utdelingen året etter)?",
-  "answer": "American Beauty",
-  "options": [
-   "American Beauty",
-   "The Hurt Locker",
-   "The Artist",
-   "Ordinary People"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1999",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "407",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2007 (utdelingen året etter)?",
-  "answer": "No Country for Old Men",
-  "options": [
-   "No Country for Old Men",
-   "Chariots of Fire",
-   "Terms of Endearment",
-   "Out of Africa"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2007",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "408",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2009 (utdelingen året etter)?",
-  "answer": "The Hurt Locker",
-  "options": [
-   "The Hurt Locker",
-   "Platoon",
-   "The Last Emperor",
-   "Rain Man"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2009",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "409",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2011 (utdelingen året etter)?",
-  "answer": "The Artist",
-  "options": [
-   "The Artist",
-   "Driving Miss Daisy",
-   "Lawrence of Arabia",
-   "My Fair Lady"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2011",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "410",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1980 (utdelingen året etter)?",
-  "answer": "Ordinary People",
-  "options": [
-   "Ordinary People",
-   "Oliver!",
-   "Midnight Cowboy",
-   "Patton"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1980",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "411",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1981 (utdelingen året etter)?",
-  "answer": "Chariots of Fire",
-  "options": [
-   "Chariots of Fire",
-   "The French Connection",
-   "Casablanca",
-   "Braveheart"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1981",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "412",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1983 (utdelingen året etter)?",
-  "answer": "Terms of Endearment",
-  "options": [
-   "Terms of Endearment",
-   "The English Patient",
-   "A Beautiful Mind",
-   "Chicago"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1983",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "413",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1985 (utdelingen året etter)?",
-  "answer": "Out of Africa",
-  "options": [
-   "Out of Africa",
-   "Slumdog Millionaire",
-   "The King's Speech",
-   "Argo"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1985",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "414",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1986 (utdelingen året etter)?",
-  "answer": "Platoon",
-  "options": [
-   "Platoon",
-   "12 Years a Slave",
-   "Amadeus",
-   "Gandhi"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1986",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "415",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1987 (utdelingen året etter)?",
-  "answer": "The Last Emperor",
-  "options": [
-   "The Last Emperor",
-   "The Sound of Music",
-   "Mrs. Miniver",
-   "Going My Way"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1987",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "416",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1988 (utdelingen året etter)?",
-  "answer": "Rain Man",
-  "options": [
-   "Rain Man",
-   "The Lost Weekend",
-   "The Best Years of Our Lives",
-   "Gentleman's Agreement"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1988",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "417",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1989 (utdelingen året etter)?",
-  "answer": "Driving Miss Daisy",
-  "options": [
-   "Driving Miss Daisy",
-   "Hamlet",
-   "All the King's Men",
-   "All About Eve"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1989",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "418",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1962 (utdelingen året etter)?",
-  "answer": "Lawrence of Arabia",
-  "options": [
-   "Lawrence of Arabia",
-   "An American in Paris",
-   "Tom Jones",
-   "A Man for All Seasons"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1962",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "419",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1964 (utdelingen året etter)?",
-  "answer": "My Fair Lady",
-  "options": [
-   "My Fair Lady",
-   "In the Heat of the Night",
-   "Titanic",
-   "Forrest Gump"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1964",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "420",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1968 (utdelingen året etter)?",
-  "answer": "Oliver!",
-  "options": [
-   "Oliver!",
-   "American Beauty",
-   "No Country for Old Men",
-   "The Hurt Locker"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1968",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "421",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1969 (utdelingen året etter)?",
-  "answer": "Midnight Cowboy",
-  "options": [
-   "Midnight Cowboy",
-   "The Artist",
-   "Ordinary People",
-   "Chariots of Fire"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1969",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "422",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1970 (utdelingen året etter)?",
-  "answer": "Patton",
-  "options": [
-   "Patton",
-   "Terms of Endearment",
-   "Out of Africa",
-   "Platoon"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1970",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "423",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1971 (utdelingen året etter)?",
-  "answer": "The French Connection",
-  "options": [
-   "The French Connection",
-   "The Last Emperor",
-   "Rain Man",
-   "Driving Miss Daisy"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1971",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "424",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1943 (utdelingen året etter)?",
-  "answer": "Casablanca",
-  "options": [
-   "Casablanca",
-   "Lawrence of Arabia",
-   "My Fair Lady",
-   "Oliver!"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1943",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "425",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1942 (utdelingen året etter)?",
-  "answer": "Mrs. Miniver",
-  "options": [
-   "Mrs. Miniver",
-   "Ordinary People",
-   "Chariots of Fire",
-   "Terms of Endearment"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1942",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "426",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1944 (utdelingen året etter)?",
-  "answer": "Going My Way",
-  "options": [
-   "Going My Way",
-   "Out of Africa",
-   "Platoon",
-   "The Last Emperor"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1944",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "427",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1945 (utdelingen året etter)?",
-  "answer": "The Lost Weekend",
-  "options": [
-   "The Lost Weekend",
-   "Rain Man",
-   "Driving Miss Daisy",
-   "Lawrence of Arabia"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1945",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "428",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1946 (utdelingen året etter)?",
-  "answer": "The Best Years of Our Lives",
-  "options": [
-   "The Best Years of Our Lives",
-   "My Fair Lady",
-   "Oliver!",
-   "Midnight Cowboy"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1946",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "429",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1947 (utdelingen året etter)?",
-  "answer": "Gentleman's Agreement",
-  "options": [
-   "Gentleman's Agreement",
-   "Patton",
-   "The French Connection",
-   "Casablanca"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1947",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "430",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1948 (utdelingen året etter)?",
-  "answer": "Hamlet",
-  "options": [
-   "Hamlet",
-   "Braveheart",
-   "The English Patient",
-   "A Beautiful Mind"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1948",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "431",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1949 (utdelingen året etter)?",
-  "answer": "All the King's Men",
-  "options": [
-   "All the King's Men",
-   "Chicago",
-   "Slumdog Millionaire",
-   "The King's Speech"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1949",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "432",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1950 (utdelingen året etter)?",
-  "answer": "All About Eve",
-  "options": [
-   "All About Eve",
-   "Argo",
-   "12 Years a Slave",
-   "Amadeus"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1950",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "433",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1951 (utdelingen året etter)?",
-  "answer": "An American in Paris",
-  "options": [
-   "An American in Paris",
-   "Gandhi",
-   "The Sound of Music",
-   "Titanic"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1951",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "434",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1963 (utdelingen året etter)?",
-  "answer": "Tom Jones",
-  "options": [
-   "Tom Jones",
-   "Mrs. Miniver",
-   "Going My Way",
-   "The Lost Weekend"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1963",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "435",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1966 (utdelingen året etter)?",
-  "answer": "A Man for All Seasons",
-  "options": [
-   "A Man for All Seasons",
-   "The Best Years of Our Lives",
-   "Gentleman's Agreement",
-   "Hamlet"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1966",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "436",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1967 (utdelingen året etter)?",
-  "answer": "In the Heat of the Night",
-  "options": [
-   "In the Heat of the Night",
-   "All the King's Men",
-   "All About Eve",
-   "An American in Paris"
-  ],
-  "source": "oscar",
-  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1967",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "437",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Waterloo»?",
-  "answer": "ABBA",
-  "options": [
-   "ABBA",
-   "Sandie Shaw",
-   "Brotherhood of Man",
-   "Lys Assia"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Waterloo",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "438",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Puppet on a String»?",
-  "answer": "Sandie Shaw",
-  "options": [
-   "Sandie Shaw",
-   "Teach-In",
-   "Udo Jürgens",
-   "France Gall"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Puppet on a String",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "439",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Save Your Kisses for Me»?",
-  "answer": "Brotherhood of Man",
-  "options": [
-   "Brotherhood of Man",
-   "Corry Brokken",
-   "André Claveau",
-   "Teddy Scholten"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Save Your Kisses for Me",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "440",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Refrain»?",
-  "answer": "Lys Assia",
-  "options": [
-   "Lys Assia",
-   "Jean Claude Pascal",
-   "Isabelle Aubret",
-   "Grethe og Jørgen Ingmann"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Refrain",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "441",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Ding-a-Dong»?",
-  "answer": "Teach-In",
-  "options": [
-   "Teach-In",
-   "Gigliola Cinquetti",
-   "Massiel",
-   "Dana"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Ding-a-Dong",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "442",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Merci chérie»?",
-  "answer": "Udo Jürgens",
-  "options": [
-   "Udo Jürgens",
-   "Séverine",
-   "Vicky Leandros",
-   "Anne-Marie David"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Merci chérie",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "443",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Poupée de cire, poupée de son»?",
-  "answer": "France Gall",
-  "options": [
-   "France Gall",
-   "Marie Myriam",
-   "Itzar Cohen og Alphabeta",
-   "Gali Atari & Milk and Honey"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Poupée de cire, poupée de son",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "444",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Net als toen»?",
-  "answer": "Corry Brokken",
-  "options": [
-   "Corry Brokken",
-   "Teddy Scholten",
-   "Jacqueline Boyer",
-   "Jean Claude Pascal"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Net als toen",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "445",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Dors mon amour»?",
-  "answer": "André Claveau",
-  "options": [
-   "André Claveau",
-   "Isabelle Aubret",
-   "Grethe og Jørgen Ingmann",
-   "Gigliola Cinquetti"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Dors mon amour",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "446",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Een Beetje»?",
-  "answer": "Teddy Scholten",
-  "options": [
-   "Teddy Scholten",
-   "Massiel",
-   "Dana",
-   "Séverine"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Een Beetje",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "447",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Tom Pillibi»?",
-  "answer": "Jacqueline Boyer",
-  "options": [
-   "Jacqueline Boyer",
-   "Vicky Leandros",
-   "Anne-Marie David",
-   "Marie Myriam"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Tom Pillibi",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "448",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Nous les amoureux»?",
-  "answer": "Jean Claude Pascal",
-  "options": [
-   "Jean Claude Pascal",
-   "Itzar Cohen og Alphabeta",
-   "Gali Atari & Milk and Honey",
-   "Lys Assia"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Nous les amoureux",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "449",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Un premier amour»?",
-  "answer": "Isabelle Aubret",
-  "options": [
-   "Isabelle Aubret",
-   "Teach-In",
-   "Udo Jürgens",
-   "France Gall"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Un premier amour",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "450",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Dansevise»?",
-  "answer": "Grethe og Jørgen Ingmann",
-  "options": [
-   "Grethe og Jørgen Ingmann",
-   "Sandie Shaw",
-   "Brotherhood of Man",
-   "ABBA"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Dansevise",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "451",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Non ho l'eta»?",
-  "answer": "Gigliola Cinquetti",
-  "options": [
-   "Gigliola Cinquetti",
-   "Teddy Scholten",
-   "Jacqueline Boyer",
-   "Jean Claude Pascal"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Non ho l'eta",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "452",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «La, la, la»?",
-  "answer": "Massiel",
-  "options": [
-   "Massiel",
-   "Isabelle Aubret",
-   "Grethe og Jørgen Ingmann",
-   "Gigliola Cinquetti"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – La, la, la",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "453",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «All Kinds of Everything»?",
-  "answer": "Dana",
-  "options": [
-   "Dana",
-   "Massiel",
-   "Séverine",
-   "Vicky Leandros"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – All Kinds of Everything",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "454",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Un banc, un arbre, une rue»?",
-  "answer": "Séverine",
-  "options": [
-   "Séverine",
-   "Anne-Marie David",
-   "Marie Myriam",
-   "Itzar Cohen og Alphabeta"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Un banc, un arbre, une rue",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "455",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Après toi»?",
-  "answer": "Vicky Leandros",
-  "options": [
-   "Vicky Leandros",
-   "Gali Atari & Milk and Honey",
-   "Lys Assia",
-   "Teach-In"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Après toi",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "456",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Tu te reconnaîtras»?",
-  "answer": "Anne-Marie David",
-  "options": [
-   "Anne-Marie David",
-   "Udo Jürgens",
-   "France Gall",
-   "Sandie Shaw"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Tu te reconnaîtras",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "457",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «L'oiseau et l'enfant»?",
-  "answer": "Marie Myriam",
-  "options": [
-   "Marie Myriam",
-   "Corry Brokken",
-   "André Claveau",
-   "Teddy Scholten"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – L'oiseau et l'enfant",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "458",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «A-Ba-Ni-Bi»?",
-  "answer": "Itzar Cohen og Alphabeta",
-  "options": [
-   "Itzar Cohen og Alphabeta",
-   "Jacqueline Boyer",
-   "Jean Claude Pascal",
-   "Isabelle Aubret"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – A-Ba-Ni-Bi",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "459",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Hallelujah»?",
-  "answer": "Gali Atari & Milk and Honey",
-  "options": [
-   "Gali Atari & Milk and Honey",
-   "Grethe og Jørgen Ingmann",
-   "Gigliola Cinquetti",
-   "Massiel"
-  ],
-  "source": "euro",
-  "locator": "Vinnere – Hallelujah",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "460",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Ulveham»?",
-  "answer": "Gåte",
-  "options": [
-   "Gåte",
-   "Alessandra",
-   "Subwoolfer",
-   "Secret Garden"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Ulveham",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "461",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Queen of Kings»?",
-  "answer": "Alessandra",
-  "options": [
-   "Alessandra",
-   "Tix",
-   "Ulrikke Brandstorp",
-   "KEiiNO"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Queen of Kings",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "462",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Give That Wolf A Banana»?",
-  "answer": "Subwoolfer",
-  "options": [
-   "Subwoolfer",
-   "Alexander Rybak",
-   "Wig Wam",
-   "JOWST"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Give That Wolf A Banana",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "463",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Nocturne»?",
-  "answer": "Secret Garden",
-  "options": [
-   "Secret Garden",
-   "Agnete",
-   "Mørland & Debrah Scarlett",
-   "Guri Schanke"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Nocturne",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "464",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Fallen Angel»?",
-  "answer": "Tix",
-  "options": [
-   "Tix",
-   "Christine Guldbrandsen",
-   "Elisabeth Andreassen",
-   "Knut Anders Sørum"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Fallen Angel",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "465",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Attention»?",
-  "answer": "Ulrikke Brandstorp",
-  "options": [
-   "Ulrikke Brandstorp",
-   "Jostein Hasselgård",
-   "Haldor Lægreid",
-   "Charmed"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Attention",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "466",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Spirit in the Sky»?",
-  "answer": "KEiiNO",
-  "options": [
-   "KEiiNO",
-   "Van Eijk",
-   "Lars Fredriksen",
-   "Tor Endresen"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Spirit in the Sky",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "467",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvem vant norsk Melodi Grand Prix med «That's How You Write A Song»?",
-  "answer": "Alexander Rybak",
-  "options": [
-   "Alexander Rybak",
-   "KEiiNO",
-   "Wig Wam",
-   "Gåte"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – That's How You Write A Song",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "468",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvem vant norsk Melodi Grand Prix med «In My Dreams»?",
-  "answer": "Wig Wam",
-  "options": [
-   "Wig Wam",
-   "Alessandra",
-   "Subwoolfer",
-   "Secret Garden"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – In My Dreams",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "469",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Grab The Moment»?",
-  "answer": "JOWST",
-  "options": [
-   "JOWST",
-   "Alexander Rybak",
-   "Wig Wam",
-   "Knut Anders Sørum"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Grab The Moment",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "470",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Icebreaker»?",
-  "answer": "Agnete",
-  "options": [
-   "Agnete",
-   "Jostein Hasselgård",
-   "Haldor Lægreid",
-   "Charmed"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Icebreaker",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "471",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem vant norsk Melodi Grand Prix med «A Monster Like Me»?",
-  "answer": "Mørland & Debrah Scarlett",
-  "options": [
-   "Mørland & Debrah Scarlett",
-   "Van Eijk",
-   "Lars Fredriksen",
-   "Tor Endresen"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – A Monster Like Me",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "472",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Ven a bailar conmigo»?",
-  "answer": "Guri Schanke",
-  "options": [
-   "Guri Schanke",
-   "Gåte",
-   "Alessandra",
-   "Subwoolfer"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Ven a bailar conmigo",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "473",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Alvedansen»?",
-  "answer": "Christine Guldbrandsen",
-  "options": [
-   "Christine Guldbrandsen",
-   "Agnete",
-   "Mørland & Debrah Scarlett",
-   "Guri Schanke"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Alvedansen",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "474",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem vant norsk Melodi Grand Prix med «I evighet»?",
-  "answer": "Elisabeth Andreassen",
-  "options": [
-   "Elisabeth Andreassen",
-   "Christine Guldbrandsen",
-   "Tix",
-   "Ulrikke Brandstorp"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – I evighet",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "475",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvem vant norsk Melodi Grand Prix med «High»?",
-  "answer": "Knut Anders Sørum",
-  "options": [
-   "Knut Anders Sørum",
-   "Agnete",
-   "Mørland & Debrah Scarlett",
-   "Guri Schanke"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – High",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "476",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvem vant norsk Melodi Grand Prix med «I'm Not Afraid to Move On»?",
-  "answer": "Jostein Hasselgård",
-  "options": [
-   "Jostein Hasselgård",
-   "Christine Guldbrandsen",
-   "Elisabeth Andreassen",
-   "Tix"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – I'm Not Afraid to Move On",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "477",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvem vant norsk Melodi Grand Prix med «On My Own»?",
-  "answer": "Haldor Lægreid",
-  "options": [
-   "Haldor Lægreid",
-   "Ulrikke Brandstorp",
-   "KEiiNO",
-   "Alexander Rybak"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – On My Own",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "478",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvem vant norsk Melodi Grand Prix med «My Heart Goes Boom»?",
-  "answer": "Charmed",
-  "options": [
-   "Charmed",
-   "Wig Wam",
-   "Gåte",
-   "Alessandra"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – My Heart Goes Boom",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "479",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Living My Life Without You»?",
-  "answer": "Van Eijk",
-  "options": [
-   "Van Eijk",
-   "Knut Anders Sørum",
-   "Jostein Hasselgård",
-   "Haldor Lægreid"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Living My Life Without You",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "480",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvem vant norsk Melodi Grand Prix med «Alltid sommer»?",
-  "answer": "Lars Fredriksen",
-  "options": [
-   "Lars Fredriksen",
-   "Charmed",
-   "Van Eijk",
-   "Tor Endresen"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – Alltid sommer",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "481",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvem vant norsk Melodi Grand Prix med «San Francisco»?",
-  "answer": "Tor Endresen",
-  "options": [
-   "Tor Endresen",
-   "JOWST",
-   "Agnete",
-   "Mørland & Debrah Scarlett"
-  ],
-  "source": "mgp",
-  "locator": "Vinnerliste – San Francisco",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "482",
-  "category": 4,
-  "difficulty": 0,
-  "question": "I hvilken by ble sommer-OL arrangert i 2024?",
-  "answer": "Paris",
-  "options": [
-   "Paris",
-   "London",
-   "Beijing",
-   "Sydney"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 2024",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "483",
-  "category": 4,
-  "difficulty": 0,
-  "question": "I hvilken by ble sommer-OL arrangert i 2012?",
-  "answer": "London",
-  "options": [
-   "London",
-   "Rio de Janeiro",
-   "Tokyo",
-   "Athen"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 2012",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "484",
-  "category": 4,
-  "difficulty": 0,
-  "question": "I hvilken by ble sommer-OL arrangert i 2008?",
-  "answer": "Beijing",
-  "options": [
-   "Beijing",
-   "Atlanta",
-   "Barcelona",
-   "Seoul"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 2008",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "485",
-  "category": 4,
-  "difficulty": 0,
-  "question": "I hvilken by ble sommer-OL arrangert i 2000?",
-  "answer": "Sydney",
-  "options": [
-   "Sydney",
-   "Los Angeles",
-   "Moskva",
-   "Montréal"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 2000",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "486",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by ble sommer-OL arrangert i 2016?",
-  "answer": "Rio de Janeiro",
-  "options": [
-   "Rio de Janeiro",
-   "München",
-   "Mexico by",
-   "Roma"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 2016",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "487",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by ble sommer-OL arrangert i 2021?",
-  "answer": "Tokyo",
-  "options": [
-   "Tokyo",
-   "Helsingfors",
-   "Berlin",
-   "Amsterdam"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 2021",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "488",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by ble sommer-OL arrangert i 2004?",
-  "answer": "Athen",
-  "options": [
-   "Athen",
-   "Antwerpen",
-   "Stockholm",
-   "St. Louis"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 2004",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "489",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by ble sommer-OL arrangert i 1996?",
-  "answer": "Atlanta",
-  "options": [
-   "Atlanta",
-   "Athen",
-   "Barcelona",
-   "Seoul"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1996",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "490",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by ble sommer-OL arrangert i 1992?",
-  "answer": "Barcelona",
-  "options": [
-   "Barcelona",
-   "Los Angeles",
-   "Paris",
-   "London"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1992",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "491",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by ble sommer-OL arrangert i 1988?",
-  "answer": "Seoul",
-  "options": [
-   "Seoul",
-   "Beijing",
-   "Sydney",
-   "Moskva"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1988",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "492",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by ble sommer-OL arrangert i 1984?",
-  "answer": "Los Angeles",
-  "options": [
-   "Los Angeles",
-   "Montréal",
-   "München",
-   "Mexico by"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1984",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "493",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble sommer-OL arrangert i 1980?",
-  "answer": "Moskva",
-  "options": [
-   "Moskva",
-   "Amsterdam",
-   "Paris",
-   "Antwerpen"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1980",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "494",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble sommer-OL arrangert i 1976?",
-  "answer": "Montréal",
-  "options": [
-   "Montréal",
-   "Stockholm",
-   "St. Louis",
-   "Beijing"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1976",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "495",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble sommer-OL arrangert i 1972?",
-  "answer": "München",
-  "options": [
-   "München",
-   "Montréal",
-   "Mexico by",
-   "Tokyo"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1972",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "496",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble sommer-OL arrangert i 1968?",
-  "answer": "Mexico by",
-  "options": [
-   "Mexico by",
-   "Roma",
-   "Helsingfors",
-   "London"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1968",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "497",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble sommer-OL arrangert i 1964?",
-  "answer": "Tokyo",
-  "options": [
-   "Tokyo",
-   "Berlin",
-   "Rio de Janeiro",
-   "Athen"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1964",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "498",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble sommer-OL arrangert i 1960?",
-  "answer": "Roma",
-  "options": [
-   "Roma",
-   "Atlanta",
-   "Barcelona",
-   "Seoul"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1960",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "499",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble sommer-OL arrangert i 1952?",
-  "answer": "Helsingfors",
-  "options": [
-   "Helsingfors",
-   "Los Angeles",
-   "Amsterdam",
-   "Paris"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1952",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "500",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble sommer-OL arrangert i 1948?",
-  "answer": "London",
-  "options": [
-   "London",
-   "Antwerpen",
-   "Stockholm",
-   "St. Louis"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1948",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "501",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble sommer-OL arrangert i 1936?",
-  "answer": "Berlin",
-  "options": [
-   "Berlin",
-   "Moskva",
-   "Montréal",
-   "München"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1936",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "502",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by ble sommer-OL arrangert i 1932?",
-  "answer": "Los Angeles",
-  "options": [
-   "Los Angeles",
-   "Stockholm",
-   "London",
-   "St. Louis"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1932",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "503",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by ble sommer-OL arrangert i 1928?",
-  "answer": "Amsterdam",
-  "options": [
-   "Amsterdam",
-   "Athen",
-   "Moskva",
-   "Montréal"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1928",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "504",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by ble sommer-OL arrangert i 1924?",
-  "answer": "Paris",
-  "options": [
-   "Paris",
-   "München",
-   "Mexico by",
-   "Tokyo"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1924",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "505",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by ble sommer-OL arrangert i 1920?",
-  "answer": "Antwerpen",
-  "options": [
-   "Antwerpen",
-   "Roma",
-   "Helsingfors",
-   "Berlin"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1920",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "506",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by ble sommer-OL arrangert i 1912?",
-  "answer": "Stockholm",
-  "options": [
-   "Stockholm",
-   "Rio de Janeiro",
-   "Atlanta",
-   "Barcelona"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1912",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "507",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by ble sommer-OL arrangert i 1908?",
-  "answer": "London",
-  "options": [
-   "London",
-   "Seoul",
-   "Beijing",
-   "Sydney"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1908",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "508",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by ble sommer-OL arrangert i 1904?",
-  "answer": "St. Louis",
-  "options": [
-   "St. Louis",
-   "Paris",
-   "Antwerpen",
-   "Stockholm"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1904",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "509",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by ble sommer-OL arrangert i 1900?",
-  "answer": "Paris",
-  "options": [
-   "Paris",
-   "St. Louis",
-   "Athen",
-   "Moskva"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1900",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "510",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by ble sommer-OL arrangert i 1896?",
-  "answer": "Athen",
-  "options": [
-   "Athen",
-   "Montréal",
-   "München",
-   "Mexico by"
-  ],
-  "source": "summer",
-  "locator": "List of Olympic Host Cities – 1896",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "511",
-  "category": 4,
-  "difficulty": 0,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1994?",
-  "answer": "Lillehammer",
-  "options": [
-   "Lillehammer",
-   "Oslo",
-   "Beijing",
-   "Pyeongchang"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1994",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "512",
-  "category": 4,
-  "difficulty": 0,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1952?",
-  "answer": "Oslo",
-  "options": [
-   "Oslo",
-   "Sotsji",
-   "Vancouver",
-   "Torino"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1952",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "513",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2022?",
-  "answer": "Beijing",
-  "options": [
-   "Beijing",
-   "Lillehammer",
-   "Oslo",
-   "Albertville"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 2022",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "514",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2018?",
-  "answer": "Pyeongchang",
-  "options": [
-   "Pyeongchang",
-   "Calgary",
-   "Sarajevo",
-   "Lake Placid"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 2018",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "515",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2014?",
-  "answer": "Sotsji",
-  "options": [
-   "Sotsji",
-   "Innsbruck",
-   "Sapporo",
-   "Grenoble"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 2014",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "516",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2010?",
-  "answer": "Vancouver",
-  "options": [
-   "Vancouver",
-   "Squaw Valley",
-   "Cortina d'Ampezzo",
-   "St. Moritz"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 2010",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "517",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2006?",
-  "answer": "Torino",
-  "options": [
-   "Torino",
-   "Beijing",
-   "Pyeongchang",
-   "Sotsji"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 2006",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "518",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2002?",
-  "answer": "Salt Lake City",
-  "options": [
-   "Salt Lake City",
-   "Vancouver",
-   "Torino",
-   "Nagano"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 2002",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "519",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1998?",
-  "answer": "Nagano",
-  "options": [
-   "Nagano",
-   "Lillehammer",
-   "Oslo",
-   "Albertville"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1998",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "520",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1992?",
-  "answer": "Albertville",
-  "options": [
-   "Albertville",
-   "Vancouver",
-   "Torino",
-   "Salt Lake City"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1992",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "521",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1988?",
-  "answer": "Calgary",
-  "options": [
-   "Calgary",
-   "Nagano",
-   "Squaw Valley",
-   "Cortina d'Ampezzo"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1988",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "522",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1984?",
-  "answer": "Sarajevo",
-  "options": [
-   "Sarajevo",
-   "St. Moritz",
-   "Garmisch-Partenkirchen",
-   "Chamonix"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1984",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "523",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1980?",
-  "answer": "Lake Placid",
-  "options": [
-   "Lake Placid",
-   "Albertville",
-   "Calgary",
-   "Sarajevo"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1980",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "524",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1976?",
-  "answer": "Innsbruck",
-  "options": [
-   "Innsbruck",
-   "Lake Placid",
-   "Sapporo",
-   "Grenoble"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1976",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "525",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1972?",
-  "answer": "Sapporo",
-  "options": [
-   "Sapporo",
-   "Beijing",
-   "Pyeongchang",
-   "Sotsji"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1972",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "526",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1968?",
-  "answer": "Grenoble",
-  "options": [
-   "Grenoble",
-   "Vancouver",
-   "Torino",
-   "Salt Lake City"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1968",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "527",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1964?",
-  "answer": "Innsbruck",
-  "options": [
-   "Innsbruck",
-   "Pyeongchang",
-   "Sotsji",
-   "Vancouver"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1964",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "528",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1960?",
-  "answer": "Squaw Valley",
-  "options": [
-   "Squaw Valley",
-   "Torino",
-   "Salt Lake City",
-   "Nagano"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1960",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "529",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1956?",
-  "answer": "Cortina d'Ampezzo",
-  "options": [
-   "Cortina d'Ampezzo",
-   "Innsbruck",
-   "Squaw Valley",
-   "St. Moritz"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1956",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "530",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1948?",
-  "answer": "St. Moritz",
-  "options": [
-   "St. Moritz",
-   "Garmisch-Partenkirchen",
-   "Lake Placid",
-   "Chamonix"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1948",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "531",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1936?",
-  "answer": "Garmisch-Partenkirchen",
-  "options": [
-   "Garmisch-Partenkirchen",
-   "Albertville",
-   "Calgary",
-   "Sarajevo"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1936",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "532",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1932?",
-  "answer": "Lake Placid",
-  "options": [
-   "Lake Placid",
-   "Sapporo",
-   "Grenoble",
-   "Beijing"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1932",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "533",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1928?",
-  "answer": "St. Moritz",
-  "options": [
-   "St. Moritz",
-   "Pyeongchang",
-   "Sotsji",
-   "Vancouver"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1928",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "534",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1924?",
-  "answer": "Chamonix",
-  "options": [
-   "Chamonix",
-   "Torino",
-   "Salt Lake City",
-   "Nagano"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities – 1924",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "535",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvilket land arrangerte vinter-OL i 1994?",
-  "answer": "Norge",
-  "options": [
-   "Norge",
-   "Sverige",
-   "Finland",
-   "Island"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities, 1994",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "536",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Fra hvilket år ble vinter-OL og sommer-OL normalt holdt med to års mellomrom?",
-  "answer": "1994",
-  "options": [
-   "1994",
-   "1988",
-   "1980",
-   "2002"
-  ],
-  "source": "winter",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "537",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvilke to planlagte vinter-OL på 1940-tallet ble avlyst?",
-  "answer": "1940 og 1944",
-  "options": [
-   "1940 og 1944",
-   "1944 og 1948",
-   "1940 og 1948",
-   "1948 og 1952"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities, 1940 og 1944",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "538",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hvilken dato åpnet det første vinter-OL i 1924?",
-  "answer": "25. januar",
-  "options": [
-   "25. januar",
-   "1. januar",
-   "12. februar",
-   "5. februar"
-  ],
-  "source": "winter",
-  "locator": "List of Winter Olympic Games Host Cities, 1924",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "539",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilken planet er størst i solsystemet?",
-  "answer": "Jupiter",
-  "options": [
-   "Jupiter",
-   "Saturn",
-   "Neptun",
-   "Uranus"
-  ],
-  "source": "planet",
-  "locator": "Jupiter",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "540",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilken planet kalles den røde planeten?",
-  "answer": "Mars",
-  "options": [
-   "Mars",
-   "Venus",
-   "Merkur",
-   "Jupiter"
-  ],
-  "source": "planet",
-  "locator": "Mars",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "541",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilken planet ligger nærmest solen?",
-  "answer": "Merkur",
-  "options": [
-   "Merkur",
-   "Venus",
-   "Mars",
-   "Jorden"
-  ],
-  "source": "planet",
-  "locator": "Mercury",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "542",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilken av de åtte planetene ligger lengst fra solen?",
-  "answer": "Neptun",
-  "options": [
-   "Neptun",
-   "Uranus",
-   "Saturn",
-   "Jupiter"
-  ],
-  "source": "planet",
-  "locator": "Neptune",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "543",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvor mange planeter har solsystemet?",
-  "answer": "Åtte",
-  "options": [
-   "Åtte",
-   "Sju",
-   "Ni",
-   "Ti"
-  ],
-  "source": "planet",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "544",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hvilken planet er nummer tre fra solen?",
-  "answer": "Jorden",
-  "options": [
-   "Jorden",
-   "Venus",
-   "Mars",
-   "Merkur"
-  ],
-  "source": "planet",
-  "locator": "Earth",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "545",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hvilken planet er nest størst i diameter?",
-  "answer": "Saturn",
-  "options": [
-   "Saturn",
-   "Jupiter",
-   "Uranus",
-   "Neptun"
-  ],
-  "source": "planet",
-  "locator": "Saturn",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "546",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hvilken planet har omtrent samme diameter som jorden og omtales som jordens tvilling?",
-  "answer": "Venus",
-  "options": [
-   "Venus",
-   "Mars",
-   "Merkur",
-   "Neptun"
-  ],
-  "source": "planet",
-  "locator": "Venus",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "547",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilken planet er tredje størst målt i ekvatordiameter?",
-  "answer": "Uranus",
-  "options": [
-   "Uranus",
-   "Neptun",
-   "Saturn",
-   "Jorden"
-  ],
-  "source": "planet",
-  "locator": "Uranus",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "548",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilken dvergplanet har ifølge NASA størst diameter?",
-  "answer": "Pluto",
-  "options": [
-   "Pluto",
-   "Eris",
-   "Ceres",
-   "Makemake"
-  ],
-  "source": "planet",
-  "locator": "Pluto",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "549",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Omtrent hvor stor er diameteren til Mars ved ekvator?",
-  "answer": "6 792 km",
-  "options": [
-   "6 792 km",
-   "4 880 km",
-   "12 756 km",
-   "51 118 km"
-  ],
-  "source": "planet",
-  "locator": "Mars",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "550",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Omtrent hvor stor er Jupiters diameter ved ekvator ifølge NASA?",
-  "answer": "142 984 km",
-  "options": [
-   "142 984 km",
-   "120 536 km",
-   "49 528 km",
-   "51 118 km"
-  ],
-  "source": "planet",
-  "locator": "Jupiter",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "551",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Omtrent hvor langt fra solen går Neptun i bane i gjennomsnitt?",
-  "answer": "4,5 milliarder km",
-  "options": [
-   "4,5 milliarder km",
-   "2,9 milliarder km",
-   "1,4 milliarder km",
-   "778 millioner km"
-  ],
-  "source": "planet",
-  "locator": "Neptune",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "552",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Omtrent hvor stor er Eris' ekvatordiameter?",
-  "answer": "2 326 km",
-  "options": [
-   "2 326 km",
-   "4 880 km",
-   "6 792 km",
-   "12 104 km"
-  ],
-  "source": "planet",
-  "locator": "Eris",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "553",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for hydrogen?",
-  "answer": "H",
-  "options": [
-   "H",
-   "He",
-   "Li",
-   "Be"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 1",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "554",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for helium?",
-  "answer": "He",
-  "options": [
-   "He",
-   "H",
-   "Li",
-   "Be"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 2",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "555",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for litium?",
-  "answer": "Li",
-  "options": [
-   "Li",
-   "H",
-   "He",
-   "Be"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 3",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "556",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for beryllium?",
-  "answer": "Be",
-  "options": [
-   "Be",
-   "H",
-   "He",
-   "Li"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 4",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "557",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for bor?",
-  "answer": "B",
-  "options": [
-   "B",
-   "H",
-   "He",
-   "Li"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 5",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "558",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for karbon?",
-  "answer": "C",
-  "options": [
-   "C",
-   "H",
-   "He",
-   "Li"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 6",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "559",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for nitrogen?",
-  "answer": "N",
-  "options": [
-   "N",
-   "H",
-   "He",
-   "Li"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 7",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "560",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for oksygen?",
-  "answer": "O",
-  "options": [
-   "O",
-   "H",
-   "He",
-   "Li"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 8",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "561",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for fluor?",
-  "answer": "F",
-  "options": [
-   "F",
-   "H",
-   "He",
-   "Li"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 9",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "562",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for neon?",
-  "answer": "Ne",
-  "options": [
-   "Ne",
-   "H",
-   "He",
-   "Li"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 10",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "563",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for natrium?",
-  "answer": "Na",
-  "options": [
-   "Na",
-   "H",
-   "He",
-   "Li"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 11",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "564",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for magnesium?",
-  "answer": "Mg",
-  "options": [
-   "Mg",
-   "He",
-   "Li",
-   "Be"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 12",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "565",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for aluminium?",
-  "answer": "Al",
-  "options": [
-   "Al",
-   "Li",
-   "Be",
-   "B"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 13",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "566",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for silisium?",
-  "answer": "Si",
-  "options": [
-   "Si",
-   "Be",
-   "B",
-   "C"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 14",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "567",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for fosfor?",
-  "answer": "P",
-  "options": [
-   "P",
-   "B",
-   "C",
-   "N"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 15",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "568",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for svovel?",
-  "answer": "S",
-  "options": [
-   "S",
-   "C",
-   "N",
-   "O"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 16",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "569",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for klor?",
-  "answer": "Cl",
-  "options": [
-   "Cl",
-   "N",
-   "O",
-   "F"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 17",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "570",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for argon?",
-  "answer": "Ar",
-  "options": [
-   "Ar",
-   "O",
-   "F",
-   "Ne"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 18",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "571",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for kalium?",
-  "answer": "K",
-  "options": [
-   "K",
-   "F",
-   "Ne",
-   "Na"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 19",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "572",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for kalsium?",
-  "answer": "Ca",
-  "options": [
-   "Ca",
-   "Ne",
-   "Na",
-   "Mg"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 20",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "573",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for scandium?",
-  "answer": "Sc",
-  "options": [
-   "Sc",
-   "Na",
-   "Mg",
-   "Al"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 21",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "574",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for titan?",
-  "answer": "Ti",
-  "options": [
-   "Ti",
-   "Mg",
-   "Al",
-   "Si"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 22",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "575",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for vanadium?",
-  "answer": "V",
-  "options": [
-   "V",
-   "Al",
-   "Si",
-   "P"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 23",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "576",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for krom?",
-  "answer": "Cr",
-  "options": [
-   "Cr",
-   "Si",
-   "P",
-   "S"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 24",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "577",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for mangan?",
-  "answer": "Mn",
-  "options": [
-   "Mn",
-   "P",
-   "S",
-   "Cl"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 25",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "578",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for jern?",
-  "answer": "Fe",
-  "options": [
-   "Fe",
-   "S",
-   "Cl",
-   "Ar"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 26",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "579",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for kobolt?",
-  "answer": "Co",
-  "options": [
-   "Co",
-   "Cl",
-   "Ar",
-   "K"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 27",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "580",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for nikkel?",
-  "answer": "Ni",
-  "options": [
-   "Ni",
-   "Ar",
-   "K",
-   "Ca"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 28",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "581",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for kobber?",
-  "answer": "Cu",
-  "options": [
-   "Cu",
-   "K",
-   "Ca",
-   "Sc"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 29",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "582",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for sink?",
-  "answer": "Zn",
-  "options": [
-   "Zn",
-   "Ca",
-   "Sc",
-   "Ti"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 30",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "583",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for gallium?",
-  "answer": "Ga",
-  "options": [
-   "Ga",
-   "Sc",
-   "Ti",
-   "V"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 31",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "584",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for germanium?",
-  "answer": "Ge",
-  "options": [
-   "Ge",
-   "Ti",
-   "V",
-   "Cr"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 32",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "585",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for arsen?",
-  "answer": "As",
-  "options": [
-   "As",
-   "V",
-   "Cr",
-   "Mn"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 33",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "586",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for selen?",
-  "answer": "Se",
-  "options": [
-   "Se",
-   "Cr",
-   "Mn",
-   "Fe"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 34",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "587",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for brom?",
-  "answer": "Br",
-  "options": [
-   "Br",
-   "Mn",
-   "Fe",
-   "Co"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 35",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "588",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for krypton?",
-  "answer": "Kr",
-  "options": [
-   "Kr",
-   "Fe",
-   "Co",
-   "Ni"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 36",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "589",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rb?",
-  "answer": "37",
-  "options": [
-   "37",
-   "35",
-   "38",
-   "40"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 37",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "590",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sr?",
-  "answer": "38",
-  "options": [
-   "38",
-   "36",
-   "39",
-   "41"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 38",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "591",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Y?",
-  "answer": "39",
-  "options": [
-   "39",
-   "37",
-   "40",
-   "42"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 39",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "592",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Zr?",
-  "answer": "40",
-  "options": [
-   "40",
-   "38",
-   "41",
-   "43"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 40",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "593",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Nb?",
-  "answer": "41",
-  "options": [
-   "41",
-   "39",
-   "42",
-   "44"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 41",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "594",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Mo?",
-  "answer": "42",
-  "options": [
-   "42",
-   "40",
-   "43",
-   "45"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 42",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "595",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Tc?",
-  "answer": "43",
-  "options": [
-   "43",
-   "41",
-   "44",
-   "46"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 43",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "596",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ru?",
-  "answer": "44",
-  "options": [
-   "44",
-   "42",
-   "45",
-   "47"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 44",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "597",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rh?",
-  "answer": "45",
-  "options": [
-   "45",
-   "43",
-   "46",
-   "48"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 45",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "598",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pd?",
-  "answer": "46",
-  "options": [
-   "46",
-   "44",
-   "47",
-   "49"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 46",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "599",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for sølv?",
-  "answer": "Ag",
-  "options": [
-   "Ag",
-   "Rb",
-   "Sr",
-   "Y"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 47",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "600",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cd?",
-  "answer": "48",
-  "options": [
-   "48",
-   "46",
-   "49",
-   "51"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 48",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "601",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet In?",
-  "answer": "49",
-  "options": [
-   "49",
-   "47",
-   "50",
-   "52"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 49",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "602",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sn?",
-  "answer": "50",
-  "options": [
-   "50",
-   "48",
-   "51",
-   "53"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 50",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "603",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sb?",
-  "answer": "51",
-  "options": [
-   "51",
-   "49",
-   "52",
-   "54"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 51",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "604",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Te?",
-  "answer": "52",
-  "options": [
-   "52",
-   "50",
-   "53",
-   "55"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 52",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "605",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for jod?",
-  "answer": "I",
-  "options": [
-   "I",
-   "Tc",
-   "Ru",
-   "Rh"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 53",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "606",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for xenon?",
-  "answer": "Xe",
-  "options": [
-   "Xe",
-   "Ru",
-   "Rh",
-   "Pd"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 54",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "607",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cs?",
-  "answer": "55",
-  "options": [
-   "55",
-   "53",
-   "56",
-   "58"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 55",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "608",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for barium?",
-  "answer": "Ba",
-  "options": [
-   "Ba",
-   "Pd",
-   "Ag",
-   "Cd"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 56",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "609",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet La?",
-  "answer": "57",
-  "options": [
-   "57",
-   "55",
-   "58",
-   "60"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 57",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "610",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ce?",
-  "answer": "58",
-  "options": [
-   "58",
-   "56",
-   "59",
-   "61"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 58",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "611",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pr?",
-  "answer": "59",
-  "options": [
-   "59",
-   "57",
-   "60",
-   "62"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 59",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "612",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Nd?",
-  "answer": "60",
-  "options": [
-   "60",
-   "58",
-   "61",
-   "63"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 60",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "613",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pm?",
-  "answer": "61",
-  "options": [
-   "61",
-   "59",
-   "62",
-   "64"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 61",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "614",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sm?",
-  "answer": "62",
-  "options": [
-   "62",
-   "60",
-   "63",
-   "65"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 62",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "615",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Eu?",
-  "answer": "63",
-  "options": [
-   "63",
-   "61",
-   "64",
-   "66"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 63",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "616",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Gd?",
-  "answer": "64",
-  "options": [
-   "64",
-   "62",
-   "65",
-   "67"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 64",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "617",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Tb?",
-  "answer": "65",
-  "options": [
-   "65",
-   "63",
-   "66",
-   "68"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 65",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "618",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Dy?",
-  "answer": "66",
-  "options": [
-   "66",
-   "64",
-   "67",
-   "69"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 66",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "619",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ho?",
-  "answer": "67",
-  "options": [
-   "67",
-   "65",
-   "68",
-   "70"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 67",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "620",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Er?",
-  "answer": "68",
-  "options": [
-   "68",
-   "66",
-   "69",
-   "71"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 68",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "621",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Tm?",
-  "answer": "69",
-  "options": [
-   "69",
-   "67",
-   "70",
-   "72"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 69",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "622",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Yb?",
-  "answer": "70",
-  "options": [
-   "70",
-   "68",
-   "71",
-   "73"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 70",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "623",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Lu?",
-  "answer": "71",
-  "options": [
-   "71",
-   "69",
-   "72",
-   "74"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 71",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "624",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Hf?",
-  "answer": "72",
-  "options": [
-   "72",
-   "70",
-   "73",
-   "75"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 72",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "625",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ta?",
-  "answer": "73",
-  "options": [
-   "73",
-   "71",
-   "74",
-   "76"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 73",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "626",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet W?",
-  "answer": "74",
-  "options": [
-   "74",
-   "72",
-   "75",
-   "77"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 74",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "627",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Re?",
-  "answer": "75",
-  "options": [
-   "75",
-   "73",
-   "76",
-   "78"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 75",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "628",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Os?",
-  "answer": "76",
-  "options": [
-   "76",
-   "74",
-   "77",
-   "79"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 76",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "629",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ir?",
-  "answer": "77",
-  "options": [
-   "77",
-   "75",
-   "78",
-   "80"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 77",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "630",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for platina?",
-  "answer": "Pt",
-  "options": [
-   "Pt",
-   "Er",
-   "Tm",
-   "Yb"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 78",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "631",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for gull?",
-  "answer": "Au",
-  "options": [
-   "Au",
-   "Tm",
-   "Yb",
-   "Lu"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 79",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "632",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for kvikksølv?",
-  "answer": "Hg",
-  "options": [
-   "Hg",
-   "Yb",
-   "Lu",
-   "Hf"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 80",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "633",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Tl?",
-  "answer": "81",
-  "options": [
-   "81",
-   "79",
-   "82",
-   "84"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 81",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "634",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva er det kjemiske symbolet for bly?",
-  "answer": "Pb",
-  "options": [
-   "Pb",
-   "Hf",
-   "Ta",
-   "W"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 82",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "635",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Bi?",
-  "answer": "83",
-  "options": [
-   "83",
-   "81",
-   "84",
-   "86"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 83",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "636",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Po?",
-  "answer": "84",
-  "options": [
-   "84",
-   "82",
-   "85",
-   "87"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 84",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "637",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet At?",
-  "answer": "85",
-  "options": [
-   "85",
-   "83",
-   "86",
-   "88"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 85",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "638",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rn?",
-  "answer": "86",
-  "options": [
-   "86",
-   "84",
-   "87",
-   "89"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 86",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "639",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Fr?",
-  "answer": "87",
-  "options": [
-   "87",
-   "85",
-   "88",
-   "90"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 87",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "640",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ra?",
-  "answer": "88",
-  "options": [
-   "88",
-   "86",
-   "89",
-   "91"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 88",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "641",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ac?",
-  "answer": "89",
-  "options": [
-   "89",
-   "87",
-   "90",
-   "92"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 89",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "642",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Th?",
-  "answer": "90",
-  "options": [
-   "90",
-   "88",
-   "91",
-   "93"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 90",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "643",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pa?",
-  "answer": "91",
-  "options": [
-   "91",
-   "89",
-   "92",
-   "94"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 91",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "644",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det kjemiske symbolet for uran?",
-  "answer": "U",
-  "options": [
-   "U",
-   "Pb",
-   "Bi",
-   "Po"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 92",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "645",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Np?",
-  "answer": "93",
-  "options": [
-   "93",
-   "91",
-   "94",
-   "96"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 93",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "646",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pu?",
-  "answer": "94",
-  "options": [
-   "94",
-   "92",
-   "95",
-   "97"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 94",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "647",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Am?",
-  "answer": "95",
-  "options": [
-   "95",
-   "93",
-   "96",
-   "98"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 95",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "648",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cm?",
-  "answer": "96",
-  "options": [
-   "96",
-   "94",
-   "97",
-   "99"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 96",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "649",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Bk?",
-  "answer": "97",
-  "options": [
-   "97",
-   "95",
-   "98",
-   "100"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 97",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "650",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cf?",
-  "answer": "98",
-  "options": [
-   "98",
-   "96",
-   "99",
-   "101"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 98",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "651",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Es?",
-  "answer": "99",
-  "options": [
-   "99",
-   "97",
-   "100",
-   "102"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 99",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "652",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Fm?",
-  "answer": "100",
-  "options": [
-   "100",
-   "98",
-   "101",
-   "103"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 100",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "653",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Md?",
-  "answer": "101",
-  "options": [
-   "101",
-   "99",
-   "102",
-   "104"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 101",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "654",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet No?",
-  "answer": "102",
-  "options": [
-   "102",
-   "100",
-   "103",
-   "105"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 102",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "655",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Lr?",
-  "answer": "103",
-  "options": [
-   "103",
-   "101",
-   "104",
-   "106"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 103",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "656",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rf?",
-  "answer": "104",
-  "options": [
-   "104",
-   "102",
-   "105",
-   "107"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 104",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "657",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Db?",
-  "answer": "105",
-  "options": [
-   "105",
-   "103",
-   "106",
-   "108"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 105",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "658",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sg?",
-  "answer": "106",
-  "options": [
-   "106",
-   "104",
-   "107",
-   "109"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 106",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "659",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Bh?",
-  "answer": "107",
-  "options": [
-   "107",
-   "105",
-   "108",
-   "110"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 107",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "660",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Hs?",
-  "answer": "108",
-  "options": [
-   "108",
-   "106",
-   "109",
-   "111"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 108",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "661",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Mt?",
-  "answer": "109",
-  "options": [
-   "109",
-   "107",
-   "110",
-   "112"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 109",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "662",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ds?",
-  "answer": "110",
-  "options": [
-   "110",
-   "108",
-   "111",
-   "113"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 110",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "663",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rg?",
-  "answer": "111",
-  "options": [
-   "111",
-   "109",
-   "112",
-   "114"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 111",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "664",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cn?",
-  "answer": "112",
-  "options": [
-   "112",
-   "110",
-   "113",
-   "115"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 112",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "665",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Nh?",
-  "answer": "113",
-  "options": [
-   "113",
-   "111",
-   "114",
-   "116"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 113",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "666",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Fl?",
-  "answer": "114",
-  "options": [
-   "114",
-   "112",
-   "115",
-   "117"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 114",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "667",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Mc?",
-  "answer": "115",
-  "options": [
-   "115",
-   "113",
-   "116",
-   "118"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 115",
-  "reviewed": "2026-12-15"
- },
- {
-  "id": "668",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Lv?",
-  "answer": "116",
-  "options": [
-   "116",
-   "114",
-   "117",
-   "119"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 116",
-  "reviewed": "2026-12-15",
-  "reserve": true
- },
- {
-  "id": "669",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ts?",
-  "answer": "117",
-  "options": [
-   "117",
-   "115",
-   "118",
-   "120"
-  ],
-  "source": "chem",
-  "locator": "Tabell, Z = 117",
-  "reviewed": "2026-12-15",
-  "reserve": true
- },
- {
-  "id": "670",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva heter ventetiden før jul i kristen tradisjon?",
-  "answer": "Advent",
-  "options": [
-   "Advent",
-   "Pinse",
-   "Fastelavn",
-   "Romjul"
-  ],
-  "source": "advent",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "671",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvor mange armer har en tradisjonell adventsstake?",
-  "answer": "Fire",
-  "options": [
-   "Fire",
-   "Tre",
-   "Sju",
-   "Fem"
-  ],
-  "source": "advent",
-  "locator": "Innledning og symboler",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "672",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket kirkelig år begynner på første søndag i advent i Den norske kirkes tradisjon?",
-  "answer": "Kirkeåret",
-  "options": [
-   "Kirkeåret",
-   "Kalenderåret",
-   "Skoleåret",
-   "Regnskapsåret"
-  ],
-  "source": "advent",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "673",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Fra hvilket språk kommer uttrykket adventus Domini?",
-  "answer": "Latin",
-  "options": [
-   "Latin",
-   "Gresk",
-   "Hebraisk",
-   "Fransk"
-  ],
-  "source": "advent",
-  "locator": "Faktaboks: Etymologi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "674",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hva er tidligste mulige dato for første søndag i advent?",
-  "answer": "27. november",
-  "options": [
-   "27. november",
-   "20. november",
-   "1. desember",
-   "4. desember"
-  ],
-  "source": "advent",
-  "locator": "Tidfesting",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "675",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvor lenge varer adventstiden i den ortodokse kirken ifølge leksikonet?",
-  "answer": "40 dager",
-  "options": [
-   "40 dager",
-   "24 dager",
-   "30 dager",
-   "50 dager"
-  ],
-  "source": "advent",
-  "locator": "Tidfesting",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "676",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken biskop i Tours etablerte en fasteordning knyttet til førjulstiden på 400-tallet?",
-  "answer": "Perpetuus",
-  "options": [
-   "Perpetuus",
-   "Augustin",
-   "Ambrosius",
-   "Gregor"
-  ],
-  "source": "advent",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "677",
-  "category": 0,
-  "difficulty": 3,
-  "question": "I hvilket år omtales adventstiden i skriftlige kilder fra Tours?",
-  "answer": "567",
-  "options": [
-   "567",
-   "467",
-   "667",
-   "767"
-  ],
-  "source": "advent",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "678",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva pleier mange å gjøre med pepperkakehuset i romjulen?",
-  "answer": "Knuse og spise det",
-  "options": [
-   "Knuse og spise det",
-   "Fryse det til påske",
-   "Henge det på juletreet",
-   "Male det rødt"
-  ],
-  "source": "romjul",
-  "locator": "Moderne skikker",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "679",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket annet navn har andre juledag i kirkelig tradisjon?",
-  "answer": "Stefanusdagen",
-  "options": [
-   "Stefanusdagen",
-   "Luciadagen",
-   "Mikkelsmesse",
-   "Olsok"
-  ],
-  "source": "romjul",
-  "locator": "Eldre festdager og helligdager",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "680",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilket dyr red deltakerne på under det gamle stefanrittet?",
-  "answer": "Hest",
-  "options": [
-   "Hest",
-   "Rein",
-   "Okse",
-   "Esel"
-  ],
-  "source": "romjul",
-  "locator": "Eldre skikker",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "681",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken dato ble Barnedagen tradisjonelt markert?",
-  "answer": "28. desember",
-  "options": [
-   "28. desember",
-   "29. desember",
-   "27. desember",
-   "30. desember"
-  ],
-  "source": "romjul",
-  "locator": "Eldre festdager og helligdager",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "682",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilket dyr ga ofte julebukkens leder sitt karakteristiske hode?",
-  "answer": "Geit",
-  "options": [
-   "Geit",
-   "Gris",
-   "Sau",
-   "Hjort"
-  ],
-  "source": "bukk",
-  "locator": "Julebukker i tidligere tider",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "683",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hva kunne en spillemann i julebukkfølget spille på?",
-  "answer": "Fele",
-  "options": [
-   "Fele",
-   "Orgel",
-   "Harpe",
-   "Trompet"
-  ],
-  "source": "bukk",
-  "locator": "Julebukker i tidligere tider",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "684",
-  "category": 0,
-  "difficulty": 2,
-  "question": "I hvilket land finnes skikken Mari Lwyd?",
-  "answer": "Wales",
-  "options": [
-   "Wales",
-   "Italia",
-   "Portugal",
-   "Belgia"
-  ],
-  "source": "bukk",
-  "locator": "Julebukktradisjoner utenfor Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "685",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Fra hvilket år finnes en kilde fra Sunnfjord om en person kalt rågeit?",
-  "answer": "1546",
-  "options": [
-   "1546",
-   "1446",
-   "1646",
-   "1746"
-  ],
-  "source": "bukk",
-  "locator": "Julebukker i tidligere tider",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "686",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken av disse julekakene stekes tradisjonelt i et firkantet jern?",
-  "answer": "Goro",
-  "options": [
-   "Goro",
-   "Smultring",
-   "Sandkake",
-   "Peppernøtt"
-  ],
-  "source": "cakes",
-  "locator": "Jernstekte kaker",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "687",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken av disse julekakene stekes tradisjonelt i varmt fett?",
-  "answer": "Fattigmann",
-  "options": [
-   "Fattigmann",
-   "Krumkake",
-   "Berlinerkrans",
-   "Sirupssnipp"
-  ],
-  "source": "cakes",
-  "locator": "Smultstekte kaker",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "688",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket dyr forbindes vanligvis med det tradisjonelle matfettet smult?",
-  "answer": "Gris",
-  "options": [
-   "Gris",
-   "Høne",
-   "Sau",
-   "Geit"
-  ],
-  "source": "cakes",
-  "locator": "Smultstekte kaker",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "689",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken kornsort ble opprinnelig brukt i det hevede julebrødet med tørket frukt?",
-  "answer": "Rug",
-  "options": [
-   "Rug",
-   "Havre",
-   "Ris",
-   "Mais"
-  ],
-  "source": "cakes",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "690",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvem utga i 1846 en kokebok med småkaker beregnet som tilbehør til syltetøy?",
-  "answer": "Hanna Winsnes",
-  "options": [
-   "Hanna Winsnes",
-   "Henriette Schønberg Erken",
-   "Ingrid Espelid Hovig",
-   "Margit Dale"
-  ],
-  "source": "cakes",
-  "locator": "Ovnsbakte kaker",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "691",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva heter den nederlandske figuren som ble forløper til Santa Claus?",
-  "answer": "Sinterklaas",
-  "options": [
-   "Sinterklaas",
-   "Krampus",
-   "Jack Frost",
-   "Father Time"
-  ],
-  "source": "santa",
-  "locator": "Sinterklaas",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "692",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket selskap brukte Haddon Sundbloms julenisseillustrasjoner i en kampanje fra 1931?",
-  "answer": "Coca-Cola",
-  "options": [
-   "Coca-Cola",
-   "Pepsi",
-   "Nestlé",
-   "Heinz"
-  ],
-  "source": "santa",
-  "locator": "Santa Claus",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "693",
-  "category": 0,
-  "difficulty": 1,
-  "question": "På hvilken dato feires Sinterklaas ifølge artikkelen?",
-  "answer": "6. desember",
-  "options": [
-   "6. desember",
-   "13. desember",
-   "24. desember",
-   "31. desember"
-  ],
-  "source": "santa",
-  "locator": "Sinterklaas",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "694",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hva satte tyske barn opprinnelig i vinduet før Nikolaus-gavene kom?",
-  "answer": "Et lite skip",
-  "options": [
-   "Et lite skip",
-   "En lykt",
-   "En kurv med epler",
-   "Et lite juletre"
-  ],
-  "source": "santa",
-  "locator": "Nikolaus-tradisjonen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "695",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva het reklametegneren som utformet den kjente Coca-Cola-nissen i 1931?",
-  "answer": "Haddon Sundblom",
-  "options": [
-   "Haddon Sundblom",
-   "Norman Rockwell",
-   "Thomas Nast",
-   "John Tenniel"
-  ],
-  "source": "santa",
-  "locator": "Santa Claus",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "696",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Fra hvilket land stammer julekalenderen opprinnelig?",
-  "answer": "Tyskland",
-  "options": [
-   "Tyskland",
-   "Norge",
-   "Spania",
-   "Storbritannia"
-  ],
-  "source": "calendar",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "697",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Etter hvilken historisk hendelse ble julekalendere vanlige i Norge?",
-  "answer": "Andre verdenskrig",
-  "options": [
-   "Andre verdenskrig",
-   "Unionsoppløsningen i 1905",
-   "Første verdenskrig",
-   "OL i Oslo 1952"
-  ],
-  "source": "calendar",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "698",
-  "category": 0,
-  "difficulty": 2,
-  "question": "I hvilket år startet norske julekalendere på TV?",
-  "answer": "1979",
-  "options": [
-   "1979",
-   "1969",
-   "1989",
-   "1999"
-  ],
-  "source": "calendar",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "699",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva brukes vanligvis til å lage hvit dekor på pepperkaker?",
-  "answer": "Melisglasur",
-  "options": [
-   "Melisglasur",
-   "Ketchup",
-   "Rømme",
-   "Smør"
-  ],
-  "source": "pepper",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "700",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken av disse smakstilsetningene er et typisk krydder i pepperkaker?",
-  "answer": "Nellik",
-  "options": [
-   "Nellik",
-   "Dill",
-   "Basilikum",
-   "Estragon"
-  ],
-  "source": "pepper",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "701",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken tørket frukt serveres ofte sammen med gløgg?",
-  "answer": "Rosiner",
-  "options": [
-   "Rosiner",
-   "Tørkede bananer",
-   "Svisker",
-   "Tørkede fiken"
-  ],
-  "source": "glogg",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "702",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Fra hvilket språk stammer ordet gløgg?",
-  "answer": "Svensk",
-  "options": [
-   "Svensk",
-   "Tysk",
-   "Fransk",
-   "Latin"
-  ],
-  "source": "glogg",
-  "locator": "Faktaboks: Etymologi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "703",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken gresk lege ga navn til middelalderens krydrede vindrikk Hipocras?",
-  "answer": "Hippokrates",
-  "options": [
-   "Hippokrates",
-   "Galen",
-   "Aristoteles",
-   "Pythagoras"
-  ],
-  "source": "glogg",
-  "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "704",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken grønnsak brukes i den tradisjonelle stappen til pinnekjøtt?",
-  "answer": "Kålrot",
-  "options": [
-   "Kålrot",
-   "Agurk",
-   "Tomat",
-   "Brokkoli"
-  ],
-  "source": "pinne",
-  "locator": "Tilbehør",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "705",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket annet navn brukes om pinnekjøtt?",
-  "answer": "Saueribbe",
-  "options": [
-   "Saueribbe",
-   "Svinekam",
-   "Kalvestek",
-   "Lammelår"
-  ],
-  "source": "pinne",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "706",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken tørket frukt brukes ofte som pynt på lussekatter?",
-  "answer": "Rosiner",
-  "options": [
-   "Rosiner",
-   "Dadler",
-   "Aprikos",
-   "Fiken"
-  ],
-  "source": "lussekatter",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "707",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket rimeligere krydder brukes av noen i stedet for safran for å gi lussekattene gul farge?",
-  "answer": "Gurkemeie",
-  "options": [
-   "Gurkemeie",
-   "Kardemomme",
-   "Nellik",
-   "Koriander"
-  ],
-  "source": "lussekatter",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "708",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilket av disse navnene brukes om en tradisjonell variant av lussekattens form?",
-  "answer": "Prestens hår",
-  "options": [
-   "Prestens hår",
-   "Biskopens stav",
-   "Kongens krone",
-   "Engelens vinge"
-  ],
-  "source": "lussekatter",
-  "locator": "Form og variasjoner",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "709",
-  "category": 0,
-  "difficulty": 0,
-  "question": "I hvilken by blir Jesus født ifølge juleevangeliet?",
-  "answer": "Betlehem",
-  "options": [
-   "Betlehem",
-   "Nasaret",
-   "Jerusalem",
-   "Roma"
-  ],
-  "source": "gospel",
-  "locator": "Lukas 2,1–20",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "710",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken by reiste Josef fra ifølge juleevangeliet?",
-  "answer": "Nasaret",
-  "options": [
-   "Nasaret",
-   "Betlehem",
-   "Jeriko",
-   "Damaskus"
-  ],
-  "source": "gospel",
-  "locator": "Lukas 2,1–20",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "711",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilken romersk keiser nevnes i begynnelsen av juleevangeliet?",
-  "answer": "Augustus",
-  "options": [
-   "Augustus",
-   "Nero",
-   "Trajan",
-   "Hadrian"
-  ],
-  "source": "gospel",
-  "locator": "Lukas 2,1–20",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "712",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvem var landshøvding i Syria ifølge innledningen til juleevangeliet?",
-  "answer": "Kvirinius",
-  "options": [
-   "Kvirinius",
-   "Pilatus",
-   "Felix",
-   "Festus"
-  ],
-  "source": "gospel",
-  "locator": "Lukas 2,1–20",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "713",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvem har alle stemmene i den klassiske norske dubbingen av Tre nøtter til Askepott?",
-  "answer": "Knut Risan",
-  "options": [
-   "Knut Risan",
-   "Arve Opsahl",
-   "Harald Heide-Steen jr.",
-   "Rolv Wesenlund"
-  ],
-  "source": "askepott",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "714",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken norsk artist spilte Askepott i nyinnspillingen fra 2021?",
-  "answer": "Astrid S",
-  "options": [
-   "Astrid S",
-   "Sigrid",
-   "AURORA",
-   "Maria Mena"
-  ],
-  "source": "askepott",
-  "locator": "Filmmusikken",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "715",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem regisserte den klassiske filmen Tre nøtter til Askepott?",
-  "answer": "Václav Vorlíček",
-  "options": [
-   "Václav Vorlíček",
-   "Miloš Forman",
-   "Jiří Menzel",
-   "Jan Svěrák"
-  ],
-  "source": "askepott",
-  "locator": "Faktaboks: Regissør",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "716",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvem skrev eventyret som den klassiske Tre nøtter til Askepott bygger på?",
-  "answer": "Božena Němcová",
-  "options": [
-   "Božena Němcová",
-   "Astrid Lindgren",
-   "Selma Lagerlöf",
-   "Karen Blixen"
-  ],
-  "source": "askepott",
-  "locator": "Faktaboks: Basert på",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "717",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvem spilte Sonja i filmatiseringen av Reisen til julestjernen fra 1976?",
-  "answer": "Hanne Krogh",
-  "options": [
-   "Hanne Krogh",
-   "Wenche Myhre",
-   "Anita Skorgan",
-   "Sissel Kyrkjebø"
-  ],
-  "source": "julestjerne",
-  "locator": "Bildebeskrivelse, filmatisering 1976",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "718",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvem regisserte filmversjonen av Reisen til julestjernen fra 2012?",
-  "answer": "Nils Gaup",
-  "options": [
-   "Nils Gaup",
-   "Erik Skjoldbjærg",
-   "Joachim Trier",
-   "Bent Hamer"
-  ],
-  "source": "julestjerne",
-  "locator": "Filmatiseringer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "719",
-  "category": 3,
-  "difficulty": 2,
-  "question": "I hvilket år kom den første filmatiseringen av Reisen til julestjernen?",
-  "answer": "1976",
-  "options": [
-   "1976",
-   "1966",
-   "1986",
-   "1996"
-  ],
-  "source": "julestjerne",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "720",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvem skrev fortellingen som filmen Tante Pose bygger på?",
-  "answer": "Gabriel Scott",
-  "options": [
-   "Gabriel Scott",
-   "Johan Falkberget",
-   "Alexander Kielland",
-   "Sigrid Undset"
-  ],
-  "source": "pose",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "721",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem spilte tittelrollen i filmen Tante Pose?",
-  "answer": "Henny Skjønberg",
-  "options": [
-   "Henny Skjønberg",
-   "Wenche Foss",
-   "Aud Schønemann",
-   "Liv Ullmann"
-  ],
-  "source": "pose",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "722",
-  "category": 3,
-  "difficulty": 3,
-  "question": "I hvilket år hadde Tante Pose sin fjernsynspremiere på NRK?",
-  "answer": "1970",
-  "options": [
-   "1970",
-   "1960",
-   "1980",
-   "1990"
-  ],
-  "source": "pose",
-  "locator": "Om filmen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "723",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hva ga guttekoret Sølvguttene navnet sitt?",
-  "answer": "Sølvfargede drakter",
-  "options": [
-   "Sølvfargede drakter",
-   "Sølvpokaler",
-   "En sølvsmed som sponset koret",
-   "Sølvgruven på Kongsberg"
-  ],
-  "source": "solvgutt",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "724",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Fra hvilket år har Sølvguttene sunget julen inn på NRK-TV ifølge leksikonet?",
-  "answer": "1966",
-  "options": [
-   "1966",
-   "1956",
-   "1976",
-   "1986"
-  ],
-  "source": "solvgutt",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "725",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvem komponerte musikken til balletten Nøtteknekkeren?",
-  "answer": "Pjotr Tsjajkovskij",
-  "options": [
-   "Pjotr Tsjajkovskij",
-   "Ludwig van Beethoven",
-   "Edvard Grieg",
-   "Wolfgang Amadeus Mozart"
-  ],
-  "source": "nutcracker",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "726",
-  "category": 3,
-  "difficulty": 3,
-  "question": "I hvilken by ble balletten Nøtteknekkeren oppført første gang i 1892?",
-  "answer": "St. Petersburg",
-  "options": [
-   "St. Petersburg",
-   "Moskva",
-   "Wien",
-   "Paris"
-  ],
-  "source": "nutcracker",
-  "locator": "Innledning – urpremiere i 1892",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2,
-  "revisionNote": "Replaced potentially disputed librettist attribution; stable ID retained."
- },
- {
-  "id": "727",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken norsk komponist skrev I Dovregubbens hall?",
-  "answer": "Edvard Grieg",
-  "options": [
-   "Edvard Grieg",
-   "Ole Bull",
-   "Johan Svendsen",
-   "Harald Sæverud"
-  ],
-  "source": "grieg",
-  "locator": "Utvalgte verk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "728",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hva heter hjemmet til Edvard og Nina Grieg i Bergen?",
-  "answer": "Troldhaugen",
-  "options": [
-   "Troldhaugen",
-   "Aulestad",
-   "Bjerkebæk",
-   "Polhøgda"
-  ],
-  "source": "grieg",
-  "locator": "Innledning og biografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "729",
-  "category": 3,
-  "difficulty": 1,
-  "question": "I hvilken tysk by studerte Edvard Grieg fra 1858?",
-  "answer": "Leipzig",
-  "options": [
-   "Leipzig",
-   "Berlin",
-   "München",
-   "Hamburg"
-  ],
-  "source": "grieg",
-  "locator": "Biografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "730",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilket opusnummer har Griegs klaverkonsert i a-moll?",
-  "answer": "16",
-  "options": [
-   "16",
-   "23",
-   "40",
-   "55"
-  ],
-  "source": "grieg",
-  "locator": "Orkesterverker og konserter",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "731",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilket opusnummer har Griegs Fire Salmer?",
-  "answer": "74",
-  "options": [
-   "74",
-   "54",
-   "34",
-   "14"
-  ],
-  "source": "grieg",
-  "locator": "Kor",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "732",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvilket land var Norge i union med frem til 1905?",
-  "answer": "Sverige",
-  "options": [
-   "Sverige",
-   "Danmark",
-   "Island",
-   "Finland"
-  ],
-  "source": "norhistory",
-  "locator": "1905",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "733",
-  "category": 2,
-  "difficulty": 0,
-  "question": "På hvilket sted ble den norske Grunnloven vedtatt i 1814?",
-  "answer": "Eidsvoll",
-  "options": [
-   "Eidsvoll",
-   "Bergen",
-   "Trondheim",
-   "Stavanger"
-  ],
-  "source": "norhistory",
-  "locator": "1814",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "734",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilket år fikk norske kvinner alminnelig stemmerett?",
-  "answer": "1913",
-  "options": [
-   "1913",
-   "1905",
-   "1920",
-   "1930"
-  ],
-  "source": "norhistory",
-  "locator": "1913",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "735",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilket internasjonalt forsvarssamarbeid sluttet Norge seg til i 1949?",
-  "answer": "NATO",
-  "options": [
-   "NATO",
-   "Warszawapakten",
-   "EU",
-   "Nordisk råd"
-  ],
-  "source": "norhistory",
-  "locator": "1949",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "736",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hva sa flertallet i den norske folkeavstemningen om EF-medlemskap i 1972?",
-  "answer": "Nei",
-  "options": [
-   "Nei",
-   "Ja",
-   "Avstemningen endte uavgjort",
-   "Avstemningen ble avlyst"
-  ],
-  "source": "norhistory",
-  "locator": "1972",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "737",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilken politisk styreform regnes som innført i Norge i 1884?",
-  "answer": "Parlamentarismen",
-  "options": [
-   "Parlamentarismen",
-   "Eneveldet",
-   "Republikken",
-   "Føderalismen"
-  ],
-  "source": "norhistory",
-  "locator": "1884",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "738",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hva heter unionen mellom Norge, Sverige og Danmark som ble etablert i 1397?",
-  "answer": "Kalmarunionen",
-  "options": [
-   "Kalmarunionen",
-   "Kielunionen",
-   "Hanseforbundet",
-   "Nordunionen"
-  ],
-  "source": "norhistory",
-  "locator": "1397",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "739",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilken norsk institusjon ble opprettet i 1816?",
-  "answer": "Norges Bank",
-  "options": [
-   "Norges Bank",
-   "Norges Røde Kors",
-   "Norges idrettsforbund",
-   "Statistisk sentralbyrå"
-  ],
-  "source": "norhistory",
-  "locator": "1816",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "740",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hva heter freden der Danmark-Norge måtte avstå Jämtland og Herjedalen?",
-  "answer": "Brömsebrofreden",
-  "options": [
-   "Brömsebrofreden",
-   "Roskilde-freden",
-   "Kielfreden",
-   "Westfalerfreden"
-  ],
-  "source": "norhistory",
-  "locator": "1645",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2,
-  "reserve": true
- },
- {
-  "id": "741",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvilken konge innførte eneveldet i Danmark-Norge i 1660?",
-  "answer": "Frederik III",
-  "options": [
-   "Frederik III",
-   "Christian IV",
-   "Frederik V",
-   "Christian V"
-  ],
-  "source": "norhistory",
-  "locator": "1660",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2,
-  "reserve": true
- },
- {
-  "id": "742",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hva het faren til Magnus som arbeidet for å få sønnen kronet?",
-  "answer": "Erling Skakke",
-  "options": [
-   "Erling Skakke",
-   "Sverre Sigurdsson",
-   "Håkon Håkonsson",
-   "Sigurd Jorsalfare"
-  ],
-  "source": "norhistory",
-  "locator": "1163",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2,
-  "reserve": true
- },
- {
-  "id": "743",
-  "category": 2,
-  "difficulty": 3,
-  "question": "Hvor ble Norges første erkebispesete opprettet?",
-  "answer": "Nidaros",
-  "options": [
-   "Nidaros",
-   "Bergen",
-   "Oslo",
-   "Stavanger"
-  ],
-  "source": "norhistory",
-  "locator": "1152/1153",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2,
-  "reserve": true
- },
- {
-  "id": "744",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvor mange minutter varer ordinær spilletid i en seniorfotballkamp uten tilleggstid?",
-  "answer": "90",
-  "options": [
-   "90",
-   "60",
-   "80",
-   "120"
-  ],
-  "source": "football",
-  "locator": "Spilletid",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "745",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hva kalles det når en spiller setter ballen i eget mål?",
-  "answer": "Selvmål",
-  "options": [
-   "Selvmål",
-   "Offside",
-   "Hjørnespark",
-   "Innkast"
-  ],
-  "source": "football",
-  "locator": "Mål",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "746",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor mye av ballen må passere mållinjen for at et mål skal godkjennes?",
-  "answer": "Hele ballen",
-  "options": [
-   "Hele ballen",
-   "Halve ballen",
-   "En fjerdedel",
-   "Bare en liten del"
-  ],
-  "source": "football",
-  "locator": "Mål",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "747",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilket land vokste moderne fotball frem?",
-  "answer": "England",
-  "options": [
-   "England",
-   "Brasil",
-   "Italia",
-   "Argentina"
-  ],
-  "source": "football",
-  "locator": "Moderne fotball",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "748",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hva kalles en uavgjort avslutning i sjakk?",
-  "answer": "Remis",
-  "options": [
-   "Remis",
-   "Rokade",
-   "Sjakk matt",
-   "Gambit"
-  ],
-  "source": "chess",
-  "locator": "Resultat",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "749",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvilke to brikker flyttes ved rokade?",
-  "answer": "Konge og tårn",
-  "options": [
-   "Konge og tårn",
-   "Konge og løper",
-   "Dronning og springer",
-   "Tårn og bonde"
-  ],
-  "source": "chess",
-  "locator": "Brikkenes gang",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "750",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor mange poeng får hver spiller ved remis i en vanlig sjakkturnering?",
-  "answer": "Et halvt",
-  "options": [
-   "Et halvt",
-   "Ett",
-   "To",
-   "Null"
-  ],
-  "source": "chess",
-  "locator": "Resultat",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "751",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hva kalles stillingen der spilleren ikke står i sjakk, men ikke kan gjøre et lovlig trekk?",
-  "answer": "Patt",
-  "options": [
-   "Patt",
-   "Rokade",
-   "Gambit",
-   "En passant"
-  ],
-  "source": "chess",
-  "locator": "Resultat",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "752",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hva kalles spesialtrekket der en bonde slår en annen bonde som nettopp har gått to felt?",
-  "answer": "En passant",
-  "options": [
-   "En passant",
-   "Rokade",
-   "Patt",
-   "Sjakkskakk"
-  ],
-  "source": "chess",
-  "locator": "Brikkenes gang",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "753",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Etter hvor mange trekk fra hver spiller uten bondetrekk eller slag kan remis kreves etter femtirekksregelen?",
-  "answer": "50",
-  "options": [
-   "50",
-   "30",
-   "40",
-   "60"
-  ],
-  "source": "chess",
-  "locator": "Resultat",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "754",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvor mange minutter varer én ordinær omgang i seniorhåndball?",
-  "answer": "30",
-  "options": [
-   "30",
-   "20",
-   "40",
-   "45"
-  ],
-  "source": "handball",
-  "locator": "Spilletid",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "755",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvor mange meter fra mål ligger målfeltlinjen midt foran målet i håndball?",
-  "answer": "6",
-  "options": [
-   "6",
-   "5",
-   "7",
-   "9"
-  ],
-  "source": "handball",
-  "locator": "Banen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "756",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor lang er en ordinær innendørs håndballbane?",
-  "answer": "40 meter",
-  "options": [
-   "40 meter",
-   "30 meter",
-   "50 meter",
-   "60 meter"
-  ],
-  "source": "handball",
-  "locator": "Banen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "757",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor bred er en ordinær innendørs håndballbane?",
-  "answer": "20 meter",
-  "options": [
-   "20 meter",
-   "15 meter",
-   "25 meter",
-   "30 meter"
-  ],
-  "source": "handball",
-  "locator": "Banen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "758",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvor bredt er et ordinært håndballmål?",
-  "answer": "3 meter",
-  "options": [
-   "3 meter",
-   "2 meter",
-   "4 meter",
-   "5 meter"
-  ],
-  "source": "handball",
-  "locator": "Banen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "759",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvor mange dommere leder normalt en håndballkamp ute på banen?",
-  "answer": "To",
-  "options": [
-   "To",
-   "Én",
-   "Tre",
-   "Fire"
-  ],
-  "source": "handball",
-  "locator": "Dommere",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "760",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hva er omkretsen for håndballen som brukes av mannlige seniorspillere ifølge leksikonet?",
-  "answer": "58–60 cm",
-  "options": [
-   "58–60 cm",
-   "54–56 cm",
-   "62–64 cm",
-   "48–50 cm"
-  ],
-  "source": "handball",
-  "locator": "Ball og bane",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "761",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvor mange spillere har hvert basketballag på banen samtidig i organisert spill?",
-  "answer": "Fem",
-  "options": [
-   "Fem",
-   "Fire",
-   "Seks",
-   "Sju"
-  ],
-  "source": "basketball",
-  "locator": "Lag",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "762",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvor mange poeng gir et vellykket straffekast i basketball?",
-  "answer": "Ett",
-  "options": [
-   "Ett",
-   "To",
-   "Tre",
-   "Fire"
-  ],
-  "source": "basketball",
-  "locator": "Scoringer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "763",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor lenge varer en ordinær periode i basketball etter FIBA-reglene?",
-  "answer": "10 minutter",
-  "options": [
-   "10 minutter",
-   "12 minutter",
-   "15 minutter",
-   "20 minutter"
-  ],
-  "source": "basketball",
-  "locator": "Tid",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "764",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor lang tid har et angripende lag normalt på å avfyre et skudd etter at skuddklokken starter?",
-  "answer": "24 sekunder",
-  "options": [
-   "24 sekunder",
-   "10 sekunder",
-   "30 sekunder",
-   "45 sekunder"
-  ],
-  "source": "basketball",
-  "locator": "Tid",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "765",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvor langt fra kurven ligger den ordinære trepoengslinjen etter FIBA-reglene utenom hjørnene?",
-  "answer": "6,75 meter",
-  "options": [
-   "6,75 meter",
-   "7,24 meter",
-   "5,50 meter",
-   "8,00 meter"
-  ],
-  "source": "basketball",
-  "locator": "Banen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "766",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hva er den innvendige diameteren på en basketballkurv ifølge leksikonet?",
-  "answer": "45 cm",
-  "options": [
-   "45 cm",
-   "35 cm",
-   "55 cm",
-   "65 cm"
-  ],
-  "source": "basketball",
-  "locator": "Banen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "767",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva heter Norges høyeste fjell?",
-  "answer": "Galdhøpiggen",
-  "options": [
-   "Galdhøpiggen",
-   "Glittertind",
-   "Snøhetta",
-   "Gaustatoppen"
-  ],
-  "source": "norgegeo",
-  "locator": "Vann- og landformer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "768",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva heter Norges største innsjø målt i areal?",
-  "answer": "Mjøsa",
-  "options": [
-   "Mjøsa",
-   "Røssvatnet",
-   "Femunden",
-   "Tyrifjorden"
-  ],
-  "source": "norgegeo",
-  "locator": "Vann- og landformer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "769",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva heter Norges lengste elv?",
-  "answer": "Glomma",
-  "options": [
-   "Glomma",
-   "Numedalslågen",
-   "Drammenselva",
-   "Tanaelva"
-  ],
-  "source": "norgegeo",
-  "locator": "Vann- og landformer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "770",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva heter den største øya langs fastlands-Norges kyst?",
-  "answer": "Hinnøya",
-  "options": [
-   "Hinnøya",
-   "Senja",
-   "Kvaløya",
-   "Andøya"
-  ],
-  "source": "norgegeo",
-  "locator": "Vann- og landformer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "771",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva heter den største isbreen på det norske hovedlandet?",
-  "answer": "Jostedalsbreen",
-  "options": [
-   "Jostedalsbreen",
-   "Svartisen",
-   "Folgefonna",
-   "Hardangerjøkulen"
-  ],
-  "source": "norgegeo",
-  "locator": "Vann- og landformer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "772",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva heter Norges lengste fjord?",
-  "answer": "Sognefjorden",
-  "options": [
-   "Sognefjorden",
-   "Hardangerfjorden",
-   "Oslofjorden",
-   "Trondheimsfjorden"
-  ],
-  "source": "norgegeo",
-  "locator": "Vann- og landformer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "773",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva heter Norges dypeste innsjø?",
-  "answer": "Hornindalsvatnet",
-  "options": [
-   "Hornindalsvatnet",
-   "Mjøsa",
-   "Tinnsjå",
-   "Salsvatnet"
-  ],
-  "source": "norgegeo",
-  "locator": "Vann- og landformer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "774",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hvor høyt over havet ligger toppen av Galdhøpiggen?",
-  "answer": "2469 meter",
-  "options": [
-   "2469 meter",
-   "2405 meter",
-   "2286 meter",
-   "2612 meter"
-  ],
-  "source": "norgegeo",
-  "locator": "Vann- og landformer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "775",
-  "category": 1,
-  "difficulty": 3,
-  "question": "Hvor dyp er Sognefjorden ifølge leksikonets oversikt?",
-  "answer": "1303 meter",
-  "options": [
-   "1303 meter",
-   "903 meter",
-   "1603 meter",
-   "2103 meter"
-  ],
-  "source": "norgegeo",
-  "locator": "Vann- og landformer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2,
-  "reserve": true
- },
- {
-  "id": "776",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hvilket verdenshav har størst areal?",
-  "answer": "Stillehavet",
-  "options": [
-   "Stillehavet",
-   "Atlanterhavet",
-   "Indiahavet",
-   "Polhavet"
-  ],
-  "source": "ocean",
-  "locator": "De fem verdenshavene",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "777",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hvilket verdenshav er nest størst i areal?",
-  "answer": "Atlanterhavet",
-  "options": [
-   "Atlanterhavet",
-   "Indiahavet",
-   "Sørishavet",
-   "Polhavet"
-  ],
-  "source": "ocean",
-  "locator": "De fem verdenshavene",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "778",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hvilket verdenshav er minst av de fem etter vanlig geografisk inndeling?",
-  "answer": "Polhavet",
-  "options": [
-   "Polhavet",
-   "Sørishavet",
-   "Indiahavet",
-   "Atlanterhavet"
-  ],
-  "source": "ocean",
-  "locator": "De fem verdenshavene",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "779",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hvilken breddegrad brukes vanligvis som nordgrense for Sørishavet?",
-  "answer": "60° sør",
-  "options": [
-   "60° sør",
-   "50° sør",
-   "70° sør",
-   "80° sør"
-  ],
-  "source": "ocean",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "780",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilket underlag tilbringer isbjørnen mye av livet på?",
-  "answer": "Havisen",
-  "options": [
-   "Havisen",
-   "Sanddyner",
-   "Regnskogbunnen",
-   "Tundraens elvebredder"
-  ],
-  "source": "polar",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "781",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hvilken farge har isbjørnens snute?",
-  "answer": "Svart",
-  "options": [
-   "Svart",
-   "Rosa",
-   "Hvit",
-   "Rød"
-  ],
-  "source": "polar",
-  "locator": "Hode og tenner",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "782",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Omtrent hvor gamle er isbjørnungene når de slutter å følge moren, ifølge leksikonets bildebeskrivelse?",
-  "answer": "2,5 år",
-  "options": [
-   "2,5 år",
-   "6 måneder",
-   "5 år",
-   "8 år"
-  ],
-  "source": "polar",
-  "locator": "Forplantning og livsløp",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "783",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hva er det vitenskapelige navnet på isbjørn?",
-  "answer": "Ursus maritimus",
-  "options": [
-   "Ursus maritimus",
-   "Ursus arctos",
-   "Ursus americanus",
-   "Ailuropoda melanoleuca"
-  ],
-  "source": "polar",
-  "locator": "Faktaboks: Vitenskapelig navn",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2,
-  "reserve": true
- },
- {
-  "id": "784",
-  "category": 5,
-  "difficulty": 1,
-  "question": "I hvilken del av jordens atmosfære oppstår nordlyset?",
-  "answer": "Den øvre polare atmosfæren",
-  "options": [
-   "Den øvre polare atmosfæren",
-   "Ved havoverflaten",
-   "I den nedre troposfæren",
-   "I jordens indre"
-  ],
-  "source": "aurora",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "785",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Omtrent hvor lavt kan nordlys opptre ifølge leksikonets innledning?",
-  "answer": "80 kilometer over bakken",
-  "options": [
-   "80 kilometer over bakken",
-   "8 kilometer over bakken",
-   "800 kilometer over bakken",
-   "8000 kilometer over bakken"
-  ],
-  "source": "aurora",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
- },
- {
-  "id": "786",
-  "category": 5,
-  "difficulty": 3,
-  "question": "Hvilken norsk forsker foretok de første systematiske undersøkelsene av nordlysspekteret?",
-  "answer": "Lars Vegard",
-  "options": [
-   "Lars Vegard",
-   "Kristian Birkeland",
-   "Carl Størmer",
-   "Vilhelm Bjerknes"
-  ],
-  "source": "aurora",
-  "locator": "Farge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2,
-  "reserve": true
- },
- {
-  "id": "787",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva fulgte de vise menn på reisen til Jesusbarnet ifølge Matteusevangeliet?",
-  "answer": "En stjerne",
-  "options": [
-   "En stjerne",
-   "En regnbue",
-   "En komet i en drøm",
-   "En sky"
-  ],
-  "source": "kings3",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "788",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken av disse gavene forbindes med de vise menn?",
-  "answer": "Myrra",
-  "options": [
-   "Myrra",
-   "Sølv",
-   "Kanel",
-   "Silke"
-  ],
-  "source": "kings3",
-  "locator": "Tradisjoner og betydning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "789",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket evangelium forteller om de vise menn fra øst?",
-  "answer": "Matteus",
-  "options": [
-   "Matteus",
-   "Markus",
-   "Lukas",
-   "Johannes"
-  ],
-  "source": "kings3",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "790",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hva heter de vise menn ifølge den tradisjonelle navnelisten?",
-  "answer": "Kaspar, Melkior og Baltasar",
-  "options": [
-   "Kaspar, Melkior og Baltasar",
-   "Peter, Paulus og Johannes",
-   "Moses, Aron og Josva",
-   "Abraham, Isak og Jakob"
-  ],
-  "source": "kings3",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "791",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvor mange vise menn oppgir Matteusevangeliet at det var?",
-  "answer": "Antallet er ikke oppgitt",
-  "options": [
-   "Antallet er ikke oppgitt",
-   "Tre",
-   "Fire",
-   "Tolv"
-  ],
-  "source": "kings3",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "792",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Fra hvilket århundre er de tradisjonelle navnene på de vise menn først kjent?",
-  "answer": "500-tallet",
-  "options": [
-   "500-tallet",
-   "100-tallet",
-   "900-tallet",
-   "1200-tallet"
-  ],
-  "source": "kings3",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "793",
-  "category": 0,
-  "difficulty": 3,
-  "question": "I hvilken by ligger relikvieskrinet som ifølge tradisjonen inneholder levningene etter de vise menn?",
-  "answer": "Köln",
-  "options": [
-   "Köln",
-   "Wien",
-   "Praha",
-   "Roma"
-  ],
-  "source": "kings3",
-  "locator": "Tradisjoner og betydning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "794",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken keiser forbindes med overføringen av de angivelige levningene fra Milano i 1164?",
-  "answer": "Fredrik Barbarossa",
-  "options": [
-   "Fredrik Barbarossa",
-   "Karl den store",
-   "Otto I",
-   "Henrik IV"
-  ],
-  "source": "kings3",
-  "locator": "Tradisjoner og betydning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "795",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva heter det norske middelalderteppet med scener fra fortellingen om de vise menn?",
-  "answer": "Høylandteppet",
-  "options": [
-   "Høylandteppet",
-   "Baldisholteppet",
-   "Osebergteppet",
-   "Bayørteppet"
-  ],
-  "source": "kings3",
-  "locator": "De hellige tre konger i kunsten",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "796",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvem skrev Julekveldsvisa?",
-  "answer": "Alf Prøysen",
-  "options": [
-   "Alf Prøysen",
-   "Evert Taube",
-   "Erik Bye",
-   "Bjørnstjerne Bjørnson"
-  ],
-  "source": "songs",
-  "locator": "Folkemusikk og visesang",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "797",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken artist ga ut All I Want for Christmas Is You i 1994?",
-  "answer": "Mariah Carey",
-  "options": [
-   "Mariah Carey",
-   "Madonna",
-   "Céline Dion",
-   "Whitney Houston"
-  ],
-  "source": "songs",
-  "locator": "Populærmusikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "798",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvem skrev teksten til Det lyser i stille grender?",
-  "answer": "Jakob Sande",
-  "options": [
-   "Jakob Sande",
-   "Arne Garborg",
-   "Olav H. Hauge",
-   "Henrik Wergeland"
-  ],
-  "source": "songs",
-  "locator": "Folkemusikk og visesang",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "799",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken norsk artist ga ut Home for Christmas i 2010?",
-  "answer": "Maria Mena",
-  "options": [
-   "Maria Mena",
-   "Sissel Kyrkjebø",
-   "Lene Marlin",
-   "Sigrid"
-  ],
-  "source": "songs",
-  "locator": "Populærmusikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "800",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken sanger ga ut julealbumet Glade jul i 1987?",
-  "answer": "Sissel Kyrkjebø",
-  "options": [
-   "Sissel Kyrkjebø",
-   "Wenche Myhre",
-   "Anita Skorgan",
-   "Benedicte Adrian"
-  ],
-  "source": "songs",
-  "locator": "Julealbum",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "801",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvem står bak julealbumet Vårres jul?",
-  "answer": "Hans Rotmo",
-  "options": [
-   "Hans Rotmo",
-   "Halvdan Sivertsen",
-   "Jan Eggum",
-   "Åge Aleksandersen"
-  ],
-  "source": "songs",
-  "locator": "Julealbum",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "802",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilken høytid ble Händels Messias opprinnelig skrevet for?",
-  "answer": "Påske",
-  "options": [
-   "Påske",
-   "Jul",
-   "Pinse",
-   "Allehelgensdag"
-  ],
-  "source": "songs",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "803",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvor mange kantater består Bachs Juleoratorium av?",
-  "answer": "Seks",
-  "options": [
-   "Seks",
-   "Fire",
-   "Åtte",
-   "Tolv"
-  ],
-  "source": "songs",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "804",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvem skrev teksten til Mitt hjerte alltid vanker?",
-  "answer": "Hans Adolph Brorson",
-  "options": [
-   "Hans Adolph Brorson",
-   "Thomas Kingo",
-   "Petter Dass",
-   "N. F. S. Grundtvig"
-  ],
-  "source": "songs",
-  "locator": "Folkemusikk og visesang",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "805",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken biskop skrev adventsalmen Folkefrelser til oss kom på 300-tallet?",
-  "answer": "Ambrosius av Milano",
-  "options": [
-   "Ambrosius av Milano",
-   "Augustin av Hippo",
-   "Nikolaus av Myra",
-   "Gregor den store"
-  ],
-  "source": "songs",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "806",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken norsk pianist ga ut It's Snowing on My Piano i 1997?",
-  "answer": "Bugge Wesseltoft",
-  "options": [
-   "Bugge Wesseltoft",
-   "Ketil Bjørnstad",
-   "Leif Ove Andsnes",
-   "Tord Gustavsen"
-  ],
-  "source": "songs",
-  "locator": "Julealbum",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "807",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken farge forbindes tradisjonelt med advent i kirken?",
-  "answer": "Lilla",
-  "options": [
-   "Lilla",
-   "Oransje",
-   "Turkis",
-   "Rosa"
-  ],
-  "source": "decor",
-  "locator": "Adventsstakene",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "808",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva setter mange på graver på julaften?",
-  "answer": "Lys",
-  "options": [
-   "Lys",
-   "Ballonger",
-   "Julegaver",
-   "Flaggstenger"
-  ],
-  "source": "decor",
-  "locator": "Lys på graven",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "809",
-  "category": 0,
-  "difficulty": 1,
-  "question": "I hvilken del av 1800-tallet ble pyntede juletrær vanlige i Norge?",
-  "answer": "Andre halvdel",
-  "options": [
-   "Andre halvdel",
-   "Første tiår",
-   "1820-årene",
-   "1830-årene"
-  ],
-  "source": "decor",
-  "locator": "Juletreet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "810",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hva kaltes tradisjonen med å tegne eller skjære geometriske mønstre på vegger til jul?",
-  "answer": "Kroting",
-  "options": [
-   "Kroting",
-   "Rosemaling",
-   "Smiing",
-   "Tæging"
-  ],
-  "source": "decor",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "811",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilket redskap markerer tjuende dag jul på mange primstaver?",
-  "answer": "Sopelime",
-  "options": [
-   "Sopelime",
-   "Hammer",
-   "Ljå",
-   "Saks"
-  ],
-  "source": "decor",
-  "locator": "Avslutningen på julen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "812",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Frem til hvilket år var helligtrekongersdag en offentlig høytidsdag i Norge?",
-  "answer": "1770",
-  "options": [
-   "1770",
-   "1814",
-   "1905",
-   "1537"
-  ],
-  "source": "decor",
-  "locator": "Helligetrekongers lys",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "813",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvem er juleneket først og fremst beregnet på?",
-  "answer": "Fuglene",
-  "options": [
-   "Fuglene",
-   "Kattene",
-   "Hestene",
-   "Sauene"
-  ],
-  "source": "sheaf",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "814",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket av disse ordene er et annet navn på julenek?",
-  "answer": "Kornbånd",
-  "options": [
-   "Kornbånd",
-   "Vedkubbe",
-   "Granris",
-   "Julekrans"
-  ],
-  "source": "sheaf",
-  "locator": "Faktaboks",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "815",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvem malte Norsk juleskik fra 1846, der et julenek er plassert på stabburet?",
-  "answer": "Adolph Tidemand",
-  "options": [
-   "Adolph Tidemand",
-   "Hans Gude",
-   "Christian Krohg",
-   "Erik Werenskiold"
-  ],
-  "source": "sheaf",
-  "locator": "Varsler",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "816",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvem skrev om julenek i Norges Naturlige Historie fra 1753?",
-  "answer": "Erik Pontoppidan",
-  "options": [
-   "Erik Pontoppidan",
-   "Eilert Sundt",
-   "Peder Claussøn Friis",
-   "Gerhard Schøning"
-  ],
-  "source": "sheaf",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "817",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hva het den norske planteforedleren som bidro til å utvikle moderne julestjerner som potteplanter?",
-  "answer": "Thormod Hegg",
-  "options": [
-   "Thormod Hegg",
-   "Ivar Aasen",
-   "Carl von Linné",
-   "Christian Schou"
-  ],
-  "source": "poinsettia",
-  "locator": "Thormod Hegg",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "818",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva het julestjernesorten Thormod Hegg presenterte i 1967?",
-  "answer": "Annette Hegg",
-  "options": [
-   "Annette Hegg",
-   "Ingrid Hegg",
-   "Sofie Hegg",
-   "Marie Hegg"
-  ],
-  "source": "poinsettia",
-  "locator": "Thormod Hegg",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "819",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva er julestjernens vitenskapelige navn?",
-  "answer": "Euphorbia pulcherrima",
-  "options": [
-   "Euphorbia pulcherrima",
-   "Viscum album",
-   "Ilex aquifolium",
-   "Cyclamen persicum"
-  ],
-  "source": "poinsettia",
-  "locator": "Faktaboks",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "820",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken type mat var tillatt under den katolske førjulsfasten i Norge ifølge leksikonet?",
-  "answer": "Fisk",
-  "options": [
-   "Fisk",
-   "Svinekjøtt",
-   "Lammekjøtt",
-   "Storfe"
-  ],
-  "source": "food",
-  "locator": "Historikk – Faste i advent",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "821",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken landsdel har særlig sterk tradisjon for pinnekjøtt på julaften?",
-  "answer": "Vestlandet",
-  "options": [
-   "Vestlandet",
-   "Østlandet",
-   "Sørlandet",
-   "Svalbard"
-  ],
-  "source": "food",
-  "locator": "Regionale juletradisjoner",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "822",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilke områder forbindes med opphavet til fersk juletorsk som tradisjonsmat?",
-  "answer": "Sørlandet og Sør-Vestlandet",
-  "options": [
-   "Sørlandet og Sør-Vestlandet",
-   "Indre Østlandet",
-   "Finnmarksvidda",
-   "Nord-Trøndelag"
-  ],
-  "source": "food",
-  "locator": "Regionale juletradisjoner",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "823",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilken dato begynte førjulsfasten etter den eldre katolske ordningen omtalt i artikkelen?",
-  "answer": "1. desember",
-  "options": [
-   "1. desember",
-   "11. november",
-   "13. desember",
-   "20. desember"
-  ],
-  "source": "food",
-  "locator": "Historikk – Faste i advent",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "824",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken type innhold dominerer moderne norske julehefter?",
-  "answer": "Tegneserier",
-  "options": [
-   "Tegneserier",
-   "Kart",
-   "Oppskrifter",
-   "Lovtekster"
-  ],
-  "source": "comics",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "825",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken norsk tegneserie ble utviklet fra svenske 91:an Karlsson?",
-  "answer": "Stomperud",
-  "options": [
-   "Stomperud",
-   "Vangsgutane",
-   "Smørbukk",
-   "Tuss og Troll"
-  ],
-  "source": "comics",
-  "locator": "Juleheftene ankommer Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "826",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilken av disse nynorske tegneseriene begynte i 1938?",
-  "answer": "Smørbukk",
-  "options": [
-   "Smørbukk",
-   "Vangsgutane",
-   "Tuss og Troll",
-   "Ingeniør Knut Berg på eventyr"
-  ],
-  "source": "comics",
-  "locator": "Juleheftene ankommer Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "827",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva het det tidlige norske illustrerte julebladet som kom ut i 1883?",
-  "answer": "Juleaften",
-  "options": [
-   "Juleaften",
-   "Juleroser",
-   "Joletre",
-   "Jul i Finnmark"
-  ],
-  "source": "comics",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "828",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvem skapte tegneserien Nils og Blåmann?",
-  "answer": "Ivar Mauritz-Hansen",
-  "options": [
-   "Ivar Mauritz-Hansen",
-   "Jan Lunde",
-   "Kjell Aukrust",
-   "Fredrik Stabel"
-  ],
-  "source": "comics",
-  "locator": "Juleheftene ankommer Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "829",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva er det ifølge en kjent juletradisjon lov å gjøre under mistelteinen?",
-  "answer": "Kysse",
-  "options": [
-   "Kysse",
-   "Kaste snøball",
-   "Danse polka",
-   "Pakke inn gaver"
-  ],
-  "source": "mistle",
-  "locator": "Kyssing",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "830",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken farge har mistelteinens modne bær?",
-  "answer": "Hvit",
-  "options": [
-   "Hvit",
-   "Blå",
-   "Svart",
-   "Oransje"
-  ],
-  "source": "mistle",
-  "locator": "Beskrivelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "831",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Ved hvilken norsk fjord har mistelteinen tradisjonelt sin viktigste utbredelse?",
-  "answer": "Oslofjorden",
-  "options": [
-   "Oslofjorden",
-   "Varangerfjorden",
-   "Sognefjorden",
-   "Trondheimsfjorden"
-  ],
-  "source": "mistle",
-  "locator": "Utbredelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "832",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva er det vitenskapelige navnet på misteltein?",
-  "answer": "Viscum album",
-  "options": [
-   "Viscum album",
-   "Ilex aquifolium",
-   "Hedera helix",
-   "Euphorbia pulcherrima"
-  ],
-  "source": "mistle",
-  "locator": "Faktaboks",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "833",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva heter Norges største uregulerte innsjø?",
-  "answer": "Femunden",
-  "options": [
-   "Femunden",
-   "Mjøsa",
-   "Røssvatnet",
-   "Tyrifjorden"
-  ],
-  "source": "lakes",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "834",
-  "category": 1,
-  "difficulty": 1,
-  "question": "I hvilket fylke ligger Røssvatnet?",
-  "answer": "Nordland",
-  "options": [
-   "Nordland",
-   "Troms",
-   "Finnmark",
-   "Innlandet"
-  ],
-  "source": "lakes",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "835",
-  "category": 1,
-  "difficulty": 1,
-  "question": "I hvilket fylke ligger Tyrifjorden?",
-  "answer": "Buskerud",
-  "options": [
-   "Buskerud",
-   "Telemark",
-   "Vestland",
-   "Trøndelag"
-  ],
-  "source": "lakes",
-  "locator": "Norges største innsjøer – Tyrifjorden",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "836",
-  "category": 1,
-  "difficulty": 1,
-  "question": "I hvilket fylke ligger Snåsavatnet?",
-  "answer": "Trøndelag",
-  "options": [
-   "Trøndelag",
-   "Nordland",
-   "Agder",
-   "Rogaland"
-  ],
-  "source": "lakes",
-  "locator": "Norges største innsjøer – Snåsavatnet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "837",
-  "category": 1,
-  "difficulty": 1,
-  "question": "I hvilket fylke ligger Randsfjorden?",
-  "answer": "Innlandet",
-  "options": [
-   "Innlandet",
-   "Vestfold",
-   "Østfold",
-   "Troms"
-  ],
-  "source": "lakes",
-  "locator": "Norges største innsjøer – Randsfjorden",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "838",
-  "category": 1,
-  "difficulty": 2,
-  "question": "I hvilket fylke ligger Altevatnet?",
-  "answer": "Troms",
-  "options": [
-   "Troms",
-   "Nordland",
-   "Finnmark",
-   "Trøndelag"
-  ],
-  "source": "lakes",
-  "locator": "Norges største innsjøer – Altevatnet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "839",
-  "category": 1,
-  "difficulty": 2,
-  "question": "I hvilket fylke ligger Møsvatn?",
-  "answer": "Telemark",
-  "options": [
-   "Telemark",
-   "Vestland",
-   "Buskerud",
-   "Agder"
-  ],
-  "source": "lakes",
-  "locator": "Norges største innsjøer – Møsvatn",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "840",
-  "category": 1,
-  "difficulty": 2,
-  "question": "I hvilket fylke ligger Iešjávri?",
-  "answer": "Finnmark",
-  "options": [
-   "Finnmark",
-   "Troms",
-   "Nordland",
-   "Innlandet"
-  ],
-  "source": "lakes",
-  "locator": "Norges største innsjøer – Iešjávri",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "841",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hvilke to fylker ligger Blåsjø i?",
-  "answer": "Rogaland og Agder",
-  "options": [
-   "Rogaland og Agder",
-   "Telemark og Vestland",
-   "Trøndelag og Nordland",
-   "Buskerud og Innlandet"
-  ],
-  "source": "lakes",
-  "locator": "Norges største innsjøer – Blåsjø",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "842",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hvilke to fylker ligger Øyeren i?",
-  "answer": "Akershus og Østfold",
-  "options": [
-   "Akershus og Østfold",
-   "Vestfold og Telemark",
-   "Buskerud og Innlandet",
-   "Troms og Finnmark"
-  ],
-  "source": "lakes",
-  "locator": "Norges største innsjøer – Øyeren",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "843",
-  "category": 1,
-  "difficulty": 2,
-  "question": "I hvilket fylke ligger innsjøen Nisser?",
-  "answer": "Telemark",
-  "options": [
-   "Telemark",
-   "Nordland",
-   "Rogaland",
-   "Innlandet"
-  ],
-  "source": "lakes",
-  "locator": "Norges største innsjøer – Nisser",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "844",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hva heter Norges nasjonalsang?",
-  "answer": "Ja, vi elsker dette landet",
-  "options": [
-   "Ja, vi elsker dette landet",
-   "Sønner av Norge",
-   "Norge i rødt, hvitt og blått",
-   "Kongesangen"
-  ],
-  "source": "anthem",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "845",
-  "category": 2,
-  "difficulty": 1,
-  "question": "I hvilket år ble Ja, vi elsker fremført for første gang?",
-  "answer": "1864",
-  "options": [
-   "1864",
-   "1814",
-   "1905",
-   "1945"
-  ],
-  "source": "anthem",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "846",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem skrev barnesangen Vi ere en Nation vi med?",
-  "answer": "Henrik Wergeland",
-  "options": [
-   "Henrik Wergeland",
-   "Alf Prøysen",
-   "Henrik Ibsen",
-   "Johan Herman Wessel"
-  ],
-  "source": "anthem",
-  "locator": "Andre norske nasjonalsanger",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "847",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem skrev teksten til Sønner af Norge?",
-  "answer": "Henrik Anker Bjerregaard",
-  "options": [
-   "Henrik Anker Bjerregaard",
-   "Bjørnstjerne Bjørnson",
-   "Johan Nordahl Brun",
-   "Nordahl Grieg"
-  ],
-  "source": "anthem",
-  "locator": "Andre norske nasjonalsanger",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "848",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilken komponist skrev melodien til Sønner af Norge?",
-  "answer": "Christian Blom",
-  "options": [
-   "Christian Blom",
-   "Rikard Nordraak",
-   "Edvard Grieg",
-   "Ole Bull"
-  ],
-  "source": "anthem",
-  "locator": "Andre norske nasjonalsanger",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "849",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvilket land var Norge i union med frem til 1814?",
-  "answer": "Danmark",
-  "options": [
-   "Danmark",
-   "Tyskland",
-   "Frankrike",
-   "Island"
-  ],
-  "source": "timeline",
-  "locator": "1905 og 1814",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "850",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvilket land okkuperte Norge under andre verdenskrig?",
-  "answer": "Tyskland",
-  "options": [
-   "Tyskland",
-   "Italia",
-   "Storbritannia",
-   "Sovjetunionen"
-  ],
-  "source": "timeline",
-  "locator": "1940–1945",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "851",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvilken internasjonal organisasjon var Norge med på å grunnlegge i 1945?",
-  "answer": "FN",
-  "options": [
-   "FN",
-   "EU",
-   "NATO",
-   "OECD"
-  ],
-  "source": "timeline",
-  "locator": "1945",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "852",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilken konge innledet en omfattende kristning av nordmennene mot slutten av 900-tallet?",
-  "answer": "Olav Tryggvason",
-  "options": [
-   "Olav Tryggvason",
-   "Magnus Lagabøte",
-   "Harald Hardråde",
-   "Eirik Blodøks"
-  ],
-  "source": "timeline",
-  "locator": "Slutten av 900-tallet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "853",
-  "category": 2,
-  "difficulty": 1,
-  "question": "I hvilket år fikk Norge sitt eget universitet?",
-  "answer": "1811",
-  "options": [
-   "1811",
-   "1789",
-   "1850",
-   "1905"
-  ],
-  "source": "timeline",
-  "locator": "1811",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "854",
-  "category": 2,
-  "difficulty": 1,
-  "question": "I hvilket år ble bilrasjoneringen opphevet i Norge?",
-  "answer": "1960",
-  "options": [
-   "1960",
-   "1945",
-   "1952",
-   "1972"
-  ],
-  "source": "timeline",
-  "locator": "1960",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "855",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem var Norges første kvinnelige statsminister?",
-  "answer": "Gro Harlem Brundtland",
-  "options": [
-   "Gro Harlem Brundtland",
-   "Erna Solberg",
-   "Kåre Willoch",
-   "Kirsti Kolle Grøndahl"
-  ],
-  "source": "timeline",
-  "locator": "1981",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "856",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilken stor trygdeordning fikk Norge lov om i 1967?",
-  "answer": "Folketrygden",
-  "options": [
-   "Folketrygden",
-   "Studielånet",
-   "Barnetrygden",
-   "Dagpengeordningen"
-  ],
-  "source": "timeline",
-  "locator": "1967",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "857",
-  "category": 2,
-  "difficulty": 2,
-  "question": "I hvilket år ble obligatorisk konfirmasjon innført i Danmark-Norge?",
-  "answer": "1736",
-  "options": [
-   "1736",
-   "1636",
-   "1836",
-   "1936"
-  ],
-  "source": "timeline",
-  "locator": "1736",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "858",
-  "category": 2,
-  "difficulty": 2,
-  "question": "I hvilket år kom loven om opprettelse av allmueskoler?",
-  "answer": "1739",
-  "options": [
-   "1739",
-   "1639",
-   "1839",
-   "1939"
-  ],
-  "source": "timeline",
-  "locator": "1739",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "859",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilke lover ga grunnlag for kommunalt selvstyre i 1837?",
-  "answer": "Formannskapslovene",
-  "options": [
-   "Formannskapslovene",
-   "Landsloven",
-   "Konventikkelplakaten",
-   "Grunnloven"
-  ],
-  "source": "timeline",
-  "locator": "1837",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "860",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilken sak førte til regjeringsskiftet i Norge i 1963?",
-  "answer": "Kings Bay-saken",
-  "options": [
-   "Kings Bay-saken",
-   "Alta-saken",
-   "EF-avstemningen",
-   "Konsulatsaken"
-  ],
-  "source": "timeline",
-  "locator": "1963",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "861",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem innledet sin omfattende legmannsvirksomhet i 1796?",
-  "answer": "Hans Nielsen Hauge",
-  "options": [
-   "Hans Nielsen Hauge",
-   "Hans Egede",
-   "Eilert Sundt",
-   "Johan Nordahl Brun"
-  ],
-  "source": "timeline",
-  "locator": "1796",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "862",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hva het Norges første sparebank?",
-  "answer": "Christiania Sparebank",
-  "options": [
-   "Christiania Sparebank",
-   "Bergens Privatbank",
-   "Trondhjems Sparebank",
-   "Drammens Sparebank"
-  ],
-  "source": "timeline",
-  "locator": "1822",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "863",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilket skandinavisk flyselskap ble dannet i 1951?",
-  "answer": "SAS",
-  "options": [
-   "SAS",
-   "Widerøe",
-   "Norwegian",
-   "Braathens"
-  ],
-  "source": "timeline",
-  "locator": "1951",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "864",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvor bred økonomisk sone opprettet Norge i 1977?",
-  "answer": "200 nautiske mil",
-  "options": [
-   "200 nautiske mil",
-   "12 nautiske mil",
-   "50 nautiske mil",
-   "100 nautiske mil"
-  ],
-  "source": "timeline",
-  "locator": "1977",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "865",
-  "category": 3,
-  "difficulty": 0,
-  "question": "I hvilken indisk by ligger hovedsetet for Bollywood?",
-  "answer": "Mumbai",
-  "options": [
-   "Mumbai",
-   "Delhi",
-   "Kolkata",
-   "Chennai"
-  ],
-  "source": "musical",
-  "locator": "Bollywood",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "866",
-  "category": 3,
-  "difficulty": 0,
-  "question": "I hvilken by ligger teatergaten Broadway?",
-  "answer": "New York",
-  "options": [
-   "New York",
-   "Chicago",
-   "Boston",
-   "Los Angeles"
-  ],
-  "source": "musical",
-  "locator": "Teatrale musikaler",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "867",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvem skapte musikkteateruniverset Kaptein Sabeltann?",
-  "answer": "Terje Formoe",
-  "options": [
-   "Terje Formoe",
-   "Thorbjørn Egner",
-   "Alf Prøysen",
-   "Kjell Aukrust"
-  ],
-  "source": "musical",
-  "locator": "I Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "868",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken av disse barnemusikalene er skrevet av Thorbjørn Egner?",
-  "answer": "Folk og røvere i Kardemomme by",
-  "options": [
-   "Folk og røvere i Kardemomme by",
-   "Fyrtøyet",
-   "Which Witch",
-   "Bør Børson jr."
-  ],
-  "source": "musical",
-  "locator": "I Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "869",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken regissør sto bak filmen Elvis fra 2022?",
-  "answer": "Baz Luhrmann",
-  "options": [
-   "Baz Luhrmann",
-   "James Cameron",
-   "Steven Spielberg",
-   "Peter Jackson"
-  ],
-  "source": "musical",
-  "locator": "Musikkfilm",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "870",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hva het duoen Ingrid Bjørnov og Benedicte Adrian dannet?",
-  "answer": "Dollie de Luxe",
-  "options": [
-   "Dollie de Luxe",
-   "Bobbysocks",
-   "ABBA",
-   "Charmed"
-  ],
-  "source": "musical",
-  "locator": "I Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "871",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken operamusikal av Ingrid Bjørnov og Benedicte Adrian hadde urpremiere i London i 1992?",
-  "answer": "Which Witch",
-  "options": [
-   "Which Witch",
-   "Cats",
-   "Evita",
-   "Chess"
-  ],
-  "source": "musical",
-  "locator": "I Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "872",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken musikal fra 1943 innledet samarbeidet mellom Richard Rodgers og Oscar Hammerstein II?",
-  "answer": "Oklahoma!",
-  "options": [
-   "Oklahoma!",
-   "Show Boat",
-   "My Fair Lady",
-   "Hair"
-  ],
-  "source": "musical",
-  "locator": "Tidlige scenemusikaler",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "873",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem regisserte Walk the Line fra 2005?",
-  "answer": "James Mangold",
-  "options": [
-   "James Mangold",
-   "Baz Luhrmann",
-   "Bryan Singer",
-   "Martin Scorsese"
-  ],
-  "source": "musical",
-  "locator": "Musikkfilm",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "874",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken komponist skrev musikken til Fyrtøyet fra 1960?",
-  "answer": "Bjarne Amdahl",
-  "options": [
-   "Bjarne Amdahl",
-   "Finn Ludt",
-   "Egil Monn-Iversen",
-   "Terje Formoe"
-  ],
-  "source": "musical",
-  "locator": "I Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "875",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem komponerte musikken til Trost i taklampa som musikal?",
-  "answer": "Finn Ludt",
-  "options": [
-   "Finn Ludt",
-   "Edvard Grieg",
-   "Kåre Kolberg",
-   "Ole Paus"
-  ],
-  "source": "musical",
-  "locator": "I Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "876",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken komponist står bak familiemusikalen Felix' fantastiske orkester?",
-  "answer": "Julian Berntzen",
-  "options": [
-   "Julian Berntzen",
-   "Julian Skar",
-   "Gisle Kverndokk",
-   "Mattias Luppichini"
-  ],
-  "source": "musical",
-  "locator": "I Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "877",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken musikal av Gisle Kverndokk og Øystein Wiik fikk sitt norske gjennombrudd ved Det Norske Teatret i 2003?",
-  "answer": "Frendelaus",
-  "options": [
-   "Frendelaus",
-   "Sofies verden",
-   "Vincent van Gogh",
-   "Farlige forbindelser"
-  ],
-  "source": "musical",
-  "locator": "I Norge",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "878",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvilket herrelandslag har vunnet fem VM-titler i fotball?",
-  "answer": "Brasil",
-  "options": [
-   "Brasil",
-   "Argentina",
-   "Italia",
-   "England"
-  ],
-  "source": "wcmen",
-  "locator": "Antall VM-seiere",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "879",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvem vant fotball-VM for menn i 1966?",
-  "answer": "England",
-  "options": [
-   "England",
-   "Brasil",
-   "Italia",
-   "Spania"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1966",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "880",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvem vant fotball-VM for menn i 2010?",
-  "answer": "Spania",
-  "options": [
-   "Spania",
-   "Nederland",
-   "Brasil",
-   "Tyskland"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 2010",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "881",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvilket lag slo Brasil i finalen i fotball-VM i 1998?",
-  "answer": "Frankrike",
-  "options": [
-   "Frankrike",
-   "Italia",
-   "Tyskland",
-   "Argentina"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1998",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "882",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvilket land møtte Brasil i finalen i 2002?",
-  "answer": "Tyskland",
-  "options": [
-   "Tyskland",
-   "England",
-   "Frankrike",
-   "Italia"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 2002",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "883",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvilket land arrangerte fotball-VM for menn i 1970?",
-  "answer": "Mexico",
-  "options": [
-   "Mexico",
-   "Brasil",
-   "England",
-   "Argentina"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1970",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "884",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvem vant fotball-VM for menn i 1986?",
-  "answer": "Argentina",
-  "options": [
-   "Argentina",
-   "Vest-Tyskland",
-   "Brasil",
-   "Frankrike"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1986",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "885",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvilket land møtte Brasil i VM-finalen i 1958?",
-  "answer": "Sverige",
-  "options": [
-   "Sverige",
-   "Sveits",
-   "Ungarn",
-   "England"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1958",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "886",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvem vant herrefinalen i fotball-VM i 1974?",
-  "answer": "Vest-Tyskland",
-  "options": [
-   "Vest-Tyskland",
-   "Nederland",
-   "Argentina",
-   "Italia"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1974",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "887",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvilket land tapte VM-finalen for menn i 2006 på straffespark?",
-  "answer": "Frankrike",
-  "options": [
-   "Frankrike",
-   "Tyskland",
-   "Brasil",
-   "Portugal"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 2006",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "888",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken by ble VM-finalen for menn i 1982 spilt?",
-  "answer": "Madrid",
-  "options": [
-   "Madrid",
-   "Barcelona",
-   "Sevilla",
-   "Valencia"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1982",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "889",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvem scoret Spanias vinnermål i VM-finalen i 2010?",
-  "answer": "Andrés Iniesta",
-  "options": [
-   "Andrés Iniesta",
-   "Xavi",
-   "David Villa",
-   "Fernando Torres"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 2010",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "890",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilken sveitsisk by ble VM-finalen i 1954 spilt?",
-  "answer": "Bern",
-  "options": [
-   "Bern",
-   "Zürich",
-   "Basel",
-   "Genève"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1954",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "891",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hvilket landslag tapte mot Brasil i VM-finalen i 1962?",
-  "answer": "Tsjekkoslovakia",
-  "options": [
-   "Tsjekkoslovakia",
-   "Ungarn",
-   "Sverige",
-   "Jugoslavia"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1962",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "892",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hvem scoret det eneste målet i VM-finalen i 1990?",
-  "answer": "Andreas Brehme",
-  "options": [
-   "Andreas Brehme",
-   "Lothar Matthäus",
-   "Rudi Völler",
-   "Jürgen Klinsmann"
-  ],
-  "source": "wcmen",
-  "locator": "VM-finaler – 1990",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "893",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvilket land har vunnet fire VM-titler i kvinnefotball?",
-  "answer": "USA",
-  "options": [
-   "USA",
-   "Tyskland",
-   "Norge",
-   "Japan"
-  ],
-  "source": "wcwomen",
-  "locator": "Antall VM-seiere",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "894",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvem vant fotball-VM for kvinner i 2023?",
-  "answer": "Spania",
-  "options": [
-   "Spania",
-   "England",
-   "USA",
-   "Sverige"
-  ],
-  "source": "wcwomen",
-  "locator": "VM-finaler – 2023",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "895",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvilket land vant kvinne-VM i 2011?",
-  "answer": "Japan",
-  "options": [
-   "Japan",
-   "USA",
-   "Tyskland",
-   "Norge"
-  ],
-  "source": "wcwomen",
-  "locator": "VM-finaler – 2011",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "896",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvilket lag tapte finalen mot USA i kvinne-VM i 2019?",
-  "answer": "Nederland",
-  "options": [
-   "Nederland",
-   "Frankrike",
-   "England",
-   "Sverige"
-  ],
-  "source": "wcwomen",
-  "locator": "VM-finaler – 2019",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "897",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvem vant kvinne-VM i 2003?",
-  "answer": "Tyskland",
-  "options": [
-   "Tyskland",
-   "Sverige",
-   "USA",
-   "Brasil"
-  ],
-  "source": "wcwomen",
-  "locator": "VM-finaler – 2003",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "898",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilket land ble kvinne-VM arrangert i 2007?",
-  "answer": "Kina",
-  "options": [
-   "Kina",
-   "Japan",
-   "USA",
-   "Canada"
-  ],
-  "source": "wcwomen",
-  "locator": "VM-finaler – 2007",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "899",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilken canadisk by ble kvinnefinalen i 2015 spilt?",
-  "answer": "Vancouver",
-  "options": [
-   "Vancouver",
-   "Toronto",
-   "Montréal",
-   "Ottawa"
-  ],
-  "source": "wcwomen",
-  "locator": "VM-finaler – 2015",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "900",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hvem scoret Spanias vinnermål i kvinnefinalen i 2023?",
-  "answer": "Olga Carmona",
-  "options": [
-   "Olga Carmona",
-   "Alexia Putellas",
-   "Aitana Bonmatí",
-   "Jennifer Hermoso"
-  ],
-  "source": "wcwomen",
-  "locator": "VM-finaler – 2023",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "901",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hvilken amerikansk spiller scoret tre mål i kvinnefinalen i 2015?",
-  "answer": "Carli Lloyd",
-  "options": [
-   "Carli Lloyd",
-   "Alex Morgan",
-   "Abby Wambach",
-   "Megan Rapinoe"
-  ],
-  "source": "wcwomen",
-  "locator": "VM-finaler – 2015",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "902",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvor mange knokler har et voksent menneske normalt?",
-  "answer": "206",
-  "options": [
-   "206",
-   "106",
-   "306",
-   "406"
-  ],
-  "source": "skeleton",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "903",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvor i kroppen produseres røde og hvite blodceller ifølge artikkelen?",
-  "answer": "Beinmargen",
-  "options": [
-   "Beinmargen",
-   "Magesekken",
-   "Galleblæren",
-   "Luftrøret"
-  ],
-  "source": "skeleton",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "904",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilket mineral er skjelettet kroppens viktigste lager for?",
-  "answer": "Kalsium",
-  "options": [
-   "Kalsium",
-   "Jod",
-   "Natrium",
-   "Kalium"
-  ],
-  "source": "skeleton",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "905",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva kalles et skjelett som ligger utenpå kroppen hos et dyr?",
-  "answer": "Eksoskjelett",
-  "options": [
-   "Eksoskjelett",
-   "Endoskjelett",
-   "Ryggsøyle",
-   "Brystkasse"
-  ],
-  "source": "skeleton",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "906",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det norske navnet på knokkelen som heter femur?",
-  "answer": "Lårbeinet",
-  "options": [
-   "Lårbeinet",
-   "Overarmsbeinet",
-   "Kragebeinet",
-   "Skinnebeinet"
-  ],
-  "source": "skeleton",
-  "locator": "Generell skjelettoversikt",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "907",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det norske navnet på clavicula?",
-  "answer": "Kragebeinet",
-  "options": [
-   "Kragebeinet",
-   "Skulderbladet",
-   "Brystbeinet",
-   "Halebeinet"
-  ],
-  "source": "skeleton",
-  "locator": "Generell skjelettoversikt",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "908",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva heter brystbeinet på latin?",
-  "answer": "Sternum",
-  "options": [
-   "Sternum",
-   "Scapula",
-   "Humerus",
-   "Sacrum"
-  ],
-  "source": "skeleton",
-  "locator": "Generell skjelettoversikt",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "909",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva er det norske navnet på ulna?",
-  "answer": "Albuebeinet",
-  "options": [
-   "Albuebeinet",
-   "Spolebeinet",
-   "Skinnebeinet",
-   "Leggbeinet"
-  ],
-  "source": "skeleton",
-  "locator": "Generell skjelettoversikt",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "910",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva heter skulderbladet på latin?",
-  "answer": "Scapula",
-  "options": [
-   "Scapula",
-   "Clavicula",
-   "Fibula",
-   "Radius"
-  ],
-  "source": "skeleton",
-  "locator": "Generell skjelettoversikt",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "911",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva heter underkjeven på latin?",
-  "answer": "Mandibula",
-  "options": [
-   "Mandibula",
-   "Calvarium",
-   "Pelvis",
-   "Sternum"
-  ],
-  "source": "skeleton",
-  "locator": "Generell skjelettoversikt",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "912",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva kalles ledd som bare har liten bevegelse, slik som flere håndrotsledd?",
-  "answer": "Amfiartroser",
-  "options": [
-   "Amfiartroser",
-   "Synapser",
-   "Alveoler",
-   "Kapillarer"
-  ],
-  "source": "skeleton",
-  "locator": "Ledd",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 3
- },
- {
-  "id": "913",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvem holder den tradisjonelle norske nyttårstalen på nyttårsaften?",
-  "answer": "Kongen",
-  "options": [
-   "Kongen",
-   "Statsministeren",
-   "Stortingspresidenten",
-   "Høyesterettsjustitiarius"
-  ],
-  "source": "newyear",
-  "locator": "Norsk nyttårsfeiring – nyttårstalen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "914",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva kalles personlige mål man setter seg ved inngangen til et nytt år?",
-  "answer": "Nyttårsforsetter",
-  "options": [
-   "Nyttårsforsetter",
-   "Juleønsker",
-   "Adventsløfter",
-   "Årsregnskap"
-  ],
-  "source": "newyear",
-  "locator": "Norsk nyttårsfeiring – nyttårsforsetter",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "915",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken dag holder statsministeren tradisjonelt sin nyttårstale?",
-  "answer": "Første nyttårsdag",
-  "options": [
-   "Første nyttårsdag",
-   "Julaften",
-   "Andre juledag",
-   "Nyttårsaften"
-  ],
-  "source": "newyear",
-  "locator": "Norsk nyttårsfeiring – nyttårstalen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "916",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket astronomisk fenomen markerte lenge nyttår i gammel norsk kultur?",
-  "answer": "Vintersolverv",
-  "options": [
-   "Vintersolverv",
-   "Sommersolverv",
-   "Vårjevndøgn",
-   "Høstjevndøgn"
-  ],
-  "source": "newyear",
-  "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "917",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilken måned begynte det romerske året opprinnelig i?",
-  "answer": "Mars",
-  "options": [
-   "Mars",
-   "Januar",
-   "Juli",
-   "September"
-  ],
-  "source": "newyear",
-  "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "918",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilken sagnfigur kunne man ifølge gammel folketro lære felespill av på nyttårsnatten?",
-  "answer": "Fossegrimen",
-  "options": [
-   "Fossegrimen",
-   "Draugen",
-   "Huldra",
-   "Nissen"
-  ],
-  "source": "newyear",
-  "locator": "Nyttårsskikker i eldre norsk folketro",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "919",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilket år før vår tidsregning begynte romerne å innsette konsulen 1. januar?",
-  "answer": "153",
-  "options": [
-   "153",
-   "46",
-   "44",
-   "753"
-  ],
-  "source": "newyear",
-  "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "920",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Frem til hvilket år fortsatte England ifølge artikkelen å regne nyttår fra mars?",
-  "answer": "1751",
-  "options": [
-   "1751",
-   "1651",
-   "1851",
-   "1551"
-  ],
-  "source": "newyear",
-  "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "921",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva skulle en stjerneklar nyttårsnatt varsle et godt år for ifølge gammel norsk folketro?",
-  "answer": "Multer",
-  "options": [
-   "Multer",
-   "Epler",
-   "Poteter",
-   "Blåbær"
-  ],
-  "source": "newyear",
-  "locator": "Nyttårsskikker i eldre norsk folketro",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "922",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hva ble skoleguttene som gikk utkledd fra dør til dør og sang på trettendedagen kalt?",
-  "answer": "Stjernegutter",
-  "options": [
-   "Stjernegutter",
-   "Nyttårsgutter",
-   "Adventsgutter",
-   "Påskegutter"
-  ],
-  "source": "twelfth",
-  "locator": "I norsk kulturhistorie – bildebeskrivelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "923",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilken gammel norsk lov fastsatte at trettendedagen skulle holdes like hellig som juledagen?",
-  "answer": "Frostatingsloven",
-  "options": [
-   "Frostatingsloven",
-   "Magnus Lagabøtes landslov",
-   "Christian Vs Norske Lov",
-   "Grunnloven"
-  ],
-  "source": "twelfth",
-  "locator": "I norsk kulturhistorie – Skikker",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "924",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilket bibelsk under i Kana ble etter hvert knyttet til feiringen av trettendedagen?",
-  "answer": "Vann ble til vin",
-  "options": [
-   "Vann ble til vin",
-   "En storm stilnet",
-   "En syk ble helbredet",
-   "Brød ble mangfoldiggjort"
-  ],
-  "source": "twelfth",
-  "locator": "Religiøs bakgrunn",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "925",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvor mange uker fremover skulle været på trettendedagen varsle ifølge folketroen?",
-  "answer": "13 uker",
-  "options": [
-   "13 uker",
-   "4 uker",
-   "7 uker",
-   "20 uker"
-  ],
-  "source": "twelfth",
-  "locator": "Varsler",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "926",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva ble en fremmed mann som kom inn til kvinner som satt og spant rett etter jul, kalt?",
-  "answer": "Rokkmann",
-  "options": [
-   "Rokkmann",
-   "Stjernemann",
-   "Julesvenn",
-   "Kornmann"
-  ],
-  "source": "twelfth",
-  "locator": "Varsler",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "927",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva heter Afrikas høyeste fjell?",
-  "answer": "Kilimanjaro",
-  "options": [
-   "Kilimanjaro",
-   "Mount Kenya",
-   "Atlas",
-   "Drakensberg"
-  ],
-  "source": "africa",
-  "locator": "Geografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "928",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hvilken stor øy ligger utenfor Afrikas sørøstkyst?",
-  "answer": "Madagaskar",
-  "options": [
-   "Madagaskar",
-   "Island",
-   "Grønland",
-   "Sri Lanka"
-  ],
-  "source": "africa",
-  "locator": "Geografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "929",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva heter verdens største varme ørken?",
-  "answer": "Sahara",
-  "options": [
-   "Sahara",
-   "Gobi",
-   "Kalahari",
-   "Atacama"
-  ],
-  "source": "africa",
-  "locator": "Klima",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "930",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva heter Afrikas nest høyeste fjelltopp?",
-  "answer": "Mount Kenya",
-  "options": [
-   "Mount Kenya",
-   "Kilimanjaro",
-   "Toubkal",
-   "Table Mountain"
-  ],
-  "source": "africa",
-  "locator": "Geografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "931",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hvilket land ligger Kapp Agulhas, Afrikas sørligste fastlandspunkt, i?",
-  "answer": "Sør-Afrika",
-  "options": [
-   "Sør-Afrika",
-   "Namibia",
-   "Mosambik",
-   "Angola"
-  ],
-  "source": "africa",
-  "locator": "Geografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "932",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hvilken fjellkjede i Nordvest-Afrika skiller middelhavsområdet fra innlandet?",
-  "answer": "Atlasfjellene",
-  "options": [
-   "Atlasfjellene",
-   "Alpene",
-   "Andesfjellene",
-   "Uralfjellene"
-  ],
-  "source": "africa",
-  "locator": "Klima – bildebeskrivelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "933",
-  "category": 1,
-  "difficulty": 2,
-  "question": "I hvilket land ligger Ras Hafun, det østligste fastlandspunktet i Afrika?",
-  "answer": "Somalia",
-  "options": [
-   "Somalia",
-   "Kenya",
-   "Etiopia",
-   "Djibouti"
-  ],
-  "source": "africa",
-  "locator": "Geografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "934",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Omtrent hvor stor er høyden til Kilimanjaro?",
-  "answer": "5895 meter",
-  "options": [
-   "5895 meter",
-   "5199 meter",
-   "4810 meter",
-   "6961 meter"
-  ],
-  "source": "africa",
-  "locator": "Geografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "935",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hvilken stor bukt ligger på Afrikas vestkyst?",
-  "answer": "Guineabukta",
-  "options": [
-   "Guineabukta",
-   "Bengalbukta",
-   "Hudsonbukta",
-   "Biscayabukta"
-  ],
-  "source": "africa",
-  "locator": "Geografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "936",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva er Europas minste selvstendige stat?",
-  "answer": "Vatikanstaten",
-  "options": [
-   "Vatikanstaten",
-   "Monaco",
-   "San Marino",
-   "Liechtenstein"
-  ],
-  "source": "europe",
-  "locator": "Stater og områder",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "937",
-  "category": 1,
-  "difficulty": 0,
-  "question": "I hvilket land ligger Algarvekysten?",
-  "answer": "Portugal",
-  "options": [
-   "Portugal",
-   "Spania",
-   "Frankrike",
-   "Italia"
-  ],
-  "source": "europe",
-  "locator": "Stater og områder",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "938",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Mellom hvilke to land ligger fjellet Matterhorn?",
-  "answer": "Italia og Sveits",
-  "options": [
-   "Italia og Sveits",
-   "Frankrike og Spania",
-   "Østerrike og Tyskland",
-   "Norge og Sverige"
-  ],
-  "source": "europe",
-  "locator": "Stater og områder – Matterhorn",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "939",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hvilken klimatype preger størstedelen av Europa?",
-  "answer": "Temperert klima",
-  "options": [
-   "Temperert klima",
-   "Tropisk klima",
-   "Ørkenklima",
-   "Polarklima"
-  ],
-  "source": "europe",
-  "locator": "Klima – Generelt",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "940",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva heter havstrømmen som fører atlanterhavsvann videre langs norskekysten mot Polhavet?",
-  "answer": "Den norske atlanterhavsstrømmen",
-  "options": [
-   "Den norske atlanterhavsstrømmen",
-   "Benguelastrømmen",
-   "Humboldtstrømmen",
-   "Labradorstrømmen"
-  ],
-  "source": "europe",
-  "locator": "Klima – Generelt",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "941",
-  "category": 1,
-  "difficulty": 2,
-  "question": "I hvilket land ligger regionen Transnistria, som erklærte seg som egen stat i 1990?",
-  "answer": "Moldova",
-  "options": [
-   "Moldova",
-   "Romania",
-   "Bulgaria",
-   "Slovakia"
-  ],
-  "source": "europe",
-  "locator": "Stater og områder",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "942",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hva kalles språket som ble snakket i Skandinavia i vikingtiden?",
-  "answer": "Norrønt",
-  "options": [
-   "Norrønt",
-   "Latin",
-   "Gammelgresk",
-   "Gotisk"
-  ],
-  "source": "vikings",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "943",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvilket tidsrom betegnes vanligvis som vikingtiden?",
-  "answer": "Omtrent 800–1050",
-  "options": [
-   "Omtrent 800–1050",
-   "Omtrent 1500–1700",
-   "Omtrent 300–500",
-   "Omtrent 1100–1300"
-  ],
-  "source": "vikings",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "944",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hva ble ufri arbeidskraft i vikingtidens samfunn kalt?",
-  "answer": "Treller",
-  "options": [
-   "Treller",
-   "Fogder",
-   "Prester",
-   "Jarler"
-  ],
-  "source": "vikings",
-  "locator": "Hushold og treller",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "945",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Utenfor hvilken norsk by ligger Oseberghaugen?",
-  "answer": "Tønsberg",
-  "options": [
-   "Tønsberg",
-   "Bergen",
-   "Trondheim",
-   "Bodø"
-  ],
-  "source": "vikings",
-  "locator": "Innledning – Oseberghaugen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "946",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hva heter det største av de bevarte norske vikingskipene?",
-  "answer": "Gokstadskipet",
-  "options": [
-   "Gokstadskipet",
-   "Osebergskipet",
-   "Tuneskipet",
-   "Klåstadskipet"
-  ],
-  "source": "vikings",
-  "locator": "Nettverk – bildebeskrivelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "947",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilken religion erstattet gradvis den norrøne religionen i vikingtiden?",
-  "answer": "Kristendommen",
-  "options": [
-   "Kristendommen",
-   "Buddhismen",
-   "Islam",
-   "Hinduismen"
-  ],
-  "source": "vikings",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "948",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Til hvilket år er gravleggingen i Oseberghaugen datert?",
-  "answer": "834",
-  "options": [
-   "834",
-   "872",
-   "955",
-   "1030"
-  ],
-  "source": "vikings",
-  "locator": "Innledning – Oseberghaugen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "949",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvor langt er Gokstadskipet ifølge artikkelen?",
-  "answer": "24 meter",
-  "options": [
-   "24 meter",
-   "12 meter",
-   "36 meter",
-   "48 meter"
-  ],
-  "source": "vikings",
-  "locator": "Nettverk – bildebeskrivelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "950",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hva innebærer et bilateralt slektskapssystem i vikingtidens samfunn?",
-  "answer": "Slekten regnes gjennom både mor og far",
-  "options": [
-   "Slekten regnes gjennom både mor og far",
-   "Slekten regnes bare gjennom far",
-   "Slekten regnes bare gjennom mor",
-   "Slekten regnes gjennom bosted"
-  ],
-  "source": "vikings",
-  "locator": "Nettverk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "951",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hva slags epidemi var svartedauden?",
-  "answer": "En pestpandemi",
-  "options": [
-   "En pestpandemi",
-   "En influensapandemi",
-   "En koppeepidemi",
-   "En meslingepidemi"
-  ],
-  "source": "plague",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "952",
-  "category": 2,
-  "difficulty": 1,
-  "question": "I hvilket år nådde svartedauden Norge?",
-  "answer": "1349",
-  "options": [
-   "1349",
-   "1249",
-   "1449",
-   "1549"
-  ],
-  "source": "plague",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "953",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hva heter svartedauden på engelsk?",
-  "answer": "Black Death",
-  "options": [
-   "Black Death",
-   "Great Fire",
-   "Dark Ages",
-   "Long Winter"
-  ],
-  "source": "plague",
-  "locator": "Faktaboks",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "954",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvem malte Dødens triumf fra 1562, som ofte brukes til å illustrere svartedauden?",
-  "answer": "Pieter Brueghel den eldre",
-  "options": [
-   "Pieter Brueghel den eldre",
-   "Rembrandt",
-   "Edvard Munch",
-   "Claude Monet"
-  ],
-  "source": "plague",
-  "locator": "Innledning – bildebeskrivelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "955",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvilken festning falt 14. juli 1789 under den franske revolusjonen?",
-  "answer": "Bastillen",
-  "options": [
-   "Bastillen",
-   "Versailles",
-   "Louvre",
-   "Notre-Dame"
-  ],
-  "source": "frenchrev",
-  "locator": "Kronologisk oversikt 1788–1799",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "956",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hva erstattet det franske monarkiet i 1792?",
-  "answer": "En republikk",
-  "options": [
-   "En republikk",
-   "Et føderalt kongerike",
-   "Et keiserdømme",
-   "En bystat"
-  ],
-  "source": "frenchrev",
-  "locator": "Kronologisk oversikt 1788–1799",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "957",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilken fransk konge ble avsatt under revolusjonen?",
-  "answer": "Ludvig XVI",
-  "options": [
-   "Ludvig XVI",
-   "Ludvig XIV",
-   "Ludvig XVIII",
-   "Karl X"
-  ],
-  "source": "frenchrev",
-  "locator": "Kronologisk oversikt 1788–1799",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "958",
-  "category": 2,
-  "difficulty": 1,
-  "question": "I hvilket år ble den franske menneskerettighetserklæringen vedtatt?",
-  "answer": "1789",
-  "options": [
-   "1789",
-   "1776",
-   "1814",
-   "1848"
-  ],
-  "source": "frenchrev",
-  "locator": "Kronologisk oversikt 1788–1799",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "959",
-  "category": 2,
-  "difficulty": 2,
-  "question": "I hvilken by ble Ludvig XVI arrestert under flukten i juni 1791?",
-  "answer": "Varennes",
-  "options": [
-   "Varennes",
-   "Lyon",
-   "Marseille",
-   "Nantes"
-  ],
-  "source": "frenchrev",
-  "locator": "Kronologisk oversikt 1788–1799",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "960",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilket land erklærte Frankrike krig mot i april 1792?",
-  "answer": "Østerrike",
-  "options": [
-   "Østerrike",
-   "Portugal",
-   "Danmark",
-   "Russland"
-  ],
-  "source": "frenchrev",
-  "locator": "Kronologisk oversikt 1788–1799",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "961",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilket år ble Velferdskomiteen opprettet?",
-  "answer": "1793",
-  "options": [
-   "1793",
-   "1788",
-   "1799",
-   "1804"
-  ],
-  "source": "frenchrev",
-  "locator": "Kronologisk oversikt 1788–1799",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "962",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken filmskaper er særlig kjent for sin landstrykerfigur med bart og stokk?",
-  "answer": "Charlie Chaplin",
-  "options": [
-   "Charlie Chaplin",
-   "Alfred Hitchcock",
-   "John Ford",
-   "Orson Welles"
-  ],
-  "source": "chaplin",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "963",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken komiker regisserte filmen Diktatoren fra 1940?",
-  "answer": "Charlie Chaplin",
-  "options": [
-   "Charlie Chaplin",
-   "Buster Keaton",
-   "Harold Lloyd",
-   "Stan Laurel"
-  ],
-  "source": "chaplin",
-  "locator": "Politisk brodd",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "964",
-  "category": 3,
-  "difficulty": 1,
-  "question": "I hvilken by vokste Charlie Chaplin opp?",
-  "answer": "London",
-  "options": [
-   "London",
-   "Paris",
-   "New York",
-   "Roma"
-  ],
-  "source": "chaplin",
-  "locator": "Tidlige år",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "965",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken Chaplin-film fra 1925 heter The Gold Rush på engelsk?",
-  "answer": "Gullfeber",
-  "options": [
-   "Gullfeber",
-   "Byens lys",
-   "Rampelys",
-   "Moderne tider"
-  ],
-  "source": "chaplin",
-  "locator": "Politisk brodd",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "966",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hva heter sangen fra Chaplins Modern Times som senere ble en kjent standard?",
-  "answer": "Smile",
-  "options": [
-   "Smile",
-   "Yesterday",
-   "Blue Moon",
-   "Moon River"
-  ],
-  "source": "chaplin",
-  "locator": "Politisk brodd",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "967",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hva heter filmselskapet Chaplin var med på å grunnlegge i 1919?",
-  "answer": "United Artists",
-  "options": [
-   "United Artists",
-   "Paramount",
-   "Universal",
-   "Warner Bros."
-  ],
-  "source": "chaplin",
-  "locator": "Tidlige år",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "968",
-  "category": 3,
-  "difficulty": 2,
-  "question": "For musikken til hvilken film fikk Chaplin en Oscar?",
-  "answer": "Rampelys",
-  "options": [
-   "Rampelys",
-   "Gullfeber",
-   "Byens lys",
-   "Diktatoren"
-  ],
-  "source": "chaplin",
-  "locator": "Politisk brodd",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "969",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvilken filmprodusent oppdaget Chaplins talent som filmkomiker?",
-  "answer": "Mack Sennett",
-  "options": [
-   "Mack Sennett",
-   "Louis B. Mayer",
-   "Samuel Goldwyn",
-   "David O. Selznick"
-  ],
-  "source": "chaplin",
-  "locator": "Tidlige år",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "970",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken Disney-figur er kjent som Mickey Mouse på engelsk?",
-  "answer": "Mikke Mus",
-  "options": [
-   "Mikke Mus",
-   "Donald Duck",
-   "Langbein",
-   "Pluto"
-  ],
-  "source": "disney",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "971",
-  "category": 3,
-  "difficulty": 0,
-  "question": "I hvilken Disney-film fra 1942 møter vi kaninen Trampe (Thumper)?",
-  "answer": "Bambi",
-  "options": [
-   "Bambi",
-   "Dumbo",
-   "Pinocchio",
-   "Fantasia"
-  ],
-  "source": "bambiOfficial",
-  "locator": "Handlingsreferat og Release Date",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "972",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hva heter Disney-filmen fra 1941 med en elefant i tittelrollen?",
-  "answer": "Dumbo",
-  "options": [
-   "Dumbo",
-   "Bambi",
-   "Peter Pan",
-   "Tornerose"
-  ],
-  "source": "dumboOfficial",
-  "locator": "Handlingsreferat og Release Date",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "973",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hva heter Disney-filmen fra 1961 om en stor gruppe dalmatinere på norsk?",
-  "answer": "Sjarmør i pels",
-  "options": [
-   "Sjarmør i pels",
-   "Lady og landstrykeren",
-   "Aristokattene",
-   "Sverdet i stenen"
-  ],
-  "source": "disney",
-  "locator": "Langfilmer med animasjon fra Disney-selskapet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "974",
-  "category": 3,
-  "difficulty": 1,
-  "question": "I hvilket år kom Disney-filmen Snehvit og de syv dverger?",
-  "answer": "1937",
-  "options": [
-   "1937",
-   "1947",
-   "1957",
-   "1967"
-  ],
-  "source": "disney",
-  "locator": "Langfilmer med animasjon fra Disney-selskapet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "975",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilken kortfilm fra 1928 ble Walt Disneys gjennombrudd med synkronisert lyd og bilde?",
-  "answer": "Steamboat Willie",
-  "options": [
-   "Steamboat Willie",
-   "Fantasia",
-   "Plane Crazy",
-   "Dumbo"
-  ],
-  "source": "disney",
-  "locator": "Gjennombruddet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "976",
-  "category": 3,
-  "difficulty": 1,
-  "question": "I hvilket år åpnet den første Disneyland-parken i California?",
-  "answer": "1955",
-  "options": [
-   "1955",
-   "1945",
-   "1965",
-   "1975"
-  ],
-  "source": "disney",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "977",
-  "category": 3,
-  "difficulty": 2,
-  "question": "I hvilken californisk by åpnet Disneyland i 1955?",
-  "answer": "Anaheim",
-  "options": [
-   "Anaheim",
-   "San Diego",
-   "Sacramento",
-   "San Francisco"
-  ],
-  "source": "disney",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "978",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvilken film fra 1964 kombinerer i hovedsak realfilm med animasjon?",
-  "answer": "Mary Poppins",
-  "options": [
-   "Mary Poppins",
-   "Jungelboken",
-   "Tornerose",
-   "Peter Pan"
-  ],
-  "source": "disney",
-  "locator": "Langfilmer med animasjon fra Disney-selskapet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "979",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hva var Walt Disneys fulle fødenavn?",
-  "answer": "Walter Elias Disney",
-  "options": [
-   "Walter Elias Disney",
-   "Walter Edward Disney",
-   "William Elias Disney",
-   "Walter Ernest Disney"
-  ],
-  "source": "disney",
-  "locator": "Faktaboks",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "980",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvor mange ordinære Oscar-priser og ærespriser vant Walt Disney til sammen ifølge leksikonet?",
-  "answer": "26",
-  "options": [
-   "26",
-   "16",
-   "36",
-   "46"
-  ],
-  "source": "disney",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "981",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hva kalles det når begge serveforsøkene i tennis mislykkes?",
-  "answer": "Dobbeltfeil",
-  "options": [
-   "Dobbeltfeil",
-   "Offside",
-   "Frispark",
-   "Retur"
-  ],
-  "source": "tennis",
-  "locator": "Spillet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "982",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvor mange ganger kan tennisballen sprette før den returneres?",
-  "answer": "Én gang",
-  "options": [
-   "Én gang",
-   "To ganger",
-   "Tre ganger",
-   "Fire ganger"
-  ],
-  "source": "tennis",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "983",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hva kalles en tenniskamp med to spillere på hvert lag?",
-  "answer": "Double",
-  "options": [
-   "Double",
-   "Single",
-   "Trippel",
-   "Stafett"
-  ],
-  "source": "tennis",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "984",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hva kalles null poeng i tennis?",
-  "answer": "Love",
-  "options": [
-   "Love",
-   "Deuce",
-   "Ace",
-   "Let"
-  ],
-  "source": "tennis",
-  "locator": "Spillet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "985",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hva kalles stillingen 40–40 i et tennisgame?",
-  "answer": "Deuce",
-  "options": [
-   "Deuce",
-   "Matchball",
-   "Love",
-   "Break"
-  ],
-  "source": "tennis",
-  "locator": "Spillet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "986",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilket land oppstod moderne plentennis?",
-  "answer": "Storbritannia",
-  "options": [
-   "Storbritannia",
-   "Frankrike",
-   "USA",
-   "Australia"
-  ],
-  "source": "tennis",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "987",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvor langt er en ordinær tennisbane?",
-  "answer": "23,77 meter",
-  "options": [
-   "23,77 meter",
-   "18 meter",
-   "28 meter",
-   "30 meter"
-  ],
-  "source": "tennis",
-  "locator": "Bane",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "988",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hvor høyt er tennisnettet på midten?",
-  "answer": "91,4 centimeter",
-  "options": [
-   "91,4 centimeter",
-   "107 centimeter",
-   "120 centimeter",
-   "76 centimeter"
-  ],
-  "source": "tennis",
-  "locator": "Bane",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "989",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hva slags ball brukes tradisjonelt i badminton?",
-  "answer": "Fjærball",
-  "options": [
-   "Fjærball",
-   "Tennisball",
-   "Golfball",
-   "Skumball"
-  ],
-  "source": "badminton",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "990",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Kan fjærballen treffe gulvet før den returneres i badminton?",
-  "answer": "Nei",
-  "options": [
-   "Nei",
-   "Ja, én gang",
-   "Ja, to ganger",
-   "Ja, tre ganger"
-  ],
-  "source": "badminton",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "991",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor mange sett må man normalt vinne for å vinne en badmintonkamp?",
-  "answer": "To",
-  "options": [
-   "To",
-   "Ett",
-   "Tre",
-   "Fire"
-  ],
-  "source": "badminton",
-  "locator": "Poengberegning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "992",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilket asiatisk land ble forløperen poona spilt av britiske offiserer?",
-  "answer": "India",
-  "options": [
-   "India",
-   "Kina",
-   "Japan",
-   "Thailand"
-  ],
-  "source": "badminton",
-  "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "993",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvor mange fjær har en tradisjonell badmintonball?",
-  "answer": "16",
-  "options": [
-   "16",
-   "12",
-   "20",
-   "24"
-  ],
-  "source": "badminton",
-  "locator": "Utstyr og bane",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "994",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvor lang er en badmintonbane?",
-  "answer": "13,4 meter",
-  "options": [
-   "13,4 meter",
-   "10,4 meter",
-   "16,4 meter",
-   "19,4 meter"
-  ],
-  "source": "badminton",
-  "locator": "Utstyr og bane",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "995",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hvilken form hadde badmintonbanen frem til 1901 ifølge artikkelen?",
-  "answer": "Timeglassform",
-  "options": [
-   "Timeglassform",
-   "Sirkel",
-   "Trekant",
-   "Oval"
-  ],
-  "source": "badminton",
-  "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "996",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilket år utga Bath Badminton Club de første spillereglene?",
-  "answer": "1877",
-  "options": [
-   "1877",
-   "1857",
-   "1897",
-   "1917"
-  ],
-  "source": "badminton",
-  "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "997",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvor mange spillere har hvert lag på banen i vanlig innendørs volleyball?",
-  "answer": "Seks",
-  "options": [
-   "Seks",
-   "Fem",
-   "Sju",
-   "Åtte"
-  ],
-  "source": "volley",
-  "locator": "Spillerroller",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "998",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvor mange sett må et lag vinne for å vinne en vanlig volleyballkamp?",
-  "answer": "Tre",
-  "options": [
-   "Tre",
-   "To",
-   "Fire",
-   "Fem"
-  ],
-  "source": "volley",
-  "locator": "Poengberegning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "999",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor mange poeng spilles de fire første settene normalt til?",
-  "answer": "25",
-  "options": [
-   "25",
-   "15",
-   "21",
-   "30"
-  ],
-  "source": "volley",
-  "locator": "Poengberegning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1000",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor mange poengs ledelse må et volleyballag minst ha for å vinne et sett?",
-  "answer": "To",
-  "options": [
-   "To",
-   "Ett",
-   "Tre",
-   "Fire"
-  ],
-  "source": "volley",
-  "locator": "Poengberegning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1001",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hva kalles den spesialiserte forsvarsspilleren som kan erstatte en bakspiller?",
-  "answer": "Libero",
-  "options": [
-   "Libero",
-   "Keeper",
-   "Point guard",
-   "Sweeper"
-  ],
-  "source": "volley",
-  "locator": "Spillerroller",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1002",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvilket navn ble volleyball introdusert under i Norge i 1936?",
-  "answer": "Nettball",
-  "options": [
-   "Nettball",
-   "Slagball",
-   "Kasteball",
-   "Kurvball"
-  ],
-  "source": "volley",
-  "locator": "Volleyball i Noreg",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1003",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvor mange poeng spilles et avgjørende femte sett normalt til?",
-  "answer": "15",
-  "options": [
-   "15",
-   "11",
-   "21",
-   "25"
-  ],
-  "source": "volley",
-  "locator": "Poengberegning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1004",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilket år ble Norges Volleyballforbund stiftet?",
-  "answer": "1946",
-  "options": [
-   "1946",
-   "1936",
-   "1956",
-   "1966"
-  ],
-  "source": "volley",
-  "locator": "Volleyball i Noreg",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1005",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Til og med hvilket år ble NM-finalene i volleyball spilt utendørs?",
-  "answer": "1969",
-  "options": [
-   "1969",
-   "1959",
-   "1979",
-   "1989"
-  ],
-  "source": "volley",
-  "locator": "Volleyball i Noreg",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1006",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilken gass frigir grønne planter ved fotosyntese?",
-  "answer": "Oksygen",
-  "options": [
-   "Oksygen",
-   "Nitrogen",
-   "Helium",
-   "Metan"
-  ],
-  "source": "photosyn",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1007",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilken gass tar planter opp fra atmosfæren til fotosyntesen?",
-  "answer": "Karbondioksid",
-  "options": [
-   "Karbondioksid",
-   "Helium",
-   "Argon",
-   "Hydrogen"
-  ],
-  "source": "photosyn",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1008",
-  "category": 5,
-  "difficulty": 0,
-  "question": "I hvilken plantedel skjer en stor andel av fotosyntesen hos karplanter?",
-  "answer": "Bladene",
-  "options": [
-   "Bladene",
-   "Røttene",
-   "Frøene",
-   "Pollenet"
-  ],
-  "source": "photosyn",
-  "locator": "Hvor fotosyntesen skjer",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1009",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva heter det viktigste grønne fargestoffet i fotosyntesen?",
-  "answer": "Klorofyll",
-  "options": [
-   "Klorofyll",
-   "Hemoglobin",
-   "Melanin",
-   "Keratin"
-  ],
-  "source": "photosyn",
-  "locator": "Fotosyntesepigmenter",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1010",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva heter organellene der fotosyntesen foregår i planteceller?",
-  "answer": "Kloroplaster",
-  "options": [
-   "Kloroplaster",
-   "Ribosomer",
-   "Lysosomer",
-   "Cellekjerner"
-  ],
-  "source": "photosyn",
-  "locator": "Kloroplastene",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1011",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Fra hvilket stoff stammer oksygenet som frigjøres i fotosyntesen?",
-  "answer": "Vann",
-  "options": [
-   "Vann",
-   "Karbondioksid",
-   "Nitrogen",
-   "Glukose"
-  ],
-  "source": "photosyn",
-  "locator": "Formel for fotosyntese",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1012",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva kalles stablene av tylakoidmembraner i kloroplastene?",
-  "answer": "Grana",
-  "options": [
-   "Grana",
-   "Kromosomer",
-   "Alveoler",
-   "Synapser"
-  ],
-  "source": "photosyn",
-  "locator": "Kloroplastene",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1013",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvor mange kamre har menneskehjertet?",
-  "answer": "Fire",
-  "options": [
-   "Fire",
-   "To",
-   "Tre",
-   "Seks"
-  ],
-  "source": "heart",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1014",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilket organ pumper blodet rundt i kroppen?",
-  "answer": "Hjertet",
-  "options": [
-   "Hjertet",
-   "Leveren",
-   "Nyrene",
-   "Magesekken"
-  ],
-  "source": "heart",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1015",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hvilket organ mottar blod fra hjertets høyre hovedkammer for gassutveksling?",
-  "answer": "Lungene",
-  "options": [
-   "Lungene",
-   "Leveren",
-   "Hjernen",
-   "Milten"
-  ],
-  "source": "heart",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1016",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva heter hovedpulsåren som fører blod ut fra venstre hjertekammer?",
-  "answer": "Aorta",
-  "options": [
-   "Aorta",
-   "Lungevenen",
-   "Portvenen",
-   "Hulvenen"
-  ],
-  "source": "heart",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1017",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva er det latinske ordet for hjertet?",
-  "answer": "Cor",
-  "options": [
-   "Cor",
-   "Hepar",
-   "Ren",
-   "Pulmo"
-  ],
-  "source": "heart",
-  "locator": "Faktaboks",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1018",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva kalles trykkbølgen som kan kjennes når hjertet trekker seg sammen?",
-  "answer": "Puls",
-  "options": [
-   "Puls",
-   "Refleks",
-   "Resonans",
-   "Diffusjon"
-  ],
-  "source": "heart",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1019",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva heter hjertets sammentrekningsfase?",
-  "answer": "Systole",
-  "options": [
-   "Systole",
-   "Diastole",
-   "Peristaltikk",
-   "Osmose"
-  ],
-  "source": "heart",
-  "locator": "Hjertets funksjon",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1020",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva heter hjertets fyllings- og hvilefase?",
-  "answer": "Diastole",
-  "options": [
-   "Diastole",
-   "Systole",
-   "Diffusjon",
-   "Trombose"
-  ],
-  "source": "heart",
-  "locator": "Hjertets funksjon",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1021",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva heter hinnen eller posen rundt hjertet?",
-  "answer": "Perikard",
-  "options": [
-   "Perikard",
-   "Pleura",
-   "Peritoneum",
-   "Dura mater"
-  ],
-  "source": "heart",
-  "locator": "Hjertets oppbygning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
- },
- {
-  "id": "1022",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hvilken frukt ble tradisjonelt lagt i munnen på grisehodet på julebordet?",
-  "answer": "Eple",
-  "options": [
-   "Eple",
-   "Pære",
-   "Appelsin",
-   "Plomme"
-  ],
-  "source": "julebord",
-  "locator": "Maten",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1023",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilke serveringssteder tilbød egne julemenyer da moderne julebord vokste frem?",
-  "answer": "Turisthoteller og restauranter",
-  "options": [
-   "Turisthoteller og restauranter",
-   "Skoler og biblioteker",
-   "Kirker og museer",
-   "Postkontorer og banker"
-  ],
-  "source": "julebord",
-  "locator": "En moderne førjulstradisjon",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1024",
-  "category": 0,
-  "difficulty": 2,
-  "question": "På hvilket tiår ble julebord betegnelsen for en buffet med varme og kalde juleretter?",
-  "answer": "1960-tallet",
-  "options": [
-   "1960-tallet",
-   "1920-tallet",
-   "1980-tallet",
-   "2000-tallet"
-  ],
-  "source": "julebord",
-  "locator": "En moderne førjulstradisjon",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1025",
-  "category": 0,
-  "difficulty": 0,
-  "question": "Hva betyr ordet julestri?",
-  "answer": "Strev med juleforberedelser",
-  "options": [
-   "Strev med juleforberedelser",
-   "En julelek",
-   "En juledans",
-   "En julesang"
-  ],
-  "source": "julestri",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1026",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilken av disse kakene formes ofte som et kremmerhus?",
-  "answer": "Krumkake",
-  "options": [
-   "Krumkake",
-   "Goro",
-   "Smultring",
-   "Sandkake"
-  ],
-  "source": "julestri",
-  "locator": "Baking og matlaging",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1027",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hvilke to typer brød dominerte julebaksten før midten av 1800-tallet?",
-  "answer": "Lefse og flatbrød",
-  "options": [
-   "Lefse og flatbrød",
-   "Baguette og brioche",
-   "Rundstykker og loff",
-   "Ciabatta og focaccia"
-  ],
-  "source": "julestri",
-  "locator": "Baking og matlaging",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1028",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva betyr det norrøne ordet strið i sammenhengen julestri?",
-  "answer": "Innsats eller strev",
-  "options": [
-   "Innsats eller strev",
-   "Høytid eller fest",
-   "Vinter eller snø",
-   "Sang eller musikk"
-  ],
-  "source": "julestri",
-  "locator": "Faktaboks",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1029",
-  "category": 0,
-  "difficulty": 1,
-  "question": "Hvilket symbol ble i eldre norsk folketro tegnet over dørene før julenatten?",
-  "answer": "Et kors",
-  "options": [
-   "Et kors",
-   "En sirkel",
-   "En spiral",
-   "En firkant"
-  ],
-  "source": "julenatt",
-  "locator": "Beskyttelse mot onde makter",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1030",
-  "category": 0,
-  "difficulty": 2,
-  "question": "Hva var det vanlig å sove på i stuen julenatten i eldre norsk tradisjon?",
-  "answer": "Halm",
-  "options": [
-   "Halm",
-   "Reinskinn",
-   "Bjørkebark",
-   "Granbar"
-  ],
-  "source": "julenatt",
-  "locator": "Julevake",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1031",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hva kaltes kirkens våkenatt før store kristne høytider?",
-  "answer": "Vigilie",
-  "options": [
-   "Vigilie",
-   "Litani",
-   "Offertorium",
-   "Antifon"
-  ],
-  "source": "julenatt",
-  "locator": "Julevake",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1032",
-  "category": 0,
-  "difficulty": 3,
-  "question": "Hvilket treslag ble brukt til sopelimen kalt briskefut?",
-  "answer": "Einer",
-  "options": [
-   "Einer",
-   "Eik",
-   "Osp",
-   "Bøk"
-  ],
-  "source": "julenatt",
-  "locator": "Beskyttelse mot onde makter",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1033",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hvilket hav ligger vest for Sør-Amerika?",
-  "answer": "Stillehavet",
-  "options": [
-   "Stillehavet",
-   "Indiahavet",
-   "Atlanterhavet",
-   "Polhavet"
-  ],
-  "source": "samerica",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1034",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hvilket land har størst areal i Sør-Amerika?",
-  "answer": "Brasil",
-  "options": [
-   "Brasil",
-   "Argentina",
-   "Chile",
-   "Peru"
-  ],
-  "source": "samerica",
-  "locator": "Stater og områder",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1035",
-  "category": 1,
-  "difficulty": 0,
-  "question": "Hva heter den lange fjellkjeden langs Sør-Amerikas vestside?",
-  "answer": "Andesfjellene",
-  "options": [
-   "Andesfjellene",
-   "Alpene",
-   "Himalaya",
-   "Rocky Mountains"
-  ],
-  "source": "samerica",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1036",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hvilket sund skiller Sør-Amerika fra Antarktis?",
-  "answer": "Drakestredet",
-  "options": [
-   "Drakestredet",
-   "Beringstredet",
-   "Gibraltarstredet",
-   "Øresund"
-  ],
-  "source": "samerica",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1037",
-  "category": 1,
-  "difficulty": 1,
-  "question": "På grensen mellom hvilke land ligger Titicacasjøen?",
-  "answer": "Peru og Bolivia",
-  "options": [
-   "Peru og Bolivia",
-   "Brasil og Uruguay",
-   "Chile og Argentina",
-   "Colombia og Venezuela"
-  ],
-  "source": "samerica",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1038",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hva heter Sør-Amerikas høyeste fjell?",
-  "answer": "Aconcagua",
-  "options": [
-   "Aconcagua",
-   "Chimborazo",
-   "Cotopaxi",
-   "Huascarán"
-  ],
-  "source": "samerica",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1039",
-  "category": 1,
-  "difficulty": 1,
-  "question": "Hvilket land ligger Angelfossen i?",
-  "answer": "Venezuela",
-  "options": [
-   "Venezuela",
-   "Peru",
-   "Brasil",
-   "Ecuador"
-  ],
-  "source": "samerica",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1040",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hvilke tre land deler våtmarksområdet Pantanal?",
-  "answer": "Brasil, Paraguay og Bolivia",
-  "options": [
-   "Brasil, Paraguay og Bolivia",
-   "Chile, Peru og Ecuador",
-   "Argentina, Uruguay og Chile",
-   "Guyana, Surinam og Colombia"
-  ],
-  "source": "samerica",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1041",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva heter øygruppen ved Sør-Amerikas sørspiss?",
-  "answer": "Ildlandet",
-  "options": [
-   "Ildlandet",
-   "Galápagos",
-   "Azorene",
-   "Kanariøyene"
-  ],
-  "source": "samerica",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1042",
-  "category": 1,
-  "difficulty": 2,
-  "question": "Hva heter det høyereliggende platåområdet lengst sør i Sør-Amerika?",
-  "answer": "Patagonia",
-  "options": [
-   "Patagonia",
-   "Tibet",
-   "Deccan",
-   "Anatolia"
-  ],
-  "source": "samerica",
-  "locator": "Geografi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1043",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hvilket land kom prins Carl fra før han ble norsk konge i 1905?",
-  "answer": "Danmark",
-  "options": [
-   "Danmark",
-   "Sverige",
-   "Tyskland",
-   "Belgia"
-  ],
-  "source": "hist1815",
-  "locator": "Forhandlinger og folkeavstemminger",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1044",
-  "category": 2,
-  "difficulty": 1,
-  "question": "I hvilken svensk by ble det forhandlet om unionsoppløsningen i 1905?",
-  "answer": "Karlstad",
-  "options": [
-   "Karlstad",
-   "Göteborg",
-   "Malmö",
-   "Uppsala"
-  ],
-  "source": "hist1815",
-  "locator": "Forhandlinger og folkeavstemminger",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1045",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvilken konge satt på den svenske og norske tronen før unionsoppløsningen?",
-  "answer": "Oscar II",
-  "options": [
-   "Oscar II",
-   "Karl XIV Johan",
-   "Oscar I",
-   "Gustav V"
-  ],
-  "source": "hist1815",
-  "locator": "Forhandlinger og folkeavstemminger",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1046",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvilken dato ble folkeavstemningen om unionsoppløsningen avholdt?",
-  "answer": "13. august 1905",
-  "options": [
-   "13. august 1905",
-   "7. juni 1905",
-   "17. mai 1905",
-   "25. november 1905"
-  ],
-  "source": "hist1815",
-  "locator": "Forhandlinger og folkeavstemminger",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1047",
-  "category": 2,
-  "difficulty": 0,
-  "question": "Hva heter den norske nasjonalforsamlingen?",
-  "answer": "Stortinget",
-  "options": [
-   "Stortinget",
-   "Folketinget",
-   "Riksdagen",
-   "Senatet"
-  ],
-  "source": "storting",
-  "locator": "Viktige hendelser i Stortingets historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1048",
-  "category": 2,
-  "difficulty": 1,
-  "question": "I hvilket år ble dagens stortingsbygning innviet?",
-  "answer": "1866",
-  "options": [
-   "1866",
-   "1814",
-   "1905",
-   "1913"
-  ],
-  "source": "storting",
-  "locator": "Viktige hendelser i Stortingets historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1049",
-  "category": 2,
-  "difficulty": 1,
-  "question": "Hvem var den første kvinnen som møtte på Stortinget?",
-  "answer": "Anna Rogstad",
-  "options": [
-   "Anna Rogstad",
-   "Gina Krog",
-   "Camilla Collett",
-   "Fredrikke Marie Qvam"
-  ],
-  "source": "storting",
-  "locator": "Viktige hendelser i Stortingets historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1050",
-  "category": 2,
-  "difficulty": 1,
-  "question": "I hvilket år fikk menn alminnelig stemmerett ved stortingsvalg?",
-  "answer": "1898",
-  "options": [
-   "1898",
-   "1814",
-   "1913",
-   "1945"
-  ],
-  "source": "storting",
-  "locator": "Viktige hendelser i Stortingets historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1051",
-  "category": 2,
-  "difficulty": 2,
-  "question": "I hvilket år ble de årlige stortingene vedtatt?",
-  "answer": "1869",
-  "options": [
-   "1869",
-   "1819",
-   "1919",
-   "1849"
-  ],
-  "source": "storting",
-  "locator": "Viktige hendelser i Stortingets historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1052",
-  "category": 2,
-  "difficulty": 2,
-  "question": "Hvor mange stortingsrepresentanter ble det etter utvidelsen i 1919?",
-  "answer": "150",
-  "options": [
-   "150",
-   "100",
-   "169",
-   "200"
-  ],
-  "source": "storting",
-  "locator": "Viktige hendelser i Stortingets historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1053",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilken gruppe hadde John Lennon og Paul McCartney som medlemmer?",
-  "answer": "The Beatles",
-  "options": [
-   "The Beatles",
-   "The Rolling Stones",
-   "Queen",
-   "ABBA"
-  ],
-  "source": "beatles",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1054",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvem spilte trommer i The Beatles fra platedebuten?",
-  "answer": "Ringo Starr",
-  "options": [
-   "Ringo Starr",
-   "Mick Jagger",
-   "David Bowie",
-   "Elton John"
-  ],
-  "source": "beatles",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1055",
-  "category": 3,
-  "difficulty": 0,
-  "question": "Hvilket band ga ut Hey Jude i 1968?",
-  "answer": "The Beatles",
-  "options": [
-   "The Beatles",
-   "Pink Floyd",
-   "The Kinks",
-   "The Who"
-  ],
-  "source": "beatles",
-  "locator": "Singler",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1056",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hva het debutsingelen til The Beatles fra 1962?",
-  "answer": "Love Me Do",
-  "options": [
-   "Love Me Do",
-   "Help!",
-   "Hey Jude",
-   "Let It Be"
-  ],
-  "source": "beatles",
-  "locator": "De første årene",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1057",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilket instrument spilte Paul McCartney i The Beatles ved platedebuten?",
-  "answer": "Bass",
-  "options": [
-   "Bass",
-   "Trommer",
-   "Saksofon",
-   "Fiolin"
-  ],
-  "source": "beatles",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1058",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hvilket Beatles-album fra 1969 er oppkalt etter en gate i London?",
-  "answer": "Abbey Road",
-  "options": [
-   "Abbey Road",
-   "Rubber Soul",
-   "Revolver",
-   "Let It Be"
-  ],
-  "source": "beatles",
-  "locator": "Britiske originalalbum",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1059",
-  "category": 3,
-  "difficulty": 1,
-  "question": "Hva ble den voldsomme populariteten til The Beatles kalt?",
-  "answer": "Beatlemania",
-  "options": [
-   "Beatlemania",
-   "Discomania",
-   "Rockabilly",
-   "Britpop"
-  ],
-  "source": "beatles",
-  "locator": "Popularitet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1060",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem var manager for The Beatles under gjennombruddet?",
-  "answer": "Brian Epstein",
-  "options": [
-   "Brian Epstein",
-   "George Martin",
-   "Phil Spector",
-   "Andrew Loog Oldham"
-  ],
-  "source": "beatles",
-  "locator": "Popularitet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1061",
-  "category": 3,
-  "difficulty": 2,
-  "question": "Hvem ble ofte omtalt som den femte Beatle på grunn av arbeidet som produsent?",
-  "answer": "George Martin",
-  "options": [
-   "George Martin",
-   "Pete Best",
-   "Eric Clapton",
-   "Billy Preston"
-  ],
-  "source": "beatles",
-  "locator": "Musikalsk utvikling",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1062",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hva het bassisten som forlot bandet i 1961?",
-  "answer": "Stuart Sutcliffe",
-  "options": [
-   "Stuart Sutcliffe",
-   "Pete Best",
-   "Brian Epstein",
-   "Neil Aspinall"
-  ],
-  "source": "beatles",
-  "locator": "De første årene",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1063",
-  "category": 3,
-  "difficulty": 3,
-  "question": "Hvem laget plateomslaget til Revolver fra 1966?",
-  "answer": "Klaus Voormann",
-  "options": [
-   "Klaus Voormann",
-   "Peter Blake",
-   "Andy Warhol",
-   "Richard Hamilton"
-  ],
-  "source": "beatles",
-  "locator": "Musikalsk utvikling",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1064",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hva heter langrennsøvelsen der lagmedlemmene går hver sin etappe?",
-  "answer": "Stafett",
-  "options": [
-   "Stafett",
-   "Utfor",
-   "Slalåm",
-   "Kombinert hopp"
-  ],
-  "source": "langrenn",
-  "locator": "Øvelser",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1065",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor mange etapper bestod herrestafetten av da den ble innført i ski-VM i 1933?",
-  "answer": "Fire",
-  "options": [
-   "Fire",
-   "To",
-   "Tre",
-   "Fem"
-  ],
-  "source": "langrenn",
-  "locator": "Øvelser",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1066",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilket år ble sprint første gang arrangert som VM-øvelse i langrenn?",
-  "answer": "2001",
-  "options": [
-   "2001",
-   "1991",
-   "2011",
-   "1981"
-  ],
-  "source": "langrenn",
-  "locator": "Øvelser",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1067",
-  "category": 4,
-  "difficulty": 2,
-  "question": "Hvilken skiløper ble den siste verdensmesteren på treski i 1974?",
-  "answer": "Magne Myrmo",
-  "options": [
-   "Magne Myrmo",
-   "Oddvar Brå",
-   "Thomas Wassberg",
-   "Gunde Svan"
-  ],
-  "source": "langrenn",
-  "locator": "Utstyr",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1068",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hvilket treslag ble særlig brukt til langrennsski i Finland før andre verdenskrig?",
-  "answer": "Bjørk",
-  "options": [
-   "Bjørk",
-   "Eik",
-   "Bøk",
-   "Ask"
-  ],
-  "source": "langrenn",
-  "locator": "Utstyr",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1069",
-  "category": 4,
-  "difficulty": 3,
-  "question": "I hvilket år kom stafett på VM-programmet i langrenn?",
-  "answer": "1933",
-  "options": [
-   "1933",
-   "1923",
-   "1943",
-   "1953"
-  ],
-  "source": "langrenn",
-  "locator": "Øvelser",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1070",
-  "category": 4,
-  "difficulty": 0,
-  "question": "Hvilken av disse er en gren i alpint?",
-  "answer": "Storslalåm",
-  "options": [
-   "Storslalåm",
-   "Langrenn",
-   "Skihopp",
-   "Skøyter"
-  ],
-  "source": "alpint",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1071",
-  "category": 4,
-  "difficulty": 1,
-  "question": "Hvor mange konkurranseomganger kjøres normalt i alpine teknikkøvelser?",
-  "answer": "To",
-  "options": [
-   "To",
-   "Én",
-   "Tre",
-   "Fire"
-  ],
-  "source": "alpint",
-  "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1072",
-  "category": 4,
-  "difficulty": 1,
-  "question": "I hvilket tiår kom alpint på OL-programmet?",
-  "answer": "1930-tallet",
-  "options": [
-   "1930-tallet",
-   "1920-tallet",
-   "1950-tallet",
-   "1970-tallet"
-  ],
-  "source": "alpint",
-  "locator": "Konkurranser",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1073",
-  "category": 4,
-  "difficulty": 2,
-  "question": "I hvilket år ble verdenscupen i alpint etablert?",
-  "answer": "1967",
-  "options": [
-   "1967",
-   "1957",
-   "1977",
-   "1987"
-  ],
-  "source": "alpint",
-  "locator": "Konkurranser",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1074",
-  "category": 4,
-  "difficulty": 3,
-  "question": "Hvem regnes som opphavsmann til moderne alpin skiidrett?",
-  "answer": "Arnold Lunn",
-  "options": [
-   "Arnold Lunn",
-   "Sondre Nordheim",
-   "Fridtjof Nansen",
-   "Mathias Zdarsky"
-  ],
-  "source": "alpint",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1075",
-  "category": 4,
-  "difficulty": 3,
-  "question": "På hvilket sveitsisk sted innførte Arnold Lunn porter i slalåm i 1922?",
-  "answer": "Mürren",
-  "options": [
-   "Mürren",
-   "Davos",
-   "Zermatt",
-   "St. Moritz"
-  ],
-  "source": "alpint",
-  "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1076",
-  "category": 5,
-  "difficulty": 0,
-  "question": "Hva heter muskelskilleveggen mellom brysthulen og bukhulen?",
-  "answer": "Mellomgulvet",
-  "options": [
-   "Mellomgulvet",
-   "Brystbeinet",
-   "Kragebeinet",
-   "Bukhinnen"
-  ],
-  "source": "lungs",
-  "locator": "Innledning og anatomi",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1077",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva kalles de små luftblærene i lungene?",
-  "answer": "Alveoler",
-  "options": [
-   "Alveoler",
-   "Nevroner",
-   "Nefroner",
-   "Trombocytter"
-  ],
-  "source": "lungs",
-  "locator": "Bronkialtreet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1078",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva kalles de minste forgreningene av bronkiene?",
-  "answer": "Bronkioler",
-  "options": [
-   "Bronkioler",
-   "Kapillærer",
-   "Sener",
-   "Lymfeknuter"
-  ],
-  "source": "lungs",
-  "locator": "Bronkialtreet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1079",
-  "category": 5,
-  "difficulty": 1,
-  "question": "Hva heter lungesekken på latin?",
-  "answer": "Pleura",
-  "options": [
-   "Pleura",
-   "Perikard",
-   "Peritoneum",
-   "Dura"
-  ],
-  "source": "lungs",
-  "locator": "Lungesekken",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1080",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Omtrent hvor mange alveoler inneholder lungene ifølge artikkelen?",
-  "answer": "300 millioner",
-  "options": [
-   "300 millioner",
-   "3 millioner",
-   "30 millioner",
-   "3 milliarder"
-  ],
-  "source": "lungs",
-  "locator": "Bronkialtreet – bildebeskrivelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1081",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Omtrent hvor stort samlet areal har alveolene ifølge artikkelen?",
-  "answer": "80 kvadratmeter",
-  "options": [
-   "80 kvadratmeter",
-   "8 kvadratmeter",
-   "0,8 kvadratmeter",
-   "800 kvadratmeter"
-  ],
-  "source": "lungs",
-  "locator": "Bronkialtreet – bildebeskrivelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- },
- {
-  "id": "1082",
-  "category": 5,
-  "difficulty": 2,
-  "question": "Hva heter stoffet som reduserer overflatespenningen i alveolene?",
-  "answer": "Surfaktant",
-  "options": [
-   "Surfaktant",
-   "Insulin",
-   "Adrenalin",
-   "Glykogen"
-  ],
-  "source": "lungs",
-  "locator": "Alveoleveggen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 5
- }
+  {
+    "id": "144",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken dato er julaften i Norge?",
+    "answer": "24. desember",
+    "options": [
+      "24. desember",
+      "23. desember",
+      "25. desember",
+      "26. desember"
+    ],
+    "source": "jul",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "145",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken begivenhet minnes kristne i julen?",
+    "answer": "Jesu fødsel",
+    "options": [
+      "Jesu fødsel",
+      "Jesu dåp",
+      "Jesu himmelfart",
+      "Pinse"
+    ],
+    "source": "jul",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "146",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken dato er første juledag?",
+    "answer": "25. desember",
+    "options": [
+      "25. desember",
+      "24. desember",
+      "26. desember",
+      "31. desember"
+    ],
+    "source": "jul",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "147",
+    "category": 0,
+    "difficulty": 1,
+    "question": "I hvilket århundre ble mange av dagens juletradisjoner vanlige?",
+    "answer": "1800-tallet",
+    "options": [
+      "1800-tallet",
+      "1500-tallet",
+      "1600-tallet",
+      "1900-tallet"
+    ],
+    "source": "jul",
+    "locator": "Juletradisjoner",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "148",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Når åpnes julegavene vanligvis i Norden?",
+    "answer": "Om kvelden på julaften",
+    "options": [
+      "Om kvelden på julaften",
+      "Om morgenen 1. januar",
+      "På luciadagen",
+      "På første søndag i advent"
+    ],
+    "source": "jul",
+    "locator": "Juletradisjoner",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "149",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Fra hvilket århundre er den tyske juletreskikken kjent?",
+    "answer": "1500-tallet",
+    "options": [
+      "1500-tallet",
+      "1200-tallet",
+      "1700-tallet",
+      "1900-tallet"
+    ],
+    "source": "jul",
+    "locator": "Juletradisjoner",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "150",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken norrøn form ligger bak ordet jul?",
+    "answer": "jól",
+    "options": [
+      "jól",
+      "jarn",
+      "vetr",
+      "sumar"
+    ],
+    "source": "jul",
+    "locator": "Faktaboks: Etymologi",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "151",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken britisk avis publiserte illustrasjonen av Victoria og Albert ved juletreet i 1848?",
+    "answer": "Illustrated London News",
+    "options": [
+      "Illustrated London News",
+      "The Guardian",
+      "The Times Literary Supplement",
+      "Daily Telegraph"
+    ],
+    "source": "jul",
+    "locator": "Juletradisjoner",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "152",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva er vanlig å sette øverst i juletreet i dag?",
+    "answer": "En stjerne",
+    "options": [
+      "En stjerne",
+      "En klokke",
+      "En kurv",
+      "En krans"
+    ],
+    "source": "tree",
+    "locator": "Juletrepynt",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "153",
+    "category": 0,
+    "difficulty": 0,
+    "question": "På hvilken dato er tjuende dag jul?",
+    "answer": "13. januar",
+    "options": [
+      "13. januar",
+      "6. januar",
+      "1. januar",
+      "20. januar"
+    ],
+    "source": "tree",
+    "locator": "Å ta ned juletreet",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "154",
+    "category": 0,
+    "difficulty": 1,
+    "question": "På hvilket torg i London står julegranen fra Oslo?",
+    "answer": "Trafalgar Square",
+    "options": [
+      "Trafalgar Square",
+      "Leicester Square",
+      "Piccadilly Circus",
+      "Parliament Square"
+    ],
+    "source": "tree",
+    "locator": "Offentlige juletrær",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "155",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken dato er trettende dag jul?",
+    "answer": "6. januar",
+    "options": [
+      "6. januar",
+      "13. januar",
+      "3. januar",
+      "10. januar"
+    ],
+    "source": "tree",
+    "locator": "Å ta ned juletreet",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "156",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Siden hvilket år har Oslo sendt en julegran til London?",
+    "answer": "1947",
+    "options": [
+      "1947",
+      "1945",
+      "1952",
+      "1960"
+    ],
+    "source": "tree",
+    "locator": "Offentlige juletrær",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "157",
+    "category": 0,
+    "difficulty": 2,
+    "question": "I hvilken amerikansk by ble et moderne offentlig utendørs juletre satt opp i 1912?",
+    "answer": "New York",
+    "options": [
+      "New York",
+      "Boston",
+      "Chicago",
+      "Philadelphia"
+    ],
+    "source": "tree",
+    "locator": "Offentlige juletrær",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "158",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken dansk dikter beskrev skikken med å gå rundt juletreet i 1818?",
+    "answer": "Bernhard Severin Ingemann",
+    "options": [
+      "Bernhard Severin Ingemann",
+      "Adam Oehlenschläger",
+      "H.C. Andersen",
+      "N.F.S. Grundtvig"
+    ],
+    "source": "tree",
+    "locator": "Å gå rundt juletreet",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "159",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva kalles den trearmede lysestaken som tidligere kunne stå på toppen av treet?",
+    "answer": "Trekongelys",
+    "options": [
+      "Trekongelys",
+      "Adventsstake",
+      "Primstav",
+      "Julekrone"
+    ],
+    "source": "tree",
+    "locator": "Juletrepynt",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "160",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken organisasjon overtok julegrantradisjonen på Universitetsplassen i Oslo i 1919?",
+    "answer": "Frelsesarmeen",
+    "options": [
+      "Frelsesarmeen",
+      "Røde Kors",
+      "Norsk Folkehjelp",
+      "Kirkens Nødhjelp"
+    ],
+    "source": "tree",
+    "locator": "Offentlige juletrær",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "161",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken måned feires luciadagen?",
+    "answer": "Desember",
+    "options": [
+      "Desember",
+      "November",
+      "Januar",
+      "Februar"
+    ],
+    "source": "lucia",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "162",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva heter bakverket som særlig forbindes med luciadagen?",
+    "answer": "Lussekatter",
+    "options": [
+      "Lussekatter",
+      "Krumkaker",
+      "Goro",
+      "Berlinerkranser"
+    ],
+    "source": "lucia",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "163",
+    "category": 0,
+    "difficulty": 1,
+    "question": "I hvilket land oppstod den moderne luciafeiringen på 1920-tallet?",
+    "answer": "Sverige",
+    "options": [
+      "Sverige",
+      "Danmark",
+      "Italia",
+      "Norge"
+    ],
+    "source": "lucia",
+    "locator": "Bakgrunn for luciafeiringen",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "164",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilken by skal helgenen Lucia ha kommet fra ifølge legenden?",
+    "answer": "Siracusa",
+    "options": [
+      "Siracusa",
+      "Napoli",
+      "Firenze",
+      "Verona"
+    ],
+    "source": "lucia",
+    "locator": "Den hellige Lucia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "165",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hva heter skikkelsen fra nordisk folketro som forbindes med lussinatten?",
+    "answer": "Lussi",
+    "options": [
+      "Lussi",
+      "Huldra",
+      "Nøkken",
+      "Draugen"
+    ],
+    "source": "lucia",
+    "locator": "Bakgrunn for luciafeiringen",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "166",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken romersk keiser regjerte da Lucia ifølge legenden ble drept i 303?",
+    "answer": "Diokletian",
+    "options": [
+      "Diokletian",
+      "Augustus",
+      "Nero",
+      "Trajan"
+    ],
+    "source": "lucia",
+    "locator": "Den hellige Lucia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "167",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvem malte den svenske akvarellen Lucedagen på Koberg fra 1848?",
+    "answer": "Fritz von Dardel",
+    "options": [
+      "Fritz von Dardel",
+      "Carl Larsson",
+      "Anders Zorn",
+      "Bruno Liljefors"
+    ],
+    "source": "lucia",
+    "locator": "Moderne luciafeiring",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "168",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvor mange luker har en vanlig julekalender?",
+    "answer": "24",
+    "options": [
+      "24",
+      "12",
+      "25",
+      "31"
+    ],
+    "source": "calendar",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "169",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken type frø er hovedingrediensen i marsipan?",
+    "answer": "Mandel",
+    "options": [
+      "Mandel",
+      "Hasselnøtt",
+      "Valnøtt",
+      "Pistasj"
+    ],
+    "source": "marzipan",
+    "locator": "Fremstilling",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "170",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilket dyr kommer pinnekjøtt fra?",
+    "answer": "Sau",
+    "options": [
+      "Sau",
+      "Gris",
+      "Storfe",
+      "Hjort"
+    ],
+    "source": "pinne",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "171",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilket krydder gir tradisjonelle lussekatter gul farge?",
+    "answer": "Safran",
+    "options": [
+      "Safran",
+      "Kanel",
+      "Nellik",
+      "Pepper"
+    ],
+    "source": "lussekatter",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "172",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket evangelium inneholder fortellingen som vanligvis kalles juleevangeliet?",
+    "answer": "Lukas",
+    "options": [
+      "Lukas",
+      "Markus",
+      "Johannes",
+      "Apostlenes gjerninger"
+    ],
+    "source": "gospel",
+    "locator": "Innledning: Lukas 2,1–20",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "173",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvor mange slag julekaker skulle man tradisjonelt bake?",
+    "answer": "Sju",
+    "options": [
+      "Sju",
+      "Tre",
+      "Fem",
+      "Tolv"
+    ],
+    "source": "cakes",
+    "locator": "De sju slagene",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "174",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Fra hvilket år er den østtysk-tsjekkoslovakiske filmen Tre nøtter til Askepott?",
+    "answer": "1973",
+    "options": [
+      "1973",
+      "1963",
+      "1983",
+      "1993"
+    ],
+    "source": "askepott",
+    "locator": "Faktaboks: Premiere",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "175",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvem skrev teaterstykket Reisen til julestjernen?",
+    "answer": "Sverre Brandt",
+    "options": [
+      "Sverre Brandt",
+      "Henrik Ibsen",
+      "Alf Prøysen",
+      "Thorbjørn Egner"
+    ],
+    "source": "julestjerne",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "176",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvem grunnla Sølvguttene i 1940?",
+    "answer": "Torstein Grythe",
+    "options": [
+      "Torstein Grythe",
+      "Egil Hovland",
+      "Knut Nystedt",
+      "Arne Nordheim"
+    ],
+    "source": "solvgutt",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "177",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Fra hvilket år er den norske filmen Tante Pose?",
+    "answer": "1940",
+    "options": [
+      "1940",
+      "1930",
+      "1950",
+      "1960"
+    ],
+    "source": "pose",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "178",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hva består sukat hovedsakelig av?",
+    "answer": "Syltet sitrusskall",
+    "options": [
+      "Syltet sitrusskall",
+      "Tørket eple",
+      "Knuste mandler",
+      "Kandisert ingefær"
+    ],
+    "source": "sukat",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "179",
+    "category": 0,
+    "difficulty": 3,
+    "question": "I hvilket år hadde teaterstykket Reisen til julestjernen urpremiere?",
+    "answer": "1924",
+    "options": [
+      "1924",
+      "1914",
+      "1934",
+      "1944"
+    ],
+    "source": "julestjerne",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "180",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken forfatter skrev eventyret som balletten Nøtteknekkeren bygger løselig på?",
+    "answer": "E. T. A. Hoffmann",
+    "options": [
+      "E. T. A. Hoffmann",
+      "Brødrene Grimm",
+      "Charles Perrault",
+      "H.C. Andersen"
+    ],
+    "source": "nutcracker",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "181",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilket dyr er konge i tittelen på E. T. A. Hoffmanns eventyr om Nøtteknekkeren?",
+    "answer": "Mus",
+    "options": [
+      "Mus",
+      "Rotte",
+      "Katt",
+      "Rev"
+    ],
+    "source": "nutcracker",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "182",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Norge?",
+    "answer": "Oslo",
+    "options": [
+      "Oslo",
+      "Stockholm",
+      "København",
+      "Helsingfors"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Norge",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "183",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Sverige?",
+    "answer": "Stockholm",
+    "options": [
+      "Stockholm",
+      "Paris",
+      "Berlin",
+      "Roma"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Sverige",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "184",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Danmark?",
+    "answer": "København",
+    "options": [
+      "København",
+      "Madrid",
+      "London",
+      "Athen"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Danmark",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "185",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Finland?",
+    "answer": "Helsingfors",
+    "options": [
+      "Helsingfors",
+      "Reykjavík",
+      "Tokyo",
+      "Canberra"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Finland",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "186",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Frankrike?",
+    "answer": "Paris",
+    "options": [
+      "Paris",
+      "Ottawa",
+      "Washington, D.C.",
+      "Lisboa"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Frankrike",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "187",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Tyskland?",
+    "answer": "Berlin",
+    "options": [
+      "Berlin",
+      "Dublin",
+      "Brussel",
+      "Wien"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Tyskland",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "188",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Italia?",
+    "answer": "Roma",
+    "options": [
+      "Roma",
+      "Warszawa",
+      "Praha",
+      "Budapest"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Italia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "189",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Spania?",
+    "answer": "Madrid",
+    "options": [
+      "Madrid",
+      "București",
+      "Kyiv",
+      "Amsterdam"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Spania",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "190",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Storbritannia?",
+    "answer": "London",
+    "options": [
+      "London",
+      "Tallinn",
+      "Riga",
+      "Sofia"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Storbritannia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "191",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Hellas?",
+    "answer": "Athen",
+    "options": [
+      "Athen",
+      "Zagreb",
+      "Beograd",
+      "Bangkok"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Hellas",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "192",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Island?",
+    "answer": "Reykjavík",
+    "options": [
+      "Reykjavík",
+      "Seoul",
+      "Hanoi",
+      "Brasília"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Island",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "193",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Japan?",
+    "answer": "Tokyo",
+    "options": [
+      "Tokyo",
+      "Havanna",
+      "Santiago",
+      "Bogotá"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Japan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "194",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Australia?",
+    "answer": "Canberra",
+    "options": [
+      "Canberra",
+      "Kairo",
+      "Nairobi",
+      "Rabat"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Australia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "195",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Canada?",
+    "answer": "Ottawa",
+    "options": [
+      "Ottawa",
+      "Bratislava",
+      "Ljubljana",
+      "Tirana"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Canada",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "196",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i USA?",
+    "answer": "Washington, D.C.",
+    "options": [
+      "Washington, D.C.",
+      "Podgorica",
+      "Skopje",
+      "Chișinău"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – USA",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "197",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Portugal?",
+    "answer": "Lisboa",
+    "options": [
+      "Lisboa",
+      "Sarajevo",
+      "Jerevan",
+      "Baku"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Portugal",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "198",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Irland?",
+    "answer": "Dublin",
+    "options": [
+      "Dublin",
+      "Astana",
+      "Tasjkent",
+      "Dhaka"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Irland",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "199",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er hovedstaden i Belgia?",
+    "answer": "Brussel",
+    "options": [
+      "Brussel",
+      "Amman",
+      "Beirut",
+      "Quito"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Belgia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "200",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Østerrike?",
+    "answer": "Wien",
+    "options": [
+      "Wien",
+      "Montevideo",
+      "Caracas",
+      "San José"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Østerrike",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "201",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Polen?",
+    "answer": "Warszawa",
+    "options": [
+      "Warszawa",
+      "Addis Abeba",
+      "Abuja",
+      "Accra"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Polen",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "202",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Tsjekkia?",
+    "answer": "Praha",
+    "options": [
+      "Praha",
+      "Dakar",
+      "Dodoma",
+      "Kampala"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Tsjekkia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "203",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Ungarn?",
+    "answer": "Budapest",
+    "options": [
+      "Budapest",
+      "Lusaka",
+      "Harare",
+      "Thimphu"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Ungarn",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "204",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Romania?",
+    "answer": "București",
+    "options": [
+      "București",
+      "Bandar Seri Begawan",
+      "Bisjkek",
+      "Dusjanbe"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Romania",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "205",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Ukraina?",
+    "answer": "Kyiv",
+    "options": [
+      "Kyiv",
+      "Asjkhabad",
+      "Vientiane",
+      "Malé"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Ukraina",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "206",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Nederland?",
+    "answer": "Amsterdam",
+    "options": [
+      "Amsterdam",
+      "Manama",
+      "Porto-Novo",
+      "Ouagadougou"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Nederland",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "207",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Estland?",
+    "answer": "Tallinn",
+    "options": [
+      "Tallinn",
+      "Gitega",
+      "Yaoundé",
+      "Praia"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Estland",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "208",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Latvia?",
+    "answer": "Riga",
+    "options": [
+      "Riga",
+      "N'Djamena",
+      "Moroni",
+      "Asmara"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Latvia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "209",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Bulgaria?",
+    "answer": "Sofia",
+    "options": [
+      "Sofia",
+      "Libreville",
+      "Banjul",
+      "Conakry"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Bulgaria",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "210",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Kroatia?",
+    "answer": "Zagreb",
+    "options": [
+      "Zagreb",
+      "Bissau",
+      "Maseru",
+      "Monrovia"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Kroatia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "211",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Serbia?",
+    "answer": "Beograd",
+    "options": [
+      "Beograd",
+      "Antananarivo",
+      "Lilongwe",
+      "Nouakchott"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Serbia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "212",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Thailand?",
+    "answer": "Bangkok",
+    "options": [
+      "Bangkok",
+      "Port Louis",
+      "Maputo",
+      "Windhoek"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Thailand",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "213",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Sør-Korea?",
+    "answer": "Seoul",
+    "options": [
+      "Seoul",
+      "Niamey",
+      "Kigali",
+      "São Tomé"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Sør-Korea",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "214",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Vietnam?",
+    "answer": "Hanoi",
+    "options": [
+      "Hanoi",
+      "Victoria",
+      "Freetown",
+      "Mogadishu"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Vietnam",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "215",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Brasil?",
+    "answer": "Brasília",
+    "options": [
+      "Brasília",
+      "Juba",
+      "Lomé",
+      "Paramaribo"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Brasil",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "216",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Cuba?",
+    "answer": "Havanna",
+    "options": [
+      "Havanna",
+      "Georgetown",
+      "Roseau",
+      "Basseterre"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Cuba",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "217",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Chile?",
+    "answer": "Santiago",
+    "options": [
+      "Santiago",
+      "Castries",
+      "Kingstown",
+      "Port of Spain"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Chile",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "218",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Colombia?",
+    "answer": "Bogotá",
+    "options": [
+      "Bogotá",
+      "Majuro",
+      "Port Moresby",
+      "Apia"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Colombia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "219",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Egypt?",
+    "answer": "Kairo",
+    "options": [
+      "Kairo",
+      "Honiara",
+      "Nukuʻalofa",
+      "Funafuti"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Egypt",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "220",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Kenya?",
+    "answer": "Nairobi",
+    "options": [
+      "Nairobi",
+      "Warszawa",
+      "Praha",
+      "Budapest"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Kenya",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "221",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva er hovedstaden i Marokko?",
+    "answer": "Rabat",
+    "options": [
+      "Rabat",
+      "București",
+      "Kyiv",
+      "Amsterdam"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Marokko",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "222",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Slovakia?",
+    "answer": "Bratislava",
+    "options": [
+      "Bratislava",
+      "Baku",
+      "Astana",
+      "Tasjkent"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Slovakia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "223",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Slovenia?",
+    "answer": "Ljubljana",
+    "options": [
+      "Ljubljana",
+      "Dhaka",
+      "Amman",
+      "Beirut"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Slovenia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "224",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Albania?",
+    "answer": "Tirana",
+    "options": [
+      "Tirana",
+      "Quito",
+      "Montevideo",
+      "Caracas"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Albania",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "225",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Montenegro?",
+    "answer": "Podgorica",
+    "options": [
+      "Podgorica",
+      "San José",
+      "Addis Abeba",
+      "Abuja"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Montenegro",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "226",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Nord-Makedonia?",
+    "answer": "Skopje",
+    "options": [
+      "Skopje",
+      "Accra",
+      "Dakar",
+      "Dodoma"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Nord-Makedonia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "227",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Moldova?",
+    "answer": "Chișinău",
+    "options": [
+      "Chișinău",
+      "Kampala",
+      "Lusaka",
+      "Harare"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Moldova",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "228",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Bosnia-Hercegovina?",
+    "answer": "Sarajevo",
+    "options": [
+      "Sarajevo",
+      "Wien",
+      "Warszawa",
+      "Praha"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Bosnia-Hercegovina",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "229",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Armenia?",
+    "answer": "Jerevan",
+    "options": [
+      "Jerevan",
+      "Budapest",
+      "București",
+      "Kyiv"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Armenia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "230",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Aserbajdsjan?",
+    "answer": "Baku",
+    "options": [
+      "Baku",
+      "Amsterdam",
+      "Tallinn",
+      "Riga"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Aserbajdsjan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "231",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Kasakhstan?",
+    "answer": "Astana",
+    "options": [
+      "Astana",
+      "Sofia",
+      "Zagreb",
+      "Beograd"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Kasakhstan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "232",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Usbekistan?",
+    "answer": "Tasjkent",
+    "options": [
+      "Tasjkent",
+      "Bangkok",
+      "Seoul",
+      "Hanoi"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Usbekistan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "233",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Bangladesh?",
+    "answer": "Dhaka",
+    "options": [
+      "Dhaka",
+      "Brasília",
+      "Havanna",
+      "Santiago"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Bangladesh",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "234",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Jordan?",
+    "answer": "Amman",
+    "options": [
+      "Amman",
+      "Bogotá",
+      "Kairo",
+      "Nairobi"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Jordan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "235",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Libanon?",
+    "answer": "Beirut",
+    "options": [
+      "Beirut",
+      "Rabat",
+      "Thimphu",
+      "Bandar Seri Begawan"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Libanon",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "236",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Ecuador?",
+    "answer": "Quito",
+    "options": [
+      "Quito",
+      "Bisjkek",
+      "Dusjanbe",
+      "Asjkhabad"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Ecuador",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "237",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Uruguay?",
+    "answer": "Montevideo",
+    "options": [
+      "Montevideo",
+      "Vientiane",
+      "Malé",
+      "Manama"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Uruguay",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "238",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Venezuela?",
+    "answer": "Caracas",
+    "options": [
+      "Caracas",
+      "Porto-Novo",
+      "Ouagadougou",
+      "Gitega"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Venezuela",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "239",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Costa Rica?",
+    "answer": "San José",
+    "options": [
+      "San José",
+      "Yaoundé",
+      "Praia",
+      "N'Djamena"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Costa Rica",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "240",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Etiopia?",
+    "answer": "Addis Abeba",
+    "options": [
+      "Addis Abeba",
+      "Moroni",
+      "Asmara",
+      "Libreville"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Etiopia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "241",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Nigeria?",
+    "answer": "Abuja",
+    "options": [
+      "Abuja",
+      "Banjul",
+      "Conakry",
+      "Bissau"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Nigeria",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "242",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Ghana?",
+    "answer": "Accra",
+    "options": [
+      "Accra",
+      "Maseru",
+      "Monrovia",
+      "Antananarivo"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Ghana",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "243",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Senegal?",
+    "answer": "Dakar",
+    "options": [
+      "Dakar",
+      "Lilongwe",
+      "Nouakchott",
+      "Port Louis"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Senegal",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "244",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Tanzania?",
+    "answer": "Dodoma",
+    "options": [
+      "Dodoma",
+      "Maputo",
+      "Windhoek",
+      "Niamey"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Tanzania",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "245",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Uganda?",
+    "answer": "Kampala",
+    "options": [
+      "Kampala",
+      "Kigali",
+      "São Tomé",
+      "Victoria"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Uganda",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "246",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Zambia?",
+    "answer": "Lusaka",
+    "options": [
+      "Lusaka",
+      "Freetown",
+      "Mogadishu",
+      "Juba"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Zambia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "247",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva er hovedstaden i Zimbabwe?",
+    "answer": "Harare",
+    "options": [
+      "Harare",
+      "Lomé",
+      "Paramaribo",
+      "Georgetown"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Zimbabwe",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "248",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Bhutan?",
+    "answer": "Thimphu",
+    "options": [
+      "Thimphu",
+      "Zagreb",
+      "Beograd",
+      "Bangkok"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Bhutan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "249",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Brunei?",
+    "answer": "Bandar Seri Begawan",
+    "options": [
+      "Bandar Seri Begawan",
+      "Seoul",
+      "Hanoi",
+      "Brasília"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Brunei",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "250",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Kirgisistan?",
+    "answer": "Bisjkek",
+    "options": [
+      "Bisjkek",
+      "Havanna",
+      "Santiago",
+      "Bogotá"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Kirgisistan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "251",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Tadsjikistan?",
+    "answer": "Dusjanbe",
+    "options": [
+      "Dusjanbe",
+      "Kairo",
+      "Nairobi",
+      "Rabat"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Tadsjikistan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "252",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Turkmenistan?",
+    "answer": "Asjkhabad",
+    "options": [
+      "Asjkhabad",
+      "Oslo",
+      "Stockholm",
+      "København"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Turkmenistan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "253",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Laos?",
+    "answer": "Vientiane",
+    "options": [
+      "Vientiane",
+      "Helsingfors",
+      "Paris",
+      "Berlin"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Laos",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "254",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Maldivene?",
+    "answer": "Malé",
+    "options": [
+      "Malé",
+      "Roma",
+      "Madrid",
+      "London"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Maldivene",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "255",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Bahrain?",
+    "answer": "Manama",
+    "options": [
+      "Manama",
+      "Athen",
+      "Reykjavík",
+      "Tokyo"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Bahrain",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "256",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Benin?",
+    "answer": "Porto-Novo",
+    "options": [
+      "Porto-Novo",
+      "Canberra",
+      "Ottawa",
+      "Washington, D.C."
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Benin",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "257",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Burkina Faso?",
+    "answer": "Ouagadougou",
+    "options": [
+      "Ouagadougou",
+      "Lisboa",
+      "Dublin",
+      "Brussel"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Burkina Faso",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "258",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Burundi?",
+    "answer": "Gitega",
+    "options": [
+      "Gitega",
+      "Bisjkek",
+      "Dusjanbe",
+      "Asjkhabad"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Burundi",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "259",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Kamerun?",
+    "answer": "Yaoundé",
+    "options": [
+      "Yaoundé",
+      "Vientiane",
+      "Malé",
+      "Manama"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Kamerun",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "260",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Kapp Verde?",
+    "answer": "Praia",
+    "options": [
+      "Praia",
+      "Porto-Novo",
+      "Ouagadougou",
+      "Gitega"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Kapp Verde",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "261",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Tsjad?",
+    "answer": "N'Djamena",
+    "options": [
+      "N'Djamena",
+      "Yaoundé",
+      "Praia",
+      "Moroni"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Tsjad",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "262",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Komorene?",
+    "answer": "Moroni",
+    "options": [
+      "Moroni",
+      "Asmara",
+      "Libreville",
+      "Banjul"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Komorene",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "263",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Eritrea?",
+    "answer": "Asmara",
+    "options": [
+      "Asmara",
+      "Conakry",
+      "Bissau",
+      "Maseru"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Eritrea",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "264",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Gabon?",
+    "answer": "Libreville",
+    "options": [
+      "Libreville",
+      "Monrovia",
+      "Antananarivo",
+      "Lilongwe"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Gabon",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "265",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Gambia?",
+    "answer": "Banjul",
+    "options": [
+      "Banjul",
+      "Nouakchott",
+      "Port Louis",
+      "Maputo"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Gambia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "266",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Guinea?",
+    "answer": "Conakry",
+    "options": [
+      "Conakry",
+      "Windhoek",
+      "Niamey",
+      "Kigali"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Guinea",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "267",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Guinea-Bissau?",
+    "answer": "Bissau",
+    "options": [
+      "Bissau",
+      "São Tomé",
+      "Victoria",
+      "Freetown"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Guinea-Bissau",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "268",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Lesotho?",
+    "answer": "Maseru",
+    "options": [
+      "Maseru",
+      "Mogadishu",
+      "Juba",
+      "Lomé"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Lesotho",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "269",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Liberia?",
+    "answer": "Monrovia",
+    "options": [
+      "Monrovia",
+      "Paramaribo",
+      "Georgetown",
+      "Roseau"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Liberia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "270",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Madagaskar?",
+    "answer": "Antananarivo",
+    "options": [
+      "Antananarivo",
+      "Basseterre",
+      "Castries",
+      "Kingstown"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Madagaskar",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "271",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Malawi?",
+    "answer": "Lilongwe",
+    "options": [
+      "Lilongwe",
+      "Port of Spain",
+      "Majuro",
+      "Port Moresby"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Malawi",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "272",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Mauritania?",
+    "answer": "Nouakchott",
+    "options": [
+      "Nouakchott",
+      "Apia",
+      "Honiara",
+      "Nukuʻalofa"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Mauritania",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "273",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Mauritius?",
+    "answer": "Port Louis",
+    "options": [
+      "Port Louis",
+      "Funafuti",
+      "Port Vila",
+      "Bratislava"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Mauritius",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "274",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Mosambik?",
+    "answer": "Maputo",
+    "options": [
+      "Maputo",
+      "Ljubljana",
+      "Tirana",
+      "Podgorica"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Mosambik",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "275",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Namibia?",
+    "answer": "Windhoek",
+    "options": [
+      "Windhoek",
+      "Skopje",
+      "Chișinău",
+      "Sarajevo"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Namibia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "276",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Niger?",
+    "answer": "Niamey",
+    "options": [
+      "Niamey",
+      "Jerevan",
+      "Baku",
+      "Astana"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Niger",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "277",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Rwanda?",
+    "answer": "Kigali",
+    "options": [
+      "Kigali",
+      "Tasjkent",
+      "Dhaka",
+      "Amman"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Rwanda",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "278",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i São Tomé og Príncipe?",
+    "answer": "São Tomé",
+    "options": [
+      "São Tomé",
+      "Beirut",
+      "Quito",
+      "Montevideo"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – São Tomé og Príncipe",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "279",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Seychellene?",
+    "answer": "Victoria",
+    "options": [
+      "Victoria",
+      "Caracas",
+      "San José",
+      "Addis Abeba"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Seychellene",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "280",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Sierra Leone?",
+    "answer": "Freetown",
+    "options": [
+      "Freetown",
+      "Abuja",
+      "Accra",
+      "Dakar"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Sierra Leone",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "281",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Somalia?",
+    "answer": "Mogadishu",
+    "options": [
+      "Mogadishu",
+      "Dodoma",
+      "Kampala",
+      "Lusaka"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Somalia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "282",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Sør-Sudan?",
+    "answer": "Juba",
+    "options": [
+      "Juba",
+      "Harare",
+      "Wien",
+      "Warszawa"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Sør-Sudan",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "283",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Togo?",
+    "answer": "Lomé",
+    "options": [
+      "Lomé",
+      "Praha",
+      "Budapest",
+      "București"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Togo",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "284",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Surinam?",
+    "answer": "Paramaribo",
+    "options": [
+      "Paramaribo",
+      "Kyiv",
+      "Amsterdam",
+      "Tallinn"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Surinam",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "285",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Guyana?",
+    "answer": "Georgetown",
+    "options": [
+      "Georgetown",
+      "Riga",
+      "Sofia",
+      "Zagreb"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Guyana",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "286",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Dominica?",
+    "answer": "Roseau",
+    "options": [
+      "Roseau",
+      "Beograd",
+      "Bangkok",
+      "Seoul"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Dominica",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "287",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Saint Kitts og Nevis?",
+    "answer": "Basseterre",
+    "options": [
+      "Basseterre",
+      "Hanoi",
+      "Brasília",
+      "Havanna"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Saint Kitts og Nevis",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "288",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Saint Lucia?",
+    "answer": "Castries",
+    "options": [
+      "Castries",
+      "Santiago",
+      "Bogotá",
+      "Kairo"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Saint Lucia",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "289",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Saint Vincent og Grenadinene?",
+    "answer": "Kingstown",
+    "options": [
+      "Kingstown",
+      "Nairobi",
+      "Rabat",
+      "Oslo"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Saint Vincent og Grenadinene",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "290",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Trinidad og Tobago?",
+    "answer": "Port of Spain",
+    "options": [
+      "Port of Spain",
+      "Stockholm",
+      "København",
+      "Helsingfors"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Trinidad og Tobago",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "291",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Marshalløyene?",
+    "answer": "Majuro",
+    "options": [
+      "Majuro",
+      "Paris",
+      "Berlin",
+      "Roma"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Marshalløyene",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "292",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Papua Ny-Guinea?",
+    "answer": "Port Moresby",
+    "options": [
+      "Port Moresby",
+      "Madrid",
+      "London",
+      "Athen"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Papua Ny-Guinea",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "293",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Samoa?",
+    "answer": "Apia",
+    "options": [
+      "Apia",
+      "Reykjavík",
+      "Tokyo",
+      "Canberra"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Samoa",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "294",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Salomonøyene?",
+    "answer": "Honiara",
+    "options": [
+      "Honiara",
+      "Ottawa",
+      "Washington, D.C.",
+      "Lisboa"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Salomonøyene",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "295",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Tonga?",
+    "answer": "Nukuʻalofa",
+    "options": [
+      "Nukuʻalofa",
+      "Thimphu",
+      "Bandar Seri Begawan",
+      "Bisjkek"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Tonga",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "296",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Tuvalu?",
+    "answer": "Funafuti",
+    "options": [
+      "Funafuti",
+      "Dusjanbe",
+      "Asjkhabad",
+      "Vientiane"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Tuvalu",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "297",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hva er hovedstaden i Vanuatu?",
+    "answer": "Port Vila",
+    "options": [
+      "Port Vila",
+      "Malé",
+      "Manama",
+      "Porto-Novo"
+    ],
+    "source": "capital",
+    "locator": "Tabell over hovedsteder – Vanuatu",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "298",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1903?",
+    "answer": "Bjørnstjerne Bjørnson",
+    "options": [
+      "Bjørnstjerne Bjørnson",
+      "Knut Hamsun",
+      "Sigrid Undset",
+      "Jon Fosse"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1903",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "299",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1920?",
+    "answer": "Knut Hamsun",
+    "options": [
+      "Knut Hamsun",
+      "Selma Lagerlöf",
+      "Rudyard Kipling",
+      "George Bernard Shaw"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1920",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "300",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1928?",
+    "answer": "Sigrid Undset",
+    "options": [
+      "Sigrid Undset",
+      "Thomas Mann",
+      "Hermann Hesse",
+      "William Faulkner"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1928",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "301",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2023?",
+    "answer": "Jon Fosse",
+    "options": [
+      "Jon Fosse",
+      "Bertrand Russell",
+      "Jean-Paul Sartre",
+      "Pablo Neruda"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2023",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "302",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1909?",
+    "answer": "Selma Lagerlöf",
+    "options": [
+      "Selma Lagerlöf",
+      "Sigrid Undset",
+      "Jon Fosse",
+      "Sully Prudhomme"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1909",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "303",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1907?",
+    "answer": "Rudyard Kipling",
+    "options": [
+      "Rudyard Kipling",
+      "Theodor Mommsen",
+      "Rabindranath Tagore",
+      "William Butler Yeats"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1907",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "304",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1925?",
+    "answer": "George Bernard Shaw",
+    "options": [
+      "George Bernard Shaw",
+      "Sinclair Lewis",
+      "Eugene O'Neill",
+      "Pearl Buck"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1925",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "305",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1929?",
+    "answer": "Thomas Mann",
+    "options": [
+      "Thomas Mann",
+      "Gabriela Mistral",
+      "T. S. Eliot",
+      "Samuel Beckett"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1929",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "306",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1946?",
+    "answer": "Hermann Hesse",
+    "options": [
+      "Hermann Hesse",
+      "Aleksandr Solzjenitsyn",
+      "José Saramago",
+      "Günter Grass"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1946",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "307",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1949?",
+    "answer": "William Faulkner",
+    "options": [
+      "William Faulkner",
+      "Harold Pinter",
+      "Orhan Pamuk",
+      "Doris Lessing"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1949",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "308",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1950?",
+    "answer": "Bertrand Russell",
+    "options": [
+      "Bertrand Russell",
+      "Mario Vargas Llosa",
+      "Alice Munro",
+      "Kazuo Ishiguro"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1950",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "309",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur i 1964, men ønsket ikke å motta den?",
+    "answer": "Jean-Paul Sartre",
+    "options": [
+      "Jean-Paul Sartre",
+      "Henryk Sienkiewicz",
+      "Giosuè Carducci",
+      "Rudolf Eucken"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1964",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "310",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1971?",
+    "answer": "Pablo Neruda",
+    "options": [
+      "Pablo Neruda",
+      "Paul Heyse",
+      "Maurice Maeterlinck",
+      "Gerhart Hauptmann"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1971",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "311",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1982?",
+    "answer": "Gabriel García Márquez",
+    "options": [
+      "Gabriel García Márquez",
+      "Romain Rolland",
+      "Verner von Heidenstam",
+      "Carl Spitteler"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1982",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "312",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2016?",
+    "answer": "Bob Dylan",
+    "options": [
+      "Bob Dylan",
+      "Anatole France",
+      "Jacinto Benavente",
+      "Władysław Stanisław Reymont"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2016",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "313",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1901?",
+    "answer": "Sully Prudhomme",
+    "options": [
+      "Sully Prudhomme",
+      "Ivan Bunin",
+      "Luigi Pirandello",
+      "Roger Martin du Gard"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1901",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "314",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1902?",
+    "answer": "Theodor Mommsen",
+    "options": [
+      "Theodor Mommsen",
+      "Frans Eemil Sillanpää",
+      "Johannes Vilhelm Jensen",
+      "André Gide"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1902",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "315",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1913?",
+    "answer": "Rabindranath Tagore",
+    "options": [
+      "Rabindranath Tagore",
+      "Pär Lagerkvist",
+      "Miguel Ángel Asturias",
+      "Yasunari Kawabata"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1913",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "316",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1923?",
+    "answer": "William Butler Yeats",
+    "options": [
+      "William Butler Yeats",
+      "Heinrich Böll",
+      "Patrick White",
+      "Eugenio Montale"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1923",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "317",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1930?",
+    "answer": "Sinclair Lewis",
+    "options": [
+      "Sinclair Lewis",
+      "Saul Bellow",
+      "Vicente Aleixandre",
+      "Isaac Bashevis Singer"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1930",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "318",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1936?",
+    "answer": "Eugene O'Neill",
+    "options": [
+      "Eugene O'Neill",
+      "Odysseas Elytis",
+      "Czesław Miłosz",
+      "Elias Canetti"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1936",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "319",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1938?",
+    "answer": "Pearl Buck",
+    "options": [
+      "Pearl Buck",
+      "William Golding",
+      "Jaroslav Seifert",
+      "Gao Xingjian"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1938",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "320",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1945?",
+    "answer": "Gabriela Mistral",
+    "options": [
+      "Gabriela Mistral",
+      "V. S. Naipaul",
+      "Imre Kertész",
+      "J. M. Coetzee"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1945",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "321",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1948?",
+    "answer": "T. S. Eliot",
+    "options": [
+      "T. S. Eliot",
+      "Elfriede Jelinek",
+      "J. M. G. Le Clézio",
+      "Herta Müller"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1948",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "322",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1969?",
+    "answer": "Samuel Beckett",
+    "options": [
+      "Samuel Beckett",
+      "Tomas Tranströmer",
+      "Mo Yan",
+      "Patrick Modiano"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1969",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "323",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1970?",
+    "answer": "Aleksandr Solzjenitsyn",
+    "options": [
+      "Aleksandr Solzjenitsyn",
+      "Svetlana Aleksijevitsj",
+      "Olga Tokarczuk",
+      "Peter Handke"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1970",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "324",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1998?",
+    "answer": "José Saramago",
+    "options": [
+      "José Saramago",
+      "Louise Glück",
+      "Bjørnstjerne Bjørnson",
+      "Knut Hamsun"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1998",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "325",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1999?",
+    "answer": "Günter Grass",
+    "options": [
+      "Günter Grass",
+      "Sully Prudhomme",
+      "Theodor Mommsen",
+      "Rabindranath Tagore"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1999",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "326",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2005?",
+    "answer": "Harold Pinter",
+    "options": [
+      "Harold Pinter",
+      "William Butler Yeats",
+      "Sinclair Lewis",
+      "Eugene O'Neill"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2005",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "327",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2006?",
+    "answer": "Orhan Pamuk",
+    "options": [
+      "Orhan Pamuk",
+      "Pearl Buck",
+      "Gabriela Mistral",
+      "T. S. Eliot"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2006",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "328",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2007?",
+    "answer": "Doris Lessing",
+    "options": [
+      "Doris Lessing",
+      "Samuel Beckett",
+      "Aleksandr Solzjenitsyn",
+      "José Saramago"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2007",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "329",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2010?",
+    "answer": "Mario Vargas Llosa",
+    "options": [
+      "Mario Vargas Llosa",
+      "Günter Grass",
+      "Harold Pinter",
+      "Orhan Pamuk"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2010",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "330",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2013?",
+    "answer": "Alice Munro",
+    "options": [
+      "Alice Munro",
+      "Doris Lessing",
+      "Mario Vargas Llosa",
+      "Kazuo Ishiguro"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2013",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "331",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2017?",
+    "answer": "Kazuo Ishiguro",
+    "options": [
+      "Kazuo Ishiguro",
+      "Selma Lagerlöf",
+      "Rudyard Kipling",
+      "George Bernard Shaw"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2017",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "332",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1905?",
+    "answer": "Henryk Sienkiewicz",
+    "options": [
+      "Henryk Sienkiewicz",
+      "Pär Lagerkvist",
+      "Miguel Ángel Asturias",
+      "Yasunari Kawabata"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1905",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "333",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1906?",
+    "answer": "Giosuè Carducci",
+    "options": [
+      "Giosuè Carducci",
+      "Heinrich Böll",
+      "Patrick White",
+      "Eugenio Montale"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1906",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "334",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1908?",
+    "answer": "Rudolf Eucken",
+    "options": [
+      "Rudolf Eucken",
+      "Saul Bellow",
+      "Vicente Aleixandre",
+      "Isaac Bashevis Singer"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1908",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "335",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1910?",
+    "answer": "Paul Heyse",
+    "options": [
+      "Paul Heyse",
+      "Odysseas Elytis",
+      "Czesław Miłosz",
+      "Elias Canetti"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1910",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "336",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1911?",
+    "answer": "Maurice Maeterlinck",
+    "options": [
+      "Maurice Maeterlinck",
+      "William Golding",
+      "Jaroslav Seifert",
+      "Gao Xingjian"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1911",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "337",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1912?",
+    "answer": "Gerhart Hauptmann",
+    "options": [
+      "Gerhart Hauptmann",
+      "V. S. Naipaul",
+      "Imre Kertész",
+      "J. M. Coetzee"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1912",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "338",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1915?",
+    "answer": "Romain Rolland",
+    "options": [
+      "Romain Rolland",
+      "Elfriede Jelinek",
+      "J. M. G. Le Clézio",
+      "Herta Müller"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1915",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "339",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1916?",
+    "answer": "Verner von Heidenstam",
+    "options": [
+      "Verner von Heidenstam",
+      "Tomas Tranströmer",
+      "Mo Yan",
+      "Patrick Modiano"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1916",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "340",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1919?",
+    "answer": "Carl Spitteler",
+    "options": [
+      "Carl Spitteler",
+      "Svetlana Aleksijevitsj",
+      "Olga Tokarczuk",
+      "Peter Handke"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1919",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "341",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1921?",
+    "answer": "Anatole France",
+    "options": [
+      "Anatole France",
+      "Louise Glück",
+      "Sully Prudhomme",
+      "Theodor Mommsen"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1921",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "342",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1922?",
+    "answer": "Jacinto Benavente",
+    "options": [
+      "Jacinto Benavente",
+      "Rabindranath Tagore",
+      "William Butler Yeats",
+      "Sinclair Lewis"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1922",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "343",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1924?",
+    "answer": "Władysław Stanisław Reymont",
+    "options": [
+      "Władysław Stanisław Reymont",
+      "Eugene O'Neill",
+      "Pearl Buck",
+      "Gabriela Mistral"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1924",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "344",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1926?",
+    "answer": "Grazia Deledda",
+    "options": [
+      "Grazia Deledda",
+      "T. S. Eliot",
+      "Samuel Beckett",
+      "Aleksandr Solzjenitsyn"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1926",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "345",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1927?",
+    "answer": "Henri Bergson",
+    "options": [
+      "Henri Bergson",
+      "José Saramago",
+      "Günter Grass",
+      "Harold Pinter"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1927",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "346",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1931?",
+    "answer": "Erik Axel Karlfeldt",
+    "options": [
+      "Erik Axel Karlfeldt",
+      "Orhan Pamuk",
+      "Doris Lessing",
+      "Mario Vargas Llosa"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1931",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "347",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1932?",
+    "answer": "John Galsworthy",
+    "options": [
+      "John Galsworthy",
+      "Alice Munro",
+      "Kazuo Ishiguro",
+      "Selma Lagerlöf"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1932",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "348",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1933?",
+    "answer": "Ivan Bunin",
+    "options": [
+      "Ivan Bunin",
+      "Rudyard Kipling",
+      "George Bernard Shaw",
+      "Thomas Mann"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1933",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "349",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1934?",
+    "answer": "Luigi Pirandello",
+    "options": [
+      "Luigi Pirandello",
+      "Hermann Hesse",
+      "William Faulkner",
+      "Bertrand Russell"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1934",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "350",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1937?",
+    "answer": "Roger Martin du Gard",
+    "options": [
+      "Roger Martin du Gard",
+      "Jean-Paul Sartre",
+      "Pablo Neruda",
+      "Gabriel García Márquez"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1937",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "351",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1939?",
+    "answer": "Frans Eemil Sillanpää",
+    "options": [
+      "Frans Eemil Sillanpää",
+      "Bob Dylan",
+      "Bjørnstjerne Bjørnson",
+      "Knut Hamsun"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1939",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "352",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1944?",
+    "answer": "Johannes Vilhelm Jensen",
+    "options": [
+      "Johannes Vilhelm Jensen",
+      "Henryk Sienkiewicz",
+      "Giosuè Carducci",
+      "Rudolf Eucken"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1944",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "353",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1947?",
+    "answer": "André Gide",
+    "options": [
+      "André Gide",
+      "Paul Heyse",
+      "Maurice Maeterlinck",
+      "Gerhart Hauptmann"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1947",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "354",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1951?",
+    "answer": "Pär Lagerkvist",
+    "options": [
+      "Pär Lagerkvist",
+      "Romain Rolland",
+      "Verner von Heidenstam",
+      "Carl Spitteler"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1951",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "355",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1967?",
+    "answer": "Miguel Ángel Asturias",
+    "options": [
+      "Miguel Ángel Asturias",
+      "Anatole France",
+      "Jacinto Benavente",
+      "Władysław Stanisław Reymont"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1967",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "356",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1968?",
+    "answer": "Yasunari Kawabata",
+    "options": [
+      "Yasunari Kawabata",
+      "Grazia Deledda",
+      "Henri Bergson",
+      "Erik Axel Karlfeldt"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1968",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "357",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1972?",
+    "answer": "Heinrich Böll",
+    "options": [
+      "Heinrich Böll",
+      "John Galsworthy",
+      "Ivan Bunin",
+      "Luigi Pirandello"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1972",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "358",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1973?",
+    "answer": "Patrick White",
+    "options": [
+      "Patrick White",
+      "Roger Martin du Gard",
+      "Frans Eemil Sillanpää",
+      "Johannes Vilhelm Jensen"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1973",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "359",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1975?",
+    "answer": "Eugenio Montale",
+    "options": [
+      "Eugenio Montale",
+      "André Gide",
+      "Pär Lagerkvist",
+      "Miguel Ángel Asturias"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1975",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "360",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1976?",
+    "answer": "Saul Bellow",
+    "options": [
+      "Saul Bellow",
+      "Yasunari Kawabata",
+      "Heinrich Böll",
+      "Patrick White"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1976",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "361",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1977?",
+    "answer": "Vicente Aleixandre",
+    "options": [
+      "Vicente Aleixandre",
+      "Eugenio Montale",
+      "Saul Bellow",
+      "Isaac Bashevis Singer"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1977",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "362",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1978?",
+    "answer": "Isaac Bashevis Singer",
+    "options": [
+      "Isaac Bashevis Singer",
+      "Odysseas Elytis",
+      "Czesław Miłosz",
+      "Elias Canetti"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1978",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "363",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1979?",
+    "answer": "Odysseas Elytis",
+    "options": [
+      "Odysseas Elytis",
+      "William Golding",
+      "Jaroslav Seifert",
+      "Gao Xingjian"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1979",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "364",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1980?",
+    "answer": "Czesław Miłosz",
+    "options": [
+      "Czesław Miłosz",
+      "V. S. Naipaul",
+      "Imre Kertész",
+      "J. M. Coetzee"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1980",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "365",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1981?",
+    "answer": "Elias Canetti",
+    "options": [
+      "Elias Canetti",
+      "Elfriede Jelinek",
+      "J. M. G. Le Clézio",
+      "Herta Müller"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1981",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "366",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1983?",
+    "answer": "William Golding",
+    "options": [
+      "William Golding",
+      "Tomas Tranströmer",
+      "Mo Yan",
+      "Patrick Modiano"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1983",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "367",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 1984?",
+    "answer": "Jaroslav Seifert",
+    "options": [
+      "Jaroslav Seifert",
+      "Svetlana Aleksijevitsj",
+      "Olga Tokarczuk",
+      "Peter Handke"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 1984",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "368",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2000?",
+    "answer": "Gao Xingjian",
+    "options": [
+      "Gao Xingjian",
+      "Louise Glück",
+      "Sully Prudhomme",
+      "Theodor Mommsen"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2000",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "369",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2001?",
+    "answer": "V. S. Naipaul",
+    "options": [
+      "V. S. Naipaul",
+      "Rabindranath Tagore",
+      "William Butler Yeats",
+      "Sinclair Lewis"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2001",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "370",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2002?",
+    "answer": "Imre Kertész",
+    "options": [
+      "Imre Kertész",
+      "Eugene O'Neill",
+      "Pearl Buck",
+      "Gabriela Mistral"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2002",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "371",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2003?",
+    "answer": "J. M. Coetzee",
+    "options": [
+      "J. M. Coetzee",
+      "T. S. Eliot",
+      "Samuel Beckett",
+      "Aleksandr Solzjenitsyn"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2003",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "372",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2004?",
+    "answer": "Elfriede Jelinek",
+    "options": [
+      "Elfriede Jelinek",
+      "José Saramago",
+      "Günter Grass",
+      "Harold Pinter"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2004",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "373",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2008?",
+    "answer": "J. M. G. Le Clézio",
+    "options": [
+      "J. M. G. Le Clézio",
+      "Orhan Pamuk",
+      "Doris Lessing",
+      "Mario Vargas Llosa"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2008",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "374",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2009?",
+    "answer": "Herta Müller",
+    "options": [
+      "Herta Müller",
+      "Alice Munro",
+      "Kazuo Ishiguro",
+      "Selma Lagerlöf"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2009",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "375",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2011?",
+    "answer": "Tomas Tranströmer",
+    "options": [
+      "Tomas Tranströmer",
+      "Rudyard Kipling",
+      "George Bernard Shaw",
+      "Thomas Mann"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2011",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "376",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2012?",
+    "answer": "Mo Yan",
+    "options": [
+      "Mo Yan",
+      "Hermann Hesse",
+      "William Faulkner",
+      "Bertrand Russell"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2012",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "377",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2014?",
+    "answer": "Patrick Modiano",
+    "options": [
+      "Patrick Modiano",
+      "Jean-Paul Sartre",
+      "Pablo Neruda",
+      "Gabriel García Márquez"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2014",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "378",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2015?",
+    "answer": "Svetlana Aleksijevitsj",
+    "options": [
+      "Svetlana Aleksijevitsj",
+      "Bob Dylan",
+      "Bjørnstjerne Bjørnson",
+      "Knut Hamsun"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2015",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "379",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2018?",
+    "answer": "Olga Tokarczuk",
+    "options": [
+      "Olga Tokarczuk",
+      "Henryk Sienkiewicz",
+      "Giosuè Carducci",
+      "Rudolf Eucken"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2018",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "380",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2019?",
+    "answer": "Peter Handke",
+    "options": [
+      "Peter Handke",
+      "Paul Heyse",
+      "Maurice Maeterlinck",
+      "Gerhart Hauptmann"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2019",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "381",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem ble tildelt Nobelprisen i litteratur for 2020?",
+    "answer": "Louise Glück",
+    "options": [
+      "Louise Glück",
+      "Romain Rolland",
+      "Verner von Heidenstam",
+      "Carl Spitteler"
+    ],
+    "source": "nobel",
+    "locator": "Prisvinnere – 2020",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "382",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilken konge begynte sin regjeringstid i Norge i 1905?",
+    "answer": "Haakon VII",
+    "options": [
+      "Haakon VII",
+      "Olav V",
+      "Harald V",
+      "Oscar II"
+    ],
+    "source": "kings",
+    "locator": "Kongerekken",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "383",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvem ble norsk konge i 1957?",
+    "answer": "Olav V",
+    "options": [
+      "Olav V",
+      "Haakon VII",
+      "Harald V",
+      "Oscar II"
+    ],
+    "source": "kings",
+    "locator": "Kongerekken",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "384",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilken konge var kjent som Hårfagre?",
+    "answer": "Harald I",
+    "options": [
+      "Harald I",
+      "Harald II",
+      "Olav I",
+      "Magnus I"
+    ],
+    "source": "kings",
+    "locator": "Kongerekken",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "385",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilket tilnavn hadde Eirik Haraldsson?",
+    "answer": "Blodøks",
+    "options": [
+      "Blodøks",
+      "Lagabøte",
+      "Krokrygg",
+      "Herdebrei"
+    ],
+    "source": "kings",
+    "locator": "Kongerekken",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "386",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilken norsk konge etterfulgte Carl II i 1818?",
+    "answer": "Carl III Johan",
+    "options": [
+      "Carl III Johan",
+      "Oscar I",
+      "Christian Frederik",
+      "Carl IV"
+    ],
+    "source": "kings",
+    "locator": "Kongerekken",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "387",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilken konge hadde tilnavnet Lagabøte?",
+    "answer": "Magnus VI",
+    "options": [
+      "Magnus VI",
+      "Håkon V",
+      "Eirik II",
+      "Magnus VII"
+    ],
+    "source": "kings",
+    "locator": "Kongerekken",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "388",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilken regent var kjent som Erik av Pommern?",
+    "answer": "Eirik III",
+    "options": [
+      "Eirik III",
+      "Eirik II",
+      "Christian I",
+      "Carl I"
+    ],
+    "source": "kings",
+    "locator": "Kongerekken",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "389",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvilken baglerkonge regjerte fra 1207 til 1217?",
+    "answer": "Filippus Simonsson",
+    "options": [
+      "Filippus Simonsson",
+      "Erling Steinvegg",
+      "Guttorm Sigurdsson",
+      "Håkon III"
+    ],
+    "source": "kings",
+    "locator": "Kongerekken",
+    "reviewed": "2026-12-15",
+    "reserve": true
+  },
+  {
+    "id": "390",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvem regjerte som norsk konge i 1204 før Inge II Bårdsson?",
+    "answer": "Guttorm Sigurdsson",
+    "options": [
+      "Guttorm Sigurdsson",
+      "Håkon IV Håkonsson",
+      "Magnus VI Lagabøte",
+      "Eirik II Magnusson"
+    ],
+    "source": "kings",
+    "locator": "Kongerekken",
+    "reviewed": "2026-12-15",
+    "reserve": true
+  },
+  {
+    "id": "391",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1997 (utdelingen året etter)?",
+    "answer": "Titanic",
+    "options": [
+      "Titanic",
+      "Forrest Gump",
+      "Gladiator",
+      "Braveheart"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1997",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "392",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1994 (utdelingen året etter)?",
+    "answer": "Forrest Gump",
+    "options": [
+      "Forrest Gump",
+      "The English Patient",
+      "A Beautiful Mind",
+      "Chicago"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1994",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "393",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2000 (utdelingen året etter)?",
+    "answer": "Gladiator",
+    "options": [
+      "Gladiator",
+      "Slumdog Millionaire",
+      "The King's Speech",
+      "Argo"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2000",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "394",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1995 (utdelingen året etter)?",
+    "answer": "Braveheart",
+    "options": [
+      "Braveheart",
+      "The Sound of Music",
+      "Titanic",
+      "Forrest Gump"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1995",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "395",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1996 (utdelingen året etter)?",
+    "answer": "The English Patient",
+    "options": [
+      "The English Patient",
+      "Gladiator",
+      "Shakespeare in Love",
+      "American Beauty"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1996",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "396",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2001 (utdelingen året etter)?",
+    "answer": "A Beautiful Mind",
+    "options": [
+      "A Beautiful Mind",
+      "No Country for Old Men",
+      "The Hurt Locker",
+      "The Artist"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2001",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "397",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2002 (utdelingen året etter)?",
+    "answer": "Chicago",
+    "options": [
+      "Chicago",
+      "Ordinary People",
+      "Chariots of Fire",
+      "Terms of Endearment"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2002",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "398",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2008 (utdelingen året etter)?",
+    "answer": "Slumdog Millionaire",
+    "options": [
+      "Slumdog Millionaire",
+      "Out of Africa",
+      "Platoon",
+      "The Last Emperor"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2008",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "399",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2010 (utdelingen året etter)?",
+    "answer": "The King's Speech",
+    "options": [
+      "The King's Speech",
+      "Rain Man",
+      "Driving Miss Daisy",
+      "Lawrence of Arabia"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2010",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "400",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2012 (utdelingen året etter)?",
+    "answer": "Argo",
+    "options": [
+      "Argo",
+      "My Fair Lady",
+      "Oliver!",
+      "Midnight Cowboy"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2012",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "401",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2013 (utdelingen året etter)?",
+    "answer": "12 Years a Slave",
+    "options": [
+      "12 Years a Slave",
+      "Patton",
+      "The French Connection",
+      "Casablanca"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2013",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "402",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1984 (utdelingen året etter)?",
+    "answer": "Amadeus",
+    "options": [
+      "Amadeus",
+      "Mrs. Miniver",
+      "Going My Way",
+      "The Lost Weekend"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1984",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "403",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1982 (utdelingen året etter)?",
+    "answer": "Gandhi",
+    "options": [
+      "Gandhi",
+      "The Best Years of Our Lives",
+      "Gentleman's Agreement",
+      "Hamlet"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1982",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "404",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1965 (utdelingen året etter)?",
+    "answer": "The Sound of Music",
+    "options": [
+      "The Sound of Music",
+      "All the King's Men",
+      "All About Eve",
+      "An American in Paris"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1965",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "405",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1998 (utdelingen året etter)?",
+    "answer": "Shakespeare in Love",
+    "options": [
+      "Shakespeare in Love",
+      "Titanic",
+      "Forrest Gump",
+      "Gladiator"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1998",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "406",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1999 (utdelingen året etter)?",
+    "answer": "American Beauty",
+    "options": [
+      "American Beauty",
+      "The Hurt Locker",
+      "The Artist",
+      "Ordinary People"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1999",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "407",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2007 (utdelingen året etter)?",
+    "answer": "No Country for Old Men",
+    "options": [
+      "No Country for Old Men",
+      "Chariots of Fire",
+      "Terms of Endearment",
+      "Out of Africa"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2007",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "408",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2009 (utdelingen året etter)?",
+    "answer": "The Hurt Locker",
+    "options": [
+      "The Hurt Locker",
+      "Platoon",
+      "The Last Emperor",
+      "Rain Man"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2009",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "409",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 2011 (utdelingen året etter)?",
+    "answer": "The Artist",
+    "options": [
+      "The Artist",
+      "Driving Miss Daisy",
+      "Lawrence of Arabia",
+      "My Fair Lady"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2011",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "410",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1980 (utdelingen året etter)?",
+    "answer": "Ordinary People",
+    "options": [
+      "Ordinary People",
+      "Oliver!",
+      "Midnight Cowboy",
+      "Patton"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1980",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "411",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1981 (utdelingen året etter)?",
+    "answer": "Chariots of Fire",
+    "options": [
+      "Chariots of Fire",
+      "The French Connection",
+      "Casablanca",
+      "Braveheart"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1981",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "412",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1983 (utdelingen året etter)?",
+    "answer": "Terms of Endearment",
+    "options": [
+      "Terms of Endearment",
+      "The English Patient",
+      "A Beautiful Mind",
+      "Chicago"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1983",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "413",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1985 (utdelingen året etter)?",
+    "answer": "Out of Africa",
+    "options": [
+      "Out of Africa",
+      "Slumdog Millionaire",
+      "The King's Speech",
+      "Argo"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1985",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "414",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1986 (utdelingen året etter)?",
+    "answer": "Platoon",
+    "options": [
+      "Platoon",
+      "12 Years a Slave",
+      "Amadeus",
+      "Gandhi"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1986",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "415",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1987 (utdelingen året etter)?",
+    "answer": "The Last Emperor",
+    "options": [
+      "The Last Emperor",
+      "The Sound of Music",
+      "Mrs. Miniver",
+      "Going My Way"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1987",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "416",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1988 (utdelingen året etter)?",
+    "answer": "Rain Man",
+    "options": [
+      "Rain Man",
+      "The Lost Weekend",
+      "The Best Years of Our Lives",
+      "Gentleman's Agreement"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1988",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "417",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1989 (utdelingen året etter)?",
+    "answer": "Driving Miss Daisy",
+    "options": [
+      "Driving Miss Daisy",
+      "Hamlet",
+      "All the King's Men",
+      "All About Eve"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1989",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "418",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1962 (utdelingen året etter)?",
+    "answer": "Lawrence of Arabia",
+    "options": [
+      "Lawrence of Arabia",
+      "An American in Paris",
+      "Tom Jones",
+      "A Man for All Seasons"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1962",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "419",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1964 (utdelingen året etter)?",
+    "answer": "My Fair Lady",
+    "options": [
+      "My Fair Lady",
+      "In the Heat of the Night",
+      "Titanic",
+      "Forrest Gump"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1964",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "420",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1968 (utdelingen året etter)?",
+    "answer": "Oliver!",
+    "options": [
+      "Oliver!",
+      "American Beauty",
+      "No Country for Old Men",
+      "The Hurt Locker"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1968",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "421",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1969 (utdelingen året etter)?",
+    "answer": "Midnight Cowboy",
+    "options": [
+      "Midnight Cowboy",
+      "The Artist",
+      "Ordinary People",
+      "Chariots of Fire"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1969",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "422",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1970 (utdelingen året etter)?",
+    "answer": "Patton",
+    "options": [
+      "Patton",
+      "Terms of Endearment",
+      "Out of Africa",
+      "Platoon"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1970",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "423",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1971 (utdelingen året etter)?",
+    "answer": "The French Connection",
+    "options": [
+      "The French Connection",
+      "The Last Emperor",
+      "Rain Man",
+      "Driving Miss Daisy"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1971",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "424",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1943 (utdelingen året etter)?",
+    "answer": "Casablanca",
+    "options": [
+      "Casablanca",
+      "Lawrence of Arabia",
+      "My Fair Lady",
+      "Oliver!"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1943",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "425",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1942 (utdelingen året etter)?",
+    "answer": "Mrs. Miniver",
+    "options": [
+      "Mrs. Miniver",
+      "Ordinary People",
+      "Chariots of Fire",
+      "Terms of Endearment"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1942",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "426",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1944 (utdelingen året etter)?",
+    "answer": "Going My Way",
+    "options": [
+      "Going My Way",
+      "Out of Africa",
+      "Platoon",
+      "The Last Emperor"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1944",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "427",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1945 (utdelingen året etter)?",
+    "answer": "The Lost Weekend",
+    "options": [
+      "The Lost Weekend",
+      "Rain Man",
+      "Driving Miss Daisy",
+      "Lawrence of Arabia"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1945",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "428",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1946 (utdelingen året etter)?",
+    "answer": "The Best Years of Our Lives",
+    "options": [
+      "The Best Years of Our Lives",
+      "My Fair Lady",
+      "Oliver!",
+      "Midnight Cowboy"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1946",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "429",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1947 (utdelingen året etter)?",
+    "answer": "Gentleman's Agreement",
+    "options": [
+      "Gentleman's Agreement",
+      "Patton",
+      "The French Connection",
+      "Casablanca"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1947",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "430",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1948 (utdelingen året etter)?",
+    "answer": "Hamlet",
+    "options": [
+      "Hamlet",
+      "Braveheart",
+      "The English Patient",
+      "A Beautiful Mind"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1948",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "431",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1949 (utdelingen året etter)?",
+    "answer": "All the King's Men",
+    "options": [
+      "All the King's Men",
+      "Chicago",
+      "Slumdog Millionaire",
+      "The King's Speech"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1949",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "432",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1950 (utdelingen året etter)?",
+    "answer": "All About Eve",
+    "options": [
+      "All About Eve",
+      "Argo",
+      "12 Years a Slave",
+      "Amadeus"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1950",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "433",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1951 (utdelingen året etter)?",
+    "answer": "An American in Paris",
+    "options": [
+      "An American in Paris",
+      "Gandhi",
+      "The Sound of Music",
+      "Titanic"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1951",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "434",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1963 (utdelingen året etter)?",
+    "answer": "Tom Jones",
+    "options": [
+      "Tom Jones",
+      "Mrs. Miniver",
+      "Going My Way",
+      "The Lost Weekend"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1963",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "435",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1966 (utdelingen året etter)?",
+    "answer": "A Man for All Seasons",
+    "options": [
+      "A Man for All Seasons",
+      "The Best Years of Our Lives",
+      "Gentleman's Agreement",
+      "Hamlet"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1966",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "436",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken film vant Oscar for beste film for filmåret 1967 (utdelingen året etter)?",
+    "answer": "In the Heat of the Night",
+    "options": [
+      "In the Heat of the Night",
+      "All the King's Men",
+      "All About Eve",
+      "An American in Paris"
+    ],
+    "source": "oscar",
+    "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1967",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "437",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Waterloo»?",
+    "answer": "ABBA",
+    "options": [
+      "ABBA",
+      "Sandie Shaw",
+      "Brotherhood of Man",
+      "Lys Assia"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Waterloo",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "438",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Puppet on a String»?",
+    "answer": "Sandie Shaw",
+    "options": [
+      "Sandie Shaw",
+      "Teach-In",
+      "Udo Jürgens",
+      "France Gall"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Puppet on a String",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "439",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Save Your Kisses for Me»?",
+    "answer": "Brotherhood of Man",
+    "options": [
+      "Brotherhood of Man",
+      "Corry Brokken",
+      "André Claveau",
+      "Teddy Scholten"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Save Your Kisses for Me",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "440",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Refrain»?",
+    "answer": "Lys Assia",
+    "options": [
+      "Lys Assia",
+      "Jean Claude Pascal",
+      "Isabelle Aubret",
+      "Grethe og Jørgen Ingmann"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Refrain",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "441",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Ding-a-Dong»?",
+    "answer": "Teach-In",
+    "options": [
+      "Teach-In",
+      "Gigliola Cinquetti",
+      "Massiel",
+      "Dana"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Ding-a-Dong",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "442",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Merci chérie»?",
+    "answer": "Udo Jürgens",
+    "options": [
+      "Udo Jürgens",
+      "Séverine",
+      "Vicky Leandros",
+      "Anne-Marie David"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Merci chérie",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "443",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Poupée de cire, poupée de son»?",
+    "answer": "France Gall",
+    "options": [
+      "France Gall",
+      "Marie Myriam",
+      "Itzar Cohen og Alphabeta",
+      "Gali Atari & Milk and Honey"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Poupée de cire, poupée de son",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "444",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Net als toen»?",
+    "answer": "Corry Brokken",
+    "options": [
+      "Corry Brokken",
+      "Teddy Scholten",
+      "Jacqueline Boyer",
+      "Jean Claude Pascal"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Net als toen",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "445",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Dors mon amour»?",
+    "answer": "André Claveau",
+    "options": [
+      "André Claveau",
+      "Isabelle Aubret",
+      "Grethe og Jørgen Ingmann",
+      "Gigliola Cinquetti"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Dors mon amour",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "446",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Een Beetje»?",
+    "answer": "Teddy Scholten",
+    "options": [
+      "Teddy Scholten",
+      "Massiel",
+      "Dana",
+      "Séverine"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Een Beetje",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "447",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Tom Pillibi»?",
+    "answer": "Jacqueline Boyer",
+    "options": [
+      "Jacqueline Boyer",
+      "Vicky Leandros",
+      "Anne-Marie David",
+      "Marie Myriam"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Tom Pillibi",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "448",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Nous les amoureux»?",
+    "answer": "Jean Claude Pascal",
+    "options": [
+      "Jean Claude Pascal",
+      "Itzar Cohen og Alphabeta",
+      "Gali Atari & Milk and Honey",
+      "Lys Assia"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Nous les amoureux",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "449",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Un premier amour»?",
+    "answer": "Isabelle Aubret",
+    "options": [
+      "Isabelle Aubret",
+      "Teach-In",
+      "Udo Jürgens",
+      "France Gall"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Un premier amour",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "450",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Dansevise»?",
+    "answer": "Grethe og Jørgen Ingmann",
+    "options": [
+      "Grethe og Jørgen Ingmann",
+      "Sandie Shaw",
+      "Brotherhood of Man",
+      "ABBA"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Dansevise",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "451",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Non ho l'eta»?",
+    "answer": "Gigliola Cinquetti",
+    "options": [
+      "Gigliola Cinquetti",
+      "Teddy Scholten",
+      "Jacqueline Boyer",
+      "Jean Claude Pascal"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Non ho l'eta",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "452",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «La, la, la»?",
+    "answer": "Massiel",
+    "options": [
+      "Massiel",
+      "Isabelle Aubret",
+      "Grethe og Jørgen Ingmann",
+      "Gigliola Cinquetti"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – La, la, la",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "453",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «All Kinds of Everything»?",
+    "answer": "Dana",
+    "options": [
+      "Dana",
+      "Massiel",
+      "Séverine",
+      "Vicky Leandros"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – All Kinds of Everything",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "454",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Un banc, un arbre, une rue»?",
+    "answer": "Séverine",
+    "options": [
+      "Séverine",
+      "Anne-Marie David",
+      "Marie Myriam",
+      "Itzar Cohen og Alphabeta"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Un banc, un arbre, une rue",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "455",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Après toi»?",
+    "answer": "Vicky Leandros",
+    "options": [
+      "Vicky Leandros",
+      "Gali Atari & Milk and Honey",
+      "Lys Assia",
+      "Teach-In"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Après toi",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "456",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Tu te reconnaîtras»?",
+    "answer": "Anne-Marie David",
+    "options": [
+      "Anne-Marie David",
+      "Udo Jürgens",
+      "France Gall",
+      "Sandie Shaw"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Tu te reconnaîtras",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "457",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «L'oiseau et l'enfant»?",
+    "answer": "Marie Myriam",
+    "options": [
+      "Marie Myriam",
+      "Corry Brokken",
+      "André Claveau",
+      "Teddy Scholten"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – L'oiseau et l'enfant",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "458",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «A-Ba-Ni-Bi»?",
+    "answer": "Itzar Cohen og Alphabeta",
+    "options": [
+      "Itzar Cohen og Alphabeta",
+      "Jacqueline Boyer",
+      "Jean Claude Pascal",
+      "Isabelle Aubret"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – A-Ba-Ni-Bi",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "459",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Hallelujah»?",
+    "answer": "Gali Atari & Milk and Honey",
+    "options": [
+      "Gali Atari & Milk and Honey",
+      "Grethe og Jørgen Ingmann",
+      "Gigliola Cinquetti",
+      "Massiel"
+    ],
+    "source": "euro",
+    "locator": "Vinnere – Hallelujah",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "460",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Ulveham»?",
+    "answer": "Gåte",
+    "options": [
+      "Gåte",
+      "Alessandra",
+      "Subwoolfer",
+      "Secret Garden"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Ulveham",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "461",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Queen of Kings»?",
+    "answer": "Alessandra",
+    "options": [
+      "Alessandra",
+      "Tix",
+      "Ulrikke Brandstorp",
+      "KEiiNO"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Queen of Kings",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "462",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Give That Wolf A Banana»?",
+    "answer": "Subwoolfer",
+    "options": [
+      "Subwoolfer",
+      "Alexander Rybak",
+      "Wig Wam",
+      "JOWST"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Give That Wolf A Banana",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "463",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Nocturne»?",
+    "answer": "Secret Garden",
+    "options": [
+      "Secret Garden",
+      "Agnete",
+      "Mørland & Debrah Scarlett",
+      "Guri Schanke"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Nocturne",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "464",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Fallen Angel»?",
+    "answer": "Tix",
+    "options": [
+      "Tix",
+      "Christine Guldbrandsen",
+      "Elisabeth Andreassen",
+      "Knut Anders Sørum"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Fallen Angel",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "465",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Attention»?",
+    "answer": "Ulrikke Brandstorp",
+    "options": [
+      "Ulrikke Brandstorp",
+      "Jostein Hasselgård",
+      "Haldor Lægreid",
+      "Charmed"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Attention",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "466",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Spirit in the Sky»?",
+    "answer": "KEiiNO",
+    "options": [
+      "KEiiNO",
+      "Van Eijk",
+      "Lars Fredriksen",
+      "Tor Endresen"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Spirit in the Sky",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "467",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvem vant norsk Melodi Grand Prix med «That's How You Write A Song»?",
+    "answer": "Alexander Rybak",
+    "options": [
+      "Alexander Rybak",
+      "KEiiNO",
+      "Wig Wam",
+      "Gåte"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – That's How You Write A Song",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "468",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvem vant norsk Melodi Grand Prix med «In My Dreams»?",
+    "answer": "Wig Wam",
+    "options": [
+      "Wig Wam",
+      "Alessandra",
+      "Subwoolfer",
+      "Secret Garden"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – In My Dreams",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "469",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Grab The Moment»?",
+    "answer": "JOWST",
+    "options": [
+      "JOWST",
+      "Alexander Rybak",
+      "Wig Wam",
+      "Knut Anders Sørum"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Grab The Moment",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "470",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Icebreaker»?",
+    "answer": "Agnete",
+    "options": [
+      "Agnete",
+      "Jostein Hasselgård",
+      "Haldor Lægreid",
+      "Charmed"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Icebreaker",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "471",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem vant norsk Melodi Grand Prix med «A Monster Like Me»?",
+    "answer": "Mørland & Debrah Scarlett",
+    "options": [
+      "Mørland & Debrah Scarlett",
+      "Van Eijk",
+      "Lars Fredriksen",
+      "Tor Endresen"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – A Monster Like Me",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "472",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Ven a bailar conmigo»?",
+    "answer": "Guri Schanke",
+    "options": [
+      "Guri Schanke",
+      "Gåte",
+      "Alessandra",
+      "Subwoolfer"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Ven a bailar conmigo",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "473",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Alvedansen»?",
+    "answer": "Christine Guldbrandsen",
+    "options": [
+      "Christine Guldbrandsen",
+      "Agnete",
+      "Mørland & Debrah Scarlett",
+      "Guri Schanke"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Alvedansen",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "474",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem vant norsk Melodi Grand Prix med «I evighet»?",
+    "answer": "Elisabeth Andreassen",
+    "options": [
+      "Elisabeth Andreassen",
+      "Christine Guldbrandsen",
+      "Tix",
+      "Ulrikke Brandstorp"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – I evighet",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "475",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvem vant norsk Melodi Grand Prix med «High»?",
+    "answer": "Knut Anders Sørum",
+    "options": [
+      "Knut Anders Sørum",
+      "Agnete",
+      "Mørland & Debrah Scarlett",
+      "Guri Schanke"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – High",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "476",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvem vant norsk Melodi Grand Prix med «I'm Not Afraid to Move On»?",
+    "answer": "Jostein Hasselgård",
+    "options": [
+      "Jostein Hasselgård",
+      "Christine Guldbrandsen",
+      "Elisabeth Andreassen",
+      "Tix"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – I'm Not Afraid to Move On",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "477",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvem vant norsk Melodi Grand Prix med «On My Own»?",
+    "answer": "Haldor Lægreid",
+    "options": [
+      "Haldor Lægreid",
+      "Ulrikke Brandstorp",
+      "KEiiNO",
+      "Alexander Rybak"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – On My Own",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "478",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvem vant norsk Melodi Grand Prix med «My Heart Goes Boom»?",
+    "answer": "Charmed",
+    "options": [
+      "Charmed",
+      "Wig Wam",
+      "Gåte",
+      "Alessandra"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – My Heart Goes Boom",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "479",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Living My Life Without You»?",
+    "answer": "Van Eijk",
+    "options": [
+      "Van Eijk",
+      "Knut Anders Sørum",
+      "Jostein Hasselgård",
+      "Haldor Lægreid"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Living My Life Without You",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "480",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvem vant norsk Melodi Grand Prix med «Alltid sommer»?",
+    "answer": "Lars Fredriksen",
+    "options": [
+      "Lars Fredriksen",
+      "Charmed",
+      "Van Eijk",
+      "Tor Endresen"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – Alltid sommer",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "481",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvem vant norsk Melodi Grand Prix med «San Francisco»?",
+    "answer": "Tor Endresen",
+    "options": [
+      "Tor Endresen",
+      "JOWST",
+      "Agnete",
+      "Mørland & Debrah Scarlett"
+    ],
+    "source": "mgp",
+    "locator": "Vinnerliste – San Francisco",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "482",
+    "category": 4,
+    "difficulty": 0,
+    "question": "I hvilken by ble sommer-OL arrangert i 2024?",
+    "answer": "Paris",
+    "options": [
+      "Paris",
+      "London",
+      "Beijing",
+      "Sydney"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 2024",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "483",
+    "category": 4,
+    "difficulty": 0,
+    "question": "I hvilken by ble sommer-OL arrangert i 2012?",
+    "answer": "London",
+    "options": [
+      "London",
+      "Rio de Janeiro",
+      "Tokyo",
+      "Athen"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 2012",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "484",
+    "category": 4,
+    "difficulty": 0,
+    "question": "I hvilken by ble sommer-OL arrangert i 2008?",
+    "answer": "Beijing",
+    "options": [
+      "Beijing",
+      "Atlanta",
+      "Barcelona",
+      "Seoul"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 2008",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "485",
+    "category": 4,
+    "difficulty": 0,
+    "question": "I hvilken by ble sommer-OL arrangert i 2000?",
+    "answer": "Sydney",
+    "options": [
+      "Sydney",
+      "Los Angeles",
+      "Moskva",
+      "Montréal"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 2000",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "486",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by ble sommer-OL arrangert i 2016?",
+    "answer": "Rio de Janeiro",
+    "options": [
+      "Rio de Janeiro",
+      "München",
+      "Mexico by",
+      "Roma"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 2016",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "487",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by ble sommer-OL arrangert i 2021?",
+    "answer": "Tokyo",
+    "options": [
+      "Tokyo",
+      "Helsingfors",
+      "Berlin",
+      "Amsterdam"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 2021",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "488",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by ble sommer-OL arrangert i 2004?",
+    "answer": "Athen",
+    "options": [
+      "Athen",
+      "Antwerpen",
+      "Stockholm",
+      "St. Louis"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 2004",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "489",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by ble sommer-OL arrangert i 1996?",
+    "answer": "Atlanta",
+    "options": [
+      "Atlanta",
+      "Athen",
+      "Barcelona",
+      "Seoul"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1996",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "490",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by ble sommer-OL arrangert i 1992?",
+    "answer": "Barcelona",
+    "options": [
+      "Barcelona",
+      "Los Angeles",
+      "Paris",
+      "London"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1992",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "491",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by ble sommer-OL arrangert i 1988?",
+    "answer": "Seoul",
+    "options": [
+      "Seoul",
+      "Beijing",
+      "Sydney",
+      "Moskva"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1988",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "492",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by ble sommer-OL arrangert i 1984?",
+    "answer": "Los Angeles",
+    "options": [
+      "Los Angeles",
+      "Montréal",
+      "München",
+      "Mexico by"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1984",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "493",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble sommer-OL arrangert i 1980?",
+    "answer": "Moskva",
+    "options": [
+      "Moskva",
+      "Amsterdam",
+      "Paris",
+      "Antwerpen"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1980",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "494",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble sommer-OL arrangert i 1976?",
+    "answer": "Montréal",
+    "options": [
+      "Montréal",
+      "Stockholm",
+      "St. Louis",
+      "Beijing"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1976",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "495",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble sommer-OL arrangert i 1972?",
+    "answer": "München",
+    "options": [
+      "München",
+      "Montréal",
+      "Mexico by",
+      "Tokyo"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1972",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "496",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble sommer-OL arrangert i 1968?",
+    "answer": "Mexico by",
+    "options": [
+      "Mexico by",
+      "Roma",
+      "Helsingfors",
+      "London"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1968",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "497",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble sommer-OL arrangert i 1964?",
+    "answer": "Tokyo",
+    "options": [
+      "Tokyo",
+      "Berlin",
+      "Rio de Janeiro",
+      "Athen"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1964",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "498",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble sommer-OL arrangert i 1960?",
+    "answer": "Roma",
+    "options": [
+      "Roma",
+      "Atlanta",
+      "Barcelona",
+      "Seoul"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1960",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "499",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble sommer-OL arrangert i 1952?",
+    "answer": "Helsingfors",
+    "options": [
+      "Helsingfors",
+      "Los Angeles",
+      "Amsterdam",
+      "Paris"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1952",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "500",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble sommer-OL arrangert i 1948?",
+    "answer": "London",
+    "options": [
+      "London",
+      "Antwerpen",
+      "Stockholm",
+      "St. Louis"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1948",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "501",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble sommer-OL arrangert i 1936?",
+    "answer": "Berlin",
+    "options": [
+      "Berlin",
+      "Moskva",
+      "Montréal",
+      "München"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1936",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "502",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by ble sommer-OL arrangert i 1932?",
+    "answer": "Los Angeles",
+    "options": [
+      "Los Angeles",
+      "Stockholm",
+      "London",
+      "St. Louis"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1932",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "503",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by ble sommer-OL arrangert i 1928?",
+    "answer": "Amsterdam",
+    "options": [
+      "Amsterdam",
+      "Athen",
+      "Moskva",
+      "Montréal"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1928",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "504",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by ble sommer-OL arrangert i 1924?",
+    "answer": "Paris",
+    "options": [
+      "Paris",
+      "München",
+      "Mexico by",
+      "Tokyo"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1924",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "505",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by ble sommer-OL arrangert i 1920?",
+    "answer": "Antwerpen",
+    "options": [
+      "Antwerpen",
+      "Roma",
+      "Helsingfors",
+      "Berlin"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1920",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "506",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by ble sommer-OL arrangert i 1912?",
+    "answer": "Stockholm",
+    "options": [
+      "Stockholm",
+      "Rio de Janeiro",
+      "Atlanta",
+      "Barcelona"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1912",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "507",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by ble sommer-OL arrangert i 1908?",
+    "answer": "London",
+    "options": [
+      "London",
+      "Seoul",
+      "Beijing",
+      "Sydney"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1908",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "508",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by ble sommer-OL arrangert i 1904?",
+    "answer": "St. Louis",
+    "options": [
+      "St. Louis",
+      "Paris",
+      "Antwerpen",
+      "Stockholm"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1904",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "509",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by ble sommer-OL arrangert i 1900?",
+    "answer": "Paris",
+    "options": [
+      "Paris",
+      "St. Louis",
+      "Athen",
+      "Moskva"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1900",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "510",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by ble sommer-OL arrangert i 1896?",
+    "answer": "Athen",
+    "options": [
+      "Athen",
+      "Montréal",
+      "München",
+      "Mexico by"
+    ],
+    "source": "summer",
+    "locator": "List of Olympic Host Cities – 1896",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "511",
+    "category": 4,
+    "difficulty": 0,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1994?",
+    "answer": "Lillehammer",
+    "options": [
+      "Lillehammer",
+      "Oslo",
+      "Beijing",
+      "Pyeongchang"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1994",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "512",
+    "category": 4,
+    "difficulty": 0,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1952?",
+    "answer": "Oslo",
+    "options": [
+      "Oslo",
+      "Sotsji",
+      "Vancouver",
+      "Torino"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1952",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "513",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2022?",
+    "answer": "Beijing",
+    "options": [
+      "Beijing",
+      "Lillehammer",
+      "Oslo",
+      "Albertville"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 2022",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "514",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2018?",
+    "answer": "Pyeongchang",
+    "options": [
+      "Pyeongchang",
+      "Calgary",
+      "Sarajevo",
+      "Lake Placid"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 2018",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "515",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2014?",
+    "answer": "Sotsji",
+    "options": [
+      "Sotsji",
+      "Innsbruck",
+      "Sapporo",
+      "Grenoble"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 2014",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "516",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2010?",
+    "answer": "Vancouver",
+    "options": [
+      "Vancouver",
+      "Squaw Valley",
+      "Cortina d'Ampezzo",
+      "St. Moritz"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 2010",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "517",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2006?",
+    "answer": "Torino",
+    "options": [
+      "Torino",
+      "Beijing",
+      "Pyeongchang",
+      "Sotsji"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 2006",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "518",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2002?",
+    "answer": "Salt Lake City",
+    "options": [
+      "Salt Lake City",
+      "Vancouver",
+      "Torino",
+      "Nagano"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 2002",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "519",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1998?",
+    "answer": "Nagano",
+    "options": [
+      "Nagano",
+      "Lillehammer",
+      "Oslo",
+      "Albertville"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1998",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "520",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1992?",
+    "answer": "Albertville",
+    "options": [
+      "Albertville",
+      "Vancouver",
+      "Torino",
+      "Salt Lake City"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1992",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "521",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1988?",
+    "answer": "Calgary",
+    "options": [
+      "Calgary",
+      "Nagano",
+      "Squaw Valley",
+      "Cortina d'Ampezzo"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1988",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "522",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1984?",
+    "answer": "Sarajevo",
+    "options": [
+      "Sarajevo",
+      "St. Moritz",
+      "Garmisch-Partenkirchen",
+      "Chamonix"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1984",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "523",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1980?",
+    "answer": "Lake Placid",
+    "options": [
+      "Lake Placid",
+      "Albertville",
+      "Calgary",
+      "Sarajevo"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1980",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "524",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1976?",
+    "answer": "Innsbruck",
+    "options": [
+      "Innsbruck",
+      "Lake Placid",
+      "Sapporo",
+      "Grenoble"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1976",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "525",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1972?",
+    "answer": "Sapporo",
+    "options": [
+      "Sapporo",
+      "Beijing",
+      "Pyeongchang",
+      "Sotsji"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1972",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "526",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1968?",
+    "answer": "Grenoble",
+    "options": [
+      "Grenoble",
+      "Vancouver",
+      "Torino",
+      "Salt Lake City"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1968",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "527",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1964?",
+    "answer": "Innsbruck",
+    "options": [
+      "Innsbruck",
+      "Pyeongchang",
+      "Sotsji",
+      "Vancouver"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1964",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "528",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1960?",
+    "answer": "Squaw Valley",
+    "options": [
+      "Squaw Valley",
+      "Torino",
+      "Salt Lake City",
+      "Nagano"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1960",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "529",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1956?",
+    "answer": "Cortina d'Ampezzo",
+    "options": [
+      "Cortina d'Ampezzo",
+      "Innsbruck",
+      "Squaw Valley",
+      "St. Moritz"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1956",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "530",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1948?",
+    "answer": "St. Moritz",
+    "options": [
+      "St. Moritz",
+      "Garmisch-Partenkirchen",
+      "Lake Placid",
+      "Chamonix"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1948",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "531",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1936?",
+    "answer": "Garmisch-Partenkirchen",
+    "options": [
+      "Garmisch-Partenkirchen",
+      "Albertville",
+      "Calgary",
+      "Sarajevo"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1936",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "532",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1932?",
+    "answer": "Lake Placid",
+    "options": [
+      "Lake Placid",
+      "Sapporo",
+      "Grenoble",
+      "Beijing"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1932",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "533",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1928?",
+    "answer": "St. Moritz",
+    "options": [
+      "St. Moritz",
+      "Pyeongchang",
+      "Sotsji",
+      "Vancouver"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1928",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "534",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1924?",
+    "answer": "Chamonix",
+    "options": [
+      "Chamonix",
+      "Torino",
+      "Salt Lake City",
+      "Nagano"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities – 1924",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "535",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvilket land arrangerte vinter-OL i 1994?",
+    "answer": "Norge",
+    "options": [
+      "Norge",
+      "Sverige",
+      "Finland",
+      "Island"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities, 1994",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "536",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Fra hvilket år ble vinter-OL og sommer-OL normalt holdt med to års mellomrom?",
+    "answer": "1994",
+    "options": [
+      "1994",
+      "1988",
+      "1980",
+      "2002"
+    ],
+    "source": "winter",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "537",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvilke to planlagte vinter-OL på 1940-tallet ble avlyst?",
+    "answer": "1940 og 1944",
+    "options": [
+      "1940 og 1944",
+      "1944 og 1948",
+      "1940 og 1948",
+      "1948 og 1952"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities, 1940 og 1944",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "538",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hvilken dato åpnet det første vinter-OL i 1924?",
+    "answer": "25. januar",
+    "options": [
+      "25. januar",
+      "1. januar",
+      "12. februar",
+      "5. februar"
+    ],
+    "source": "winter",
+    "locator": "List of Winter Olympic Games Host Cities, 1924",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "539",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilken planet er størst i solsystemet?",
+    "answer": "Jupiter",
+    "options": [
+      "Jupiter",
+      "Saturn",
+      "Neptun",
+      "Uranus"
+    ],
+    "source": "planet",
+    "locator": "Jupiter",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "540",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilken planet kalles den røde planeten?",
+    "answer": "Mars",
+    "options": [
+      "Mars",
+      "Venus",
+      "Merkur",
+      "Jupiter"
+    ],
+    "source": "planet",
+    "locator": "Mars",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "541",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilken planet ligger nærmest solen?",
+    "answer": "Merkur",
+    "options": [
+      "Merkur",
+      "Venus",
+      "Mars",
+      "Jorden"
+    ],
+    "source": "planet",
+    "locator": "Mercury",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "542",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilken av de åtte planetene ligger lengst fra solen?",
+    "answer": "Neptun",
+    "options": [
+      "Neptun",
+      "Uranus",
+      "Saturn",
+      "Jupiter"
+    ],
+    "source": "planet",
+    "locator": "Neptune",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "543",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvor mange planeter har solsystemet?",
+    "answer": "Åtte",
+    "options": [
+      "Åtte",
+      "Sju",
+      "Ni",
+      "Ti"
+    ],
+    "source": "planet",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "544",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hvilken planet er nummer tre fra solen?",
+    "answer": "Jorden",
+    "options": [
+      "Jorden",
+      "Venus",
+      "Mars",
+      "Merkur"
+    ],
+    "source": "planet",
+    "locator": "Earth",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "545",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hvilken planet er nest størst i diameter?",
+    "answer": "Saturn",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Uranus",
+      "Neptun"
+    ],
+    "source": "planet",
+    "locator": "Saturn",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "546",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hvilken planet har omtrent samme diameter som jorden og omtales som jordens tvilling?",
+    "answer": "Venus",
+    "options": [
+      "Venus",
+      "Mars",
+      "Merkur",
+      "Neptun"
+    ],
+    "source": "planet",
+    "locator": "Venus",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "547",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilken planet er tredje størst målt i ekvatordiameter?",
+    "answer": "Uranus",
+    "options": [
+      "Uranus",
+      "Neptun",
+      "Saturn",
+      "Jorden"
+    ],
+    "source": "planet",
+    "locator": "Uranus",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "548",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilken dvergplanet har ifølge NASA størst diameter?",
+    "answer": "Pluto",
+    "options": [
+      "Pluto",
+      "Eris",
+      "Ceres",
+      "Makemake"
+    ],
+    "source": "planet",
+    "locator": "Pluto",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "549",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Omtrent hvor stor er diameteren til Mars ved ekvator?",
+    "answer": "6 792 km",
+    "options": [
+      "6 792 km",
+      "4 880 km",
+      "12 756 km",
+      "51 118 km"
+    ],
+    "source": "planet",
+    "locator": "Mars",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "550",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Omtrent hvor stor er Jupiters diameter ved ekvator ifølge NASA?",
+    "answer": "142 984 km",
+    "options": [
+      "142 984 km",
+      "120 536 km",
+      "49 528 km",
+      "51 118 km"
+    ],
+    "source": "planet",
+    "locator": "Jupiter",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "551",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Omtrent hvor langt fra solen går Neptun i bane i gjennomsnitt?",
+    "answer": "4,5 milliarder km",
+    "options": [
+      "4,5 milliarder km",
+      "2,9 milliarder km",
+      "1,4 milliarder km",
+      "778 millioner km"
+    ],
+    "source": "planet",
+    "locator": "Neptune",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "552",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Omtrent hvor stor er Eris' ekvatordiameter?",
+    "answer": "2 326 km",
+    "options": [
+      "2 326 km",
+      "4 880 km",
+      "6 792 km",
+      "12 104 km"
+    ],
+    "source": "planet",
+    "locator": "Eris",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "553",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for hydrogen?",
+    "answer": "H",
+    "options": [
+      "H",
+      "He",
+      "Li",
+      "Be"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 1",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "554",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for helium?",
+    "answer": "He",
+    "options": [
+      "He",
+      "H",
+      "Li",
+      "Be"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 2",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "555",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for litium?",
+    "answer": "Li",
+    "options": [
+      "Li",
+      "H",
+      "He",
+      "Be"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 3",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "556",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for beryllium?",
+    "answer": "Be",
+    "options": [
+      "Be",
+      "H",
+      "He",
+      "Li"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 4",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "557",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for bor?",
+    "answer": "B",
+    "options": [
+      "B",
+      "H",
+      "He",
+      "Li"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 5",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "558",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for karbon?",
+    "answer": "C",
+    "options": [
+      "C",
+      "H",
+      "He",
+      "Li"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 6",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "559",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for nitrogen?",
+    "answer": "N",
+    "options": [
+      "N",
+      "H",
+      "He",
+      "Li"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 7",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "560",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for oksygen?",
+    "answer": "O",
+    "options": [
+      "O",
+      "H",
+      "He",
+      "Li"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 8",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "561",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for fluor?",
+    "answer": "F",
+    "options": [
+      "F",
+      "H",
+      "He",
+      "Li"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 9",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "562",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for neon?",
+    "answer": "Ne",
+    "options": [
+      "Ne",
+      "H",
+      "He",
+      "Li"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 10",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "563",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for natrium?",
+    "answer": "Na",
+    "options": [
+      "Na",
+      "H",
+      "He",
+      "Li"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 11",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "564",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for magnesium?",
+    "answer": "Mg",
+    "options": [
+      "Mg",
+      "He",
+      "Li",
+      "Be"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 12",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "565",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for aluminium?",
+    "answer": "Al",
+    "options": [
+      "Al",
+      "Li",
+      "Be",
+      "B"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 13",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "566",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for silisium?",
+    "answer": "Si",
+    "options": [
+      "Si",
+      "Be",
+      "B",
+      "C"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 14",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "567",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for fosfor?",
+    "answer": "P",
+    "options": [
+      "P",
+      "B",
+      "C",
+      "N"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "568",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for svovel?",
+    "answer": "S",
+    "options": [
+      "S",
+      "C",
+      "N",
+      "O"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 16",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "569",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for klor?",
+    "answer": "Cl",
+    "options": [
+      "Cl",
+      "N",
+      "O",
+      "F"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 17",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "570",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for argon?",
+    "answer": "Ar",
+    "options": [
+      "Ar",
+      "O",
+      "F",
+      "Ne"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 18",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "571",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for kalium?",
+    "answer": "K",
+    "options": [
+      "K",
+      "F",
+      "Ne",
+      "Na"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 19",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "572",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for kalsium?",
+    "answer": "Ca",
+    "options": [
+      "Ca",
+      "Ne",
+      "Na",
+      "Mg"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 20",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "573",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for scandium?",
+    "answer": "Sc",
+    "options": [
+      "Sc",
+      "Na",
+      "Mg",
+      "Al"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 21",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "574",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for titan?",
+    "answer": "Ti",
+    "options": [
+      "Ti",
+      "Mg",
+      "Al",
+      "Si"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 22",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "575",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for vanadium?",
+    "answer": "V",
+    "options": [
+      "V",
+      "Al",
+      "Si",
+      "P"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 23",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "576",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for krom?",
+    "answer": "Cr",
+    "options": [
+      "Cr",
+      "Si",
+      "P",
+      "S"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 24",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "577",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for mangan?",
+    "answer": "Mn",
+    "options": [
+      "Mn",
+      "P",
+      "S",
+      "Cl"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 25",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "578",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for jern?",
+    "answer": "Fe",
+    "options": [
+      "Fe",
+      "S",
+      "Cl",
+      "Ar"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 26",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "579",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for kobolt?",
+    "answer": "Co",
+    "options": [
+      "Co",
+      "Cl",
+      "Ar",
+      "K"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 27",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "580",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for nikkel?",
+    "answer": "Ni",
+    "options": [
+      "Ni",
+      "Ar",
+      "K",
+      "Ca"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 28",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "581",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for kobber?",
+    "answer": "Cu",
+    "options": [
+      "Cu",
+      "K",
+      "Ca",
+      "Sc"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 29",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "582",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for sink?",
+    "answer": "Zn",
+    "options": [
+      "Zn",
+      "Ca",
+      "Sc",
+      "Ti"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 30",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "583",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for gallium?",
+    "answer": "Ga",
+    "options": [
+      "Ga",
+      "Sc",
+      "Ti",
+      "V"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 31",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "584",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for germanium?",
+    "answer": "Ge",
+    "options": [
+      "Ge",
+      "Ti",
+      "V",
+      "Cr"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 32",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "585",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for arsen?",
+    "answer": "As",
+    "options": [
+      "As",
+      "V",
+      "Cr",
+      "Mn"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 33",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "586",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for selen?",
+    "answer": "Se",
+    "options": [
+      "Se",
+      "Cr",
+      "Mn",
+      "Fe"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 34",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "587",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for brom?",
+    "answer": "Br",
+    "options": [
+      "Br",
+      "Mn",
+      "Fe",
+      "Co"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 35",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "588",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for krypton?",
+    "answer": "Kr",
+    "options": [
+      "Kr",
+      "Fe",
+      "Co",
+      "Ni"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 36",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "589",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Rb?",
+    "answer": "37",
+    "options": [
+      "37",
+      "35",
+      "38",
+      "40"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 37",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "590",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Sr?",
+    "answer": "38",
+    "options": [
+      "38",
+      "36",
+      "39",
+      "41"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 38",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "591",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Y?",
+    "answer": "39",
+    "options": [
+      "39",
+      "37",
+      "40",
+      "42"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 39",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "592",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Zr?",
+    "answer": "40",
+    "options": [
+      "40",
+      "38",
+      "41",
+      "43"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 40",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "593",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Nb?",
+    "answer": "41",
+    "options": [
+      "41",
+      "39",
+      "42",
+      "44"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 41",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "594",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Mo?",
+    "answer": "42",
+    "options": [
+      "42",
+      "40",
+      "43",
+      "45"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 42",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "595",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Tc?",
+    "answer": "43",
+    "options": [
+      "43",
+      "41",
+      "44",
+      "46"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 43",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "596",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Ru?",
+    "answer": "44",
+    "options": [
+      "44",
+      "42",
+      "45",
+      "47"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 44",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "597",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Rh?",
+    "answer": "45",
+    "options": [
+      "45",
+      "43",
+      "46",
+      "48"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 45",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "598",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Pd?",
+    "answer": "46",
+    "options": [
+      "46",
+      "44",
+      "47",
+      "49"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 46",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "599",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for sølv?",
+    "answer": "Ag",
+    "options": [
+      "Ag",
+      "Rb",
+      "Sr",
+      "Y"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 47",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "600",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Cd?",
+    "answer": "48",
+    "options": [
+      "48",
+      "46",
+      "49",
+      "51"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 48",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "601",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet In?",
+    "answer": "49",
+    "options": [
+      "49",
+      "47",
+      "50",
+      "52"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 49",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "602",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Sn?",
+    "answer": "50",
+    "options": [
+      "50",
+      "48",
+      "51",
+      "53"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 50",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "603",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Sb?",
+    "answer": "51",
+    "options": [
+      "51",
+      "49",
+      "52",
+      "54"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 51",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "604",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Te?",
+    "answer": "52",
+    "options": [
+      "52",
+      "50",
+      "53",
+      "55"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 52",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "605",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for jod?",
+    "answer": "I",
+    "options": [
+      "I",
+      "Tc",
+      "Ru",
+      "Rh"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 53",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "606",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for xenon?",
+    "answer": "Xe",
+    "options": [
+      "Xe",
+      "Ru",
+      "Rh",
+      "Pd"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 54",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "607",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Cs?",
+    "answer": "55",
+    "options": [
+      "55",
+      "53",
+      "56",
+      "58"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 55",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "608",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for barium?",
+    "answer": "Ba",
+    "options": [
+      "Ba",
+      "Pd",
+      "Ag",
+      "Cd"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 56",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "609",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet La?",
+    "answer": "57",
+    "options": [
+      "57",
+      "55",
+      "58",
+      "60"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 57",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "610",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Ce?",
+    "answer": "58",
+    "options": [
+      "58",
+      "56",
+      "59",
+      "61"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 58",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "611",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Pr?",
+    "answer": "59",
+    "options": [
+      "59",
+      "57",
+      "60",
+      "62"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 59",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "612",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Nd?",
+    "answer": "60",
+    "options": [
+      "60",
+      "58",
+      "61",
+      "63"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 60",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "613",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Pm?",
+    "answer": "61",
+    "options": [
+      "61",
+      "59",
+      "62",
+      "64"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 61",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "614",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Sm?",
+    "answer": "62",
+    "options": [
+      "62",
+      "60",
+      "63",
+      "65"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 62",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "615",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Eu?",
+    "answer": "63",
+    "options": [
+      "63",
+      "61",
+      "64",
+      "66"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 63",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "616",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Gd?",
+    "answer": "64",
+    "options": [
+      "64",
+      "62",
+      "65",
+      "67"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 64",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "617",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Tb?",
+    "answer": "65",
+    "options": [
+      "65",
+      "63",
+      "66",
+      "68"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 65",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "618",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Dy?",
+    "answer": "66",
+    "options": [
+      "66",
+      "64",
+      "67",
+      "69"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 66",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "619",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Ho?",
+    "answer": "67",
+    "options": [
+      "67",
+      "65",
+      "68",
+      "70"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 67",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "620",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Er?",
+    "answer": "68",
+    "options": [
+      "68",
+      "66",
+      "69",
+      "71"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 68",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "621",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Tm?",
+    "answer": "69",
+    "options": [
+      "69",
+      "67",
+      "70",
+      "72"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 69",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "622",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Yb?",
+    "answer": "70",
+    "options": [
+      "70",
+      "68",
+      "71",
+      "73"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 70",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "623",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Lu?",
+    "answer": "71",
+    "options": [
+      "71",
+      "69",
+      "72",
+      "74"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 71",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "624",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Hf?",
+    "answer": "72",
+    "options": [
+      "72",
+      "70",
+      "73",
+      "75"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 72",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "625",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Ta?",
+    "answer": "73",
+    "options": [
+      "73",
+      "71",
+      "74",
+      "76"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 73",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "626",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet W?",
+    "answer": "74",
+    "options": [
+      "74",
+      "72",
+      "75",
+      "77"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 74",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "627",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Re?",
+    "answer": "75",
+    "options": [
+      "75",
+      "73",
+      "76",
+      "78"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 75",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "628",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Os?",
+    "answer": "76",
+    "options": [
+      "76",
+      "74",
+      "77",
+      "79"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 76",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "629",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Ir?",
+    "answer": "77",
+    "options": [
+      "77",
+      "75",
+      "78",
+      "80"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 77",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "630",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for platina?",
+    "answer": "Pt",
+    "options": [
+      "Pt",
+      "Er",
+      "Tm",
+      "Yb"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 78",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "631",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for gull?",
+    "answer": "Au",
+    "options": [
+      "Au",
+      "Tm",
+      "Yb",
+      "Lu"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 79",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "632",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for kvikksølv?",
+    "answer": "Hg",
+    "options": [
+      "Hg",
+      "Yb",
+      "Lu",
+      "Hf"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 80",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "633",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Tl?",
+    "answer": "81",
+    "options": [
+      "81",
+      "79",
+      "82",
+      "84"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 81",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "634",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva er det kjemiske symbolet for bly?",
+    "answer": "Pb",
+    "options": [
+      "Pb",
+      "Hf",
+      "Ta",
+      "W"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 82",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "635",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Bi?",
+    "answer": "83",
+    "options": [
+      "83",
+      "81",
+      "84",
+      "86"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 83",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "636",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Po?",
+    "answer": "84",
+    "options": [
+      "84",
+      "82",
+      "85",
+      "87"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 84",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "637",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet At?",
+    "answer": "85",
+    "options": [
+      "85",
+      "83",
+      "86",
+      "88"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 85",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "638",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Rn?",
+    "answer": "86",
+    "options": [
+      "86",
+      "84",
+      "87",
+      "89"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 86",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "639",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Fr?",
+    "answer": "87",
+    "options": [
+      "87",
+      "85",
+      "88",
+      "90"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 87",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "640",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Ra?",
+    "answer": "88",
+    "options": [
+      "88",
+      "86",
+      "89",
+      "91"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 88",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "641",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Ac?",
+    "answer": "89",
+    "options": [
+      "89",
+      "87",
+      "90",
+      "92"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 89",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "642",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Th?",
+    "answer": "90",
+    "options": [
+      "90",
+      "88",
+      "91",
+      "93"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 90",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "643",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Pa?",
+    "answer": "91",
+    "options": [
+      "91",
+      "89",
+      "92",
+      "94"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 91",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "644",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det kjemiske symbolet for uran?",
+    "answer": "U",
+    "options": [
+      "U",
+      "Pb",
+      "Bi",
+      "Po"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 92",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "645",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Np?",
+    "answer": "93",
+    "options": [
+      "93",
+      "91",
+      "94",
+      "96"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 93",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "646",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Pu?",
+    "answer": "94",
+    "options": [
+      "94",
+      "92",
+      "95",
+      "97"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 94",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "647",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Am?",
+    "answer": "95",
+    "options": [
+      "95",
+      "93",
+      "96",
+      "98"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 95",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "648",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Cm?",
+    "answer": "96",
+    "options": [
+      "96",
+      "94",
+      "97",
+      "99"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 96",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "649",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Bk?",
+    "answer": "97",
+    "options": [
+      "97",
+      "95",
+      "98",
+      "100"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 97",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "650",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Cf?",
+    "answer": "98",
+    "options": [
+      "98",
+      "96",
+      "99",
+      "101"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 98",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "651",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Es?",
+    "answer": "99",
+    "options": [
+      "99",
+      "97",
+      "100",
+      "102"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 99",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "652",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Fm?",
+    "answer": "100",
+    "options": [
+      "100",
+      "98",
+      "101",
+      "103"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 100",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "653",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Md?",
+    "answer": "101",
+    "options": [
+      "101",
+      "99",
+      "102",
+      "104"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 101",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "654",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet No?",
+    "answer": "102",
+    "options": [
+      "102",
+      "100",
+      "103",
+      "105"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 102",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "655",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Lr?",
+    "answer": "103",
+    "options": [
+      "103",
+      "101",
+      "104",
+      "106"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 103",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "656",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Rf?",
+    "answer": "104",
+    "options": [
+      "104",
+      "102",
+      "105",
+      "107"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 104",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "657",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Db?",
+    "answer": "105",
+    "options": [
+      "105",
+      "103",
+      "106",
+      "108"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 105",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "658",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Sg?",
+    "answer": "106",
+    "options": [
+      "106",
+      "104",
+      "107",
+      "109"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 106",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "659",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Bh?",
+    "answer": "107",
+    "options": [
+      "107",
+      "105",
+      "108",
+      "110"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 107",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "660",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Hs?",
+    "answer": "108",
+    "options": [
+      "108",
+      "106",
+      "109",
+      "111"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 108",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "661",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Mt?",
+    "answer": "109",
+    "options": [
+      "109",
+      "107",
+      "110",
+      "112"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 109",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "662",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Ds?",
+    "answer": "110",
+    "options": [
+      "110",
+      "108",
+      "111",
+      "113"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 110",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "663",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Rg?",
+    "answer": "111",
+    "options": [
+      "111",
+      "109",
+      "112",
+      "114"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 111",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "664",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Cn?",
+    "answer": "112",
+    "options": [
+      "112",
+      "110",
+      "113",
+      "115"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 112",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "665",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Nh?",
+    "answer": "113",
+    "options": [
+      "113",
+      "111",
+      "114",
+      "116"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 113",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "666",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Fl?",
+    "answer": "114",
+    "options": [
+      "114",
+      "112",
+      "115",
+      "117"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 114",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "667",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Mc?",
+    "answer": "115",
+    "options": [
+      "115",
+      "113",
+      "116",
+      "118"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 115",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "668",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Lv?",
+    "answer": "116",
+    "options": [
+      "116",
+      "114",
+      "117",
+      "119"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 116",
+    "reviewed": "2026-12-15",
+    "reserve": true
+  },
+  {
+    "id": "669",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilket atomnummer har grunnstoffet med symbolet Ts?",
+    "answer": "117",
+    "options": [
+      "117",
+      "115",
+      "118",
+      "120"
+    ],
+    "source": "chem",
+    "locator": "Tabell, Z = 117",
+    "reviewed": "2026-12-15",
+    "reserve": true
+  },
+  {
+    "id": "670",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva heter ventetiden før jul i kristen tradisjon?",
+    "answer": "Advent",
+    "options": [
+      "Advent",
+      "Pinse",
+      "Fastelavn",
+      "Romjul"
+    ],
+    "source": "advent",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "671",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvor mange armer har en tradisjonell adventsstake?",
+    "answer": "Fire",
+    "options": [
+      "Fire",
+      "Tre",
+      "Sju",
+      "Fem"
+    ],
+    "source": "advent",
+    "locator": "Innledning og symboler",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "672",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket kirkelig år begynner på første søndag i advent i Den norske kirkes tradisjon?",
+    "answer": "Kirkeåret",
+    "options": [
+      "Kirkeåret",
+      "Kalenderåret",
+      "Skoleåret",
+      "Regnskapsåret"
+    ],
+    "source": "advent",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "673",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Fra hvilket språk kommer uttrykket adventus Domini?",
+    "answer": "Latin",
+    "options": [
+      "Latin",
+      "Gresk",
+      "Hebraisk",
+      "Fransk"
+    ],
+    "source": "advent",
+    "locator": "Faktaboks: Etymologi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "674",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hva er tidligste mulige dato for første søndag i advent?",
+    "answer": "27. november",
+    "options": [
+      "27. november",
+      "20. november",
+      "1. desember",
+      "4. desember"
+    ],
+    "source": "advent",
+    "locator": "Tidfesting",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "675",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvor lenge varer adventstiden i den ortodokse kirken ifølge leksikonet?",
+    "answer": "40 dager",
+    "options": [
+      "40 dager",
+      "24 dager",
+      "30 dager",
+      "50 dager"
+    ],
+    "source": "advent",
+    "locator": "Tidfesting",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "676",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken biskop i Tours etablerte en fasteordning knyttet til førjulstiden på 400-tallet?",
+    "answer": "Perpetuus",
+    "options": [
+      "Perpetuus",
+      "Augustin",
+      "Ambrosius",
+      "Gregor"
+    ],
+    "source": "advent",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "677",
+    "category": 0,
+    "difficulty": 3,
+    "question": "I hvilket år omtales adventstiden i skriftlige kilder fra Tours?",
+    "answer": "567",
+    "options": [
+      "567",
+      "467",
+      "667",
+      "767"
+    ],
+    "source": "advent",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "678",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva pleier mange å gjøre med pepperkakehuset i romjulen?",
+    "answer": "Knuse og spise det",
+    "options": [
+      "Knuse og spise det",
+      "Fryse det til påske",
+      "Henge det på juletreet",
+      "Male det rødt"
+    ],
+    "source": "romjul",
+    "locator": "Moderne skikker",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "679",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket annet navn har andre juledag i kirkelig tradisjon?",
+    "answer": "Stefanusdagen",
+    "options": [
+      "Stefanusdagen",
+      "Luciadagen",
+      "Mikkelsmesse",
+      "Olsok"
+    ],
+    "source": "romjul",
+    "locator": "Eldre festdager og helligdager",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "680",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilket dyr red deltakerne på under det gamle stefanrittet?",
+    "answer": "Hest",
+    "options": [
+      "Hest",
+      "Rein",
+      "Okse",
+      "Esel"
+    ],
+    "source": "romjul",
+    "locator": "Eldre skikker",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "681",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken dato ble Barnedagen tradisjonelt markert?",
+    "answer": "28. desember",
+    "options": [
+      "28. desember",
+      "29. desember",
+      "27. desember",
+      "30. desember"
+    ],
+    "source": "romjul",
+    "locator": "Eldre festdager og helligdager",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "682",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilket dyr ga ofte julebukkens leder sitt karakteristiske hode?",
+    "answer": "Geit",
+    "options": [
+      "Geit",
+      "Gris",
+      "Sau",
+      "Hjort"
+    ],
+    "source": "bukk",
+    "locator": "Julebukker i tidligere tider",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "683",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hva kunne en spillemann i julebukkfølget spille på?",
+    "answer": "Fele",
+    "options": [
+      "Fele",
+      "Orgel",
+      "Harpe",
+      "Trompet"
+    ],
+    "source": "bukk",
+    "locator": "Julebukker i tidligere tider",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "684",
+    "category": 0,
+    "difficulty": 2,
+    "question": "I hvilket land finnes skikken Mari Lwyd?",
+    "answer": "Wales",
+    "options": [
+      "Wales",
+      "Italia",
+      "Portugal",
+      "Belgia"
+    ],
+    "source": "bukk",
+    "locator": "Julebukktradisjoner utenfor Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "685",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Fra hvilket år finnes en kilde fra Sunnfjord om en person kalt rågeit?",
+    "answer": "1546",
+    "options": [
+      "1546",
+      "1446",
+      "1646",
+      "1746"
+    ],
+    "source": "bukk",
+    "locator": "Julebukker i tidligere tider",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "686",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken av disse julekakene stekes tradisjonelt i et firkantet jern?",
+    "answer": "Goro",
+    "options": [
+      "Goro",
+      "Smultring",
+      "Sandkake",
+      "Peppernøtt"
+    ],
+    "source": "cakes",
+    "locator": "Jernstekte kaker",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "687",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken av disse julekakene stekes tradisjonelt i varmt fett?",
+    "answer": "Fattigmann",
+    "options": [
+      "Fattigmann",
+      "Krumkake",
+      "Berlinerkrans",
+      "Sirupssnipp"
+    ],
+    "source": "cakes",
+    "locator": "Smultstekte kaker",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "688",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket dyr forbindes vanligvis med det tradisjonelle matfettet smult?",
+    "answer": "Gris",
+    "options": [
+      "Gris",
+      "Høne",
+      "Sau",
+      "Geit"
+    ],
+    "source": "cakes",
+    "locator": "Smultstekte kaker",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "689",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken kornsort ble opprinnelig brukt i det hevede julebrødet med tørket frukt?",
+    "answer": "Rug",
+    "options": [
+      "Rug",
+      "Havre",
+      "Ris",
+      "Mais"
+    ],
+    "source": "cakes",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "690",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvem utga i 1846 en kokebok med småkaker beregnet som tilbehør til syltetøy?",
+    "answer": "Hanna Winsnes",
+    "options": [
+      "Hanna Winsnes",
+      "Henriette Schønberg Erken",
+      "Ingrid Espelid Hovig",
+      "Margit Dale"
+    ],
+    "source": "cakes",
+    "locator": "Ovnsbakte kaker",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "691",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva heter den nederlandske figuren som ble forløper til Santa Claus?",
+    "answer": "Sinterklaas",
+    "options": [
+      "Sinterklaas",
+      "Krampus",
+      "Jack Frost",
+      "Father Time"
+    ],
+    "source": "santa",
+    "locator": "Sinterklaas",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "692",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket selskap brukte Haddon Sundbloms julenisseillustrasjoner i en kampanje fra 1931?",
+    "answer": "Coca-Cola",
+    "options": [
+      "Coca-Cola",
+      "Pepsi",
+      "Nestlé",
+      "Heinz"
+    ],
+    "source": "santa",
+    "locator": "Santa Claus",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "693",
+    "category": 0,
+    "difficulty": 1,
+    "question": "På hvilken dato feires Sinterklaas ifølge artikkelen?",
+    "answer": "6. desember",
+    "options": [
+      "6. desember",
+      "13. desember",
+      "24. desember",
+      "31. desember"
+    ],
+    "source": "santa",
+    "locator": "Sinterklaas",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "694",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hva satte tyske barn opprinnelig i vinduet før Nikolaus-gavene kom?",
+    "answer": "Et lite skip",
+    "options": [
+      "Et lite skip",
+      "En lykt",
+      "En kurv med epler",
+      "Et lite juletre"
+    ],
+    "source": "santa",
+    "locator": "Nikolaus-tradisjonen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "695",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva het reklametegneren som utformet den kjente Coca-Cola-nissen i 1931?",
+    "answer": "Haddon Sundblom",
+    "options": [
+      "Haddon Sundblom",
+      "Norman Rockwell",
+      "Thomas Nast",
+      "John Tenniel"
+    ],
+    "source": "santa",
+    "locator": "Santa Claus",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "696",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Fra hvilket land stammer julekalenderen opprinnelig?",
+    "answer": "Tyskland",
+    "options": [
+      "Tyskland",
+      "Norge",
+      "Spania",
+      "Storbritannia"
+    ],
+    "source": "calendar",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "697",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Etter hvilken historisk hendelse ble julekalendere vanlige i Norge?",
+    "answer": "Andre verdenskrig",
+    "options": [
+      "Andre verdenskrig",
+      "Unionsoppløsningen i 1905",
+      "Første verdenskrig",
+      "OL i Oslo 1952"
+    ],
+    "source": "calendar",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "698",
+    "category": 0,
+    "difficulty": 2,
+    "question": "I hvilket år startet norske julekalendere på TV?",
+    "answer": "1979",
+    "options": [
+      "1979",
+      "1969",
+      "1989",
+      "1999"
+    ],
+    "source": "calendar",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "699",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva brukes vanligvis til å lage hvit dekor på pepperkaker?",
+    "answer": "Melisglasur",
+    "options": [
+      "Melisglasur",
+      "Ketchup",
+      "Rømme",
+      "Smør"
+    ],
+    "source": "pepper",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "700",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken av disse smakstilsetningene er et typisk krydder i pepperkaker?",
+    "answer": "Nellik",
+    "options": [
+      "Nellik",
+      "Dill",
+      "Basilikum",
+      "Estragon"
+    ],
+    "source": "pepper",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "701",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken tørket frukt serveres ofte sammen med gløgg?",
+    "answer": "Rosiner",
+    "options": [
+      "Rosiner",
+      "Tørkede bananer",
+      "Svisker",
+      "Tørkede fiken"
+    ],
+    "source": "glogg",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "702",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Fra hvilket språk stammer ordet gløgg?",
+    "answer": "Svensk",
+    "options": [
+      "Svensk",
+      "Tysk",
+      "Fransk",
+      "Latin"
+    ],
+    "source": "glogg",
+    "locator": "Faktaboks: Etymologi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "703",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken gresk lege ga navn til middelalderens krydrede vindrikk Hipocras?",
+    "answer": "Hippokrates",
+    "options": [
+      "Hippokrates",
+      "Galen",
+      "Aristoteles",
+      "Pythagoras"
+    ],
+    "source": "glogg",
+    "locator": "Historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "704",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken grønnsak brukes i den tradisjonelle stappen til pinnekjøtt?",
+    "answer": "Kålrot",
+    "options": [
+      "Kålrot",
+      "Agurk",
+      "Tomat",
+      "Brokkoli"
+    ],
+    "source": "pinne",
+    "locator": "Tilbehør",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "705",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket annet navn brukes om pinnekjøtt?",
+    "answer": "Saueribbe",
+    "options": [
+      "Saueribbe",
+      "Svinekam",
+      "Kalvestek",
+      "Lammelår"
+    ],
+    "source": "pinne",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "706",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken tørket frukt brukes ofte som pynt på lussekatter?",
+    "answer": "Rosiner",
+    "options": [
+      "Rosiner",
+      "Dadler",
+      "Aprikos",
+      "Fiken"
+    ],
+    "source": "lussekatter",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "707",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket rimeligere krydder brukes av noen i stedet for safran for å gi lussekattene gul farge?",
+    "answer": "Gurkemeie",
+    "options": [
+      "Gurkemeie",
+      "Kardemomme",
+      "Nellik",
+      "Koriander"
+    ],
+    "source": "lussekatter",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "708",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilket av disse navnene brukes om en tradisjonell variant av lussekattens form?",
+    "answer": "Prestens hår",
+    "options": [
+      "Prestens hår",
+      "Biskopens stav",
+      "Kongens krone",
+      "Engelens vinge"
+    ],
+    "source": "lussekatter",
+    "locator": "Form og variasjoner",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "709",
+    "category": 0,
+    "difficulty": 0,
+    "question": "I hvilken by blir Jesus født ifølge juleevangeliet?",
+    "answer": "Betlehem",
+    "options": [
+      "Betlehem",
+      "Nasaret",
+      "Jerusalem",
+      "Roma"
+    ],
+    "source": "gospel",
+    "locator": "Lukas 2,1–20",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "710",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken by reiste Josef fra ifølge juleevangeliet?",
+    "answer": "Nasaret",
+    "options": [
+      "Nasaret",
+      "Betlehem",
+      "Jeriko",
+      "Damaskus"
+    ],
+    "source": "gospel",
+    "locator": "Lukas 2,1–20",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "711",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilken romersk keiser nevnes i begynnelsen av juleevangeliet?",
+    "answer": "Augustus",
+    "options": [
+      "Augustus",
+      "Nero",
+      "Trajan",
+      "Hadrian"
+    ],
+    "source": "gospel",
+    "locator": "Lukas 2,1–20",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "712",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvem var landshøvding i Syria ifølge innledningen til juleevangeliet?",
+    "answer": "Kvirinius",
+    "options": [
+      "Kvirinius",
+      "Pilatus",
+      "Felix",
+      "Festus"
+    ],
+    "source": "gospel",
+    "locator": "Lukas 2,1–20",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "713",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvem har alle stemmene i den klassiske norske dubbingen av Tre nøtter til Askepott?",
+    "answer": "Knut Risan",
+    "options": [
+      "Knut Risan",
+      "Arve Opsahl",
+      "Harald Heide-Steen jr.",
+      "Rolv Wesenlund"
+    ],
+    "source": "askepott",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "714",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken norsk artist spilte Askepott i nyinnspillingen fra 2021?",
+    "answer": "Astrid S",
+    "options": [
+      "Astrid S",
+      "Sigrid",
+      "AURORA",
+      "Maria Mena"
+    ],
+    "source": "askepott",
+    "locator": "Filmmusikken",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "715",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem regisserte den klassiske filmen Tre nøtter til Askepott?",
+    "answer": "Václav Vorlíček",
+    "options": [
+      "Václav Vorlíček",
+      "Miloš Forman",
+      "Jiří Menzel",
+      "Jan Svěrák"
+    ],
+    "source": "askepott",
+    "locator": "Faktaboks: Regissør",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "716",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvem skrev eventyret som den klassiske Tre nøtter til Askepott bygger på?",
+    "answer": "Božena Němcová",
+    "options": [
+      "Božena Němcová",
+      "Astrid Lindgren",
+      "Selma Lagerlöf",
+      "Karen Blixen"
+    ],
+    "source": "askepott",
+    "locator": "Faktaboks: Basert på",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "717",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvem spilte Sonja i filmatiseringen av Reisen til julestjernen fra 1976?",
+    "answer": "Hanne Krogh",
+    "options": [
+      "Hanne Krogh",
+      "Wenche Myhre",
+      "Anita Skorgan",
+      "Sissel Kyrkjebø"
+    ],
+    "source": "julestjerne",
+    "locator": "Bildebeskrivelse, filmatisering 1976",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "718",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvem regisserte filmversjonen av Reisen til julestjernen fra 2012?",
+    "answer": "Nils Gaup",
+    "options": [
+      "Nils Gaup",
+      "Erik Skjoldbjærg",
+      "Joachim Trier",
+      "Bent Hamer"
+    ],
+    "source": "julestjerne",
+    "locator": "Filmatiseringer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "719",
+    "category": 3,
+    "difficulty": 2,
+    "question": "I hvilket år kom den første filmatiseringen av Reisen til julestjernen?",
+    "answer": "1976",
+    "options": [
+      "1976",
+      "1966",
+      "1986",
+      "1996"
+    ],
+    "source": "julestjerne",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "720",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvem skrev fortellingen som filmen Tante Pose bygger på?",
+    "answer": "Gabriel Scott",
+    "options": [
+      "Gabriel Scott",
+      "Johan Falkberget",
+      "Alexander Kielland",
+      "Sigrid Undset"
+    ],
+    "source": "pose",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "721",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem spilte tittelrollen i filmen Tante Pose?",
+    "answer": "Henny Skjønberg",
+    "options": [
+      "Henny Skjønberg",
+      "Wenche Foss",
+      "Aud Schønemann",
+      "Liv Ullmann"
+    ],
+    "source": "pose",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "722",
+    "category": 3,
+    "difficulty": 3,
+    "question": "I hvilket år hadde Tante Pose sin fjernsynspremiere på NRK?",
+    "answer": "1970",
+    "options": [
+      "1970",
+      "1960",
+      "1980",
+      "1990"
+    ],
+    "source": "pose",
+    "locator": "Om filmen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "723",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hva ga guttekoret Sølvguttene navnet sitt?",
+    "answer": "Sølvfargede drakter",
+    "options": [
+      "Sølvfargede drakter",
+      "Sølvpokaler",
+      "En sølvsmed som sponset koret",
+      "Sølvgruven på Kongsberg"
+    ],
+    "source": "solvgutt",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "724",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Fra hvilket år har Sølvguttene sunget julen inn på NRK-TV ifølge leksikonet?",
+    "answer": "1966",
+    "options": [
+      "1966",
+      "1956",
+      "1976",
+      "1986"
+    ],
+    "source": "solvgutt",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "725",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvem komponerte musikken til balletten Nøtteknekkeren?",
+    "answer": "Pjotr Tsjajkovskij",
+    "options": [
+      "Pjotr Tsjajkovskij",
+      "Ludwig van Beethoven",
+      "Edvard Grieg",
+      "Wolfgang Amadeus Mozart"
+    ],
+    "source": "nutcracker",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "726",
+    "category": 3,
+    "difficulty": 3,
+    "question": "I hvilken by ble balletten Nøtteknekkeren oppført første gang i 1892?",
+    "answer": "St. Petersburg",
+    "options": [
+      "St. Petersburg",
+      "Moskva",
+      "Wien",
+      "Paris"
+    ],
+    "source": "nutcracker",
+    "locator": "Innledning – urpremiere i 1892",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2,
+    "revisionNote": "Replaced potentially disputed librettist attribution; stable ID retained."
+  },
+  {
+    "id": "727",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken norsk komponist skrev I Dovregubbens hall?",
+    "answer": "Edvard Grieg",
+    "options": [
+      "Edvard Grieg",
+      "Ole Bull",
+      "Johan Svendsen",
+      "Harald Sæverud"
+    ],
+    "source": "grieg",
+    "locator": "Utvalgte verk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "728",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hva heter hjemmet til Edvard og Nina Grieg i Bergen?",
+    "answer": "Troldhaugen",
+    "options": [
+      "Troldhaugen",
+      "Aulestad",
+      "Bjerkebæk",
+      "Polhøgda"
+    ],
+    "source": "grieg",
+    "locator": "Innledning og biografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "729",
+    "category": 3,
+    "difficulty": 1,
+    "question": "I hvilken tysk by studerte Edvard Grieg fra 1858?",
+    "answer": "Leipzig",
+    "options": [
+      "Leipzig",
+      "Berlin",
+      "München",
+      "Hamburg"
+    ],
+    "source": "grieg",
+    "locator": "Biografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "730",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilket opusnummer har Griegs klaverkonsert i a-moll?",
+    "answer": "16",
+    "options": [
+      "16",
+      "23",
+      "40",
+      "55"
+    ],
+    "source": "grieg",
+    "locator": "Orkesterverker og konserter",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "731",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilket opusnummer har Griegs Fire Salmer?",
+    "answer": "74",
+    "options": [
+      "74",
+      "54",
+      "34",
+      "14"
+    ],
+    "source": "grieg",
+    "locator": "Kor",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "732",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilket land var Norge i union med frem til 1905?",
+    "answer": "Sverige",
+    "options": [
+      "Sverige",
+      "Danmark",
+      "Island",
+      "Finland"
+    ],
+    "source": "norhistory",
+    "locator": "1905",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "733",
+    "category": 2,
+    "difficulty": 0,
+    "question": "På hvilket sted ble den norske Grunnloven vedtatt i 1814?",
+    "answer": "Eidsvoll",
+    "options": [
+      "Eidsvoll",
+      "Bergen",
+      "Trondheim",
+      "Stavanger"
+    ],
+    "source": "norhistory",
+    "locator": "1814",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "734",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilket år fikk norske kvinner alminnelig stemmerett?",
+    "answer": "1913",
+    "options": [
+      "1913",
+      "1905",
+      "1920",
+      "1930"
+    ],
+    "source": "norhistory",
+    "locator": "1913",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "735",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilket internasjonalt forsvarssamarbeid sluttet Norge seg til i 1949?",
+    "answer": "NATO",
+    "options": [
+      "NATO",
+      "Warszawapakten",
+      "EU",
+      "Nordisk råd"
+    ],
+    "source": "norhistory",
+    "locator": "1949",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "736",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hva sa flertallet i den norske folkeavstemningen om EF-medlemskap i 1972?",
+    "answer": "Nei",
+    "options": [
+      "Nei",
+      "Ja",
+      "Avstemningen endte uavgjort",
+      "Avstemningen ble avlyst"
+    ],
+    "source": "norhistory",
+    "locator": "1972",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "737",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilken politisk styreform regnes som innført i Norge i 1884?",
+    "answer": "Parlamentarismen",
+    "options": [
+      "Parlamentarismen",
+      "Eneveldet",
+      "Republikken",
+      "Føderalismen"
+    ],
+    "source": "norhistory",
+    "locator": "1884",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "738",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hva heter unionen mellom Norge, Sverige og Danmark som ble etablert i 1397?",
+    "answer": "Kalmarunionen",
+    "options": [
+      "Kalmarunionen",
+      "Kielunionen",
+      "Hanseforbundet",
+      "Nordunionen"
+    ],
+    "source": "norhistory",
+    "locator": "1397",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "739",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilken norsk institusjon ble opprettet i 1816?",
+    "answer": "Norges Bank",
+    "options": [
+      "Norges Bank",
+      "Norges Røde Kors",
+      "Norges idrettsforbund",
+      "Statistisk sentralbyrå"
+    ],
+    "source": "norhistory",
+    "locator": "1816",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "740",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hva heter freden der Danmark-Norge måtte avstå Jämtland og Herjedalen?",
+    "answer": "Brömsebrofreden",
+    "options": [
+      "Brömsebrofreden",
+      "Roskilde-freden",
+      "Kielfreden",
+      "Westfalerfreden"
+    ],
+    "source": "norhistory",
+    "locator": "1645",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2,
+    "reserve": true
+  },
+  {
+    "id": "741",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvilken konge innførte eneveldet i Danmark-Norge i 1660?",
+    "answer": "Frederik III",
+    "options": [
+      "Frederik III",
+      "Christian IV",
+      "Frederik V",
+      "Christian V"
+    ],
+    "source": "norhistory",
+    "locator": "1660",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2,
+    "reserve": true
+  },
+  {
+    "id": "742",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hva het faren til Magnus som arbeidet for å få sønnen kronet?",
+    "answer": "Erling Skakke",
+    "options": [
+      "Erling Skakke",
+      "Sverre Sigurdsson",
+      "Håkon Håkonsson",
+      "Sigurd Jorsalfare"
+    ],
+    "source": "norhistory",
+    "locator": "1163",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2,
+    "reserve": true
+  },
+  {
+    "id": "743",
+    "category": 2,
+    "difficulty": 3,
+    "question": "Hvor ble Norges første erkebispesete opprettet?",
+    "answer": "Nidaros",
+    "options": [
+      "Nidaros",
+      "Bergen",
+      "Oslo",
+      "Stavanger"
+    ],
+    "source": "norhistory",
+    "locator": "1152/1153",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2,
+    "reserve": true
+  },
+  {
+    "id": "744",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvor mange minutter varer ordinær spilletid i en seniorfotballkamp uten tilleggstid?",
+    "answer": "90",
+    "options": [
+      "90",
+      "60",
+      "80",
+      "120"
+    ],
+    "source": "football",
+    "locator": "Spilletid",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "745",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hva kalles det når en spiller setter ballen i eget mål?",
+    "answer": "Selvmål",
+    "options": [
+      "Selvmål",
+      "Offside",
+      "Hjørnespark",
+      "Innkast"
+    ],
+    "source": "football",
+    "locator": "Mål",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "746",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor mye av ballen må passere mållinjen for at et mål skal godkjennes?",
+    "answer": "Hele ballen",
+    "options": [
+      "Hele ballen",
+      "Halve ballen",
+      "En fjerdedel",
+      "Bare en liten del"
+    ],
+    "source": "football",
+    "locator": "Mål",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "747",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilket land vokste moderne fotball frem?",
+    "answer": "England",
+    "options": [
+      "England",
+      "Brasil",
+      "Italia",
+      "Argentina"
+    ],
+    "source": "football",
+    "locator": "Moderne fotball",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "748",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hva kalles en uavgjort avslutning i sjakk?",
+    "answer": "Remis",
+    "options": [
+      "Remis",
+      "Rokade",
+      "Sjakk matt",
+      "Gambit"
+    ],
+    "source": "chess",
+    "locator": "Resultat",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "749",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvilke to brikker flyttes ved rokade?",
+    "answer": "Konge og tårn",
+    "options": [
+      "Konge og tårn",
+      "Konge og løper",
+      "Dronning og springer",
+      "Tårn og bonde"
+    ],
+    "source": "chess",
+    "locator": "Brikkenes gang",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "750",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor mange poeng får hver spiller ved remis i en vanlig sjakkturnering?",
+    "answer": "Et halvt",
+    "options": [
+      "Et halvt",
+      "Ett",
+      "To",
+      "Null"
+    ],
+    "source": "chess",
+    "locator": "Resultat",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "751",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hva kalles stillingen der spilleren ikke står i sjakk, men ikke kan gjøre et lovlig trekk?",
+    "answer": "Patt",
+    "options": [
+      "Patt",
+      "Rokade",
+      "Gambit",
+      "En passant"
+    ],
+    "source": "chess",
+    "locator": "Resultat",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "752",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hva kalles spesialtrekket der en bonde slår en annen bonde som nettopp har gått to felt?",
+    "answer": "En passant",
+    "options": [
+      "En passant",
+      "Rokade",
+      "Patt",
+      "Sjakkskakk"
+    ],
+    "source": "chess",
+    "locator": "Brikkenes gang",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "753",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Etter hvor mange trekk fra hver spiller uten bondetrekk eller slag kan remis kreves etter femtirekksregelen?",
+    "answer": "50",
+    "options": [
+      "50",
+      "30",
+      "40",
+      "60"
+    ],
+    "source": "chess",
+    "locator": "Resultat",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "754",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvor mange minutter varer én ordinær omgang i seniorhåndball?",
+    "answer": "30",
+    "options": [
+      "30",
+      "20",
+      "40",
+      "45"
+    ],
+    "source": "handball",
+    "locator": "Spilletid",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "755",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvor mange meter fra mål ligger målfeltlinjen midt foran målet i håndball?",
+    "answer": "6",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "9"
+    ],
+    "source": "handball",
+    "locator": "Banen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "756",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor lang er en ordinær innendørs håndballbane?",
+    "answer": "40 meter",
+    "options": [
+      "40 meter",
+      "30 meter",
+      "50 meter",
+      "60 meter"
+    ],
+    "source": "handball",
+    "locator": "Banen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "757",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor bred er en ordinær innendørs håndballbane?",
+    "answer": "20 meter",
+    "options": [
+      "20 meter",
+      "15 meter",
+      "25 meter",
+      "30 meter"
+    ],
+    "source": "handball",
+    "locator": "Banen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "758",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvor bredt er et ordinært håndballmål?",
+    "answer": "3 meter",
+    "options": [
+      "3 meter",
+      "2 meter",
+      "4 meter",
+      "5 meter"
+    ],
+    "source": "handball",
+    "locator": "Banen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "759",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvor mange dommere leder normalt en håndballkamp ute på banen?",
+    "answer": "To",
+    "options": [
+      "To",
+      "Én",
+      "Tre",
+      "Fire"
+    ],
+    "source": "handball",
+    "locator": "Dommere",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "760",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hva er omkretsen for håndballen som brukes av mannlige seniorspillere ifølge leksikonet?",
+    "answer": "58–60 cm",
+    "options": [
+      "58–60 cm",
+      "54–56 cm",
+      "62–64 cm",
+      "48–50 cm"
+    ],
+    "source": "handball",
+    "locator": "Ball og bane",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "761",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvor mange spillere har hvert basketballag på banen samtidig i organisert spill?",
+    "answer": "Fem",
+    "options": [
+      "Fem",
+      "Fire",
+      "Seks",
+      "Sju"
+    ],
+    "source": "basketball",
+    "locator": "Lag",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "762",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvor mange poeng gir et vellykket straffekast i basketball?",
+    "answer": "Ett",
+    "options": [
+      "Ett",
+      "To",
+      "Tre",
+      "Fire"
+    ],
+    "source": "basketball",
+    "locator": "Scoringer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "763",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor lenge varer en ordinær periode i basketball etter FIBA-reglene?",
+    "answer": "10 minutter",
+    "options": [
+      "10 minutter",
+      "12 minutter",
+      "15 minutter",
+      "20 minutter"
+    ],
+    "source": "basketball",
+    "locator": "Tid",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "764",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor lang tid har et angripende lag normalt på å avfyre et skudd etter at skuddklokken starter?",
+    "answer": "24 sekunder",
+    "options": [
+      "24 sekunder",
+      "10 sekunder",
+      "30 sekunder",
+      "45 sekunder"
+    ],
+    "source": "basketball",
+    "locator": "Tid",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "765",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvor langt fra kurven ligger den ordinære trepoengslinjen etter FIBA-reglene utenom hjørnene?",
+    "answer": "6,75 meter",
+    "options": [
+      "6,75 meter",
+      "7,24 meter",
+      "5,50 meter",
+      "8,00 meter"
+    ],
+    "source": "basketball",
+    "locator": "Banen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "766",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hva er den innvendige diameteren på en basketballkurv ifølge leksikonet?",
+    "answer": "45 cm",
+    "options": [
+      "45 cm",
+      "35 cm",
+      "55 cm",
+      "65 cm"
+    ],
+    "source": "basketball",
+    "locator": "Banen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "767",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva heter Norges høyeste fjell?",
+    "answer": "Galdhøpiggen",
+    "options": [
+      "Galdhøpiggen",
+      "Glittertind",
+      "Snøhetta",
+      "Gaustatoppen"
+    ],
+    "source": "norgegeo",
+    "locator": "Vann- og landformer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "768",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva heter Norges største innsjø målt i areal?",
+    "answer": "Mjøsa",
+    "options": [
+      "Mjøsa",
+      "Røssvatnet",
+      "Femunden",
+      "Tyrifjorden"
+    ],
+    "source": "norgegeo",
+    "locator": "Vann- og landformer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "769",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva heter Norges lengste elv?",
+    "answer": "Glomma",
+    "options": [
+      "Glomma",
+      "Numedalslågen",
+      "Drammenselva",
+      "Tanaelva"
+    ],
+    "source": "norgegeo",
+    "locator": "Vann- og landformer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "770",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva heter den største øya langs fastlands-Norges kyst?",
+    "answer": "Hinnøya",
+    "options": [
+      "Hinnøya",
+      "Senja",
+      "Kvaløya",
+      "Andøya"
+    ],
+    "source": "norgegeo",
+    "locator": "Vann- og landformer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "771",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva heter den største isbreen på det norske hovedlandet?",
+    "answer": "Jostedalsbreen",
+    "options": [
+      "Jostedalsbreen",
+      "Svartisen",
+      "Folgefonna",
+      "Hardangerjøkulen"
+    ],
+    "source": "norgegeo",
+    "locator": "Vann- og landformer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "772",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva heter Norges lengste fjord?",
+    "answer": "Sognefjorden",
+    "options": [
+      "Sognefjorden",
+      "Hardangerfjorden",
+      "Oslofjorden",
+      "Trondheimsfjorden"
+    ],
+    "source": "norgegeo",
+    "locator": "Vann- og landformer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "773",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva heter Norges dypeste innsjø?",
+    "answer": "Hornindalsvatnet",
+    "options": [
+      "Hornindalsvatnet",
+      "Mjøsa",
+      "Tinnsjå",
+      "Salsvatnet"
+    ],
+    "source": "norgegeo",
+    "locator": "Vann- og landformer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "774",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hvor høyt over havet ligger toppen av Galdhøpiggen?",
+    "answer": "2469 meter",
+    "options": [
+      "2469 meter",
+      "2405 meter",
+      "2286 meter",
+      "2612 meter"
+    ],
+    "source": "norgegeo",
+    "locator": "Vann- og landformer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "775",
+    "category": 1,
+    "difficulty": 3,
+    "question": "Hvor dyp er Sognefjorden ifølge leksikonets oversikt?",
+    "answer": "1303 meter",
+    "options": [
+      "1303 meter",
+      "903 meter",
+      "1603 meter",
+      "2103 meter"
+    ],
+    "source": "norgegeo",
+    "locator": "Vann- og landformer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2,
+    "reserve": true
+  },
+  {
+    "id": "776",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hvilket verdenshav har størst areal?",
+    "answer": "Stillehavet",
+    "options": [
+      "Stillehavet",
+      "Atlanterhavet",
+      "Indiahavet",
+      "Polhavet"
+    ],
+    "source": "ocean",
+    "locator": "De fem verdenshavene",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "777",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hvilket verdenshav er nest størst i areal?",
+    "answer": "Atlanterhavet",
+    "options": [
+      "Atlanterhavet",
+      "Indiahavet",
+      "Sørishavet",
+      "Polhavet"
+    ],
+    "source": "ocean",
+    "locator": "De fem verdenshavene",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "778",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hvilket verdenshav er minst av de fem etter vanlig geografisk inndeling?",
+    "answer": "Polhavet",
+    "options": [
+      "Polhavet",
+      "Sørishavet",
+      "Indiahavet",
+      "Atlanterhavet"
+    ],
+    "source": "ocean",
+    "locator": "De fem verdenshavene",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "779",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hvilken breddegrad brukes vanligvis som nordgrense for Sørishavet?",
+    "answer": "60° sør",
+    "options": [
+      "60° sør",
+      "50° sør",
+      "70° sør",
+      "80° sør"
+    ],
+    "source": "ocean",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "780",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilket underlag tilbringer isbjørnen mye av livet på?",
+    "answer": "Havisen",
+    "options": [
+      "Havisen",
+      "Sanddyner",
+      "Regnskogbunnen",
+      "Tundraens elvebredder"
+    ],
+    "source": "polar",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "781",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hvilken farge har isbjørnens snute?",
+    "answer": "Svart",
+    "options": [
+      "Svart",
+      "Rosa",
+      "Hvit",
+      "Rød"
+    ],
+    "source": "polar",
+    "locator": "Hode og tenner",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "782",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Omtrent hvor gamle er isbjørnungene når de slutter å følge moren, ifølge leksikonets bildebeskrivelse?",
+    "answer": "2,5 år",
+    "options": [
+      "2,5 år",
+      "6 måneder",
+      "5 år",
+      "8 år"
+    ],
+    "source": "polar",
+    "locator": "Forplantning og livsløp",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "783",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hva er det vitenskapelige navnet på isbjørn?",
+    "answer": "Ursus maritimus",
+    "options": [
+      "Ursus maritimus",
+      "Ursus arctos",
+      "Ursus americanus",
+      "Ailuropoda melanoleuca"
+    ],
+    "source": "polar",
+    "locator": "Faktaboks: Vitenskapelig navn",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2,
+    "reserve": true
+  },
+  {
+    "id": "784",
+    "category": 5,
+    "difficulty": 1,
+    "question": "I hvilken del av jordens atmosfære oppstår nordlyset?",
+    "answer": "Den øvre polare atmosfæren",
+    "options": [
+      "Den øvre polare atmosfæren",
+      "Ved havoverflaten",
+      "I den nedre troposfæren",
+      "I jordens indre"
+    ],
+    "source": "aurora",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "785",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Omtrent hvor lavt kan nordlys opptre ifølge leksikonets innledning?",
+    "answer": "80 kilometer over bakken",
+    "options": [
+      "80 kilometer over bakken",
+      "8 kilometer over bakken",
+      "800 kilometer over bakken",
+      "8000 kilometer over bakken"
+    ],
+    "source": "aurora",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2
+  },
+  {
+    "id": "786",
+    "category": 5,
+    "difficulty": 3,
+    "question": "Hvilken norsk forsker foretok de første systematiske undersøkelsene av nordlysspekteret?",
+    "answer": "Lars Vegard",
+    "options": [
+      "Lars Vegard",
+      "Kristian Birkeland",
+      "Carl Størmer",
+      "Vilhelm Bjerknes"
+    ],
+    "source": "aurora",
+    "locator": "Farge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 2,
+    "reserve": true
+  },
+  {
+    "id": "787",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva fulgte de vise menn på reisen til Jesusbarnet ifølge Matteusevangeliet?",
+    "answer": "En stjerne",
+    "options": [
+      "En stjerne",
+      "En regnbue",
+      "En komet i en drøm",
+      "En sky"
+    ],
+    "source": "kings3",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "788",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken av disse gavene forbindes med de vise menn?",
+    "answer": "Myrra",
+    "options": [
+      "Myrra",
+      "Sølv",
+      "Kanel",
+      "Silke"
+    ],
+    "source": "kings3",
+    "locator": "Tradisjoner og betydning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "789",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket evangelium forteller om de vise menn fra øst?",
+    "answer": "Matteus",
+    "options": [
+      "Matteus",
+      "Markus",
+      "Lukas",
+      "Johannes"
+    ],
+    "source": "kings3",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "790",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hva heter de vise menn ifølge den tradisjonelle navnelisten?",
+    "answer": "Kaspar, Melkior og Baltasar",
+    "options": [
+      "Kaspar, Melkior og Baltasar",
+      "Peter, Paulus og Johannes",
+      "Moses, Aron og Josva",
+      "Abraham, Isak og Jakob"
+    ],
+    "source": "kings3",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "791",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvor mange vise menn oppgir Matteusevangeliet at det var?",
+    "answer": "Antallet er ikke oppgitt",
+    "options": [
+      "Antallet er ikke oppgitt",
+      "Tre",
+      "Fire",
+      "Tolv"
+    ],
+    "source": "kings3",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "792",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Fra hvilket århundre er de tradisjonelle navnene på de vise menn først kjent?",
+    "answer": "500-tallet",
+    "options": [
+      "500-tallet",
+      "100-tallet",
+      "900-tallet",
+      "1200-tallet"
+    ],
+    "source": "kings3",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "793",
+    "category": 0,
+    "difficulty": 3,
+    "question": "I hvilken by ligger relikvieskrinet som ifølge tradisjonen inneholder levningene etter de vise menn?",
+    "answer": "Köln",
+    "options": [
+      "Köln",
+      "Wien",
+      "Praha",
+      "Roma"
+    ],
+    "source": "kings3",
+    "locator": "Tradisjoner og betydning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "794",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken keiser forbindes med overføringen av de angivelige levningene fra Milano i 1164?",
+    "answer": "Fredrik Barbarossa",
+    "options": [
+      "Fredrik Barbarossa",
+      "Karl den store",
+      "Otto I",
+      "Henrik IV"
+    ],
+    "source": "kings3",
+    "locator": "Tradisjoner og betydning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "795",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva heter det norske middelalderteppet med scener fra fortellingen om de vise menn?",
+    "answer": "Høylandteppet",
+    "options": [
+      "Høylandteppet",
+      "Baldisholteppet",
+      "Osebergteppet",
+      "Bayørteppet"
+    ],
+    "source": "kings3",
+    "locator": "De hellige tre konger i kunsten",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "796",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvem skrev Julekveldsvisa?",
+    "answer": "Alf Prøysen",
+    "options": [
+      "Alf Prøysen",
+      "Evert Taube",
+      "Erik Bye",
+      "Bjørnstjerne Bjørnson"
+    ],
+    "source": "songs",
+    "locator": "Folkemusikk og visesang",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "797",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken artist ga ut All I Want for Christmas Is You i 1994?",
+    "answer": "Mariah Carey",
+    "options": [
+      "Mariah Carey",
+      "Madonna",
+      "Céline Dion",
+      "Whitney Houston"
+    ],
+    "source": "songs",
+    "locator": "Populærmusikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "798",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvem skrev teksten til Det lyser i stille grender?",
+    "answer": "Jakob Sande",
+    "options": [
+      "Jakob Sande",
+      "Arne Garborg",
+      "Olav H. Hauge",
+      "Henrik Wergeland"
+    ],
+    "source": "songs",
+    "locator": "Folkemusikk og visesang",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "799",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken norsk artist ga ut Home for Christmas i 2010?",
+    "answer": "Maria Mena",
+    "options": [
+      "Maria Mena",
+      "Sissel Kyrkjebø",
+      "Lene Marlin",
+      "Sigrid"
+    ],
+    "source": "songs",
+    "locator": "Populærmusikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "800",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken sanger ga ut julealbumet Glade jul i 1987?",
+    "answer": "Sissel Kyrkjebø",
+    "options": [
+      "Sissel Kyrkjebø",
+      "Wenche Myhre",
+      "Anita Skorgan",
+      "Benedicte Adrian"
+    ],
+    "source": "songs",
+    "locator": "Julealbum",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "801",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvem står bak julealbumet Vårres jul?",
+    "answer": "Hans Rotmo",
+    "options": [
+      "Hans Rotmo",
+      "Halvdan Sivertsen",
+      "Jan Eggum",
+      "Åge Aleksandersen"
+    ],
+    "source": "songs",
+    "locator": "Julealbum",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "802",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilken høytid ble Händels Messias opprinnelig skrevet for?",
+    "answer": "Påske",
+    "options": [
+      "Påske",
+      "Jul",
+      "Pinse",
+      "Allehelgensdag"
+    ],
+    "source": "songs",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "803",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvor mange kantater består Bachs Juleoratorium av?",
+    "answer": "Seks",
+    "options": [
+      "Seks",
+      "Fire",
+      "Åtte",
+      "Tolv"
+    ],
+    "source": "songs",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "804",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvem skrev teksten til Mitt hjerte alltid vanker?",
+    "answer": "Hans Adolph Brorson",
+    "options": [
+      "Hans Adolph Brorson",
+      "Thomas Kingo",
+      "Petter Dass",
+      "N. F. S. Grundtvig"
+    ],
+    "source": "songs",
+    "locator": "Folkemusikk og visesang",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "805",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken biskop skrev adventsalmen Folkefrelser til oss kom på 300-tallet?",
+    "answer": "Ambrosius av Milano",
+    "options": [
+      "Ambrosius av Milano",
+      "Augustin av Hippo",
+      "Nikolaus av Myra",
+      "Gregor den store"
+    ],
+    "source": "songs",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "806",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken norsk pianist ga ut It's Snowing on My Piano i 1997?",
+    "answer": "Bugge Wesseltoft",
+    "options": [
+      "Bugge Wesseltoft",
+      "Ketil Bjørnstad",
+      "Leif Ove Andsnes",
+      "Tord Gustavsen"
+    ],
+    "source": "songs",
+    "locator": "Julealbum",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "807",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken farge forbindes tradisjonelt med advent i kirken?",
+    "answer": "Lilla",
+    "options": [
+      "Lilla",
+      "Oransje",
+      "Turkis",
+      "Rosa"
+    ],
+    "source": "decor",
+    "locator": "Adventsstakene",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "808",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva setter mange på graver på julaften?",
+    "answer": "Lys",
+    "options": [
+      "Lys",
+      "Ballonger",
+      "Julegaver",
+      "Flaggstenger"
+    ],
+    "source": "decor",
+    "locator": "Lys på graven",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "809",
+    "category": 0,
+    "difficulty": 1,
+    "question": "I hvilken del av 1800-tallet ble pyntede juletrær vanlige i Norge?",
+    "answer": "Andre halvdel",
+    "options": [
+      "Andre halvdel",
+      "Første tiår",
+      "1820-årene",
+      "1830-årene"
+    ],
+    "source": "decor",
+    "locator": "Juletreet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "810",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hva kaltes tradisjonen med å tegne eller skjære geometriske mønstre på vegger til jul?",
+    "answer": "Kroting",
+    "options": [
+      "Kroting",
+      "Rosemaling",
+      "Smiing",
+      "Tæging"
+    ],
+    "source": "decor",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "811",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilket redskap markerer tjuende dag jul på mange primstaver?",
+    "answer": "Sopelime",
+    "options": [
+      "Sopelime",
+      "Hammer",
+      "Ljå",
+      "Saks"
+    ],
+    "source": "decor",
+    "locator": "Avslutningen på julen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "812",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Frem til hvilket år var helligtrekongersdag en offentlig høytidsdag i Norge?",
+    "answer": "1770",
+    "options": [
+      "1770",
+      "1814",
+      "1905",
+      "1537"
+    ],
+    "source": "decor",
+    "locator": "Helligetrekongers lys",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "813",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvem er juleneket først og fremst beregnet på?",
+    "answer": "Fuglene",
+    "options": [
+      "Fuglene",
+      "Kattene",
+      "Hestene",
+      "Sauene"
+    ],
+    "source": "sheaf",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "814",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket av disse ordene er et annet navn på julenek?",
+    "answer": "Kornbånd",
+    "options": [
+      "Kornbånd",
+      "Vedkubbe",
+      "Granris",
+      "Julekrans"
+    ],
+    "source": "sheaf",
+    "locator": "Faktaboks",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "815",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvem malte Norsk juleskik fra 1846, der et julenek er plassert på stabburet?",
+    "answer": "Adolph Tidemand",
+    "options": [
+      "Adolph Tidemand",
+      "Hans Gude",
+      "Christian Krohg",
+      "Erik Werenskiold"
+    ],
+    "source": "sheaf",
+    "locator": "Varsler",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "816",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvem skrev om julenek i Norges Naturlige Historie fra 1753?",
+    "answer": "Erik Pontoppidan",
+    "options": [
+      "Erik Pontoppidan",
+      "Eilert Sundt",
+      "Peder Claussøn Friis",
+      "Gerhard Schøning"
+    ],
+    "source": "sheaf",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "817",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hva het den norske planteforedleren som bidro til å utvikle moderne julestjerner som potteplanter?",
+    "answer": "Thormod Hegg",
+    "options": [
+      "Thormod Hegg",
+      "Ivar Aasen",
+      "Carl von Linné",
+      "Christian Schou"
+    ],
+    "source": "poinsettia",
+    "locator": "Thormod Hegg",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "818",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva het julestjernesorten Thormod Hegg presenterte i 1967?",
+    "answer": "Annette Hegg",
+    "options": [
+      "Annette Hegg",
+      "Ingrid Hegg",
+      "Sofie Hegg",
+      "Marie Hegg"
+    ],
+    "source": "poinsettia",
+    "locator": "Thormod Hegg",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "819",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva er julestjernens vitenskapelige navn?",
+    "answer": "Euphorbia pulcherrima",
+    "options": [
+      "Euphorbia pulcherrima",
+      "Viscum album",
+      "Ilex aquifolium",
+      "Cyclamen persicum"
+    ],
+    "source": "poinsettia",
+    "locator": "Faktaboks",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "820",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken type mat var tillatt under den katolske førjulsfasten i Norge ifølge leksikonet?",
+    "answer": "Fisk",
+    "options": [
+      "Fisk",
+      "Svinekjøtt",
+      "Lammekjøtt",
+      "Storfe"
+    ],
+    "source": "food",
+    "locator": "Historikk – Faste i advent",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "821",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken landsdel har særlig sterk tradisjon for pinnekjøtt på julaften?",
+    "answer": "Vestlandet",
+    "options": [
+      "Vestlandet",
+      "Østlandet",
+      "Sørlandet",
+      "Svalbard"
+    ],
+    "source": "food",
+    "locator": "Regionale juletradisjoner",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "822",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilke områder forbindes med opphavet til fersk juletorsk som tradisjonsmat?",
+    "answer": "Sørlandet og Sør-Vestlandet",
+    "options": [
+      "Sørlandet og Sør-Vestlandet",
+      "Indre Østlandet",
+      "Finnmarksvidda",
+      "Nord-Trøndelag"
+    ],
+    "source": "food",
+    "locator": "Regionale juletradisjoner",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "823",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilken dato begynte førjulsfasten etter den eldre katolske ordningen omtalt i artikkelen?",
+    "answer": "1. desember",
+    "options": [
+      "1. desember",
+      "11. november",
+      "13. desember",
+      "20. desember"
+    ],
+    "source": "food",
+    "locator": "Historikk – Faste i advent",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "824",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken type innhold dominerer moderne norske julehefter?",
+    "answer": "Tegneserier",
+    "options": [
+      "Tegneserier",
+      "Kart",
+      "Oppskrifter",
+      "Lovtekster"
+    ],
+    "source": "comics",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "825",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken norsk tegneserie ble utviklet fra svenske 91:an Karlsson?",
+    "answer": "Stomperud",
+    "options": [
+      "Stomperud",
+      "Vangsgutane",
+      "Smørbukk",
+      "Tuss og Troll"
+    ],
+    "source": "comics",
+    "locator": "Juleheftene ankommer Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "826",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilken av disse nynorske tegneseriene begynte i 1938?",
+    "answer": "Smørbukk",
+    "options": [
+      "Smørbukk",
+      "Vangsgutane",
+      "Tuss og Troll",
+      "Ingeniør Knut Berg på eventyr"
+    ],
+    "source": "comics",
+    "locator": "Juleheftene ankommer Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "827",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva het det tidlige norske illustrerte julebladet som kom ut i 1883?",
+    "answer": "Juleaften",
+    "options": [
+      "Juleaften",
+      "Juleroser",
+      "Joletre",
+      "Jul i Finnmark"
+    ],
+    "source": "comics",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "828",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvem skapte tegneserien Nils og Blåmann?",
+    "answer": "Ivar Mauritz-Hansen",
+    "options": [
+      "Ivar Mauritz-Hansen",
+      "Jan Lunde",
+      "Kjell Aukrust",
+      "Fredrik Stabel"
+    ],
+    "source": "comics",
+    "locator": "Juleheftene ankommer Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "829",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva er det ifølge en kjent juletradisjon lov å gjøre under mistelteinen?",
+    "answer": "Kysse",
+    "options": [
+      "Kysse",
+      "Kaste snøball",
+      "Danse polka",
+      "Pakke inn gaver"
+    ],
+    "source": "mistle",
+    "locator": "Kyssing",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "830",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken farge har mistelteinens modne bær?",
+    "answer": "Hvit",
+    "options": [
+      "Hvit",
+      "Blå",
+      "Svart",
+      "Oransje"
+    ],
+    "source": "mistle",
+    "locator": "Beskrivelse",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "831",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Ved hvilken norsk fjord har mistelteinen tradisjonelt sin viktigste utbredelse?",
+    "answer": "Oslofjorden",
+    "options": [
+      "Oslofjorden",
+      "Varangerfjorden",
+      "Sognefjorden",
+      "Trondheimsfjorden"
+    ],
+    "source": "mistle",
+    "locator": "Utbredelse",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "832",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva er det vitenskapelige navnet på misteltein?",
+    "answer": "Viscum album",
+    "options": [
+      "Viscum album",
+      "Ilex aquifolium",
+      "Hedera helix",
+      "Euphorbia pulcherrima"
+    ],
+    "source": "mistle",
+    "locator": "Faktaboks",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "833",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva heter Norges største uregulerte innsjø?",
+    "answer": "Femunden",
+    "options": [
+      "Femunden",
+      "Mjøsa",
+      "Røssvatnet",
+      "Tyrifjorden"
+    ],
+    "source": "lakes",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "834",
+    "category": 1,
+    "difficulty": 1,
+    "question": "I hvilket fylke ligger Røssvatnet?",
+    "answer": "Nordland",
+    "options": [
+      "Nordland",
+      "Troms",
+      "Finnmark",
+      "Innlandet"
+    ],
+    "source": "lakes",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "835",
+    "category": 1,
+    "difficulty": 1,
+    "question": "I hvilket fylke ligger Tyrifjorden?",
+    "answer": "Buskerud",
+    "options": [
+      "Buskerud",
+      "Telemark",
+      "Vestland",
+      "Trøndelag"
+    ],
+    "source": "lakes",
+    "locator": "Norges største innsjøer – Tyrifjorden",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "836",
+    "category": 1,
+    "difficulty": 1,
+    "question": "I hvilket fylke ligger Snåsavatnet?",
+    "answer": "Trøndelag",
+    "options": [
+      "Trøndelag",
+      "Nordland",
+      "Agder",
+      "Rogaland"
+    ],
+    "source": "lakes",
+    "locator": "Norges største innsjøer – Snåsavatnet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "837",
+    "category": 1,
+    "difficulty": 1,
+    "question": "I hvilket fylke ligger Randsfjorden?",
+    "answer": "Innlandet",
+    "options": [
+      "Innlandet",
+      "Vestfold",
+      "Østfold",
+      "Troms"
+    ],
+    "source": "lakes",
+    "locator": "Norges største innsjøer – Randsfjorden",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "838",
+    "category": 1,
+    "difficulty": 2,
+    "question": "I hvilket fylke ligger Altevatnet?",
+    "answer": "Troms",
+    "options": [
+      "Troms",
+      "Nordland",
+      "Finnmark",
+      "Trøndelag"
+    ],
+    "source": "lakes",
+    "locator": "Norges største innsjøer – Altevatnet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "839",
+    "category": 1,
+    "difficulty": 2,
+    "question": "I hvilket fylke ligger Møsvatn?",
+    "answer": "Telemark",
+    "options": [
+      "Telemark",
+      "Vestland",
+      "Buskerud",
+      "Agder"
+    ],
+    "source": "lakes",
+    "locator": "Norges største innsjøer – Møsvatn",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "840",
+    "category": 1,
+    "difficulty": 2,
+    "question": "I hvilket fylke ligger Iešjávri?",
+    "answer": "Finnmark",
+    "options": [
+      "Finnmark",
+      "Troms",
+      "Nordland",
+      "Innlandet"
+    ],
+    "source": "lakes",
+    "locator": "Norges største innsjøer – Iešjávri",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "841",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hvilke to fylker ligger Blåsjø i?",
+    "answer": "Rogaland og Agder",
+    "options": [
+      "Rogaland og Agder",
+      "Telemark og Vestland",
+      "Trøndelag og Nordland",
+      "Buskerud og Innlandet"
+    ],
+    "source": "lakes",
+    "locator": "Norges største innsjøer – Blåsjø",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "842",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hvilke to fylker ligger Øyeren i?",
+    "answer": "Akershus og Østfold",
+    "options": [
+      "Akershus og Østfold",
+      "Vestfold og Telemark",
+      "Buskerud og Innlandet",
+      "Troms og Finnmark"
+    ],
+    "source": "lakes",
+    "locator": "Norges største innsjøer – Øyeren",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "843",
+    "category": 1,
+    "difficulty": 2,
+    "question": "I hvilket fylke ligger innsjøen Nisser?",
+    "answer": "Telemark",
+    "options": [
+      "Telemark",
+      "Nordland",
+      "Rogaland",
+      "Innlandet"
+    ],
+    "source": "lakes",
+    "locator": "Norges største innsjøer – Nisser",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "844",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hva heter Norges nasjonalsang?",
+    "answer": "Ja, vi elsker dette landet",
+    "options": [
+      "Ja, vi elsker dette landet",
+      "Sønner av Norge",
+      "Norge i rødt, hvitt og blått",
+      "Kongesangen"
+    ],
+    "source": "anthem",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "845",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilket år ble Ja, vi elsker fremført for første gang?",
+    "answer": "1864",
+    "options": [
+      "1864",
+      "1814",
+      "1905",
+      "1945"
+    ],
+    "source": "anthem",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "846",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem skrev barnesangen Vi ere en Nation vi med?",
+    "answer": "Henrik Wergeland",
+    "options": [
+      "Henrik Wergeland",
+      "Alf Prøysen",
+      "Henrik Ibsen",
+      "Johan Herman Wessel"
+    ],
+    "source": "anthem",
+    "locator": "Andre norske nasjonalsanger",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "847",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem skrev teksten til Sønner af Norge?",
+    "answer": "Henrik Anker Bjerregaard",
+    "options": [
+      "Henrik Anker Bjerregaard",
+      "Bjørnstjerne Bjørnson",
+      "Johan Nordahl Brun",
+      "Nordahl Grieg"
+    ],
+    "source": "anthem",
+    "locator": "Andre norske nasjonalsanger",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "848",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilken komponist skrev melodien til Sønner af Norge?",
+    "answer": "Christian Blom",
+    "options": [
+      "Christian Blom",
+      "Rikard Nordraak",
+      "Edvard Grieg",
+      "Ole Bull"
+    ],
+    "source": "anthem",
+    "locator": "Andre norske nasjonalsanger",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "849",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilket land var Norge i union med frem til 1814?",
+    "answer": "Danmark",
+    "options": [
+      "Danmark",
+      "Tyskland",
+      "Frankrike",
+      "Island"
+    ],
+    "source": "timeline",
+    "locator": "1905 og 1814",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "850",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilket land okkuperte Norge under andre verdenskrig?",
+    "answer": "Tyskland",
+    "options": [
+      "Tyskland",
+      "Italia",
+      "Storbritannia",
+      "Sovjetunionen"
+    ],
+    "source": "timeline",
+    "locator": "1940–1945",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "851",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilken internasjonal organisasjon var Norge med på å grunnlegge i 1945?",
+    "answer": "FN",
+    "options": [
+      "FN",
+      "EU",
+      "NATO",
+      "OECD"
+    ],
+    "source": "timeline",
+    "locator": "1945",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "852",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilken konge innledet en omfattende kristning av nordmennene mot slutten av 900-tallet?",
+    "answer": "Olav Tryggvason",
+    "options": [
+      "Olav Tryggvason",
+      "Magnus Lagabøte",
+      "Harald Hardråde",
+      "Eirik Blodøks"
+    ],
+    "source": "timeline",
+    "locator": "Slutten av 900-tallet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "853",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilket år fikk Norge sitt eget universitet?",
+    "answer": "1811",
+    "options": [
+      "1811",
+      "1789",
+      "1850",
+      "1905"
+    ],
+    "source": "timeline",
+    "locator": "1811",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "854",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilket år ble bilrasjoneringen opphevet i Norge?",
+    "answer": "1960",
+    "options": [
+      "1960",
+      "1945",
+      "1952",
+      "1972"
+    ],
+    "source": "timeline",
+    "locator": "1960",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "855",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem var Norges første kvinnelige statsminister?",
+    "answer": "Gro Harlem Brundtland",
+    "options": [
+      "Gro Harlem Brundtland",
+      "Erna Solberg",
+      "Kåre Willoch",
+      "Kirsti Kolle Grøndahl"
+    ],
+    "source": "timeline",
+    "locator": "1981",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "856",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilken stor trygdeordning fikk Norge lov om i 1967?",
+    "answer": "Folketrygden",
+    "options": [
+      "Folketrygden",
+      "Studielånet",
+      "Barnetrygden",
+      "Dagpengeordningen"
+    ],
+    "source": "timeline",
+    "locator": "1967",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "857",
+    "category": 2,
+    "difficulty": 2,
+    "question": "I hvilket år ble obligatorisk konfirmasjon innført i Danmark-Norge?",
+    "answer": "1736",
+    "options": [
+      "1736",
+      "1636",
+      "1836",
+      "1936"
+    ],
+    "source": "timeline",
+    "locator": "1736",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "858",
+    "category": 2,
+    "difficulty": 2,
+    "question": "I hvilket år kom loven om opprettelse av allmueskoler?",
+    "answer": "1739",
+    "options": [
+      "1739",
+      "1639",
+      "1839",
+      "1939"
+    ],
+    "source": "timeline",
+    "locator": "1739",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "859",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilke lover ga grunnlag for kommunalt selvstyre i 1837?",
+    "answer": "Formannskapslovene",
+    "options": [
+      "Formannskapslovene",
+      "Landsloven",
+      "Konventikkelplakaten",
+      "Grunnloven"
+    ],
+    "source": "timeline",
+    "locator": "1837",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "860",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilken sak førte til regjeringsskiftet i Norge i 1963?",
+    "answer": "Kings Bay-saken",
+    "options": [
+      "Kings Bay-saken",
+      "Alta-saken",
+      "EF-avstemningen",
+      "Konsulatsaken"
+    ],
+    "source": "timeline",
+    "locator": "1963",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "861",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem innledet sin omfattende legmannsvirksomhet i 1796?",
+    "answer": "Hans Nielsen Hauge",
+    "options": [
+      "Hans Nielsen Hauge",
+      "Hans Egede",
+      "Eilert Sundt",
+      "Johan Nordahl Brun"
+    ],
+    "source": "timeline",
+    "locator": "1796",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "862",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hva het Norges første sparebank?",
+    "answer": "Christiania Sparebank",
+    "options": [
+      "Christiania Sparebank",
+      "Bergens Privatbank",
+      "Trondhjems Sparebank",
+      "Drammens Sparebank"
+    ],
+    "source": "timeline",
+    "locator": "1822",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "863",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilket skandinavisk flyselskap ble dannet i 1951?",
+    "answer": "SAS",
+    "options": [
+      "SAS",
+      "Widerøe",
+      "Norwegian",
+      "Braathens"
+    ],
+    "source": "timeline",
+    "locator": "1951",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "864",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvor bred økonomisk sone opprettet Norge i 1977?",
+    "answer": "200 nautiske mil",
+    "options": [
+      "200 nautiske mil",
+      "12 nautiske mil",
+      "50 nautiske mil",
+      "100 nautiske mil"
+    ],
+    "source": "timeline",
+    "locator": "1977",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "865",
+    "category": 3,
+    "difficulty": 0,
+    "question": "I hvilken indisk by ligger hovedsetet for Bollywood?",
+    "answer": "Mumbai",
+    "options": [
+      "Mumbai",
+      "Delhi",
+      "Kolkata",
+      "Chennai"
+    ],
+    "source": "musical",
+    "locator": "Bollywood",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "866",
+    "category": 3,
+    "difficulty": 0,
+    "question": "I hvilken by ligger teatergaten Broadway?",
+    "answer": "New York",
+    "options": [
+      "New York",
+      "Chicago",
+      "Boston",
+      "Los Angeles"
+    ],
+    "source": "musical",
+    "locator": "Teatrale musikaler",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "867",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvem skapte musikkteateruniverset Kaptein Sabeltann?",
+    "answer": "Terje Formoe",
+    "options": [
+      "Terje Formoe",
+      "Thorbjørn Egner",
+      "Alf Prøysen",
+      "Kjell Aukrust"
+    ],
+    "source": "musical",
+    "locator": "I Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "868",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken av disse barnemusikalene er skrevet av Thorbjørn Egner?",
+    "answer": "Folk og røvere i Kardemomme by",
+    "options": [
+      "Folk og røvere i Kardemomme by",
+      "Fyrtøyet",
+      "Which Witch",
+      "Bør Børson jr."
+    ],
+    "source": "musical",
+    "locator": "I Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "869",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken regissør sto bak filmen Elvis fra 2022?",
+    "answer": "Baz Luhrmann",
+    "options": [
+      "Baz Luhrmann",
+      "James Cameron",
+      "Steven Spielberg",
+      "Peter Jackson"
+    ],
+    "source": "musical",
+    "locator": "Musikkfilm",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "870",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hva het duoen Ingrid Bjørnov og Benedicte Adrian dannet?",
+    "answer": "Dollie de Luxe",
+    "options": [
+      "Dollie de Luxe",
+      "Bobbysocks",
+      "ABBA",
+      "Charmed"
+    ],
+    "source": "musical",
+    "locator": "I Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "871",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken operamusikal av Ingrid Bjørnov og Benedicte Adrian hadde urpremiere i London i 1992?",
+    "answer": "Which Witch",
+    "options": [
+      "Which Witch",
+      "Cats",
+      "Evita",
+      "Chess"
+    ],
+    "source": "musical",
+    "locator": "I Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "872",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken musikal fra 1943 innledet samarbeidet mellom Richard Rodgers og Oscar Hammerstein II?",
+    "answer": "Oklahoma!",
+    "options": [
+      "Oklahoma!",
+      "Show Boat",
+      "My Fair Lady",
+      "Hair"
+    ],
+    "source": "musical",
+    "locator": "Tidlige scenemusikaler",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "873",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem regisserte Walk the Line fra 2005?",
+    "answer": "James Mangold",
+    "options": [
+      "James Mangold",
+      "Baz Luhrmann",
+      "Bryan Singer",
+      "Martin Scorsese"
+    ],
+    "source": "musical",
+    "locator": "Musikkfilm",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "874",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken komponist skrev musikken til Fyrtøyet fra 1960?",
+    "answer": "Bjarne Amdahl",
+    "options": [
+      "Bjarne Amdahl",
+      "Finn Ludt",
+      "Egil Monn-Iversen",
+      "Terje Formoe"
+    ],
+    "source": "musical",
+    "locator": "I Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "875",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem komponerte musikken til Trost i taklampa som musikal?",
+    "answer": "Finn Ludt",
+    "options": [
+      "Finn Ludt",
+      "Edvard Grieg",
+      "Kåre Kolberg",
+      "Ole Paus"
+    ],
+    "source": "musical",
+    "locator": "I Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "876",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken komponist står bak familiemusikalen Felix' fantastiske orkester?",
+    "answer": "Julian Berntzen",
+    "options": [
+      "Julian Berntzen",
+      "Julian Skar",
+      "Gisle Kverndokk",
+      "Mattias Luppichini"
+    ],
+    "source": "musical",
+    "locator": "I Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "877",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken musikal av Gisle Kverndokk og Øystein Wiik fikk sitt norske gjennombrudd ved Det Norske Teatret i 2003?",
+    "answer": "Frendelaus",
+    "options": [
+      "Frendelaus",
+      "Sofies verden",
+      "Vincent van Gogh",
+      "Farlige forbindelser"
+    ],
+    "source": "musical",
+    "locator": "I Norge",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "878",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvilket herrelandslag har vunnet fem VM-titler i fotball?",
+    "answer": "Brasil",
+    "options": [
+      "Brasil",
+      "Argentina",
+      "Italia",
+      "England"
+    ],
+    "source": "wcmen",
+    "locator": "Antall VM-seiere",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "879",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvem vant fotball-VM for menn i 1966?",
+    "answer": "England",
+    "options": [
+      "England",
+      "Brasil",
+      "Italia",
+      "Spania"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1966",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "880",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvem vant fotball-VM for menn i 2010?",
+    "answer": "Spania",
+    "options": [
+      "Spania",
+      "Nederland",
+      "Brasil",
+      "Tyskland"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 2010",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "881",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvilket lag slo Brasil i finalen i fotball-VM i 1998?",
+    "answer": "Frankrike",
+    "options": [
+      "Frankrike",
+      "Italia",
+      "Tyskland",
+      "Argentina"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1998",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "882",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvilket land møtte Brasil i finalen i 2002?",
+    "answer": "Tyskland",
+    "options": [
+      "Tyskland",
+      "England",
+      "Frankrike",
+      "Italia"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 2002",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "883",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvilket land arrangerte fotball-VM for menn i 1970?",
+    "answer": "Mexico",
+    "options": [
+      "Mexico",
+      "Brasil",
+      "England",
+      "Argentina"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1970",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "884",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvem vant fotball-VM for menn i 1986?",
+    "answer": "Argentina",
+    "options": [
+      "Argentina",
+      "Vest-Tyskland",
+      "Brasil",
+      "Frankrike"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1986",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "885",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvilket land møtte Brasil i VM-finalen i 1958?",
+    "answer": "Sverige",
+    "options": [
+      "Sverige",
+      "Sveits",
+      "Ungarn",
+      "England"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1958",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "886",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvem vant herrefinalen i fotball-VM i 1974?",
+    "answer": "Vest-Tyskland",
+    "options": [
+      "Vest-Tyskland",
+      "Nederland",
+      "Argentina",
+      "Italia"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1974",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "887",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvilket land tapte VM-finalen for menn i 2006 på straffespark?",
+    "answer": "Frankrike",
+    "options": [
+      "Frankrike",
+      "Tyskland",
+      "Brasil",
+      "Portugal"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 2006",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "888",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken by ble VM-finalen for menn i 1982 spilt?",
+    "answer": "Madrid",
+    "options": [
+      "Madrid",
+      "Barcelona",
+      "Sevilla",
+      "Valencia"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1982",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "889",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvem scoret Spanias vinnermål i VM-finalen i 2010?",
+    "answer": "Andrés Iniesta",
+    "options": [
+      "Andrés Iniesta",
+      "Xavi",
+      "David Villa",
+      "Fernando Torres"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 2010",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "890",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilken sveitsisk by ble VM-finalen i 1954 spilt?",
+    "answer": "Bern",
+    "options": [
+      "Bern",
+      "Zürich",
+      "Basel",
+      "Genève"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1954",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "891",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hvilket landslag tapte mot Brasil i VM-finalen i 1962?",
+    "answer": "Tsjekkoslovakia",
+    "options": [
+      "Tsjekkoslovakia",
+      "Ungarn",
+      "Sverige",
+      "Jugoslavia"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1962",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "892",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hvem scoret det eneste målet i VM-finalen i 1990?",
+    "answer": "Andreas Brehme",
+    "options": [
+      "Andreas Brehme",
+      "Lothar Matthäus",
+      "Rudi Völler",
+      "Jürgen Klinsmann"
+    ],
+    "source": "wcmen",
+    "locator": "VM-finaler – 1990",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "893",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvilket land har vunnet fire VM-titler i kvinnefotball?",
+    "answer": "USA",
+    "options": [
+      "USA",
+      "Tyskland",
+      "Norge",
+      "Japan"
+    ],
+    "source": "wcwomen",
+    "locator": "Antall VM-seiere",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "894",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvem vant fotball-VM for kvinner i 2023?",
+    "answer": "Spania",
+    "options": [
+      "Spania",
+      "England",
+      "USA",
+      "Sverige"
+    ],
+    "source": "wcwomen",
+    "locator": "VM-finaler – 2023",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "895",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvilket land vant kvinne-VM i 2011?",
+    "answer": "Japan",
+    "options": [
+      "Japan",
+      "USA",
+      "Tyskland",
+      "Norge"
+    ],
+    "source": "wcwomen",
+    "locator": "VM-finaler – 2011",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "896",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvilket lag tapte finalen mot USA i kvinne-VM i 2019?",
+    "answer": "Nederland",
+    "options": [
+      "Nederland",
+      "Frankrike",
+      "England",
+      "Sverige"
+    ],
+    "source": "wcwomen",
+    "locator": "VM-finaler – 2019",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "897",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvem vant kvinne-VM i 2003?",
+    "answer": "Tyskland",
+    "options": [
+      "Tyskland",
+      "Sverige",
+      "USA",
+      "Brasil"
+    ],
+    "source": "wcwomen",
+    "locator": "VM-finaler – 2003",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "898",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilket land ble kvinne-VM arrangert i 2007?",
+    "answer": "Kina",
+    "options": [
+      "Kina",
+      "Japan",
+      "USA",
+      "Canada"
+    ],
+    "source": "wcwomen",
+    "locator": "VM-finaler – 2007",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "899",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilken canadisk by ble kvinnefinalen i 2015 spilt?",
+    "answer": "Vancouver",
+    "options": [
+      "Vancouver",
+      "Toronto",
+      "Montréal",
+      "Ottawa"
+    ],
+    "source": "wcwomen",
+    "locator": "VM-finaler – 2015",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "900",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hvem scoret Spanias vinnermål i kvinnefinalen i 2023?",
+    "answer": "Olga Carmona",
+    "options": [
+      "Olga Carmona",
+      "Alexia Putellas",
+      "Aitana Bonmatí",
+      "Jennifer Hermoso"
+    ],
+    "source": "wcwomen",
+    "locator": "VM-finaler – 2023",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "901",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hvilken amerikansk spiller scoret tre mål i kvinnefinalen i 2015?",
+    "answer": "Carli Lloyd",
+    "options": [
+      "Carli Lloyd",
+      "Alex Morgan",
+      "Abby Wambach",
+      "Megan Rapinoe"
+    ],
+    "source": "wcwomen",
+    "locator": "VM-finaler – 2015",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "902",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvor mange knokler har et voksent menneske normalt?",
+    "answer": "206",
+    "options": [
+      "206",
+      "106",
+      "306",
+      "406"
+    ],
+    "source": "skeleton",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "903",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvor i kroppen produseres røde og hvite blodceller ifølge artikkelen?",
+    "answer": "Beinmargen",
+    "options": [
+      "Beinmargen",
+      "Magesekken",
+      "Galleblæren",
+      "Luftrøret"
+    ],
+    "source": "skeleton",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "904",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilket mineral er skjelettet kroppens viktigste lager for?",
+    "answer": "Kalsium",
+    "options": [
+      "Kalsium",
+      "Jod",
+      "Natrium",
+      "Kalium"
+    ],
+    "source": "skeleton",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "905",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva kalles et skjelett som ligger utenpå kroppen hos et dyr?",
+    "answer": "Eksoskjelett",
+    "options": [
+      "Eksoskjelett",
+      "Endoskjelett",
+      "Ryggsøyle",
+      "Brystkasse"
+    ],
+    "source": "skeleton",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "906",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det norske navnet på knokkelen som heter femur?",
+    "answer": "Lårbeinet",
+    "options": [
+      "Lårbeinet",
+      "Overarmsbeinet",
+      "Kragebeinet",
+      "Skinnebeinet"
+    ],
+    "source": "skeleton",
+    "locator": "Generell skjelettoversikt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "907",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det norske navnet på clavicula?",
+    "answer": "Kragebeinet",
+    "options": [
+      "Kragebeinet",
+      "Skulderbladet",
+      "Brystbeinet",
+      "Halebeinet"
+    ],
+    "source": "skeleton",
+    "locator": "Generell skjelettoversikt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "908",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva heter brystbeinet på latin?",
+    "answer": "Sternum",
+    "options": [
+      "Sternum",
+      "Scapula",
+      "Humerus",
+      "Sacrum"
+    ],
+    "source": "skeleton",
+    "locator": "Generell skjelettoversikt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "909",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva er det norske navnet på ulna?",
+    "answer": "Albuebeinet",
+    "options": [
+      "Albuebeinet",
+      "Spolebeinet",
+      "Skinnebeinet",
+      "Leggbeinet"
+    ],
+    "source": "skeleton",
+    "locator": "Generell skjelettoversikt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "910",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva heter skulderbladet på latin?",
+    "answer": "Scapula",
+    "options": [
+      "Scapula",
+      "Clavicula",
+      "Fibula",
+      "Radius"
+    ],
+    "source": "skeleton",
+    "locator": "Generell skjelettoversikt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "911",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva heter underkjeven på latin?",
+    "answer": "Mandibula",
+    "options": [
+      "Mandibula",
+      "Calvarium",
+      "Pelvis",
+      "Sternum"
+    ],
+    "source": "skeleton",
+    "locator": "Generell skjelettoversikt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "912",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva kalles ledd som bare har liten bevegelse, slik som flere håndrotsledd?",
+    "answer": "Amfiartroser",
+    "options": [
+      "Amfiartroser",
+      "Synapser",
+      "Alveoler",
+      "Kapillarer"
+    ],
+    "source": "skeleton",
+    "locator": "Ledd",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 3
+  },
+  {
+    "id": "913",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvem holder den tradisjonelle norske nyttårstalen på nyttårsaften?",
+    "answer": "Kongen",
+    "options": [
+      "Kongen",
+      "Statsministeren",
+      "Stortingspresidenten",
+      "Høyesterettsjustitiarius"
+    ],
+    "source": "newyear",
+    "locator": "Norsk nyttårsfeiring – nyttårstalen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "914",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva kalles personlige mål man setter seg ved inngangen til et nytt år?",
+    "answer": "Nyttårsforsetter",
+    "options": [
+      "Nyttårsforsetter",
+      "Juleønsker",
+      "Adventsløfter",
+      "Årsregnskap"
+    ],
+    "source": "newyear",
+    "locator": "Norsk nyttårsfeiring – nyttårsforsetter",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "915",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken dag holder statsministeren tradisjonelt sin nyttårstale?",
+    "answer": "Første nyttårsdag",
+    "options": [
+      "Første nyttårsdag",
+      "Julaften",
+      "Andre juledag",
+      "Nyttårsaften"
+    ],
+    "source": "newyear",
+    "locator": "Norsk nyttårsfeiring – nyttårstalen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "916",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket astronomisk fenomen markerte lenge nyttår i gammel norsk kultur?",
+    "answer": "Vintersolverv",
+    "options": [
+      "Vintersolverv",
+      "Sommersolverv",
+      "Vårjevndøgn",
+      "Høstjevndøgn"
+    ],
+    "source": "newyear",
+    "locator": "Historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "917",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilken måned begynte det romerske året opprinnelig i?",
+    "answer": "Mars",
+    "options": [
+      "Mars",
+      "Januar",
+      "Juli",
+      "September"
+    ],
+    "source": "newyear",
+    "locator": "Historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "918",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilken sagnfigur kunne man ifølge gammel folketro lære felespill av på nyttårsnatten?",
+    "answer": "Fossegrimen",
+    "options": [
+      "Fossegrimen",
+      "Draugen",
+      "Huldra",
+      "Nissen"
+    ],
+    "source": "newyear",
+    "locator": "Nyttårsskikker i eldre norsk folketro",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "919",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilket år før vår tidsregning begynte romerne å innsette konsulen 1. januar?",
+    "answer": "153",
+    "options": [
+      "153",
+      "46",
+      "44",
+      "753"
+    ],
+    "source": "newyear",
+    "locator": "Historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "920",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Frem til hvilket år fortsatte England ifølge artikkelen å regne nyttår fra mars?",
+    "answer": "1751",
+    "options": [
+      "1751",
+      "1651",
+      "1851",
+      "1551"
+    ],
+    "source": "newyear",
+    "locator": "Historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "921",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva skulle en stjerneklar nyttårsnatt varsle et godt år for ifølge gammel norsk folketro?",
+    "answer": "Multer",
+    "options": [
+      "Multer",
+      "Epler",
+      "Poteter",
+      "Blåbær"
+    ],
+    "source": "newyear",
+    "locator": "Nyttårsskikker i eldre norsk folketro",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "922",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hva ble skoleguttene som gikk utkledd fra dør til dør og sang på trettendedagen kalt?",
+    "answer": "Stjernegutter",
+    "options": [
+      "Stjernegutter",
+      "Nyttårsgutter",
+      "Adventsgutter",
+      "Påskegutter"
+    ],
+    "source": "twelfth",
+    "locator": "I norsk kulturhistorie – bildebeskrivelse",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "923",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilken gammel norsk lov fastsatte at trettendedagen skulle holdes like hellig som juledagen?",
+    "answer": "Frostatingsloven",
+    "options": [
+      "Frostatingsloven",
+      "Magnus Lagabøtes landslov",
+      "Christian Vs Norske Lov",
+      "Grunnloven"
+    ],
+    "source": "twelfth",
+    "locator": "I norsk kulturhistorie – Skikker",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "924",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilket bibelsk under i Kana ble etter hvert knyttet til feiringen av trettendedagen?",
+    "answer": "Vann ble til vin",
+    "options": [
+      "Vann ble til vin",
+      "En storm stilnet",
+      "En syk ble helbredet",
+      "Brød ble mangfoldiggjort"
+    ],
+    "source": "twelfth",
+    "locator": "Religiøs bakgrunn",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "925",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvor mange uker fremover skulle været på trettendedagen varsle ifølge folketroen?",
+    "answer": "13 uker",
+    "options": [
+      "13 uker",
+      "4 uker",
+      "7 uker",
+      "20 uker"
+    ],
+    "source": "twelfth",
+    "locator": "Varsler",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "926",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva ble en fremmed mann som kom inn til kvinner som satt og spant rett etter jul, kalt?",
+    "answer": "Rokkmann",
+    "options": [
+      "Rokkmann",
+      "Stjernemann",
+      "Julesvenn",
+      "Kornmann"
+    ],
+    "source": "twelfth",
+    "locator": "Varsler",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "927",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva heter Afrikas høyeste fjell?",
+    "answer": "Kilimanjaro",
+    "options": [
+      "Kilimanjaro",
+      "Mount Kenya",
+      "Atlas",
+      "Drakensberg"
+    ],
+    "source": "africa",
+    "locator": "Geografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "928",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hvilken stor øy ligger utenfor Afrikas sørøstkyst?",
+    "answer": "Madagaskar",
+    "options": [
+      "Madagaskar",
+      "Island",
+      "Grønland",
+      "Sri Lanka"
+    ],
+    "source": "africa",
+    "locator": "Geografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "929",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva heter verdens største varme ørken?",
+    "answer": "Sahara",
+    "options": [
+      "Sahara",
+      "Gobi",
+      "Kalahari",
+      "Atacama"
+    ],
+    "source": "africa",
+    "locator": "Klima",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "930",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva heter Afrikas nest høyeste fjelltopp?",
+    "answer": "Mount Kenya",
+    "options": [
+      "Mount Kenya",
+      "Kilimanjaro",
+      "Toubkal",
+      "Table Mountain"
+    ],
+    "source": "africa",
+    "locator": "Geografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "931",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hvilket land ligger Kapp Agulhas, Afrikas sørligste fastlandspunkt, i?",
+    "answer": "Sør-Afrika",
+    "options": [
+      "Sør-Afrika",
+      "Namibia",
+      "Mosambik",
+      "Angola"
+    ],
+    "source": "africa",
+    "locator": "Geografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "932",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hvilken fjellkjede i Nordvest-Afrika skiller middelhavsområdet fra innlandet?",
+    "answer": "Atlasfjellene",
+    "options": [
+      "Atlasfjellene",
+      "Alpene",
+      "Andesfjellene",
+      "Uralfjellene"
+    ],
+    "source": "africa",
+    "locator": "Klima – bildebeskrivelse",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "933",
+    "category": 1,
+    "difficulty": 2,
+    "question": "I hvilket land ligger Ras Hafun, det østligste fastlandspunktet i Afrika?",
+    "answer": "Somalia",
+    "options": [
+      "Somalia",
+      "Kenya",
+      "Etiopia",
+      "Djibouti"
+    ],
+    "source": "africa",
+    "locator": "Geografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "934",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Omtrent hvor stor er høyden til Kilimanjaro?",
+    "answer": "5895 meter",
+    "options": [
+      "5895 meter",
+      "5199 meter",
+      "4810 meter",
+      "6961 meter"
+    ],
+    "source": "africa",
+    "locator": "Geografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "935",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hvilken stor bukt ligger på Afrikas vestkyst?",
+    "answer": "Guineabukta",
+    "options": [
+      "Guineabukta",
+      "Bengalbukta",
+      "Hudsonbukta",
+      "Biscayabukta"
+    ],
+    "source": "africa",
+    "locator": "Geografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "936",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva er Europas minste selvstendige stat?",
+    "answer": "Vatikanstaten",
+    "options": [
+      "Vatikanstaten",
+      "Monaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "source": "europe",
+    "locator": "Stater og områder",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "937",
+    "category": 1,
+    "difficulty": 0,
+    "question": "I hvilket land ligger Algarvekysten?",
+    "answer": "Portugal",
+    "options": [
+      "Portugal",
+      "Spania",
+      "Frankrike",
+      "Italia"
+    ],
+    "source": "europe",
+    "locator": "Stater og områder",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "938",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Mellom hvilke to land ligger fjellet Matterhorn?",
+    "answer": "Italia og Sveits",
+    "options": [
+      "Italia og Sveits",
+      "Frankrike og Spania",
+      "Østerrike og Tyskland",
+      "Norge og Sverige"
+    ],
+    "source": "europe",
+    "locator": "Stater og områder – Matterhorn",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "939",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hvilken klimatype preger størstedelen av Europa?",
+    "answer": "Temperert klima",
+    "options": [
+      "Temperert klima",
+      "Tropisk klima",
+      "Ørkenklima",
+      "Polarklima"
+    ],
+    "source": "europe",
+    "locator": "Klima – Generelt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "940",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva heter havstrømmen som fører atlanterhavsvann videre langs norskekysten mot Polhavet?",
+    "answer": "Den norske atlanterhavsstrømmen",
+    "options": [
+      "Den norske atlanterhavsstrømmen",
+      "Benguelastrømmen",
+      "Humboldtstrømmen",
+      "Labradorstrømmen"
+    ],
+    "source": "europe",
+    "locator": "Klima – Generelt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "941",
+    "category": 1,
+    "difficulty": 2,
+    "question": "I hvilket land ligger regionen Transnistria, som erklærte seg som egen stat i 1990?",
+    "answer": "Moldova",
+    "options": [
+      "Moldova",
+      "Romania",
+      "Bulgaria",
+      "Slovakia"
+    ],
+    "source": "europe",
+    "locator": "Stater og områder",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "942",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hva kalles språket som ble snakket i Skandinavia i vikingtiden?",
+    "answer": "Norrønt",
+    "options": [
+      "Norrønt",
+      "Latin",
+      "Gammelgresk",
+      "Gotisk"
+    ],
+    "source": "vikings",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "943",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilket tidsrom betegnes vanligvis som vikingtiden?",
+    "answer": "Omtrent 800–1050",
+    "options": [
+      "Omtrent 800–1050",
+      "Omtrent 1500–1700",
+      "Omtrent 300–500",
+      "Omtrent 1100–1300"
+    ],
+    "source": "vikings",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "944",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hva ble ufri arbeidskraft i vikingtidens samfunn kalt?",
+    "answer": "Treller",
+    "options": [
+      "Treller",
+      "Fogder",
+      "Prester",
+      "Jarler"
+    ],
+    "source": "vikings",
+    "locator": "Hushold og treller",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "945",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Utenfor hvilken norsk by ligger Oseberghaugen?",
+    "answer": "Tønsberg",
+    "options": [
+      "Tønsberg",
+      "Bergen",
+      "Trondheim",
+      "Bodø"
+    ],
+    "source": "vikings",
+    "locator": "Innledning – Oseberghaugen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "946",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hva heter det største av de bevarte norske vikingskipene?",
+    "answer": "Gokstadskipet",
+    "options": [
+      "Gokstadskipet",
+      "Osebergskipet",
+      "Tuneskipet",
+      "Klåstadskipet"
+    ],
+    "source": "vikings",
+    "locator": "Nettverk – bildebeskrivelse",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "947",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilken religion erstattet gradvis den norrøne religionen i vikingtiden?",
+    "answer": "Kristendommen",
+    "options": [
+      "Kristendommen",
+      "Buddhismen",
+      "Islam",
+      "Hinduismen"
+    ],
+    "source": "vikings",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "948",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Til hvilket år er gravleggingen i Oseberghaugen datert?",
+    "answer": "834",
+    "options": [
+      "834",
+      "872",
+      "955",
+      "1030"
+    ],
+    "source": "vikings",
+    "locator": "Innledning – Oseberghaugen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "949",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvor langt er Gokstadskipet ifølge artikkelen?",
+    "answer": "24 meter",
+    "options": [
+      "24 meter",
+      "12 meter",
+      "36 meter",
+      "48 meter"
+    ],
+    "source": "vikings",
+    "locator": "Nettverk – bildebeskrivelse",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "950",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hva innebærer et bilateralt slektskapssystem i vikingtidens samfunn?",
+    "answer": "Slekten regnes gjennom både mor og far",
+    "options": [
+      "Slekten regnes gjennom både mor og far",
+      "Slekten regnes bare gjennom far",
+      "Slekten regnes bare gjennom mor",
+      "Slekten regnes gjennom bosted"
+    ],
+    "source": "vikings",
+    "locator": "Nettverk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "951",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hva slags epidemi var svartedauden?",
+    "answer": "En pestpandemi",
+    "options": [
+      "En pestpandemi",
+      "En influensapandemi",
+      "En koppeepidemi",
+      "En meslingepidemi"
+    ],
+    "source": "plague",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "952",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilket år nådde svartedauden Norge?",
+    "answer": "1349",
+    "options": [
+      "1349",
+      "1249",
+      "1449",
+      "1549"
+    ],
+    "source": "plague",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "953",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hva heter svartedauden på engelsk?",
+    "answer": "Black Death",
+    "options": [
+      "Black Death",
+      "Great Fire",
+      "Dark Ages",
+      "Long Winter"
+    ],
+    "source": "plague",
+    "locator": "Faktaboks",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "954",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvem malte Dødens triumf fra 1562, som ofte brukes til å illustrere svartedauden?",
+    "answer": "Pieter Brueghel den eldre",
+    "options": [
+      "Pieter Brueghel den eldre",
+      "Rembrandt",
+      "Edvard Munch",
+      "Claude Monet"
+    ],
+    "source": "plague",
+    "locator": "Innledning – bildebeskrivelse",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "955",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilken festning falt 14. juli 1789 under den franske revolusjonen?",
+    "answer": "Bastillen",
+    "options": [
+      "Bastillen",
+      "Versailles",
+      "Louvre",
+      "Notre-Dame"
+    ],
+    "source": "frenchrev",
+    "locator": "Kronologisk oversikt 1788–1799",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "956",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hva erstattet det franske monarkiet i 1792?",
+    "answer": "En republikk",
+    "options": [
+      "En republikk",
+      "Et føderalt kongerike",
+      "Et keiserdømme",
+      "En bystat"
+    ],
+    "source": "frenchrev",
+    "locator": "Kronologisk oversikt 1788–1799",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "957",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilken fransk konge ble avsatt under revolusjonen?",
+    "answer": "Ludvig XVI",
+    "options": [
+      "Ludvig XVI",
+      "Ludvig XIV",
+      "Ludvig XVIII",
+      "Karl X"
+    ],
+    "source": "frenchrev",
+    "locator": "Kronologisk oversikt 1788–1799",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "958",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilket år ble den franske menneskerettighetserklæringen vedtatt?",
+    "answer": "1789",
+    "options": [
+      "1789",
+      "1776",
+      "1814",
+      "1848"
+    ],
+    "source": "frenchrev",
+    "locator": "Kronologisk oversikt 1788–1799",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "959",
+    "category": 2,
+    "difficulty": 2,
+    "question": "I hvilken by ble Ludvig XVI arrestert under flukten i juni 1791?",
+    "answer": "Varennes",
+    "options": [
+      "Varennes",
+      "Lyon",
+      "Marseille",
+      "Nantes"
+    ],
+    "source": "frenchrev",
+    "locator": "Kronologisk oversikt 1788–1799",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "960",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilket land erklærte Frankrike krig mot i april 1792?",
+    "answer": "Østerrike",
+    "options": [
+      "Østerrike",
+      "Portugal",
+      "Danmark",
+      "Russland"
+    ],
+    "source": "frenchrev",
+    "locator": "Kronologisk oversikt 1788–1799",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "961",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilket år ble Velferdskomiteen opprettet?",
+    "answer": "1793",
+    "options": [
+      "1793",
+      "1788",
+      "1799",
+      "1804"
+    ],
+    "source": "frenchrev",
+    "locator": "Kronologisk oversikt 1788–1799",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "962",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken filmskaper er særlig kjent for sin landstrykerfigur med bart og stokk?",
+    "answer": "Charlie Chaplin",
+    "options": [
+      "Charlie Chaplin",
+      "Alfred Hitchcock",
+      "John Ford",
+      "Orson Welles"
+    ],
+    "source": "chaplin",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "963",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken komiker regisserte filmen Diktatoren fra 1940?",
+    "answer": "Charlie Chaplin",
+    "options": [
+      "Charlie Chaplin",
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Stan Laurel"
+    ],
+    "source": "chaplin",
+    "locator": "Politisk brodd",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "964",
+    "category": 3,
+    "difficulty": 1,
+    "question": "I hvilken by vokste Charlie Chaplin opp?",
+    "answer": "London",
+    "options": [
+      "London",
+      "Paris",
+      "New York",
+      "Roma"
+    ],
+    "source": "chaplin",
+    "locator": "Tidlige år",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "965",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken Chaplin-film fra 1925 heter The Gold Rush på engelsk?",
+    "answer": "Gullfeber",
+    "options": [
+      "Gullfeber",
+      "Byens lys",
+      "Rampelys",
+      "Moderne tider"
+    ],
+    "source": "chaplin",
+    "locator": "Politisk brodd",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "966",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hva heter sangen fra Chaplins Modern Times som senere ble en kjent standard?",
+    "answer": "Smile",
+    "options": [
+      "Smile",
+      "Yesterday",
+      "Blue Moon",
+      "Moon River"
+    ],
+    "source": "chaplin",
+    "locator": "Politisk brodd",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "967",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hva heter filmselskapet Chaplin var med på å grunnlegge i 1919?",
+    "answer": "United Artists",
+    "options": [
+      "United Artists",
+      "Paramount",
+      "Universal",
+      "Warner Bros."
+    ],
+    "source": "chaplin",
+    "locator": "Tidlige år",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "968",
+    "category": 3,
+    "difficulty": 2,
+    "question": "For musikken til hvilken film fikk Chaplin en Oscar?",
+    "answer": "Rampelys",
+    "options": [
+      "Rampelys",
+      "Gullfeber",
+      "Byens lys",
+      "Diktatoren"
+    ],
+    "source": "chaplin",
+    "locator": "Politisk brodd",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "969",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvilken filmprodusent oppdaget Chaplins talent som filmkomiker?",
+    "answer": "Mack Sennett",
+    "options": [
+      "Mack Sennett",
+      "Louis B. Mayer",
+      "Samuel Goldwyn",
+      "David O. Selznick"
+    ],
+    "source": "chaplin",
+    "locator": "Tidlige år",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "970",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken Disney-figur er kjent som Mickey Mouse på engelsk?",
+    "answer": "Mikke Mus",
+    "options": [
+      "Mikke Mus",
+      "Donald Duck",
+      "Langbein",
+      "Pluto"
+    ],
+    "source": "disney",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "971",
+    "category": 3,
+    "difficulty": 0,
+    "question": "I hvilken Disney-film fra 1942 møter vi kaninen Trampe (Thumper)?",
+    "answer": "Bambi",
+    "options": [
+      "Bambi",
+      "Dumbo",
+      "Pinocchio",
+      "Fantasia"
+    ],
+    "source": "bambiOfficial",
+    "locator": "Handlingsreferat og Release Date",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "972",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hva heter Disney-filmen fra 1941 med en elefant i tittelrollen?",
+    "answer": "Dumbo",
+    "options": [
+      "Dumbo",
+      "Bambi",
+      "Peter Pan",
+      "Tornerose"
+    ],
+    "source": "dumboOfficial",
+    "locator": "Handlingsreferat og Release Date",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "973",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hva heter Disney-filmen fra 1961 om en stor gruppe dalmatinere på norsk?",
+    "answer": "Sjarmør i pels",
+    "options": [
+      "Sjarmør i pels",
+      "Lady og landstrykeren",
+      "Aristokattene",
+      "Sverdet i stenen"
+    ],
+    "source": "disney",
+    "locator": "Langfilmer med animasjon fra Disney-selskapet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "974",
+    "category": 3,
+    "difficulty": 1,
+    "question": "I hvilket år kom Disney-filmen Snehvit og de syv dverger?",
+    "answer": "1937",
+    "options": [
+      "1937",
+      "1947",
+      "1957",
+      "1967"
+    ],
+    "source": "disney",
+    "locator": "Langfilmer med animasjon fra Disney-selskapet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "975",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilken kortfilm fra 1928 ble Walt Disneys gjennombrudd med synkronisert lyd og bilde?",
+    "answer": "Steamboat Willie",
+    "options": [
+      "Steamboat Willie",
+      "Fantasia",
+      "Plane Crazy",
+      "Dumbo"
+    ],
+    "source": "disney",
+    "locator": "Gjennombruddet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "976",
+    "category": 3,
+    "difficulty": 1,
+    "question": "I hvilket år åpnet den første Disneyland-parken i California?",
+    "answer": "1955",
+    "options": [
+      "1955",
+      "1945",
+      "1965",
+      "1975"
+    ],
+    "source": "disney",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "977",
+    "category": 3,
+    "difficulty": 2,
+    "question": "I hvilken californisk by åpnet Disneyland i 1955?",
+    "answer": "Anaheim",
+    "options": [
+      "Anaheim",
+      "San Diego",
+      "Sacramento",
+      "San Francisco"
+    ],
+    "source": "disney",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "978",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvilken film fra 1964 kombinerer i hovedsak realfilm med animasjon?",
+    "answer": "Mary Poppins",
+    "options": [
+      "Mary Poppins",
+      "Jungelboken",
+      "Tornerose",
+      "Peter Pan"
+    ],
+    "source": "disney",
+    "locator": "Langfilmer med animasjon fra Disney-selskapet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "979",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hva var Walt Disneys fulle fødenavn?",
+    "answer": "Walter Elias Disney",
+    "options": [
+      "Walter Elias Disney",
+      "Walter Edward Disney",
+      "William Elias Disney",
+      "Walter Ernest Disney"
+    ],
+    "source": "disney",
+    "locator": "Faktaboks",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "980",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvor mange ordinære Oscar-priser og ærespriser vant Walt Disney til sammen ifølge leksikonet?",
+    "answer": "26",
+    "options": [
+      "26",
+      "16",
+      "36",
+      "46"
+    ],
+    "source": "disney",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "981",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hva kalles det når begge serveforsøkene i tennis mislykkes?",
+    "answer": "Dobbeltfeil",
+    "options": [
+      "Dobbeltfeil",
+      "Offside",
+      "Frispark",
+      "Retur"
+    ],
+    "source": "tennis",
+    "locator": "Spillet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "982",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvor mange ganger kan tennisballen sprette før den returneres?",
+    "answer": "Én gang",
+    "options": [
+      "Én gang",
+      "To ganger",
+      "Tre ganger",
+      "Fire ganger"
+    ],
+    "source": "tennis",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "983",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hva kalles en tenniskamp med to spillere på hvert lag?",
+    "answer": "Double",
+    "options": [
+      "Double",
+      "Single",
+      "Trippel",
+      "Stafett"
+    ],
+    "source": "tennis",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "984",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hva kalles null poeng i tennis?",
+    "answer": "Love",
+    "options": [
+      "Love",
+      "Deuce",
+      "Ace",
+      "Let"
+    ],
+    "source": "tennis",
+    "locator": "Spillet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "985",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hva kalles stillingen 40–40 i et tennisgame?",
+    "answer": "Deuce",
+    "options": [
+      "Deuce",
+      "Matchball",
+      "Love",
+      "Break"
+    ],
+    "source": "tennis",
+    "locator": "Spillet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "986",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilket land oppstod moderne plentennis?",
+    "answer": "Storbritannia",
+    "options": [
+      "Storbritannia",
+      "Frankrike",
+      "USA",
+      "Australia"
+    ],
+    "source": "tennis",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "987",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvor langt er en ordinær tennisbane?",
+    "answer": "23,77 meter",
+    "options": [
+      "23,77 meter",
+      "18 meter",
+      "28 meter",
+      "30 meter"
+    ],
+    "source": "tennis",
+    "locator": "Bane",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "988",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hvor høyt er tennisnettet på midten?",
+    "answer": "91,4 centimeter",
+    "options": [
+      "91,4 centimeter",
+      "107 centimeter",
+      "120 centimeter",
+      "76 centimeter"
+    ],
+    "source": "tennis",
+    "locator": "Bane",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "989",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hva slags ball brukes tradisjonelt i badminton?",
+    "answer": "Fjærball",
+    "options": [
+      "Fjærball",
+      "Tennisball",
+      "Golfball",
+      "Skumball"
+    ],
+    "source": "badminton",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "990",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Kan fjærballen treffe gulvet før den returneres i badminton?",
+    "answer": "Nei",
+    "options": [
+      "Nei",
+      "Ja, én gang",
+      "Ja, to ganger",
+      "Ja, tre ganger"
+    ],
+    "source": "badminton",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "991",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor mange sett må man normalt vinne for å vinne en badmintonkamp?",
+    "answer": "To",
+    "options": [
+      "To",
+      "Ett",
+      "Tre",
+      "Fire"
+    ],
+    "source": "badminton",
+    "locator": "Poengberegning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "992",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilket asiatisk land ble forløperen poona spilt av britiske offiserer?",
+    "answer": "India",
+    "options": [
+      "India",
+      "Kina",
+      "Japan",
+      "Thailand"
+    ],
+    "source": "badminton",
+    "locator": "Historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "993",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvor mange fjær har en tradisjonell badmintonball?",
+    "answer": "16",
+    "options": [
+      "16",
+      "12",
+      "20",
+      "24"
+    ],
+    "source": "badminton",
+    "locator": "Utstyr og bane",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "994",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvor lang er en badmintonbane?",
+    "answer": "13,4 meter",
+    "options": [
+      "13,4 meter",
+      "10,4 meter",
+      "16,4 meter",
+      "19,4 meter"
+    ],
+    "source": "badminton",
+    "locator": "Utstyr og bane",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "995",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hvilken form hadde badmintonbanen frem til 1901 ifølge artikkelen?",
+    "answer": "Timeglassform",
+    "options": [
+      "Timeglassform",
+      "Sirkel",
+      "Trekant",
+      "Oval"
+    ],
+    "source": "badminton",
+    "locator": "Historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "996",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilket år utga Bath Badminton Club de første spillereglene?",
+    "answer": "1877",
+    "options": [
+      "1877",
+      "1857",
+      "1897",
+      "1917"
+    ],
+    "source": "badminton",
+    "locator": "Historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "997",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvor mange spillere har hvert lag på banen i vanlig innendørs volleyball?",
+    "answer": "Seks",
+    "options": [
+      "Seks",
+      "Fem",
+      "Sju",
+      "Åtte"
+    ],
+    "source": "volley",
+    "locator": "Spillerroller",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "998",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvor mange sett må et lag vinne for å vinne en vanlig volleyballkamp?",
+    "answer": "Tre",
+    "options": [
+      "Tre",
+      "To",
+      "Fire",
+      "Fem"
+    ],
+    "source": "volley",
+    "locator": "Poengberegning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "999",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor mange poeng spilles de fire første settene normalt til?",
+    "answer": "25",
+    "options": [
+      "25",
+      "15",
+      "21",
+      "30"
+    ],
+    "source": "volley",
+    "locator": "Poengberegning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1000",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor mange poengs ledelse må et volleyballag minst ha for å vinne et sett?",
+    "answer": "To",
+    "options": [
+      "To",
+      "Ett",
+      "Tre",
+      "Fire"
+    ],
+    "source": "volley",
+    "locator": "Poengberegning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1001",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hva kalles den spesialiserte forsvarsspilleren som kan erstatte en bakspiller?",
+    "answer": "Libero",
+    "options": [
+      "Libero",
+      "Keeper",
+      "Point guard",
+      "Sweeper"
+    ],
+    "source": "volley",
+    "locator": "Spillerroller",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1002",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvilket navn ble volleyball introdusert under i Norge i 1936?",
+    "answer": "Nettball",
+    "options": [
+      "Nettball",
+      "Slagball",
+      "Kasteball",
+      "Kurvball"
+    ],
+    "source": "volley",
+    "locator": "Volleyball i Noreg",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1003",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvor mange poeng spilles et avgjørende femte sett normalt til?",
+    "answer": "15",
+    "options": [
+      "15",
+      "11",
+      "21",
+      "25"
+    ],
+    "source": "volley",
+    "locator": "Poengberegning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1004",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilket år ble Norges Volleyballforbund stiftet?",
+    "answer": "1946",
+    "options": [
+      "1946",
+      "1936",
+      "1956",
+      "1966"
+    ],
+    "source": "volley",
+    "locator": "Volleyball i Noreg",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1005",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Til og med hvilket år ble NM-finalene i volleyball spilt utendørs?",
+    "answer": "1969",
+    "options": [
+      "1969",
+      "1959",
+      "1979",
+      "1989"
+    ],
+    "source": "volley",
+    "locator": "Volleyball i Noreg",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1006",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilken gass frigir grønne planter ved fotosyntese?",
+    "answer": "Oksygen",
+    "options": [
+      "Oksygen",
+      "Nitrogen",
+      "Helium",
+      "Metan"
+    ],
+    "source": "photosyn",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1007",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilken gass tar planter opp fra atmosfæren til fotosyntesen?",
+    "answer": "Karbondioksid",
+    "options": [
+      "Karbondioksid",
+      "Helium",
+      "Argon",
+      "Hydrogen"
+    ],
+    "source": "photosyn",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1008",
+    "category": 5,
+    "difficulty": 0,
+    "question": "I hvilken plantedel skjer en stor andel av fotosyntesen hos karplanter?",
+    "answer": "Bladene",
+    "options": [
+      "Bladene",
+      "Røttene",
+      "Frøene",
+      "Pollenet"
+    ],
+    "source": "photosyn",
+    "locator": "Hvor fotosyntesen skjer",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1009",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva heter det viktigste grønne fargestoffet i fotosyntesen?",
+    "answer": "Klorofyll",
+    "options": [
+      "Klorofyll",
+      "Hemoglobin",
+      "Melanin",
+      "Keratin"
+    ],
+    "source": "photosyn",
+    "locator": "Fotosyntesepigmenter",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1010",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva heter organellene der fotosyntesen foregår i planteceller?",
+    "answer": "Kloroplaster",
+    "options": [
+      "Kloroplaster",
+      "Ribosomer",
+      "Lysosomer",
+      "Cellekjerner"
+    ],
+    "source": "photosyn",
+    "locator": "Kloroplastene",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1011",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Fra hvilket stoff stammer oksygenet som frigjøres i fotosyntesen?",
+    "answer": "Vann",
+    "options": [
+      "Vann",
+      "Karbondioksid",
+      "Nitrogen",
+      "Glukose"
+    ],
+    "source": "photosyn",
+    "locator": "Formel for fotosyntese",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1012",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva kalles stablene av tylakoidmembraner i kloroplastene?",
+    "answer": "Grana",
+    "options": [
+      "Grana",
+      "Kromosomer",
+      "Alveoler",
+      "Synapser"
+    ],
+    "source": "photosyn",
+    "locator": "Kloroplastene",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1013",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvor mange kamre har menneskehjertet?",
+    "answer": "Fire",
+    "options": [
+      "Fire",
+      "To",
+      "Tre",
+      "Seks"
+    ],
+    "source": "heart",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1014",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilket organ pumper blodet rundt i kroppen?",
+    "answer": "Hjertet",
+    "options": [
+      "Hjertet",
+      "Leveren",
+      "Nyrene",
+      "Magesekken"
+    ],
+    "source": "heart",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1015",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hvilket organ mottar blod fra hjertets høyre hovedkammer for gassutveksling?",
+    "answer": "Lungene",
+    "options": [
+      "Lungene",
+      "Leveren",
+      "Hjernen",
+      "Milten"
+    ],
+    "source": "heart",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1016",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva heter hovedpulsåren som fører blod ut fra venstre hjertekammer?",
+    "answer": "Aorta",
+    "options": [
+      "Aorta",
+      "Lungevenen",
+      "Portvenen",
+      "Hulvenen"
+    ],
+    "source": "heart",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1017",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva er det latinske ordet for hjertet?",
+    "answer": "Cor",
+    "options": [
+      "Cor",
+      "Hepar",
+      "Ren",
+      "Pulmo"
+    ],
+    "source": "heart",
+    "locator": "Faktaboks",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1018",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva kalles trykkbølgen som kan kjennes når hjertet trekker seg sammen?",
+    "answer": "Puls",
+    "options": [
+      "Puls",
+      "Refleks",
+      "Resonans",
+      "Diffusjon"
+    ],
+    "source": "heart",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1019",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva heter hjertets sammentrekningsfase?",
+    "answer": "Systole",
+    "options": [
+      "Systole",
+      "Diastole",
+      "Peristaltikk",
+      "Osmose"
+    ],
+    "source": "heart",
+    "locator": "Hjertets funksjon",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1020",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva heter hjertets fyllings- og hvilefase?",
+    "answer": "Diastole",
+    "options": [
+      "Diastole",
+      "Systole",
+      "Diffusjon",
+      "Trombose"
+    ],
+    "source": "heart",
+    "locator": "Hjertets funksjon",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1021",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva heter hinnen eller posen rundt hjertet?",
+    "answer": "Perikard",
+    "options": [
+      "Perikard",
+      "Pleura",
+      "Peritoneum",
+      "Dura mater"
+    ],
+    "source": "heart",
+    "locator": "Hjertets oppbygning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 4
+  },
+  {
+    "id": "1022",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvilken frukt ble tradisjonelt lagt i munnen på grisehodet på julebordet?",
+    "answer": "Eple",
+    "options": [
+      "Eple",
+      "Pære",
+      "Appelsin",
+      "Plomme"
+    ],
+    "source": "julebord",
+    "locator": "Maten",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1023",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilke serveringssteder tilbød egne julemenyer da moderne julebord vokste frem?",
+    "answer": "Turisthoteller og restauranter",
+    "options": [
+      "Turisthoteller og restauranter",
+      "Skoler og biblioteker",
+      "Kirker og museer",
+      "Postkontorer og banker"
+    ],
+    "source": "julebord",
+    "locator": "En moderne førjulstradisjon",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1024",
+    "category": 0,
+    "difficulty": 2,
+    "question": "På hvilket tiår ble julebord betegnelsen for en buffet med varme og kalde juleretter?",
+    "answer": "1960-tallet",
+    "options": [
+      "1960-tallet",
+      "1920-tallet",
+      "1980-tallet",
+      "2000-tallet"
+    ],
+    "source": "julebord",
+    "locator": "En moderne førjulstradisjon",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1025",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva betyr ordet julestri?",
+    "answer": "Strev med juleforberedelser",
+    "options": [
+      "Strev med juleforberedelser",
+      "En julelek",
+      "En juledans",
+      "En julesang"
+    ],
+    "source": "julestri",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1026",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken av disse kakene formes ofte som et kremmerhus?",
+    "answer": "Krumkake",
+    "options": [
+      "Krumkake",
+      "Goro",
+      "Smultring",
+      "Sandkake"
+    ],
+    "source": "julestri",
+    "locator": "Baking og matlaging",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1027",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilke to typer brød dominerte julebaksten før midten av 1800-tallet?",
+    "answer": "Lefse og flatbrød",
+    "options": [
+      "Lefse og flatbrød",
+      "Baguette og brioche",
+      "Rundstykker og loff",
+      "Ciabatta og focaccia"
+    ],
+    "source": "julestri",
+    "locator": "Baking og matlaging",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1028",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva betyr det norrøne ordet strið i sammenhengen julestri?",
+    "answer": "Innsats eller strev",
+    "options": [
+      "Innsats eller strev",
+      "Høytid eller fest",
+      "Vinter eller snø",
+      "Sang eller musikk"
+    ],
+    "source": "julestri",
+    "locator": "Faktaboks",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1029",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilket symbol ble i eldre norsk folketro tegnet over dørene før julenatten?",
+    "answer": "Et kors",
+    "options": [
+      "Et kors",
+      "En sirkel",
+      "En spiral",
+      "En firkant"
+    ],
+    "source": "julenatt",
+    "locator": "Beskyttelse mot onde makter",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1030",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hva var det vanlig å sove på i stuen julenatten i eldre norsk tradisjon?",
+    "answer": "Halm",
+    "options": [
+      "Halm",
+      "Reinskinn",
+      "Bjørkebark",
+      "Granbar"
+    ],
+    "source": "julenatt",
+    "locator": "Julevake",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1031",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva kaltes kirkens våkenatt før store kristne høytider?",
+    "answer": "Vigilie",
+    "options": [
+      "Vigilie",
+      "Litani",
+      "Offertorium",
+      "Antifon"
+    ],
+    "source": "julenatt",
+    "locator": "Julevake",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1032",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvilket treslag ble brukt til sopelimen kalt briskefut?",
+    "answer": "Einer",
+    "options": [
+      "Einer",
+      "Eik",
+      "Osp",
+      "Bøk"
+    ],
+    "source": "julenatt",
+    "locator": "Beskyttelse mot onde makter",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1033",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hvilket hav ligger vest for Sør-Amerika?",
+    "answer": "Stillehavet",
+    "options": [
+      "Stillehavet",
+      "Indiahavet",
+      "Atlanterhavet",
+      "Polhavet"
+    ],
+    "source": "samerica",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1034",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hvilket land har størst areal i Sør-Amerika?",
+    "answer": "Brasil",
+    "options": [
+      "Brasil",
+      "Argentina",
+      "Chile",
+      "Peru"
+    ],
+    "source": "samerica",
+    "locator": "Stater og områder",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1035",
+    "category": 1,
+    "difficulty": 0,
+    "question": "Hva heter den lange fjellkjeden langs Sør-Amerikas vestside?",
+    "answer": "Andesfjellene",
+    "options": [
+      "Andesfjellene",
+      "Alpene",
+      "Himalaya",
+      "Rocky Mountains"
+    ],
+    "source": "samerica",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1036",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hvilket sund skiller Sør-Amerika fra Antarktis?",
+    "answer": "Drakestredet",
+    "options": [
+      "Drakestredet",
+      "Beringstredet",
+      "Gibraltarstredet",
+      "Øresund"
+    ],
+    "source": "samerica",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1037",
+    "category": 1,
+    "difficulty": 1,
+    "question": "På grensen mellom hvilke land ligger Titicacasjøen?",
+    "answer": "Peru og Bolivia",
+    "options": [
+      "Peru og Bolivia",
+      "Brasil og Uruguay",
+      "Chile og Argentina",
+      "Colombia og Venezuela"
+    ],
+    "source": "samerica",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1038",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hva heter Sør-Amerikas høyeste fjell?",
+    "answer": "Aconcagua",
+    "options": [
+      "Aconcagua",
+      "Chimborazo",
+      "Cotopaxi",
+      "Huascarán"
+    ],
+    "source": "samerica",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1039",
+    "category": 1,
+    "difficulty": 1,
+    "question": "Hvilket land ligger Angelfossen i?",
+    "answer": "Venezuela",
+    "options": [
+      "Venezuela",
+      "Peru",
+      "Brasil",
+      "Ecuador"
+    ],
+    "source": "samerica",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1040",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hvilke tre land deler våtmarksområdet Pantanal?",
+    "answer": "Brasil, Paraguay og Bolivia",
+    "options": [
+      "Brasil, Paraguay og Bolivia",
+      "Chile, Peru og Ecuador",
+      "Argentina, Uruguay og Chile",
+      "Guyana, Surinam og Colombia"
+    ],
+    "source": "samerica",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1041",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva heter øygruppen ved Sør-Amerikas sørspiss?",
+    "answer": "Ildlandet",
+    "options": [
+      "Ildlandet",
+      "Galápagos",
+      "Azorene",
+      "Kanariøyene"
+    ],
+    "source": "samerica",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1042",
+    "category": 1,
+    "difficulty": 2,
+    "question": "Hva heter det høyereliggende platåområdet lengst sør i Sør-Amerika?",
+    "answer": "Patagonia",
+    "options": [
+      "Patagonia",
+      "Tibet",
+      "Deccan",
+      "Anatolia"
+    ],
+    "source": "samerica",
+    "locator": "Geografi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1043",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilket land kom prins Carl fra før han ble norsk konge i 1905?",
+    "answer": "Danmark",
+    "options": [
+      "Danmark",
+      "Sverige",
+      "Tyskland",
+      "Belgia"
+    ],
+    "source": "hist1815",
+    "locator": "Forhandlinger og folkeavstemminger",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1044",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilken svensk by ble det forhandlet om unionsoppløsningen i 1905?",
+    "answer": "Karlstad",
+    "options": [
+      "Karlstad",
+      "Göteborg",
+      "Malmö",
+      "Uppsala"
+    ],
+    "source": "hist1815",
+    "locator": "Forhandlinger og folkeavstemminger",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1045",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilken konge satt på den svenske og norske tronen før unionsoppløsningen?",
+    "answer": "Oscar II",
+    "options": [
+      "Oscar II",
+      "Karl XIV Johan",
+      "Oscar I",
+      "Gustav V"
+    ],
+    "source": "hist1815",
+    "locator": "Forhandlinger og folkeavstemminger",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1046",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilken dato ble folkeavstemningen om unionsoppløsningen avholdt?",
+    "answer": "13. august 1905",
+    "options": [
+      "13. august 1905",
+      "7. juni 1905",
+      "17. mai 1905",
+      "25. november 1905"
+    ],
+    "source": "hist1815",
+    "locator": "Forhandlinger og folkeavstemminger",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1047",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hva heter den norske nasjonalforsamlingen?",
+    "answer": "Stortinget",
+    "options": [
+      "Stortinget",
+      "Folketinget",
+      "Riksdagen",
+      "Senatet"
+    ],
+    "source": "storting",
+    "locator": "Viktige hendelser i Stortingets historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1048",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilket år ble dagens stortingsbygning innviet?",
+    "answer": "1866",
+    "options": [
+      "1866",
+      "1814",
+      "1905",
+      "1913"
+    ],
+    "source": "storting",
+    "locator": "Viktige hendelser i Stortingets historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1049",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvem var den første kvinnen som møtte på Stortinget?",
+    "answer": "Anna Rogstad",
+    "options": [
+      "Anna Rogstad",
+      "Gina Krog",
+      "Camilla Collett",
+      "Fredrikke Marie Qvam"
+    ],
+    "source": "storting",
+    "locator": "Viktige hendelser i Stortingets historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1050",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilket år fikk menn alminnelig stemmerett ved stortingsvalg?",
+    "answer": "1898",
+    "options": [
+      "1898",
+      "1814",
+      "1913",
+      "1945"
+    ],
+    "source": "storting",
+    "locator": "Viktige hendelser i Stortingets historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1051",
+    "category": 2,
+    "difficulty": 2,
+    "question": "I hvilket år ble de årlige stortingene vedtatt?",
+    "answer": "1869",
+    "options": [
+      "1869",
+      "1819",
+      "1919",
+      "1849"
+    ],
+    "source": "storting",
+    "locator": "Viktige hendelser i Stortingets historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1052",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvor mange stortingsrepresentanter ble det etter utvidelsen i 1919?",
+    "answer": "150",
+    "options": [
+      "150",
+      "100",
+      "169",
+      "200"
+    ],
+    "source": "storting",
+    "locator": "Viktige hendelser i Stortingets historie",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1053",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilken gruppe hadde John Lennon og Paul McCartney som medlemmer?",
+    "answer": "The Beatles",
+    "options": [
+      "The Beatles",
+      "The Rolling Stones",
+      "Queen",
+      "ABBA"
+    ],
+    "source": "beatles",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1054",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvem spilte trommer i The Beatles fra platedebuten?",
+    "answer": "Ringo Starr",
+    "options": [
+      "Ringo Starr",
+      "Mick Jagger",
+      "David Bowie",
+      "Elton John"
+    ],
+    "source": "beatles",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1055",
+    "category": 3,
+    "difficulty": 0,
+    "question": "Hvilket band ga ut Hey Jude i 1968?",
+    "answer": "The Beatles",
+    "options": [
+      "The Beatles",
+      "Pink Floyd",
+      "The Kinks",
+      "The Who"
+    ],
+    "source": "beatles",
+    "locator": "Singler",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1056",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hva het debutsingelen til The Beatles fra 1962?",
+    "answer": "Love Me Do",
+    "options": [
+      "Love Me Do",
+      "Help!",
+      "Hey Jude",
+      "Let It Be"
+    ],
+    "source": "beatles",
+    "locator": "De første årene",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1057",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilket instrument spilte Paul McCartney i The Beatles ved platedebuten?",
+    "answer": "Bass",
+    "options": [
+      "Bass",
+      "Trommer",
+      "Saksofon",
+      "Fiolin"
+    ],
+    "source": "beatles",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1058",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hvilket Beatles-album fra 1969 er oppkalt etter en gate i London?",
+    "answer": "Abbey Road",
+    "options": [
+      "Abbey Road",
+      "Rubber Soul",
+      "Revolver",
+      "Let It Be"
+    ],
+    "source": "beatles",
+    "locator": "Britiske originalalbum",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1059",
+    "category": 3,
+    "difficulty": 1,
+    "question": "Hva ble den voldsomme populariteten til The Beatles kalt?",
+    "answer": "Beatlemania",
+    "options": [
+      "Beatlemania",
+      "Discomania",
+      "Rockabilly",
+      "Britpop"
+    ],
+    "source": "beatles",
+    "locator": "Popularitet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1060",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem var manager for The Beatles under gjennombruddet?",
+    "answer": "Brian Epstein",
+    "options": [
+      "Brian Epstein",
+      "George Martin",
+      "Phil Spector",
+      "Andrew Loog Oldham"
+    ],
+    "source": "beatles",
+    "locator": "Popularitet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1061",
+    "category": 3,
+    "difficulty": 2,
+    "question": "Hvem ble ofte omtalt som den femte Beatle på grunn av arbeidet som produsent?",
+    "answer": "George Martin",
+    "options": [
+      "George Martin",
+      "Pete Best",
+      "Eric Clapton",
+      "Billy Preston"
+    ],
+    "source": "beatles",
+    "locator": "Musikalsk utvikling",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1062",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hva het bassisten som forlot bandet i 1961?",
+    "answer": "Stuart Sutcliffe",
+    "options": [
+      "Stuart Sutcliffe",
+      "Pete Best",
+      "Brian Epstein",
+      "Neil Aspinall"
+    ],
+    "source": "beatles",
+    "locator": "De første årene",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1063",
+    "category": 3,
+    "difficulty": 3,
+    "question": "Hvem laget plateomslaget til Revolver fra 1966?",
+    "answer": "Klaus Voormann",
+    "options": [
+      "Klaus Voormann",
+      "Peter Blake",
+      "Andy Warhol",
+      "Richard Hamilton"
+    ],
+    "source": "beatles",
+    "locator": "Musikalsk utvikling",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1064",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hva heter langrennsøvelsen der lagmedlemmene går hver sin etappe?",
+    "answer": "Stafett",
+    "options": [
+      "Stafett",
+      "Utfor",
+      "Slalåm",
+      "Kombinert hopp"
+    ],
+    "source": "langrenn",
+    "locator": "Øvelser",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1065",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor mange etapper bestod herrestafetten av da den ble innført i ski-VM i 1933?",
+    "answer": "Fire",
+    "options": [
+      "Fire",
+      "To",
+      "Tre",
+      "Fem"
+    ],
+    "source": "langrenn",
+    "locator": "Øvelser",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1066",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilket år ble sprint første gang arrangert som VM-øvelse i langrenn?",
+    "answer": "2001",
+    "options": [
+      "2001",
+      "1991",
+      "2011",
+      "1981"
+    ],
+    "source": "langrenn",
+    "locator": "Øvelser",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1067",
+    "category": 4,
+    "difficulty": 2,
+    "question": "Hvilken skiløper ble den siste verdensmesteren på treski i 1974?",
+    "answer": "Magne Myrmo",
+    "options": [
+      "Magne Myrmo",
+      "Oddvar Brå",
+      "Thomas Wassberg",
+      "Gunde Svan"
+    ],
+    "source": "langrenn",
+    "locator": "Utstyr",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1068",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hvilket treslag ble særlig brukt til langrennsski i Finland før andre verdenskrig?",
+    "answer": "Bjørk",
+    "options": [
+      "Bjørk",
+      "Eik",
+      "Bøk",
+      "Ask"
+    ],
+    "source": "langrenn",
+    "locator": "Utstyr",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1069",
+    "category": 4,
+    "difficulty": 3,
+    "question": "I hvilket år kom stafett på VM-programmet i langrenn?",
+    "answer": "1933",
+    "options": [
+      "1933",
+      "1923",
+      "1943",
+      "1953"
+    ],
+    "source": "langrenn",
+    "locator": "Øvelser",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1070",
+    "category": 4,
+    "difficulty": 0,
+    "question": "Hvilken av disse er en gren i alpint?",
+    "answer": "Storslalåm",
+    "options": [
+      "Storslalåm",
+      "Langrenn",
+      "Skihopp",
+      "Skøyter"
+    ],
+    "source": "alpint",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1071",
+    "category": 4,
+    "difficulty": 1,
+    "question": "Hvor mange konkurranseomganger kjøres normalt i alpine teknikkøvelser?",
+    "answer": "To",
+    "options": [
+      "To",
+      "Én",
+      "Tre",
+      "Fire"
+    ],
+    "source": "alpint",
+    "locator": "Innledning",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1072",
+    "category": 4,
+    "difficulty": 1,
+    "question": "I hvilket tiår kom alpint på OL-programmet?",
+    "answer": "1930-tallet",
+    "options": [
+      "1930-tallet",
+      "1920-tallet",
+      "1950-tallet",
+      "1970-tallet"
+    ],
+    "source": "alpint",
+    "locator": "Konkurranser",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1073",
+    "category": 4,
+    "difficulty": 2,
+    "question": "I hvilket år ble verdenscupen i alpint etablert?",
+    "answer": "1967",
+    "options": [
+      "1967",
+      "1957",
+      "1977",
+      "1987"
+    ],
+    "source": "alpint",
+    "locator": "Konkurranser",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1074",
+    "category": 4,
+    "difficulty": 3,
+    "question": "Hvem regnes som opphavsmann til moderne alpin skiidrett?",
+    "answer": "Arnold Lunn",
+    "options": [
+      "Arnold Lunn",
+      "Sondre Nordheim",
+      "Fridtjof Nansen",
+      "Mathias Zdarsky"
+    ],
+    "source": "alpint",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1075",
+    "category": 4,
+    "difficulty": 3,
+    "question": "På hvilket sveitsisk sted innførte Arnold Lunn porter i slalåm i 1922?",
+    "answer": "Mürren",
+    "options": [
+      "Mürren",
+      "Davos",
+      "Zermatt",
+      "St. Moritz"
+    ],
+    "source": "alpint",
+    "locator": "Historikk",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1076",
+    "category": 5,
+    "difficulty": 0,
+    "question": "Hva heter muskelskilleveggen mellom brysthulen og bukhulen?",
+    "answer": "Mellomgulvet",
+    "options": [
+      "Mellomgulvet",
+      "Brystbeinet",
+      "Kragebeinet",
+      "Bukhinnen"
+    ],
+    "source": "lungs",
+    "locator": "Innledning og anatomi",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1077",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva kalles de små luftblærene i lungene?",
+    "answer": "Alveoler",
+    "options": [
+      "Alveoler",
+      "Nevroner",
+      "Nefroner",
+      "Trombocytter"
+    ],
+    "source": "lungs",
+    "locator": "Bronkialtreet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1078",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva kalles de minste forgreningene av bronkiene?",
+    "answer": "Bronkioler",
+    "options": [
+      "Bronkioler",
+      "Kapillærer",
+      "Sener",
+      "Lymfeknuter"
+    ],
+    "source": "lungs",
+    "locator": "Bronkialtreet",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1079",
+    "category": 5,
+    "difficulty": 1,
+    "question": "Hva heter lungesekken på latin?",
+    "answer": "Pleura",
+    "options": [
+      "Pleura",
+      "Perikard",
+      "Peritoneum",
+      "Dura"
+    ],
+    "source": "lungs",
+    "locator": "Lungesekken",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1080",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Omtrent hvor mange alveoler inneholder lungene ifølge artikkelen?",
+    "answer": "300 millioner",
+    "options": [
+      "300 millioner",
+      "3 millioner",
+      "30 millioner",
+      "3 milliarder"
+    ],
+    "source": "lungs",
+    "locator": "Bronkialtreet – bildebeskrivelse",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1081",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Omtrent hvor stort samlet areal har alveolene ifølge artikkelen?",
+    "answer": "80 kvadratmeter",
+    "options": [
+      "80 kvadratmeter",
+      "8 kvadratmeter",
+      "0,8 kvadratmeter",
+      "800 kvadratmeter"
+    ],
+    "source": "lungs",
+    "locator": "Bronkialtreet – bildebeskrivelse",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1082",
+    "category": 5,
+    "difficulty": 2,
+    "question": "Hva heter stoffet som reduserer overflatespenningen i alveolene?",
+    "answer": "Surfaktant",
+    "options": [
+      "Surfaktant",
+      "Insulin",
+      "Adrenalin",
+      "Glykogen"
+    ],
+    "source": "lungs",
+    "locator": "Alveoleveggen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 5
+  },
+  {
+    "id": "1083",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva gjemmes tradisjonelt i julegrøten?",
+    "answer": "En mandel",
+    "options": [
+      "En valnøtt",
+      "En mandel",
+      "En hasselnøtt",
+      "En rosin"
+    ],
+    "source": "julaften",
+    "locator": "Mattradisjoner",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1084",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva er den tradisjonelle premien til den som finner mandelen i grøten?",
+    "answer": "En marsipangris",
+    "options": [
+      "En marsipangris",
+      "En sjokoladekalender",
+      "En pepperkake",
+      "En julekrans"
+    ],
+    "source": "julaften",
+    "locator": "Mattradisjoner",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1085",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hvor fikk gårdsnissen oftest servert julegrøten etter gammel skikk?",
+    "answer": "I fjøset",
+    "options": [
+      "På loftet",
+      "I stabburet",
+      "Ved brønnen",
+      "I fjøset"
+    ],
+    "source": "julaften",
+    "locator": "Gamle skikker og tradisjoner – Julebord og ofring",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1086",
+    "category": 0,
+    "difficulty": 0,
+    "question": "Hva slags julegaver fikk barn oftest da julegaver ble vanlige på 1800-tallet?",
+    "answer": "Nye klær",
+    "options": [
+      "Mynter",
+      "Treleker",
+      "Nye klær",
+      "Bøker"
+    ],
+    "source": "julegaver",
+    "locator": "Avsnitt 3",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1087",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Når ringes julen tradisjonelt inn på julaften i Norge?",
+    "answer": "Klokken 17",
+    "options": [
+      "Klokken 18",
+      "Klokken 17",
+      "Klokken 12",
+      "Klokken 15"
+    ],
+    "source": "julaften",
+    "locator": "Innledningen, avsnitt 2",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1088",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken gruppe fikk særlig nyttårsgaver i nordisk middelalder?",
+    "answer": "Tjenestefolk",
+    "options": [
+      "Tjenestefolk",
+      "Handelsreisende",
+      "Prester",
+      "Skoleelever"
+    ],
+    "source": "julegaver",
+    "locator": "Avsnitt 2",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1089",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvem badet først ved det tradisjonelle julebadet, slik artikkelen beskriver skikken?",
+    "answer": "Far i huset",
+    "options": [
+      "Mor i huset",
+      "Det yngste barnet",
+      "Tjenerne",
+      "Far i huset"
+    ],
+    "source": "julaften",
+    "locator": "Gamle skikker og tradisjoner – Julebad",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1090",
+    "category": 0,
+    "difficulty": 1,
+    "question": "Hvilken mørk øltype preget det norske juleølmarkedet på 1900-tallet?",
+    "answer": "Bokkøl",
+    "options": [
+      "Hveteøl",
+      "Lambic",
+      "Bokkøl",
+      "Pils"
+    ],
+    "source": "juleol",
+    "locator": "Smak og variasjoner",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1091",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilken norsk jarl forbindes med dokumentert gaveutdeling ved hoffet på 1000-tallet?",
+    "answer": "Eirik jarl",
+    "options": [
+      "Sigurd jarl",
+      "Eirik jarl",
+      "Håkon jarl",
+      "Skule jarl"
+    ],
+    "source": "julegaver",
+    "locator": "Avsnitt 2",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1092",
+    "category": 0,
+    "difficulty": 2,
+    "question": "På hvilken dag skal Eirik jarl ha gitt gaver til sine menn?",
+    "answer": "Nyttårsdagen",
+    "options": [
+      "Nyttårsdagen",
+      "Luciadagen",
+      "Julaften",
+      "Tjuende dag jul"
+    ],
+    "source": "julegaver",
+    "locator": "Avsnitt 2",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1093",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hvilken gammel norsk lov inneholdt påbud om brygging til jul?",
+    "answer": "Gulatingsloven",
+    "options": [
+      "Christian Vs Norske Lov",
+      "Grunnloven",
+      "Magnus Lagabøtes bylov",
+      "Gulatingsloven"
+    ],
+    "source": "juleol",
+    "locator": "Historikk – Ølbrygging påbudt ved lov",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1094",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hva består den tradisjonelle juleretten mølje av, slik den beskrives i artikkelen?",
+    "answer": "Flatbrød oppbløtt i kraft",
+    "options": [
+      "Poteter bakt med ost",
+      "Fisk stekt i smør",
+      "Flatbrød oppbløtt i kraft",
+      "Byggryn kokt i melk"
+    ],
+    "source": "julaften",
+    "locator": "Mattradisjoner",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1095",
+    "category": 0,
+    "difficulty": 2,
+    "question": "Hva startet man med å rengjøre når man skulle vaske rundt før jul i eldre tid?",
+    "answer": "Taket",
+    "options": [
+      "Dørene",
+      "Taket",
+      "Gulvet",
+      "Vinduene"
+    ],
+    "source": "julevask",
+    "locator": "Julevask før 1860: Vaske rundt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1096",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva var en visk ved eldre julevask?",
+    "answer": "En skurekost av halm eller mose",
+    "options": [
+      "En skurekost av halm eller mose",
+      "En trebalje for tøy",
+      "Et redskap for å rulle duker",
+      "En beholder for såpe"
+    ],
+    "source": "julevask",
+    "locator": "Julevask før 1860: Vaske rundt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1097",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hva betegner tjelding som gammel metode for julepynting?",
+    "answer": "Å dekke veggene med tekstiler",
+    "options": [
+      "Å strø sand på gulvet",
+      "Å male møbler røde",
+      "Å binde granbar rundt dører",
+      "Å dekke veggene med tekstiler"
+    ],
+    "source": "julevask",
+    "locator": "Julevask før 1860: Vaske rundt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1098",
+    "category": 0,
+    "difficulty": 3,
+    "question": "Hvor stor andel oppga i SIFOs undersøkelse julen 2018 at de skiftet til julegardiner?",
+    "answer": "36 prosent",
+    "options": [
+      "56 prosent",
+      "76 prosent",
+      "36 prosent",
+      "16 prosent"
+    ],
+    "source": "julevask",
+    "locator": "Julevask i dag",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1099",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilken historisk periode kommer før middelalderen i den vanlige europeiske periodiseringen?",
+    "answer": "Antikken",
+    "options": [
+      "Industrialiseringen",
+      "Antikken",
+      "Renessansen",
+      "Opplysningstiden"
+    ],
+    "source": "middelalderen",
+    "locator": "Innledningen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1100",
+    "category": 2,
+    "difficulty": 0,
+    "question": "Hvilket omtrentlig tidsrom regnes vanligvis som middelalderen i Europa?",
+    "answer": "500–1500",
+    "options": [
+      "500–1500",
+      "100–500",
+      "1500–1800",
+      "1800–1900"
+    ],
+    "source": "middelalderen",
+    "locator": "Innledningen",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1101",
+    "category": 2,
+    "difficulty": 1,
+    "question": "Hvilken eldre periode hentet renessansehumanistene særlig inspirasjon fra?",
+    "answer": "Antikken",
+    "options": [
+      "Vikingtiden",
+      "Steinalderen",
+      "Bronsealderen",
+      "Antikken"
+    ],
+    "source": "middelalderen",
+    "locator": "Middelalderen som begrep",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1102",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilket år falt Vestromerriket ifølge den vanlige historiske dateringen?",
+    "answer": "476",
+    "options": [
+      "800",
+      "1066",
+      "476",
+      "395"
+    ],
+    "source": "middelalderen",
+    "locator": "Periodisering",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1103",
+    "category": 2,
+    "difficulty": 1,
+    "question": "I hvilket år inntraff det store skismaet mellom den østlige og den vestlige kirken?",
+    "answer": "1054",
+    "options": [
+      "1517",
+      "1054",
+      "800",
+      "1215"
+    ],
+    "source": "middelalderen",
+    "locator": "Høymiddelalderen – Konge- og kirkemakt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1104",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hva kalles striden mellom kirkelig og verdslig makt om politisk overhøyhet i høymiddelalderen?",
+    "answer": "Investiturstriden",
+    "options": [
+      "Investiturstriden",
+      "Arvefølgestriden",
+      "Ikonoklasmen",
+      "Avignonfangenskapet"
+    ],
+    "source": "middelalderen",
+    "locator": "Høymiddelalderen – Konge- og kirkemakt",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1105",
+    "category": 2,
+    "difficulty": 2,
+    "question": "Hvilken tysk historiker tok sannsynligvis først i bruk middelalderen som historisk periodebetegnelse?",
+    "answer": "Christoph Cellarius",
+    "options": [
+      "Leopold von Ranke",
+      "Johann Gottfried Herder",
+      "Theodor Mommsen",
+      "Christoph Cellarius"
+    ],
+    "source": "middelalderen",
+    "locator": "Middelalderen som begrep",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  },
+  {
+    "id": "1106",
+    "category": 2,
+    "difficulty": 2,
+    "question": "I hvilken italiensk by ligger ostrogoterkongen Theoderiks mausoleum?",
+    "answer": "Ravenna",
+    "options": [
+      "Milano",
+      "Napoli",
+      "Ravenna",
+      "Firenze"
+    ],
+    "source": "middelalderen",
+    "locator": "Periodisering",
+    "reviewed": "2026-12-15",
+    "reviewBatch": 6
+  }
 ];

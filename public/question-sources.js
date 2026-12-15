@@ -490,5 +490,35 @@ export const sources = {
     "url": "https://sml.snl.no/lungene",
     "italic": "Store medisinske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "julegaver": {
+    "apa": "Stovner, I. L. (2022, 14. desember). julegaver. I Store norske leksikon.",
+    "url": "https://snl.no/julegaver",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "juleol": {
+    "apa": "Sæthre, J. (2026, 7. desember). juleøl. I Store norske leksikon.",
+    "url": "https://snl.no/jule%C3%B8l",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "julevask": {
+    "apa": "Klepp, I. G. (2020, 21. desember). julevask. I Store norske leksikon.",
+    "url": "https://snl.no/julevask",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "julaften": {
+    "apa": "Stovner, I. L. (2024, 26. november). julaften. I Store norske leksikon.",
+    "url": "https://snl.no/julaften",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "middelalderen": {
+    "apa": "Brégaint, D., Imsen, S., & Scott, I. (2024, 26. november). middelalderen. I Store norske leksikon.",
+    "url": "https://snl.no/middelalderen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };

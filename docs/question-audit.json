@@ -1,13 +1,13 @@
 {
   "target": 1200,
-  "verified": 939,
+  "verified": 963,
   "legacyPending": 144,
   "byCategory": [
     [
-      37,
-      38,
-      36,
-      41
+      41,
+      42,
+      41,
+      44
     ],
     [
       31,
@@ -16,9 +16,9 @@
       50
     ],
     [
-      20,
-      36,
-      44,
+      22,
+      39,
+      47,
       50
     ],
     [
@@ -40,16 +40,16 @@
       50
     ]
   ],
-  "sourceCount": 82,
+  "sourceCount": 87,
   "reviewDate": "2026-12-15",
   "note": "Target 200 per category, 50 per level. Excess highest-level questions retained as reserve with stable IDs. Difficulty judgement not calibrated. Prior batches not independently reverified.",
-  "remaining": 272,
-  "activeBank": 928,
+  "remaining": 248,
+  "activeBank": 952,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
-    "added": 61,
+    "added": 85,
     "reserved": 0,
-    "metadataCheckedSources": 10,
+    "metadataCheckedSources": 15,
     "reviewDate": "2026-12-15",
     "scope": "New questions based on inspected source passages. Earlier questions checked structurally only; full individual factual audit incomplete.",
     "recheckedOlderSourceMetadata": 13,
@@ -62,8 +62,8 @@
   "reserve": 11,
   "structuralReview": {
     "date": "2026-12-15",
-    "questions": 939,
-    "sources": 82,
+    "questions": 963,
+    "sources": 87,
     "issues": [],
     "note": "Structural validation is not an individual factual verification. Source metadata for the 13 initially unmarked sources was checked in this pass; 69 other entries retain prior metadata flags. Question 726 replaced with unambiguous premiere-location question."
   },
