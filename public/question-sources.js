@@ -1666,5 +1666,110 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "bukk20": {
+    "apa": "Lutro, S. (2025, 4. august). Julebukk. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/julebukk",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "hyacinth20": {
+    "apa": "Bjorå, C. S. (2026, 3. august). Hyasint. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/hyasint",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "cakes20": {
+    "apa": "Høberg, E. N. (2026, 3. august). Julekaker. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/julekaker",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "pepper20": {
+    "apa": "Høberg, E. N. (2022, 31. august). Pepperkaker. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/pepperkaker",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "borneo20": {
+    "apa": "Lundbo, S. (2025, 23. desember). Borneo. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Borneo",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "crete20": {
+    "apa": "Kreta. (2025, 12. oktober). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Kreta",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "kepler20": {
+    "apa": "Ringnes, T., & Elgarøy, Ø. (2024, 26. november). Johannes Kepler. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Johannes_Kepler",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "petrarca20": {
+    "apa": "Paulsen, E. O. (2025, 26. mars). Francesco Petrarca. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Francesco_Petrarca",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "debussy20": {
+    "apa": "Andersen, R. J., & Fretland, J. A. (2025, 24. februar). Claude Debussy. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Claude_Debussy",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "noir20": {
+    "apa": "Svendsen, T. O., Vebjørnsen, M. K., Emilsen, A.-S. S., & Andresen, C. B. (2025, 24. februar). Film noir. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/film_noir",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "bassoon20": {
+    "apa": "Aksdal, B. (2025, 24. februar). Fagott. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/fagott",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "waterpolo20": {
+    "apa": "Bryhn, R. (2025, 13. januar). Vannpolo. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/vannpolo",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "draughts20": {
+    "apa": "Bryhn, R. (2024, 26. november). Dam (brettspill). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/dam_-_brettspill",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "owls20": {
+    "apa": "Kroglund, R. T., & Barth, E. K. (2026, 6. mai). Ugler. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/ugler",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "quartz20": {
+    "apa": "Raade, G., Fossen, H., & Garmo, T. T. (2026, 13. februar). Kvarts. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/kvarts",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
   }
 };

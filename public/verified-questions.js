@@ -29877,5 +29877,821 @@ export const verifiedQuestions = [
   "locator": "Systematikk",
   "reviewed": "2026-12-15",
   "reviewBatch": 19
+ },
+ {
+  "id": "1931",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva er et annet navn på juleblomsten svibel?",
+  "answer": "Hyasint",
+  "options": [
+   "Hyasint",
+   "Asalea",
+   "Gardenia",
+   "Pelargonia"
+  ],
+  "source": "hyacinth20",
+  "locator": "Faktaboks, også kjent som",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1932",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken type underjordisk plantedel har hyasinter?",
+  "answer": "Løk",
+  "options": [
+   "Løk",
+   "Knollrot",
+   "Jordstengel",
+   "Rotknoll"
+  ],
+  "source": "hyacinth20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1933",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken plantefamilie tilhører hyasintslekten i moderne systematikk?",
+  "answer": "Aspargesfamilien",
+  "options": [
+   "Aspargesfamilien",
+   "Rosefamilien",
+   "Kurvplantefamilien",
+   "Erteblomstfamilien"
+  ],
+  "source": "hyacinth20",
+  "locator": "Systematikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1934",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige slektsnavnet til svibel?",
+  "answer": "Hyacinthus",
+  "options": [
+   "Hyacinthus",
+   "Hippeastrum",
+   "Narcissus",
+   "Crocus"
+  ],
+  "source": "hyacinth20",
+  "locator": "Faktaboks, vitenskapelig navn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1935",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvem skrev komedien Julestuen, hvor en rollefigur kler seg ut som julebukk?",
+  "answer": "Ludvig Holberg",
+  "options": [
+   "Ludvig Holberg",
+   "Henrik Ibsen",
+   "Johan Herman Wessel",
+   "Alexander Kielland"
+  ],
+  "source": "bukk20",
+  "locator": "Julebukk i litteraturen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1936",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvem malte Julegilde fra 1895–1896?",
+  "answer": "Lars Jorde",
+  "options": [
+   "Lars Jorde",
+   "Adolph Tidemand",
+   "Hans Gude",
+   "Erik Werenskiold"
+  ],
+  "source": "bukk20",
+  "locator": "Julebukker på fest, bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1937",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilket ord for julebukk er dokumentert i en kilde fra Sunnfjord i 1546?",
+  "answer": "Rågeit",
+  "options": [
+   "Rågeit",
+   "Julebamse",
+   "Stjernegutt",
+   "Kornbukk"
+  ],
+  "source": "bukk20",
+  "locator": "Julebukker i tidligere tider",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1938",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken nøtt brukes tradisjonelt i kransekakemasse?",
+  "answer": "Mandel",
+  "options": [
+   "Mandel",
+   "Pistasjnøtt",
+   "Valnøtt",
+   "Cashewnøtt"
+  ],
+  "source": "cakes20",
+  "locator": "Stadig utvikling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1939",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilken del av Asia ligger Borneo?",
+  "answer": "Sørøst-Asia",
+  "options": [
+   "Sørøst-Asia",
+   "Sentral-Asia",
+   "Vest-Asia",
+   "Nord-Asia"
+  ],
+  "source": "borneo20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1940",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilke tre stater deler øya Borneo?",
+  "answer": "Indonesia, Malaysia og Brunei",
+  "options": [
+   "Indonesia, Malaysia og Brunei",
+   "Indonesia, Thailand og Laos",
+   "Malaysia, Vietnam og Kambodsja",
+   "Brunei, Filippinene og Singapore"
+  ],
+  "source": "borneo20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1941",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter Borneos høyeste fjell?",
+  "answer": "Kinabalu",
+  "options": [
+   "Kinabalu",
+   "Fuji",
+   "Rinjani",
+   "Tahan"
+  ],
+  "source": "borneo20",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1942",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilken stor elv på Borneo er ifølge leksikonet seilbar i 354 kilometer?",
+  "answer": "Barito",
+  "options": [
+   "Barito",
+   "Mahakam",
+   "Mekong",
+   "Irrawaddy"
+  ],
+  "source": "borneo20",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1943",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken klimatype kjennetegner Kreta?",
+  "answer": "Middelhavsklima",
+  "options": [
+   "Middelhavsklima",
+   "Polarklima",
+   "Tundraklima",
+   "Ekvatorialt regnskogklima"
+  ],
+  "source": "crete20",
+  "locator": "Klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1944",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Omtrent hvor lang er Kreta fra vest til øst?",
+  "answer": "250 km",
+  "options": [
+   "250 km",
+   "50 km",
+   "650 km",
+   "1000 km"
+  ],
+  "source": "crete20",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1945",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter Kretas høyeste fjell?",
+  "answer": "Idafjellet",
+  "options": [
+   "Idafjellet",
+   "Olympen",
+   "Parnassos",
+   "Taygetos"
+  ],
+  "source": "crete20",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1946",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter øya utenfor Kreta som var leprakoloni fra 1903 til 1957?",
+  "answer": "Spinalonga",
+  "options": [
+   "Spinalonga",
+   "Hydra",
+   "Delos",
+   "Ithaka"
+  ],
+  "source": "crete20",
+  "locator": "Klima, bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1947",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken vitenskapsmann er særlig kjent for tre lover om planetbevegelse?",
+  "answer": "Johannes Kepler",
+  "options": [
+   "Johannes Kepler",
+   "Louis Pasteur",
+   "Gregor Mendel",
+   "James Watt"
+  ],
+  "source": "kepler20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1948",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken dansk astronom leverte observasjonsgrunnlaget Kepler brukte i arbeidet med planetlovene?",
+  "answer": "Tycho Brahe",
+  "options": [
+   "Tycho Brahe",
+   "Ole Rømer",
+   "Niels Bohr",
+   "Hans Christian Ørsted"
+  ],
+  "source": "kepler20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1949",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilken østerriksk by fikk Johannes Kepler en lærerstilling i 1594?",
+  "answer": "Graz",
+  "options": [
+   "Graz",
+   "Wien",
+   "Salzburg",
+   "Linz"
+  ],
+  "source": "kepler20",
+  "locator": "Biografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1950",
+  "category": 2,
+  "difficulty": 3,
+  "question": "I hvilket verk fra 1619 publiserte Kepler sin tredje planetlov?",
+  "answer": "Harmonices Mundi",
+  "options": [
+   "Harmonices Mundi",
+   "Astronomia nova",
+   "De revolutionibus",
+   "Principia Mathematica"
+  ],
+  "source": "kepler20",
+  "locator": "Vitenskapelig betydning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1951",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket land kom renessansedikteren Francesco Petrarca fra?",
+  "answer": "Italia",
+  "options": [
+   "Italia",
+   "Spania",
+   "England",
+   "Tyskland"
+  ],
+  "source": "petrarca20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1952",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket fag studerte Petrarca etter farens ønske?",
+  "answer": "Jus",
+  "options": [
+   "Jus",
+   "Medisin",
+   "Matematikk",
+   "Arkitektur"
+  ],
+  "source": "petrarca20",
+  "locator": "Liv",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1953",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken kvinne besynges i mange av Petrarcas dikt i Canzoniere?",
+  "answer": "Laura",
+  "options": [
+   "Laura",
+   "Beatrice",
+   "Isabella",
+   "Giulia"
+  ],
+  "source": "petrarca20",
+  "locator": "Forfatter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1954",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvor mange dikt omfatter Petrarcas Canzoniere ifølge leksikonet?",
+  "answer": "366",
+  "options": [
+   "366",
+   "100",
+   "154",
+   "500"
+  ],
+  "source": "petrarca20",
+  "locator": "Forfatter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1955",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken fransk komponist skrev orkesterverket La Mer?",
+  "answer": "Claude Debussy",
+  "options": [
+   "Claude Debussy",
+   "Maurice Ravel",
+   "Camille Saint-Saëns",
+   "Georges Bizet"
+  ],
+  "source": "debussy20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1956",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken musikalsk stilretning forbindes særlig med Claude Debussy?",
+  "answer": "Impresjonismen",
+  "options": [
+   "Impresjonismen",
+   "Barokken",
+   "Wienerklassisismen",
+   "Minimalismen"
+  ],
+  "source": "debussy20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1957",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken opera ga Debussy gjennombruddet i 1902?",
+  "answer": "Pelléas et Mélisande",
+  "options": [
+   "Pelléas et Mélisande",
+   "Carmen",
+   "Faust",
+   "Manon"
+  ],
+  "source": "debussy20",
+  "locator": "Gjennombrot og seine verk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1958",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken poet skrev tekstene til Debussys Cinq Poèmes de Baudelaire?",
+  "answer": "Charles Baudelaire",
+  "options": [
+   "Charles Baudelaire",
+   "Paul Verlaine",
+   "Stéphane Mallarmé",
+   "François Villon"
+  ],
+  "source": "debussy20",
+  "locator": "Verk i utval, Solosongar",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1959",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket visuelt trekk er typisk for klassisk film noir?",
+  "answer": "Sterke lys- og skyggekontraster",
+  "options": [
+   "Sterke lys- og skyggekontraster",
+   "Pastellfarger uten skygger",
+   "Kun animasjon",
+   "Konsekvent dagslys"
+  ],
+  "source": "noir20",
+  "locator": "Kjennetegn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1960",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken skuespiller spilte detektiven Sam Spade i The Maltese Falcon fra 1941?",
+  "answer": "Humphrey Bogart",
+  "options": [
+   "Humphrey Bogart",
+   "Cary Grant",
+   "James Stewart",
+   "Gregory Peck"
+  ],
+  "source": "noir20",
+  "locator": "Bildebeskrivelse, The Maltese Falcon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1961",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem regisserte neo-noir-filmen Chinatown fra 1974?",
+  "answer": "Roman Polanski",
+  "options": [
+   "Roman Polanski",
+   "Martin Scorsese",
+   "Francis Ford Coppola",
+   "Robert Altman"
+  ],
+  "source": "noir20",
+  "locator": "Sentrale verk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1962",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken instrumentmaker konstruerte en fagott med 23 klaffer i 1851?",
+  "answer": "Adolph Sax",
+  "options": [
+   "Adolph Sax",
+   "Antonio Stradivari",
+   "Theobald Boehm",
+   "Jacobus Stainer"
+  ],
+  "source": "bassoon20",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1963",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken lagidrett spilles med ball og målbur i et svømmebasseng?",
+  "answer": "Vannpolo",
+  "options": [
+   "Vannpolo",
+   "Bandy",
+   "Volleyball",
+   "Innebandy"
+  ],
+  "source": "waterpolo20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1964",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange spillere har et vannpololag i vannet inkludert målvakt?",
+  "answer": "Sju",
+  "options": [
+   "Sju",
+   "Fem",
+   "Ni",
+   "Elleve"
+  ],
+  "source": "waterpolo20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1965",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilket land oppstod vannpolo omkring 1870?",
+  "answer": "Storbritannia",
+  "options": [
+   "Storbritannia",
+   "Australia",
+   "Hellas",
+   "USA"
+  ],
+  "source": "waterpolo20",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1966",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble vannpolo for kvinner innført i OL?",
+  "answer": "2000",
+  "options": [
+   "2000",
+   "1988",
+   "1996",
+   "2008"
+  ],
+  "source": "waterpolo20",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1967",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket brettspill går ut på å hoppe over motstanderens brikker for å slå dem ut?",
+  "answer": "Dam",
+  "options": [
+   "Dam",
+   "Ludo",
+   "Monopol",
+   "Scrabble"
+  ],
+  "source": "draughts20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1968",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken farge har feltene som brukes i vanlig dam på et sjakkbrett?",
+  "answer": "Mørke",
+  "options": [
+   "Mørke",
+   "Lyse",
+   "Bare røde",
+   "Begge farger"
+  ],
+  "source": "draughts20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1969",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva blir en vanlig dambrikke omdannet til når den når motsatt enderad?",
+  "answer": "En dam",
+  "options": [
+   "En dam",
+   "En bonde",
+   "Et tårn",
+   "En springer"
+  ],
+  "source": "draughts20",
+  "locator": "Spilleregler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1970",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvor mange felter har brettet i fransk eller polsk dam?",
+  "answer": "100",
+  "options": [
+   "100",
+   "64",
+   "81",
+   "144"
+  ],
+  "source": "draughts20",
+  "locator": "Varianter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1971",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken av disse dyregruppene er vanlig bytte for ugler?",
+  "answer": "Smågnagere",
+  "options": [
+   "Smågnagere",
+   "Koraller",
+   "Maneter",
+   "Meitemark som eneste bytte"
+  ],
+  "source": "owls20",
+  "locator": "Kost og jaktatferd",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1972",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilket kjønn er vanligvis størst hos norske ugler?",
+  "answer": "Hunnen",
+  "options": [
+   "Hunnen",
+   "Hannen",
+   "De er alltid like store",
+   "Størrelsen bestemmes av årstiden"
+  ],
+  "source": "owls20",
+  "locator": "Typer ugler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1973",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvorfor må ugler dreie hodet for å flytte blikket?",
+  "answer": "Øynene sitter fast i kraniet",
+  "options": [
+   "Øynene sitter fast i kraniet",
+   "De mangler pupiller",
+   "De har bare ett øye",
+   "De mangler øyelokk"
+  ],
+  "source": "owls20",
+  "locator": "Sanser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1974",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige navnet på fugleordenen ugler?",
+  "answer": "Strigiformes",
+  "options": [
+   "Strigiformes",
+   "Passeriformes",
+   "Anseriformes",
+   "Sphenisciformes"
+  ],
+  "source": "owls20",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1975",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken kvartsvariant har vanligvis fiolett farge?",
+  "answer": "Ametyst",
+  "options": [
+   "Ametyst",
+   "Citrin",
+   "Rosenkvarts",
+   "Røykkvarts"
+  ],
+  "source": "quartz20",
+  "locator": "Varieteter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1976",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilket kjemisk stoff består kvarts av?",
+  "answer": "Silisiumdioksid",
+  "options": [
+   "Silisiumdioksid",
+   "Natriumklorid",
+   "Kalsiumkarbonat",
+   "Jernoksid"
+  ],
+  "source": "quartz20",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1977",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken hardhet har kvarts på Mohs-skalaen?",
+  "answer": "7",
+  "options": [
+   "7",
+   "3",
+   "5",
+   "9"
+  ],
+  "source": "quartz20",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
+ },
+ {
+  "id": "1978",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket krystallsystem tilhører vanlig kvarts?",
+  "answer": "Trigonalt",
+  "options": [
+   "Trigonalt",
+   "Kubisk",
+   "Monoklint",
+   "Triklint"
+  ],
+  "source": "quartz20",
+  "locator": "Faktaboks, krystallsystem",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 20
  }
 ];

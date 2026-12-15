@@ -6,7 +6,7 @@ test('random selection respects the remaining difficulty pool',()=>{const p=play
 
 test('active bank caps each category and difficulty at 81 during interim expansion without discarding reserve IDs',()=>{for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.ok(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length<=81);assert.ok(verifiedQuestions.filter(q=>q.reserve).every(q=>!playableQuestions.includes(q)));});
 
-test('balanced expansion: 1776 active questions, 74 per category and difficulty',()=>{assert.equal(playableQuestions.length,1776);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length,74)});
+test('balanced expansion: 1824 active questions, 76 per category and difficulty',()=>{assert.equal(playableQuestions.length,1824);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length,76)});
 
 test('batch 9 has three new questions in each category and difficulty with checked references',()=>{const added=playableQuestions.filter(q=>q.reviewBatch===9);assert.equal(added.length,72);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(added.filter(q=>q.category===c&&q.difficulty===d).length,3);for(const q of added){const s=referenceFor(q);assert.ok(s.metadataChecked);assert.ok(s.apa.includes('Hentet 15. desember 2026 fra'));assert.ok(s.url.startsWith('https://snl.no/'));assert.ok(s.locator)}});
 
@@ -30,3 +30,5 @@ test('batch 18 includes two per category and level and references',()=>{const a=
 
 test('batch 19 includes two per category and level and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===19);assert.equal(a.length,48);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(a.filter(q=>q.category===c&&q.difficulty===d).length,2);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 test('interim active bank cap is 1940',()=>assert.ok(playableQuestions.length<=1940));
+
+test('batch 20 includes two per category and level and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===20);assert.equal(a.length,48);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(a.filter(q=>q.category===c&&q.difficulty===d).length,2);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
