@@ -28245,5 +28245,821 @@ export const verifiedQuestions = [
   "locator": "Avsnitt om skalaer",
   "reviewed": "2026-12-15",
   "reviewBatch": 17
+ },
+ {
+  "id": "1835",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva går deltakerne vanligvis rundt mens de synger på en juletrefest?",
+  "answer": "Juletreet",
+  "options": [
+   "Juletreet",
+   "Kirkeklokka",
+   "Peisen",
+   "Adventsstaken"
+  ],
+  "source": "treeParty18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1836",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilket tiår er en av Norges tidligste juletrefester dokumentert i Kristiania?",
+  "answer": "1840-årene",
+  "options": [
+   "1840-årene",
+   "1740-årene",
+   "1890-årene",
+   "1920-årene"
+  ],
+  "source": "treeParty18",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1837",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvem var de offentlige juletrefestene i byene særlig ment å hjelpe i andre halvdel av 1800-tallet?",
+  "answer": "Fattige barn",
+  "options": [
+   "Fattige barn",
+   "Utenlandske turister",
+   "Pensjonerte sjøfolk",
+   "Universitetsstudenter"
+  ],
+  "source": "treeParty18",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1838",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken av disse organisasjonene arrangerte offentlige juletrefester som hjelpetiltak på 1800-tallet?",
+  "answer": "Frelsesarmeen",
+  "options": [
+   "Frelsesarmeen",
+   "Norges speiderforbund",
+   "Norsk Folkehjelp",
+   "Den Norske Turistforening"
+  ],
+  "source": "treeParty18",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1839",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilket land ble den opprinnelige Stille Nacht fremført i for første gang?",
+  "answer": "Østerrike",
+  "options": [
+   "Østerrike",
+   "Sveits",
+   "Danmark",
+   "Finland"
+  ],
+  "source": "silentNight18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1840",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket instrument spilte Joseph Mohr da Stille Nacht ble fremført første gang i 1818?",
+  "answer": "Gitar",
+  "options": [
+   "Gitar",
+   "Fiolin",
+   "Trompet",
+   "Harpe"
+  ],
+  "source": "silentNight18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1841",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvem oversatte Glade jul til nynorsk i 1905?",
+  "answer": "Bernt Støylen",
+  "options": [
+   "Bernt Støylen",
+   "Elias Blix",
+   "Anders Hovden",
+   "Jakob Sande"
+  ],
+  "source": "silentNight18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1842",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva het orgelbyggeren fra Zillertal som tok med seg en avskrift av Stille Nacht fra Oberndorf?",
+  "answer": "Karl Mauracher",
+  "options": [
+   "Karl Mauracher",
+   "Gottfried Silbermann",
+   "Arp Schnitger",
+   "Joseph Gabler"
+  ],
+  "source": "silentNight18",
+  "locator": "Melodien",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1843",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Hardangerfjorden?",
+  "answer": "Vestland",
+  "options": [
+   "Vestland",
+   "Rogaland",
+   "Møre og Romsdal",
+   "Agder"
+  ],
+  "source": "hardanger18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1844",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken by ligger innerst i Sørfjorden, en arm av Hardangerfjorden?",
+  "answer": "Odda",
+  "options": [
+   "Odda",
+   "Voss",
+   "Førde",
+   "Ålesund"
+  ],
+  "source": "hardanger18",
+  "locator": "Innledningen, fjordens indre armer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1845",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter den smale fjordarmen som skjærer nordover fra Ytre Samlafjorden?",
+  "answer": "Fyksesund",
+  "options": [
+   "Fyksesund",
+   "Aurlandsfjorden",
+   "Nærøyfjorden",
+   "Hjørundfjorden"
+  ],
+  "source": "hardanger18",
+  "locator": "Fjordens løp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1846",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Ved hvilket sted er Hardangerfjordens største dyp målt?",
+  "answer": "Herand",
+  "options": [
+   "Herand",
+   "Rosendal",
+   "Utne",
+   "Husnes"
+  ],
+  "source": "hardanger18",
+  "locator": "Avsnitt om fjordens dybde",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1847",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket land ligger havnebyen Dubrovnik i?",
+  "answer": "Kroatia",
+  "options": [
+   "Kroatia",
+   "Italia",
+   "Albania",
+   "Hellas"
+  ],
+  "source": "adriatic18",
+  "locator": "Geografi, bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1848",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket hav er Adriaterhavet forbundet med gjennom Otrantostredet?",
+  "answer": "Det joniske hav",
+  "options": [
+   "Det joniske hav",
+   "Svartehavet",
+   "Det liguriske hav",
+   "Marmarahavet"
+  ],
+  "source": "adriatic18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1849",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter den kalde fallvinden som særlig blåser fra nordøst over Adriaterhavet om vinteren?",
+  "answer": "Bora",
+  "options": [
+   "Bora",
+   "Sirokko",
+   "Mistral",
+   "Fønvind"
+  ],
+  "source": "adriatic18",
+  "locator": "Oseanografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1850",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilken italiensk halvøy ligger ved den undersjøiske ryggen som deler Adriaterhavet i to bassenger?",
+  "answer": "Garganohalvøya",
+  "options": [
+   "Garganohalvøya",
+   "Sorrentohalvøya",
+   "Salentohalvøya",
+   "Portofinohalvøya"
+  ],
+  "source": "adriatic18",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1851",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem skrev romanserien Hellemyrsfolket?",
+  "answer": "Amalie Skram",
+  "options": [
+   "Amalie Skram",
+   "Sigrid Undset",
+   "Camilla Collett",
+   "Cora Sandel"
+  ],
+  "source": "skram18",
+  "locator": "Hellemyrsfolket",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1852",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken norsk by ble Amalie Skram født?",
+  "answer": "Bergen",
+  "options": [
+   "Bergen",
+   "Oslo",
+   "Trondheim",
+   "Kristiansand"
+  ],
+  "source": "skram18",
+  "locator": "Faktaboks, fødested",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1853",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva heter Amalie Skrams debutroman fra 1885?",
+  "answer": "Constance Ring",
+  "options": [
+   "Constance Ring",
+   "Lucie",
+   "Fru Inés",
+   "Forrådt"
+  ],
+  "source": "skram18",
+  "locator": "Ekteskapsromaner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1854",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva heter skuespillet Skram skrev i 1893, som er blitt lest som en pessimistisk videreføring av Et dukkehjem?",
+  "answer": "Agnete",
+  "options": [
+   "Agnete",
+   "Gengangere",
+   "Vildanden",
+   "Fruen fra havet"
+  ],
+  "source": "skram18",
+  "locator": "Andre verk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1855",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem tegnet konserthuset Finlandia i Helsinki?",
+  "answer": "Alvar Aalto",
+  "options": [
+   "Alvar Aalto",
+   "Arne Jacobsen",
+   "Eero Saarinen",
+   "Walter Gropius"
+  ],
+  "source": "aalto18",
+  "locator": "Innledningen, bilde av Finlandia",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1856",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva heter det finske møbelfirmaet grunnlagt av blant andre Alvar og Aino Aalto i 1935?",
+  "answer": "Artek",
+  "options": [
+   "Artek",
+   "Fritz Hansen",
+   "Marimekko",
+   "HAY"
+  ],
+  "source": "aalto18",
+  "locator": "Formgiver for innredningsindustrien",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1857",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva heter Aaltos berømte bølgeformede glassvase?",
+  "answer": "Savoy",
+  "options": [
+   "Savoy",
+   "Kartio",
+   "Aulanko",
+   "Alvarium"
+  ],
+  "source": "aalto18",
+  "locator": "Formgiver for innredningsindustrien",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1858",
+  "category": 2,
+  "difficulty": 3,
+  "question": "I hvilket år ble Alvar Aalto utnevnt til æresdoktor ved Norges tekniske høgskole?",
+  "answer": "1960",
+  "options": [
+   "1960",
+   "1940",
+   "1950",
+   "1970"
+  ],
+  "source": "aalto18",
+  "locator": "Professor, æresdoktor og utmerkelser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1859",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken instrumentfamilie tilhører harpen?",
+  "answer": "Strengeinstrumenter",
+  "options": [
+   "Strengeinstrumenter",
+   "Messingblåsere",
+   "Treblåsere",
+   "Slagverk"
+  ],
+  "source": "harp18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1860",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilket europeisk land har harpen vært regnet som nasjonalinstrument?",
+  "answer": "Irland",
+  "options": [
+   "Irland",
+   "Island",
+   "Portugal",
+   "Polen"
+  ],
+  "source": "harp18",
+  "locator": "Folkemusikkinstrument",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1861",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvor mange pedaler har en vanlig moderne konsertharpe?",
+  "answer": "Sju",
+  "options": [
+   "Sju",
+   "Fire",
+   "Fem",
+   "Ni"
+  ],
+  "source": "harp18",
+  "locator": "Den moderne harpen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1862",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem konstruerte den moderne dobbelte pedalharpen i 1811?",
+  "answer": "Sébastien Érard",
+  "options": [
+   "Sébastien Érard",
+   "Adolphe Sax",
+   "Johann Christoph Denner",
+   "Antonio Stradivari"
+  ],
+  "source": "harp18",
+  "locator": "Den moderne harpen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1863",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket materiale er en vanlig saksofon hovedsakelig laget av?",
+  "answer": "Messing",
+  "options": [
+   "Messing",
+   "Tre",
+   "Glass",
+   "Keramikk"
+  ],
+  "source": "sax18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1864",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken nasjonalitet hadde saksofonens oppfinner Adolphe Sax?",
+  "answer": "Belgisk",
+  "options": [
+   "Belgisk",
+   "Fransk",
+   "Tysk",
+   "Italiensk"
+  ],
+  "source": "sax18",
+  "locator": "Faktaboks og historisk innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1865",
+  "category": 3,
+  "difficulty": 2,
+  "question": "I hvilken toneart er en vanlig altsaksofon stemt?",
+  "answer": "Ess",
+  "options": [
+   "Ess",
+   "B",
+   "C",
+   "F"
+  ],
+  "source": "sax18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1866",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvor mange klaffer har klaffesystemet på saksofonen ifølge leksikonets beskrivelse?",
+  "answer": "24",
+  "options": [
+   "24",
+   "12",
+   "18",
+   "36"
+  ],
+  "source": "sax18",
+  "locator": "Innledningen, konstruksjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1867",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva slår man kulene gjennom i krokket?",
+  "answer": "Metallbøyler",
+  "options": [
+   "Metallbøyler",
+   "Papirringer",
+   "Fotballmål",
+   "Nett"
+  ],
+  "source": "croquet18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1868",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange kuler inneholder det vanlige krokketsettet som beskrives i leksikonet?",
+  "answer": "Seks",
+  "options": [
+   "Seks",
+   "To",
+   "Fire",
+   "Tolv"
+  ],
+  "source": "croquet18",
+  "locator": "Selskapsspill",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1869",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva kalles den amerikanske krokketvarianten som ble utviklet på slutten av 1800-tallet?",
+  "answer": "Roque",
+  "options": [
+   "Roque",
+   "Rounders",
+   "Racquets",
+   "Shuffleboard"
+  ],
+  "source": "croquet18",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1870",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble World Croquet Federation stiftet?",
+  "answer": "1987",
+  "options": [
+   "1987",
+   "1977",
+   "1997",
+   "2007"
+  ],
+  "source": "croquet18",
+  "locator": "Association croquet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1871",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Spilles vanlig bandy på is med ball eller puck?",
+  "answer": "Ball",
+  "options": [
+   "Ball",
+   "Puck",
+   "Begge deler samtidig",
+   "Ingen av delene"
+  ],
+  "source": "bandy18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1872",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange spillere har et vanlig bandylag på banen inkludert målvakten?",
+  "answer": "Elleve",
+  "options": [
+   "Elleve",
+   "Seks",
+   "Sju",
+   "Ni"
+  ],
+  "source": "bandy18",
+  "locator": "Utstyr, bane og regler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1873",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange meter foran målet ligger straffeslagspunktet i bandy?",
+  "answer": "Tolv",
+  "options": [
+   "Tolv",
+   "Sju",
+   "Ni",
+   "Femten"
+  ],
+  "source": "bandy18",
+  "locator": "Utstyr, bane og regler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1874",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hva het den engelske bandyklubben som regnes som den første moderne bandyklubben?",
+  "answer": "Bury Fen",
+  "options": [
+   "Bury Fen",
+   "Sheffield Wednesday",
+   "Notts County",
+   "Preston North End"
+  ],
+  "source": "bandy18",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1875",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken dyreklasse tilhører seler?",
+  "answer": "Pattedyr",
+  "options": [
+   "Pattedyr",
+   "Fisk",
+   "Krypdyr",
+   "Amfibier"
+  ],
+  "source": "seals18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1876",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles den nyfødte grønlandsselen med hvit fosterpels?",
+  "answer": "Kvitunge",
+  "options": [
+   "Kvitunge",
+   "Kobbeunge",
+   "Klappmyss",
+   "Kvalp"
+  ],
+  "source": "seals18",
+  "locator": "Beskrivelse, bilde av nyfødt grønlandssel",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1877",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken av disse store innsjøene har naturlig forekomst av sel?",
+  "answer": "Bajkalsjøen",
+  "options": [
+   "Bajkalsjøen",
+   "Mjøsa",
+   "Genèvesjøen",
+   "Vänern"
+  ],
+  "source": "seals18",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1878",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva betyr det vitenskapelige navnet Pinnipedia?",
+  "answer": "Finne-fotinger",
+  "options": [
+   "Finne-fotinger",
+   "Store tenner",
+   "Vannhunder",
+   "Dype dykkere"
+  ],
+  "source": "seals18",
+  "locator": "Faktaboks, etymologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1879",
+  "category": 5,
+  "difficulty": 0,
+  "question": "I hvilken retning peker kometens hale i forhold til sola?",
+  "answer": "Bort fra sola",
+  "options": [
+   "Bort fra sola",
+   "Mot sola",
+   "Alltid mot jorda",
+   "Alltid mot nord"
+  ],
+  "source": "comet18",
+  "locator": "Oppbygging og utseende",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1880",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles den skyaktige kappen som dannes rundt en kometkjerne når den nærmer seg sola?",
+  "answer": "Koma",
+  "options": [
+   "Koma",
+   "Korona",
+   "Fotosfære",
+   "Atmosfærering"
+  ],
+  "source": "comet18",
+  "locator": "Oppbygging og utseende",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1881",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken omløpstid brukes som grense for å skille kortperiodiske og langperiodiske kometer?",
+  "answer": "200 år",
+  "options": [
+   "200 år",
+   "20 år",
+   "1000 år",
+   "10 000 år"
+  ],
+  "source": "comet18",
+  "locator": "Typer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
+ },
+ {
+  "id": "1882",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilken astronom ga navn til den antatte skyen av kometer ytterst i solsystemet?",
+  "answer": "Jan Hendrik Oort",
+  "options": [
+   "Jan Hendrik Oort",
+   "Edwin Hubble",
+   "Johannes Kepler",
+   "Tycho Brahe"
+  ],
+  "source": "comet18",
+  "locator": "Opphav",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 18
  }
 ];

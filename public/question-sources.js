@@ -1498,5 +1498,89 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "treeParty18": {
+    "apa": "Skaar, A.-S. S. (2026, 26. mai). Juletrefest. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/juletrefest",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "silentNight18": {
+    "apa": "Eiriksson, T., & Holter, S. W. (2023, 8. desember). Glade jul, hellige jul. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Glade_jul,_hellige_jul",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "hardanger18": {
+    "apa": "Thorsnæs, G. (2025, 24. februar). Hardangerfjorden. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Hardangerfjorden",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "adriatic18": {
+    "apa": "Adriaterhavet. (2025, 23. september). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Adriaterhavet",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "skram18": {
+    "apa": "Engelstad, I. (2026, 6. juni). Amalie Skram. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Amalie_Skram",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "aalto18": {
+    "apa": "Linder, M. (2025, 24. februar). Alvar Aalto. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Alvar_Aalto",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "harp18": {
+    "apa": "Aksdal, B. (2024, 26. november). Harpe. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/harpe",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "sax18": {
+    "apa": "Aksdal, B. (2025, 22. februar). Saksofon. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/saksofon",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "croquet18": {
+    "apa": "Bryhn, R. (2026, 7. april). Krokket. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/krokket",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "bandy18": {
+    "apa": "Bryhn, R., & Lübeck, E. (2025, 24. februar). Bandy. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/bandy",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "seals18": {
+    "apa": "Haug, T. (2026, 11. februar). Seler. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/seler",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "comet18": {
+    "apa": "Ringnes, T., Aksnes, K., & Hammerstrøm, M. (2025, 22. februar). Komet. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/komet",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
   }
 };
