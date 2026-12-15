@@ -55,3 +55,5 @@ Begge spillmodusene lar verten velge blandet eller ett av fire nivåer ved oppst
 
 ## Spørsmålsbank – revisjon 5
 61 nye spørsmål med 10 kildeoppføringer, 928 aktive. Kildetekst og bibliografiske opplysninger kontrollert for nye spørsmål. Full individuell revisjon av eldre fasiter gjenstår.
+
+Nye spill registrerer også riktige og gale svar per kategori; kategorioversikt på spillerprofilen oppgir hvor mange kamper som har slike data. Eldre data fylles ikke ut med antakelser. Tester for pause, nivåvalg, statistikk og angre er lagt til i test/features.test.js.

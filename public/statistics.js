@@ -9,9 +9,10 @@ export function summarizeMatches(matches,{season=false}={}){
   const seen=new Set();
   for(const [id,p] of Object.entries(r.players)){
    const key=norm(p.name);if(!key||seen.has(key))continue;seen.add(key);
-   const x=map.get(key)||{name:p.name,games:0,wins:0,right:0,wrong:0,best:0,measured:0};
+   const x=map.get(key)||{name:p.name,games:0,wins:0,right:0,wrong:0,best:0,measured:0,categoryMeasured:0,categoryRight:[0,0,0,0,0,0],categoryWrong:[0,0,0,0,0,0]};
    x.games++;x.wins+=Number(id===r.winner);
    if(p.stats&&Number.isInteger(p.stats.right)&&Number.isInteger(p.stats.wrong)&&Number.isInteger(p.stats.best)){x.measured++;x.right+=p.stats.right;x.wrong+=p.stats.wrong;x.best=Math.max(x.best,p.stats.best)}
+   if(p.categoryStats&&['right','wrong'].every(k=>Array.isArray(p.categoryStats[k])&&p.categoryStats[k].length===6&&p.categoryStats[k].every(n=>Number.isInteger(n)&&n>=0))){x.categoryMeasured++;for(let c=0;c<6;c++){x.categoryRight[c]+=p.categoryStats.right[c];x.categoryWrong[c]+=p.categoryStats.wrong[c]}}
    map.set(key,x);
   }
  }

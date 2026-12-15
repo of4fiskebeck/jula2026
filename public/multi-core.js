@@ -1,8 +1,9 @@
+import {zeroCategories,categoryCounts,countCategory} from './category-stats.js';
 import {validMode,levelPool} from './difficulty.js';
 import {pickBalanced} from './question-review.js';
 import {ids} from './game.js';
 import {validName} from './results.js';
-export const emptyScore=()=>({pos:0,earned:[],right:0,wrong:0,streak:0,best:0});
+export const emptyScore=()=>({pos:0,earned:[],right:0,wrong:0,streak:0,best:0,categoryRight:zeroCategories(),categoryWrong:zeroCategories()});
 export function scoreStats(p){if(!['right','wrong','streak','best'].every(k=>Number.isInteger(p[k])&&p[k]>=0))return null;return {right:p.right,wrong:p.wrong,streak:p.streak,best:p.best,accuracy:p.right+p.wrong?Math.round(100*p.right/(p.right+p.wrong)):null}}
 export function standings(r){const rows=r.order.map(id=>({id,name:r.names[id],pos:r.scores[id].pos,categories:r.scores[id].earned.length,stats:scoreStats(r.scores[id])}));rows.sort((a,b)=>Number(b.id===r.winner)-Number(a.id===r.winner)||b.pos-a.pos||b.categories-a.categories||(b.stats?.right??-1)-(a.stats?.right??-1));let rank=0;return rows.map((p,i)=>{const prev=rows[i-1];if(!prev||prev.id===r.winner||p.pos!==prev.pos||p.categories!==prev.categories||(p.stats?.right??-1)!==(prev.stats?.right??-1))rank=i+1;return {...p,rank}})}
 export const mergeSeen=(...lists)=>[...new Set(lists.flat().filter(x=>typeof x==='string'))];
@@ -60,13 +61,13 @@ export function mark(r,uid,ok,now=Date.now()){if(r.paused)throw Error('Spillet e
  const id=answerSeat(r),old=r.scores[id],earned=ok?[...new Set([...old.earned,r.category])]:old.earned;
  const pos=ok?Math.min(earned.length===6?24:23,old.pos+2):old.pos;
  const stats=scoreStats(old);const streak=ok?(stats?.streak??0)+1:0;const counts=stats?{right:stats.right+Number(ok),wrong:stats.wrong+Number(!ok),streak,best:Math.max(stats.best,streak)}:{};
- return {...r,scores:{...r.scores,[id]:{...old,pos,earned,...counts}},phase:'feedback',round:r.round+1,feedback:{id,ok,category:r.category,newBadge:ok&&!old.earned.includes(r.category),steps:pos-old.pos,before:{...old}},markedAt:now,winner:pos===24?id:null,finishedAt:pos===24?now:null};
+ return {...r,scores:{...r.scores,[id]:{...old,pos,earned,...counts,...countCategory(old,r.category,ok)}},phase:'feedback',round:r.round+1,feedback:{id,ok,category:r.category,newBadge:ok&&!old.earned.includes(r.category),steps:pos-old.pos,before:{...old}},markedAt:now,winner:pos===24?id:null,finishedAt:pos===24?now:null};
 }
 export function undoMark(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet er på pause.');
  if(r.phase!=='feedback'||role(r,uid)!=='read'||undoRemaining(r,now)<=0)throw Error('Angrefristen er utløpt eller du er ikke leseren.');
  return {...r,round:r.round+1,scores:{...r.scores,[r.feedback.id]:r.feedback.before},phase:'question',feedback:null,markedAt:null,winner:null,finishedAt:null};
 }
 export function nextTurn(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet er på pause.');if(r.phase!=='feedback'||role(r,uid)!=='answer')throw Error('Vent på spilleren som svarte.');if(undoRemaining(r,now)>0)throw Error('Vent til angrefristen er ute.');return {...r,round:r.round+1,phase:r.winner?'finished':r.feedback.ok?'choose':'move',turn:r.winner||r.feedback.ok?r.turn:(r.turn+1)%r.order.length,question:null,category:null,feedback:null,markedAt:null}}
-export function matchResult(r,name){if(!r.winner||!r.finishedAt||!validName(name))return null;return {type:'match',name:name.trim(),winner:r.winner,finishedAt:r.finishedAt,players:Object.fromEntries(r.order.map(id=>[id,{name:r.names[id],position:r.scores[id].pos,categories:r.scores[id].earned.length,...(scoreStats(r.scores[id])?{stats:scoreStats(r.scores[id])}:{})}]))}}
+export function matchResult(r,name){if(!r.winner||!r.finishedAt||!validName(name))return null;return {type:'match',name:name.trim(),winner:r.winner,finishedAt:r.finishedAt,players:Object.fromEntries(r.order.map(id=>[id,{name:r.names[id],position:r.scores[id].pos,categories:r.scores[id].earned.length,...(scoreStats(r.scores[id])?{stats:scoreStats(r.scores[id])}:{}),...(categoryCounts(r.scores[id])?{categoryStats:categoryCounts(r.scores[id])}:{})}]))}}
 
 export function pauseRoom(r,uid,value){if(uid!==r.host||typeof value!=='boolean'||!['move','choose','question'].includes(r.phase))throw Error('Bare verten kan pause mellom registrerte svar.');if(Boolean(r.paused)===value)return r;return {...r,paused:value,round:r.round+1}}

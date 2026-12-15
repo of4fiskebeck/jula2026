@@ -10,9 +10,13 @@ service cloud.firestore {
         && s.streak is int && s.streak >= 0 && s.best is int && s.best >= s.streak && s.best <= s.right
         && (s.right + s.wrong == 0 ? s.accuracy == null : (s.accuracy is int && s.accuracy >= 0 && s.accuracy <= 100));
     }
+    function validCountList(a) {
+      return a is list && a.size() == 6 && a[0] is int && a[0] >= 0 && a[1] is int && a[1] >= 0 && a[2] is int && a[2] >= 0 && a[3] is int && a[3] >= 0 && a[4] is int && a[4] >= 0 && a[5] is int && a[5] >= 0;
+    }
+    function validCategoryStats(s) { return s is map && s.keys().hasOnly(['right','wrong']) && validCountList(s.right) && validCountList(s.wrong); }
     function validPlayer(p, isWinner) {
-      return p is map && p.keys().hasOnly(['position','categories','name','stats'])
-        && (!('stats' in p) || validStats(p.stats))
+      return p is map && p.keys().hasOnly(['position','categories','name','stats','categoryStats'])
+        && (!('stats' in p) || validStats(p.stats)) && (!('categoryStats' in p) || validCategoryStats(p.categoryStats))
         && (!('name' in p) || validName(p.name))
         && p.position is int && p.position >= 0 && p.position <= 24
         && p.categories is int && p.categories >= 0 && p.categories <= 6
@@ -54,7 +58,7 @@ service cloud.firestore {
       }
       function initialSeat(d,id) {
         return d.members[id] == request.auth.uid && validName(d.names[id])
-          && d.scores[id] == {'pos':0,'earned':[],'right':0,'wrong':0,'streak':0,'best':0};
+          && d.scores[id] == {'pos':0,'earned':[],'right':0,'wrong':0,'streak':0,'best':0,'categoryRight':[0,0,0,0,0,0],'categoryWrong':[0,0,0,0,0,0]};
       }
       function joinValid(old,d) {
         let id = d.order[d.order.size()-1];
@@ -105,6 +109,14 @@ service cloud.firestore {
           && after.streak == streak && after.best == (streak > before.best ? streak : before.best))
           : !after.keys().hasAny(['right','wrong','streak','best']);
       }
+      function countListTransition(before,after,c,add) {
+        return validCountList(after) && after[0] == before[0] + (add && c == 0 ? 1 : 0) && after[1] == before[1] + (add && c == 1 ? 1 : 0) && after[2] == before[2] + (add && c == 2 ? 1 : 0) && after[3] == before[3] + (add && c == 3 ? 1 : 0) && after[4] == before[4] + (add && c == 4 ? 1 : 0) && after[5] == before[5] + (add && c == 5 ? 1 : 0);
+      }
+      function categoryTransition(before,after,c,ok) {
+        return before.keys().hasAll(['categoryRight','categoryWrong']) ?
+          (countListTransition(before.categoryRight,after.categoryRight,c,ok) && countListTransition(before.categoryWrong,after.categoryWrong,c,!ok))
+          : !after.keys().hasAny(['categoryRight','categoryWrong']);
+      }
       function scoreValid(old,d) {
         let id = answer(old);
         let before = old.scores[id];
@@ -117,7 +129,7 @@ service cloud.firestore {
           && d.markedAt == request.time
           && f is map && f.keys().hasOnly(['id','ok','category','newBadge','steps','before']) && f.before == before && f.id == id && f.ok is bool && f.category == old.category && f.newBadge == got
           && d.scores.diff(old.scores).affectedKeys().hasOnly([id])
-          && after.keys().hasOnly(['pos','earned','right','wrong','streak','best']) && statsTransition(before,after,f.ok)
+          && after.keys().hasOnly(['pos','earned','right','wrong','streak','best','categoryRight','categoryWrong']) && statsTransition(before,after,f.ok) && categoryTransition(before,after,old.category,f.ok)
           && after.earned == (got ? before.earned.concat([old.category]) : before.earned)
           && after.pos == (f.ok ? (before.pos + 2 > limit ? limit : before.pos + 2) : before.pos) && f.steps == after.pos - before.pos
           && (after.pos == 24 ? (d.winner == id && d.finishedAt is int && d.finishedAt > 0) : (d.winner == null && d.finishedAt == null));
