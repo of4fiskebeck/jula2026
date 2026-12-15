@@ -20085,5 +20085,1229 @@ export const verifiedQuestions = [
   "locator": "Klima og dyreliv",
   "reviewed": "2026-12-15",
   "reviewBatch": 8
+ },
+ {
+  "id": "1355",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva fremstiller en tradisjonell julekrybbe?",
+  "answer": "Jesu fødsel",
+  "options": [
+   "Jesu fødsel",
+   "Jesu dåp",
+   "Den siste nattverd",
+   "Påskemorgen"
+  ],
+  "source": "nativityScene",
+  "locator": "Innledningen, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1356",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilket land oppstod tradisjonen med julekrybber blant fransiskanere?",
+  "answer": "Italia",
+  "options": [
+   "Italia",
+   "Norge",
+   "England",
+   "Polen"
+  ],
+  "source": "nativityScene",
+  "locator": "Innledningen, tradisjonens opphav",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1357",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken helgen forbindes med den tidlige tradisjonen med å sette opp julekrybber?",
+  "answer": "Frans av Assisi",
+  "options": [
+   "Frans av Assisi",
+   "Nikolas av Myra",
+   "Olav den hellige",
+   "Patrick"
+  ],
+  "source": "nativityScene",
+  "locator": "Innledningen, tradisjonens opphav",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1358",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva kalles andre juledag i Storbritannia?",
+  "answer": "Boxing Day",
+  "options": [
+   "Boxing Day",
+   "Pancake Day",
+   "May Day",
+   "Guy Fawkes Night"
+  ],
+  "source": "boxingDay",
+  "locator": "Feiringer og tradisjoner – I andre land",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1359",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken lagidrett har tradisjonelt hatt kamper på Boxing Day i Storbritannia?",
+  "answer": "Fotball",
+  "options": [
+   "Fotball",
+   "Volleyball",
+   "Basketball",
+   "Baseball"
+  ],
+  "source": "boxingDay",
+  "locator": "Feiringer og tradisjoner – I andre land",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1360",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken fugl har gitt navn til den irske tradisjonen Wren Day 26. desember?",
+  "answer": "Gjerdesmett",
+  "options": [
+   "Gjerdesmett",
+   "Rødstrupe",
+   "Dompap",
+   "Gråspurv"
+  ],
+  "source": "boxingDay",
+  "locator": "Feiringer og tradisjoner – I andre land",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1361",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Omtrent fra hvilket år har 26. desember vært den offisielle minnedagen for Stefanus?",
+  "answer": "380",
+  "options": [
+   "380",
+   "180",
+   "580",
+   "780"
+  ],
+  "source": "boxingDay",
+  "locator": "Bakgrunn, andre avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1362",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvem beskrev stefanrittet i verket Historien om de nordiske folkene fra 1555?",
+  "answer": "Olaus Magnus",
+  "options": [
+   "Olaus Magnus",
+   "Saxo Grammaticus",
+   "Snorre Sturlason",
+   "Peder Claussøn Friis"
+  ],
+  "source": "boxingDay",
+  "locator": "Feiringer og tradisjoner – Skandinavia",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1363",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva heter den gjerrige hovedpersonen i Charles Dickens' kjente julefortelling?",
+  "answer": "Ebenezer Scrooge",
+  "options": [
+   "Ebenezer Scrooge",
+   "Oliver Twist",
+   "David Copperfield",
+   "Nicholas Nickleby"
+  ],
+  "source": "dickens",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1364",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket år ble A Christmas Carol av Charles Dickens utgitt?",
+  "answer": "1843",
+  "options": [
+   "1843",
+   "1823",
+   "1863",
+   "1883"
+  ],
+  "source": "dickens",
+  "locator": "Kortformat og julegleder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1365",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvem regisserte filmatiseringen Scrooge fra 1951?",
+  "answer": "Brian Desmond Hurst",
+  "options": [
+   "Brian Desmond Hurst",
+   "David Lean",
+   "Carol Reed",
+   "George Cukor"
+  ],
+  "source": "dickens",
+  "locator": "Film og fjernsyn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1366",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvor mange dager feires den jødiske vinterhøytiden hanukka?",
+  "answer": "Åtte",
+  "options": [
+   "Åtte",
+   "Fire",
+   "Seks",
+   "Tolv"
+  ],
+  "source": "hanukka",
+  "locator": "Bakgrunn, siste avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1367",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilke to språk har status som offisielle språk i Finland på nasjonalt nivå?",
+  "answer": "Finsk og svensk",
+  "options": [
+   "Finsk og svensk",
+   "Finsk og norsk",
+   "Finsk og russisk",
+   "Finsk og dansk"
+  ],
+  "source": "finlandGeo",
+  "locator": "Faktaboks, offisielle språk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1368",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter Finland på finsk?",
+  "answer": "Suomi",
+  "options": [
+   "Suomi",
+   "Sverige",
+   "Ísland",
+   "Eesti"
+  ],
+  "source": "finlandGeo",
+  "locator": "Faktaboks, også kjent som",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1369",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter Finlands høyeste punkt?",
+  "answer": "Haldefjäll",
+  "options": [
+   "Haldefjäll",
+   "Galdhøpiggen",
+   "Kebnekaise",
+   "Ben Nevis"
+  ],
+  "source": "finlandGeo",
+  "locator": "Faktaboks, høyeste punkt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1370",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter morenene sør for det finske innsjøplatået som artikkelen omtaler?",
+  "answer": "Salpausselkä",
+  "options": [
+   "Salpausselkä",
+   "Raet",
+   "Kjølen",
+   "Jotunheimen"
+  ],
+  "source": "finlandGeo",
+  "locator": "Natur og klima, innsjøplatået",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1371",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket nordisk land ligger på den midtatlantiske ryggen?",
+  "answer": "Island",
+  "options": [
+   "Island",
+   "Danmark",
+   "Finland",
+   "Sverige"
+  ],
+  "source": "icelandGeo",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1372",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter Islands største isbre?",
+  "answer": "Vatnajökull",
+  "options": [
+   "Vatnajökull",
+   "Jostedalsbreen",
+   "Svartisen",
+   "Folgefonna"
+  ],
+  "source": "icelandGeo",
+  "locator": "Natur og klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1373",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter Islands høyeste fjell?",
+  "answer": "Hvannadalshnúkur",
+  "options": [
+   "Hvannadalshnúkur",
+   "Hekla",
+   "Katla",
+   "Snæfellsjökull"
+  ],
+  "source": "icelandGeo",
+  "locator": "Natur og klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1374",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilke to kontinentalplater møtes i spredningssonen på Island?",
+  "answer": "Den nordamerikanske og den eurasiske",
+  "options": [
+   "Den nordamerikanske og den eurasiske",
+   "Den afrikanske og den søramerikanske",
+   "Den arabiske og den indiske",
+   "Den antarktiske og den australske"
+  ],
+  "source": "icelandGeo",
+  "locator": "Natur og klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1375",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken nasjonalpark ble opprettet som Norges første i 1962?",
+  "answer": "Rondane",
+  "options": [
+   "Rondane",
+   "Hardangervidda",
+   "Jotunheimen",
+   "Rago"
+  ],
+  "source": "parksNorway",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1376",
+  "category": 1,
+  "difficulty": 2,
+  "question": "I hvilket fylke ligger Jomfruland nasjonalpark?",
+  "answer": "Telemark",
+  "options": [
+   "Telemark",
+   "Vestfold",
+   "Agder",
+   "Østfold"
+  ],
+  "source": "parksNorway",
+  "locator": "Nasjonalparker i Norge (fastlandet), Jomfruland",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1377",
+  "category": 1,
+  "difficulty": 3,
+  "question": "I hvilket år ble Øvre Pasvik nasjonalpark først fredet?",
+  "answer": "1970",
+  "options": [
+   "1970",
+   "1962",
+   "1981",
+   "2006"
+  ],
+  "source": "parksNorway",
+  "locator": "Nasjonalparker i Norge (fastlandet), Øvre Pasvik",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1378",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilken nasjonalpark ble opprettet i 2009 med 340 kvadratkilometer havareal ifølge tabellen?",
+  "answer": "Ytre Hvaler",
+  "options": [
+   "Ytre Hvaler",
+   "Færder",
+   "Raet",
+   "Jomfruland"
+  ],
+  "source": "parksNorway",
+  "locator": "Nasjonalparker i Norge (fastlandet), Ytre Hvaler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1379",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken produksjonsform ble særlig kjennetegnende for den industrielle revolusjonen?",
+  "answer": "Fabrikkproduksjon",
+  "options": [
+   "Fabrikkproduksjon",
+   "Jakt og sanking",
+   "Hjemmeproduksjon for eget bruk",
+   "Byttehandel uten produksjon"
+  ],
+  "source": "industrialRev",
+  "locator": "Fra håndverk til fabrikkproduksjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1380",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket av disse transportmidlene ble utviklet under den industrielle revolusjonen?",
+  "answer": "Jernbanen",
+  "options": [
+   "Jernbanen",
+   "Romfergen",
+   "Jetflyet",
+   "Den elektriske sparkesykkelen"
+  ],
+  "source": "industrialRev",
+  "locator": "Innledningen, moderne samferdselsmidler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1381",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva kalles prosessen der folk og virksomheter flytter fra landsbygda til byene?",
+  "answer": "Urbanisering",
+  "options": [
+   "Urbanisering",
+   "Avskoging",
+   "Privatisering",
+   "Desentralisering"
+  ],
+  "source": "industrialRev",
+  "locator": "Fra håndverk til fabrikkproduksjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1382",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem utviklet spinnemaskinen Spinning Jenny?",
+  "answer": "James Hargreaves",
+  "options": [
+   "James Hargreaves",
+   "James Cook",
+   "Thomas Edison",
+   "Alexander Fleming"
+  ],
+  "source": "industrialRev",
+  "locator": "Den industrielle revolusjon i England, bildebeskrivelse Spinning Jenny",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1383",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Mellom hvilke to engelske byer åpnet en viktig jernbane i 1830?",
+  "answer": "Liverpool og Manchester",
+  "options": [
+   "Liverpool og Manchester",
+   "London og Oxford",
+   "Bristol og Bath",
+   "York og Leeds"
+  ],
+  "source": "industrialRev",
+  "locator": "Den industrielle revolusjon i England – Teknologiske forutsetninger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1384",
+  "category": 2,
+  "difficulty": 3,
+  "question": "I hvilket år gjennomførte Robert Fultons første brukbare dampskip sin prøvetur ifølge artikkelen?",
+  "answer": "1807",
+  "options": [
+   "1807",
+   "1787",
+   "1827",
+   "1847"
+  ],
+  "source": "industrialRev",
+  "locator": "Den industrielle revolusjon i England – Teknologiske forutsetninger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1385",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem skrev romanen Oliver Twist?",
+  "answer": "Charles Dickens",
+  "options": [
+   "Charles Dickens",
+   "Arthur Conan Doyle",
+   "Jane Austen",
+   "Jules Verne"
+  ],
+  "source": "dickens",
+  "locator": "Innledningen, mest leste bøker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1386",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilken engelsk by ble Charles Dickens født?",
+  "answer": "Portsmouth",
+  "options": [
+   "Portsmouth",
+   "Oxford",
+   "Cambridge",
+   "Liverpool"
+  ],
+  "source": "dickens",
+  "locator": "Faktaboks, fødested",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1387",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva var Charles Dickens' fulle navn?",
+  "answer": "Charles John Huffam Dickens",
+  "options": [
+   "Charles John Huffam Dickens",
+   "Charles William Henry Dickens",
+   "Charles Edward James Dickens",
+   "Charles Robert Alfred Dickens"
+  ],
+  "source": "dickens",
+  "locator": "Faktaboks, fullt navn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1388",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken konge ble utropt av birkebeinerne i 1177?",
+  "answer": "Sverre",
+  "options": [
+   "Sverre",
+   "Harald Hårfagre",
+   "Olav Kyrre",
+   "Magnus Lagabøte"
+  ],
+  "source": "norway25",
+  "locator": "1177",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1389",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Ved hvilken fredsavtale mistet Norge Båhuslen og Trondhjems len i 1658?",
+  "answer": "Roskildefreden",
+  "options": [
+   "Roskildefreden",
+   "Kiel-freden",
+   "Freden i Brömsebro",
+   "Freden i Nystad"
+  ],
+  "source": "norway25",
+  "locator": "1658",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1390",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken erkebiskop stod for en omfattende utbygging av Nidaroskatedralen i perioden 1157–1188?",
+  "answer": "Øystein Erlendsson",
+  "options": [
+   "Øystein Erlendsson",
+   "Erik Valkendorf",
+   "Olav Engelbrektsson",
+   "Aslak Bolt"
+  ],
+  "source": "norway25",
+  "locator": "1152/1153",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1391",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem komponerte operaen Tryllefløyten?",
+  "answer": "Wolfgang Amadeus Mozart",
+  "options": [
+   "Wolfgang Amadeus Mozart",
+   "Ludwig van Beethoven",
+   "Edvard Grieg",
+   "Johann Strauss d.y."
+  ],
+  "source": "mozart",
+  "locator": "Hovedverker – Tyske operaer (syngespill), Tryllefløyten",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1392",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken komponist skrev operaen Figaros bryllup?",
+  "answer": "Wolfgang Amadeus Mozart",
+  "options": [
+   "Wolfgang Amadeus Mozart",
+   "Giuseppe Verdi",
+   "Giacomo Puccini",
+   "Richard Wagner"
+  ],
+  "source": "mozart",
+  "locator": "Hovedverker – Opera buffa, Figaros bryllup",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1393",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilken østerriksk by ble Mozart født?",
+  "answer": "Salzburg",
+  "options": [
+   "Salzburg",
+   "Graz",
+   "Linz",
+   "Innsbruck"
+  ],
+  "source": "mozart",
+  "locator": "Faktaboks, fødested",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1394",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilket nummer har Mozarts Jupitersymfoni?",
+  "answer": "41",
+  "options": [
+   "41",
+   "25",
+   "35",
+   "39"
+  ],
+  "source": "mozart",
+  "locator": "Hovedverker – Orkestermusikk, Jupitersymfonien",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1395",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilket Köchel-nummer har Mozarts klarinettkonsert i A-dur?",
+  "answer": "622",
+  "options": [
+   "622",
+   "525",
+   "299",
+   "191"
+  ],
+  "source": "mozart",
+  "locator": "Hovedverker – Konserter, øvrige konserter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1396",
+  "category": 3,
+  "difficulty": 3,
+  "question": "I hvilken toneart er Mozarts Dissonanskvartett skrevet?",
+  "answer": "C-dur",
+  "options": [
+   "C-dur",
+   "G-dur",
+   "A-dur",
+   "d-moll"
+  ],
+  "source": "mozart",
+  "locator": "Hovedverker – Kammermusikk, Dissonanskvartetten",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1397",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem komponerte Måneskinnssonaten?",
+  "answer": "Ludwig van Beethoven",
+  "options": [
+   "Ludwig van Beethoven",
+   "Franz Schubert",
+   "Frédéric Chopin",
+   "Johann Sebastian Bach"
+  ],
+  "source": "beethoven",
+  "locator": "Verk – Klavermusikk, Måneskinnssonaten",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1398",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter operaen Beethoven komponerte?",
+  "answer": "Fidelio",
+  "options": [
+   "Fidelio",
+   "Rigoletto",
+   "Carmen",
+   "Tosca"
+  ],
+  "source": "beethoven",
+  "locator": "Verk – Scenemusikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1399",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket nummer har Beethovens Eroica-symfoni?",
+  "answer": "3",
+  "options": [
+   "3",
+   "1",
+   "6",
+   "9"
+  ],
+  "source": "beethoven",
+  "locator": "Verk – Orkestermusikk, Eroica",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1400",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hva er tilnavnet til Beethovens sjette symfoni?",
+  "answer": "Pastoralesymfonien",
+  "options": [
+   "Pastoralesymfonien",
+   "Skjebnesymfonien",
+   "Jupitersymfonien",
+   "Londonsymfonien"
+  ],
+  "source": "beethoven",
+  "locator": "Verk – Orkestermusikk, Pastorale",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1401",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilket opusnummer har Beethovens Waldstein-sonate?",
+  "answer": "53",
+  "options": [
+   "53",
+   "13",
+   "57",
+   "106"
+  ],
+  "source": "beethoven",
+  "locator": "Verk – Klavermusikk, Waldstein",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1402",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem skrev tekst og musikk til den britiske musikalen Oliver! fra 1960?",
+  "answer": "Lionel Bart",
+  "options": [
+   "Lionel Bart",
+   "Andrew Lloyd Webber",
+   "Stephen Sondheim",
+   "Cole Porter"
+  ],
+  "source": "dickens",
+  "locator": "Film og fjernsyn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1403",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett går ut på å finne kontrollposter ved hjelp av kart og kompass?",
+  "answer": "Orientering",
+  "options": [
+   "Orientering",
+   "Curling",
+   "Volleyball",
+   "Stavsprang"
+  ],
+  "source": "orienteering",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1404",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket lysutstyr bruker deltakerne vanligvis i nattorientering?",
+  "answer": "Hodelykt",
+  "options": [
+   "Hodelykt",
+   "Stavlykt på bakken",
+   "Varselbluss",
+   "Lyskaster på stativ"
+  ],
+  "source": "orienteering",
+  "locator": "Antrekk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1405",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilke farger har en vanlig orienteringspostskjerm?",
+  "answer": "Oransje og hvit",
+  "options": [
+   "Oransje og hvit",
+   "Blå og gul",
+   "Rød og grønn",
+   "Svart og gul"
+  ],
+  "source": "orienteering",
+  "locator": "Poster",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1406",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva kalles metoden der stafettlag i orientering besøker enkelte poster i ulik rekkefølge, men til slutt løper de samme strekkene?",
+  "answer": "Gafling",
+  "options": [
+   "Gafling",
+   "Veksling",
+   "Omstart",
+   "Poengjakt"
+  ],
+  "source": "orienteering",
+  "locator": "Konkurranseformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1407",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor fant den første sivile orienteringskonkurransen sted i 1897?",
+  "answer": "Sørkedalen",
+  "options": [
+   "Sørkedalen",
+   "Nordmarka ved Sognsvann",
+   "Bymarka i Trondheim",
+   "Fløyen i Bergen"
+  ],
+  "source": "orienteering",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1408",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilket land arrangeres den store orienteringsstafetten Jukola?",
+  "answer": "Finland",
+  "options": [
+   "Finland",
+   "Norge",
+   "Danmark",
+   "Estland"
+  ],
+  "source": "orienteering",
+  "locator": "Historikk, internasjonale konkurranser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1409",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilken norsk by arrangerte VM i orientering i 1978?",
+  "answer": "Kongsberg",
+  "options": [
+   "Kongsberg",
+   "Grimstad",
+   "Trondheim",
+   "Bergen"
+  ],
+  "source": "orienteering",
+  "locator": "Historikk, internasjonale konkurranser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1410",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken skøytegren omfatter isdans og parløp?",
+  "answer": "Kunstløp",
+  "options": [
+   "Kunstløp",
+   "Hurtigløp",
+   "Kortbaneløp",
+   "Banelangløp"
+  ],
+  "source": "skating",
+  "locator": "Kunstløp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1411",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilket land arrangeres det tradisjonelle Ellevebyersløpet på skøyter?",
+  "answer": "Nederland",
+  "options": [
+   "Nederland",
+   "Norge",
+   "Canada",
+   "Finland"
+  ],
+  "source": "skating",
+  "locator": "Langløp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1412",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Omtrent hvor langt er det tradisjonelle Elfstedentocht-løpet?",
+  "answer": "200 kilometer",
+  "options": [
+   "200 kilometer",
+   "50 kilometer",
+   "100 kilometer",
+   "300 kilometer"
+  ],
+  "source": "skating",
+  "locator": "Langløp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1413",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble International Skating Union (ISU) stiftet?",
+  "answer": "1892",
+  "options": [
+   "1892",
+   "1872",
+   "1912",
+   "1932"
+  ],
+  "source": "skating",
+  "locator": "Organisering",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1414",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket land er det eldste skøytefunnet ifølge leksikonet gjort?",
+  "answer": "Sveits",
+  "options": [
+   "Sveits",
+   "Nederland",
+   "Norge",
+   "Canada"
+  ],
+  "source": "skating",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1415",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken dyreklasse tilhører pingviner?",
+  "answer": "Fugler",
+  "options": [
+   "Fugler",
+   "Fisk",
+   "Pattedyr",
+   "Krypdyr"
+  ],
+  "source": "penguins",
+  "locator": "Systematikk, klasse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1416",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva bruker pingvinene de årebladlignende vingene sine til?",
+  "answer": "Å svømme",
+  "options": [
+   "Å svømme",
+   "Å fly",
+   "Å grave huler",
+   "Å bære egg"
+  ],
+  "source": "penguins",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1417",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken pingvinart er størst?",
+  "answer": "Keiserpingvin",
+  "options": [
+   "Keiserpingvin",
+   "Kongepingvin",
+   "Adeliepingvin",
+   "Dvergpingvin"
+  ],
+  "source": "penguins",
+  "locator": "Innledningen, dykkedybde",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1418",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken pingvinart har stor utbredelse på selve Antarktis sammen med keiserpingvinen?",
+  "answer": "Adeliepingvin",
+  "options": [
+   "Adeliepingvin",
+   "Kappingvin",
+   "Humboldtpingvin",
+   "Galapagospingvin"
+  ],
+  "source": "penguins",
+  "locator": "Utbredelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1419",
+  "category": 5,
+  "difficulty": 2,
+  "question": "På hvilken norsk øygruppe ble det satt ut gulltopp- og bøylepingviner i 1938?",
+  "answer": "Røst",
+  "options": [
+   "Røst",
+   "Vesterålen",
+   "Hvaler",
+   "Svalbard"
+  ],
+  "source": "penguins",
+  "locator": "Pingviner i Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1420",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken pingvinart heter Gentoo Penguin på engelsk?",
+  "answer": "Bøylepingvin",
+  "options": [
+   "Bøylepingvin",
+   "Kongepingvin",
+   "Ringpingvin",
+   "Guløyepingvin"
+  ],
+  "source": "penguins",
+  "locator": "Arter, tabellrad Gentoo Penguin",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1421",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er keiserpingvinens vitenskapelige artsnavn?",
+  "answer": "Aptenodytes forsteri",
+  "options": [
+   "Aptenodytes forsteri",
+   "Aptenodytes patagonicus",
+   "Pygoscelis papua",
+   "Eudyptula minor"
+  ],
+  "source": "penguins",
+  "locator": "Arter, tabellrad Keiserpingvin",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1422",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige navnet på fugleordenen pingviner?",
+  "answer": "Sphenisciformes",
+  "options": [
+   "Sphenisciformes",
+   "Passeriformes",
+   "Strigiformes",
+   "Anseriformes"
+  ],
+  "source": "penguins",
+  "locator": "Faktaboks, vitenskapelig navn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1423",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket dyr omtales som trolig det største som noen gang har levd på jorden?",
+  "answer": "Blåhval",
+  "options": [
+   "Blåhval",
+   "Afrikansk elefant",
+   "Spekkhogger",
+   "Hvalhai"
+  ],
+  "source": "whales",
+  "locator": "Bygning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1424",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvordan er hvalens halefinne normalt orientert, sammenlignet med fiskens?",
+  "answer": "Vannrett",
+  "options": [
+   "Vannrett",
+   "Loddrett",
+   "Diagonalt",
+   "Den mangler halefinne"
+  ],
+  "source": "whales",
+  "locator": "Bygning, halefinne",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1425",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles varmevekslingsprinsippet i blodårene i hvalens sveiver, som reduserer varmetapet?",
+  "answer": "Motstrømsprinsippet",
+  "options": [
+   "Motstrømsprinsippet",
+   "Diffusjonsprinsippet",
+   "Kapillarprinsippet",
+   "Osmoseprinsippet"
+  ],
+  "source": "whales",
+  "locator": "Bygning, kroppstemperaturen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
+ },
+ {
+  "id": "1426",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvor mange fingre har tannhvalene ifølge artikkelen?",
+  "answer": "Fem",
+  "options": [
+   "Fem",
+   "Fire",
+   "Tre",
+   "Seks"
+  ],
+  "source": "whales",
+  "locator": "Bygning, forlemmer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 9
  }
 ];

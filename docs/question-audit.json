@@ -1,67 +1,66 @@
 {
-  "target": 1200,
-  "verified": 1211,
+  "target": 1680,
+  "verified": 1283,
   "legacyPending": 144,
   "byCategory": [
     [
-      50,
-      50,
-      50,
-      50
+      53,
+      53,
+      53,
+      53
     ],
     [
-      50,
-      50,
-      50,
-      50
+      53,
+      53,
+      53,
+      53
     ],
     [
-      50,
-      50,
-      50,
-      50
+      53,
+      53,
+      53,
+      53
     ],
     [
-      50,
-      50,
-      50,
-      50
+      53,
+      53,
+      53,
+      53
     ],
     [
-      50,
-      50,
-      50,
-      50
+      53,
+      53,
+      53,
+      53
     ],
     [
-      50,
-      50,
-      50,
-      50
+      53,
+      53,
+      53,
+      53
     ]
   ],
-  "sourceCount": 126,
+  "sourceCount": 141,
   "reviewDate": "2026-12-15",
-  "note": "Target 200 per category, 50 per level. Excess highest-level questions retained as reserve with stable IDs. Difficulty judgement not calibrated. Prior batches not independently reverified.",
-  "remaining": 0,
-  "activeBank": 1200,
+  "note": "Target 280 per category, 70 per level. Batch 9 adds three per category/level. Reserve IDs retained. Difficulty judgement not calibrated. Prior batches not independently reverified.",
+  "remaining": 408,
+  "activeBank": 1272,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
-    "added": 130,
-    "reserved": 0,
-    "metadataCheckedSources": 21,
+    "added": 72,
     "reviewDate": "2026-12-15",
-    "scope": "New questions based on inspected source passages and article metadata. Full re-audit of previous questions and reference formatting remains outstanding."
+    "metadataCheckedSources": 15,
+    "scope": "Direct article passages and author/date metadata inspected for each new item; APA 7 formatting checked against Kildekompasset. No independent expert review."
   },
-  "perCategory": 200,
-  "perDifficulty": 50,
+  "perCategory": 280,
+  "perDifficulty": 70,
   "reserve": 11,
   "structuralReview": {
     "date": "2026-12-15",
-    "questions": 1211,
-    "sources": 126,
+    "questions": 1283,
+    "sources": 141,
     "issues": [],
-    "note": "Structural review, not full factual or APA 7 audit."
+    "note": "Structural review, not a full factual re-audit."
   },
   "fullIndividualReviewComplete": false,
   "referenceFormatting": {

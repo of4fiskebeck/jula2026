@@ -65,3 +65,6 @@ Se `docs/technical-review.md` for utførte kontroller og gjenværende produksjon
 
 ## Spørsmålsbank – revisjon 8
 1200 aktive spørsmål: 200 i hver kategori, 50 på hvert nivå. 11 reservespørsmål og 144 eldre spørsmål holdes utenfor aktive trekk. Full individuell fasit- og APA 7-revisjon er fortsatt ikke ferdig. Kildeplasseringer er angitt som avsnitt eller tabell, ikke konstruerte sidetall.
+
+## Utvidelse mot 1680 spørsmål
+Revisjon 9: 72 nye aktive spørsmål, 3 per kategori og nivå. 1272 aktive (53 per kategori/nivå), 408 gjenstår. 15 nye kildeoppføringer kontrollert mot artikkeltekst og metadata, med lesedato og spesifikk kildeplassering. Ikke uavhengig fagrevisjon av hele banken.

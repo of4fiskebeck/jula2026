@@ -4,6 +4,8 @@ test('question ids unique and legacy excluded from new draws',()=>{assert.equal(
 test('all six categories contain all four difficulty levels',()=>{for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.ok(playableQuestions.some(q=>q.category===c&&q.difficulty===d))});
 test('random selection respects the remaining difficulty pool',()=>{const p=playableQuestions.filter(q=>q.category===0);for(const v of [0,.3,.6,.99])assert.ok(p.includes(pickBalanced(p,()=>v)));assert.equal(pickBalanced([],()=>0),undefined)});
 
-test('active bank caps each category and difficulty at 50 without discarding reserve IDs',()=>{for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.ok(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length<=50);assert.ok(verifiedQuestions.filter(q=>q.reserve).every(q=>!playableQuestions.includes(q)));});
+test('active bank caps each category and difficulty at 70 without discarding reserve IDs',()=>{for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.ok(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length<=70);assert.ok(verifiedQuestions.filter(q=>q.reserve).every(q=>!playableQuestions.includes(q)));});
 
-test('exactly 1200 active questions, 50 per category and difficulty',()=>{assert.equal(playableQuestions.length,1200);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length,50)});
+test('balanced expansion: 1272 active questions, 53 per category and difficulty',()=>{assert.equal(playableQuestions.length,1272);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length,53)});
+
+test('batch 9 has three new questions in each category and difficulty with checked references',()=>{const added=playableQuestions.filter(q=>q.reviewBatch===9);assert.equal(added.length,72);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(added.filter(q=>q.category===c&&q.difficulty===d).length,3);for(const q of added){const s=referenceFor(q);assert.ok(s.metadataChecked);assert.ok(s.apa.includes('Hentet 15. desember 2026 fra'));assert.ok(s.url.startsWith('https://snl.no/'));assert.ok(s.locator)}});

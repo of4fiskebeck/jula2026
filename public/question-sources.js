@@ -754,5 +754,95 @@ export const sources = {
     "url": "https://snl.no/undulat",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "nativityScene": {
+    "apa": "Kvalbein, H., & Redaksjonen i Store norske leksikon (2026, 24. juni). Julekrybbe. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/julekrybbe",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "boxingDay": {
+    "apa": "Skaar, A.-S. S., & Redaksjonen i Store norske leksikon (2026, 6. januar). Andre juledag. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/andre_juledag",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "hanukka": {
+    "apa": "Groth, B. (2026, 24. juli). Hanukka. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/hanukka",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "dickens": {
+    "apa": "Nessheim, R., & Sørbø, M. N. (2025, 18. november). Charles Dickens. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Charles_Dickens",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "parksNorway": {
+    "apa": "Brænd, T. J., Ryvarden, L., & Tjernshaugen, A. (2026, 21. april). Nasjonalparker i Norge. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/nasjonalparker_i_Norge",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "icelandGeo": {
+    "apa": "Thuesen, N. P., Pihl, R., Lundal, S. O., Skatvik, F., & Smørgrav, I. (2026, 25. juni). Island. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Island",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "finlandGeo": {
+    "apa": "Thuesen, N. P., & Pihl, R. (2026, 25. juni). Finland. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Finland",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "norway25": {
+    "apa": "25 viktige årstall i norsk historie. (2025, 28. april). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/25_viktige_%C3%A5rstall_i_norsk_historie",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "industrialRev": {
+    "apa": "Schrumpf, E., Bull, E., & Tvedt, K. A. (2024, 26. november). Den industrielle revolusjon. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/den_industrielle_revolusjon",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "mozart": {
+    "apa": "Græsvold, H. M., & Andersen, R. J. (2026, 18. mai). Wolfgang Amadeus Mozart. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Wolfgang_Amadeus_Mozart",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "beethoven": {
+    "apa": "Andersen, R. J., Svendsen, T. O., & Fretland, J. A. (2025, 24. februar). Ludwig van Beethoven. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Ludwig_van_Beethoven",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "orienteering": {
+    "apa": "Sundby, J. (2025, 20. mars). Orientering. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/orientering",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "skating": {
+    "apa": "Bryhn, R. (2026, 27. februar). Skøytesport. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/sk%C3%B8ytesport",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "penguins": {
+    "apa": "Pingviner. (2026, 3. mai). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/pingviner",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "whales": {
+    "apa": "Jonsgård, Å., & Frafjord, K. (2026, 3. august). Hvaler. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/hvaler",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };
