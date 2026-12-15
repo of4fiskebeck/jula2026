@@ -1138,5 +1138,83 @@ export const sources = {
     "url": "https://snl.no/blad",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "littleChristmas": {
+    "apa": "Stovner, I. L., & Dybdahl, A. (2024, 26. november). Lille julaften. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/lille_julaften",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "sylte": {
+    "apa": "Sylte. (2024, 26. november). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/sylte",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "molje": {
+    "apa": "Høberg, E. N. (2025, 3. oktober). Mølje. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/m%C3%B8lje",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "primstav": {
+    "apa": "Dybdahl, A., & Falk, E. (2026, 7. april). Primstav. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/primstav",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "grandCanyon": {
+    "apa": "Nordlie, H. (2025, 24. februar). Grand Canyon. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Grand_Canyon",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "bajkal": {
+    "apa": "Bajkal. (2026, 9. februar). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Bajkal",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "vascogama": {
+    "apa": "Feddersen, C. F. (2025, 21. november). Vasco da Gama. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Vasco_da_Gama",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "samba": {
+    "apa": "Knudsen, J. S. (2026, 1. juli). Samba. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/samba",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "miyazaki": {
+    "apa": "Jansen, I. A. (2024, 25. november). Hayao Miyazaki. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Hayao_Miyazaki",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "boccia": {
+    "apa": "Boccia. (2025, 24. februar). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/boccia",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "petanque": {
+    "apa": "Bryhn, R. (2025, 26. februar). Pétanque. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/p%C3%A9tanque",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "butterfly": {
+    "apa": "Paus-Knudsen, J. S., Semb-Johansson, A., & Hovde, K.-O. (2026, 7. august). Sommerfugler. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/sommerfugler",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "magnetism": {
+    "apa": "Skaar, J., Holtebekk, T., & Kjekshus, A. (2025, 22. februar). Magnetisme. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/magnetisme",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };

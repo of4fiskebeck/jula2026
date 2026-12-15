@@ -24573,5 +24573,821 @@ export const verifiedQuestions = [
   "locator": "Tropiske korallrev",
   "reviewed": "2026-12-15",
   "reviewBatch": 12
+ },
+ {
+  "id": "1619",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva heter NRKs tradisjonelle TV-program som sendes lille julaften?",
+  "answer": "Kvelden før kvelden",
+  "options": [
+   "Kvelden før kvelden",
+   "Nytt på nytt",
+   "Norge rundt",
+   "Dagsrevyen"
+  ],
+  "source": "littleChristmas",
+  "locator": "I dag",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1620",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilket annet navn på lille julaften kommer fra den islandske biskopen Thorlák Thorhallson?",
+  "answer": "Torlaksmesse",
+  "options": [
+   "Torlaksmesse",
+   "Luciamessen",
+   "Kyndelsmesse",
+   "Mikkelsmesse"
+  ],
+  "source": "littleChristmas",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1621",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva het vetten som foreldre i Rogaland ifølge gammel tradisjon kunne skremme utålmodige barn med lille julaften?",
+  "answer": "Tollak",
+  "options": [
+   "Tollak",
+   "Knut",
+   "Tore",
+   "Bjørn"
+  ],
+  "source": "littleChristmas",
+  "locator": "Tradisjoner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1622",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken av disse tradisjonelle julerettene er et kaldt kjøttpålegg?",
+  "answer": "Sylte",
+  "options": [
+   "Sylte",
+   "Riskrem",
+   "Lutefisk",
+   "Krumkake"
+  ],
+  "source": "sylte",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1623",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken væske legges tradisjonelt kokt og presset sylte i før servering?",
+  "answer": "Saltlake",
+  "options": [
+   "Saltlake",
+   "Eplesaft",
+   "Melk",
+   "Sukkersirup"
+  ],
+  "source": "sylte",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1624",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket brødslag bløtes tradisjonelt i kjøttkraft til julematretten kjøttmølje?",
+  "answer": "Flatbrød",
+  "options": [
+   "Flatbrød",
+   "Loff",
+   "Rugbolle",
+   "Lefse"
+  ],
+  "source": "molje",
+  "locator": "Kjøttmølje",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1625",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva betyr det norrøne ordet som navnet mølje er avledet av?",
+  "answer": "Å knuse",
+  "options": [
+   "Å knuse",
+   "Å koke",
+   "Å salte",
+   "Å fryse"
+  ],
+  "source": "molje",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1626",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva kalles merkedagen 7. januar i den gamle primstavkalenderen?",
+  "answer": "Eldbjørgdagen",
+  "options": [
+   "Eldbjørgdagen",
+   "Brettemesse",
+   "Pålsmesse",
+   "Blåsmesse"
+  ],
+  "source": "primstav",
+  "locator": "Merkedagene, tabellen for 7. januar",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1627",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilken amerikansk delstat ligger Grand Canyon?",
+  "answer": "Arizona",
+  "options": [
+   "Arizona",
+   "Florida",
+   "Oregon",
+   "Alaska"
+  ],
+  "source": "grandCanyon",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1628",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken elv har skåret ut Grand Canyon sammen med sine sideelver?",
+  "answer": "Coloradoelva",
+  "options": [
+   "Coloradoelva",
+   "Mississippielva",
+   "Rio Grande",
+   "Hudsonelva"
+  ],
+  "source": "grandCanyon",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1629",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvor lang er Grand Canyon omtrent ifølge Store norske leksikon?",
+  "answer": "450 kilometer",
+  "options": [
+   "450 kilometer",
+   "45 kilometer",
+   "150 kilometer",
+   "950 kilometer"
+  ],
+  "source": "grandCanyon",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1630",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilket urfolk driver glassplattformen ved Grand Canyon West?",
+  "answer": "Hualapai",
+  "options": [
+   "Hualapai",
+   "Inuitter",
+   "Seminoler",
+   "Irokesere"
+  ],
+  "source": "grandCanyon",
+  "locator": "Innledningen, Skywalk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1631",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket land ligger Bajkalsjøen?",
+  "answer": "Russland",
+  "options": [
+   "Russland",
+   "Mongolia",
+   "Kasakhstan",
+   "Kina"
+  ],
+  "source": "bajkal",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1632",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilken del av Asia ligger Bajkalsjøen?",
+  "answer": "Sørøstlige Sibir",
+  "options": [
+   "Sørøstlige Sibir",
+   "Kaukasus",
+   "Den arabiske halvøy",
+   "Vestlige Himalaya"
+  ],
+  "source": "bajkal",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1633",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken elv er Bajkalsjøens avløp?",
+  "answer": "Angara",
+  "options": [
+   "Angara",
+   "Lena",
+   "Ob",
+   "Amur"
+  ],
+  "source": "bajkal",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1634",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvor høyt over havet ligger Bajkalsjøen ifølge Store norske leksikon?",
+  "answer": "455 meter",
+  "options": [
+   "455 meter",
+   "150 meter",
+   "850 meter",
+   "1255 meter"
+  ],
+  "source": "bajkal",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1635",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket europeisk land kom oppdagelsesreisende Vasco da Gama fra?",
+  "answer": "Portugal",
+  "options": [
+   "Portugal",
+   "Nederland",
+   "Frankrike",
+   "England"
+  ],
+  "source": "vascogama",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1636",
+  "category": 2,
+  "difficulty": 1,
+  "question": "På hvilken dato døde Vasco da Gama i 1524?",
+  "answer": "24. desember",
+  "options": [
+   "24. desember",
+   "17. mai",
+   "1. januar",
+   "15. august"
+  ],
+  "source": "vascogama",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1637",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken portugisisk konge sendte Vasco da Gama ut på oppdagelsesreise?",
+  "answer": "Manuel 1.",
+  "options": [
+   "Manuel 1.",
+   "João 3.",
+   "Sebastião 1.",
+   "Afonso 6."
+  ],
+  "source": "vascogama",
+  "locator": "Bildetekst, kong Manuel 1.",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1638",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva het den religiøse ordenen Vasco da Gama var medlem av før sin første sjøekspedisjon?",
+  "answer": "Santiago-ordenen",
+  "options": [
+   "Santiago-ordenen",
+   "Benediktinerordenen",
+   "Dominikanerordenen",
+   "Fransiskanerordenen"
+  ],
+  "source": "vascogama",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1639",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken italiensk by ble Marco Polo født i ifølge leksikonets faktaboks?",
+  "answer": "Venezia",
+  "options": [
+   "Venezia",
+   "Genova",
+   "Firenze",
+   "Pisa"
+  ],
+  "source": "marcopolo",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1640",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket asiatisk land nådde Marco Polo via Silkeveien?",
+  "answer": "Kina",
+  "options": [
+   "Kina",
+   "Japan",
+   "Filippinene",
+   "Sri Lanka"
+  ],
+  "source": "marcopolo",
+  "locator": "Innledningen, kart og bildetekst",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1641",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilken rivaliserende italiensk by satt Marco Polo fengslet mot slutten av 1290-årene?",
+  "answer": "Genova",
+  "options": [
+   "Genova",
+   "Roma",
+   "Napoli",
+   "Milano"
+  ],
+  "source": "marcopolo",
+  "locator": "Livet etter hjemkomsten",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1642",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva het byen der herskeren Berke khan hadde sitt hoff og som var hovedsete for Den gylne horde?",
+  "answer": "Sarai",
+  "options": [
+   "Sarai",
+   "Samarkand",
+   "Bukhara",
+   "Kashgar"
+  ],
+  "source": "marcopolo",
+  "locator": "Faren og onkelens reise (1261–1269/1270)",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1643",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Fra hvilket land kommer dansen og musikkformen samba?",
+  "answer": "Brasil",
+  "options": [
+   "Brasil",
+   "Argentina",
+   "Portugal",
+   "Mexico"
+  ],
+  "source": "samba",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1644",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken sanger og skuespiller bidro sterkt til å spre samba i USA på 1940-tallet?",
+  "answer": "Carmen Miranda",
+  "options": [
+   "Carmen Miranda",
+   "Édith Piaf",
+   "Billie Holiday",
+   "Josephine Baker"
+  ],
+  "source": "samba",
+  "locator": "Internasjonal sambabølge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1645",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken musikkstil kombinerer rytmisk grunnlag fra samba med akkordprogresjoner fra jazz?",
+  "answer": "Bossa nova",
+  "options": [
+   "Bossa nova",
+   "Flamenco",
+   "Tango",
+   "Ska"
+  ],
+  "source": "samba",
+  "locator": "Internasjonal sambabølge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1646",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem komponerte sambaen Aquarela do Brasil som ble brukt i Disney-filmen Saludos Amigos?",
+  "answer": "Ary Barroso",
+  "options": [
+   "Ary Barroso",
+   "Antônio Carlos Jobim",
+   "João Gilberto",
+   "Gilberto Gil"
+  ],
+  "source": "samba",
+  "locator": "Internasjonal sambabølge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1647",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket land kommer animasjonsfilmregissøren Hayao Miyazaki fra?",
+  "answer": "Japan",
+  "options": [
+   "Japan",
+   "Sør-Korea",
+   "Kina",
+   "Thailand"
+  ],
+  "source": "miyazaki",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1648",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter animasjonsstudioet Miyazaki var med på å grunnlegge?",
+  "answer": "Studio Ghibli",
+  "options": [
+   "Studio Ghibli",
+   "Pixar",
+   "DreamWorks",
+   "Aardman"
+  ],
+  "source": "miyazaki",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1649",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hva heter Miyazakis film fra 1988 om to jenter og et fantasivesen som heter Totoro?",
+  "answer": "Min nabo Totoro",
+  "options": [
+   "Min nabo Totoro",
+   "Prinsesse Mononoke",
+   "Chihiro og heksene",
+   "Ponyo på klippen ved havet"
+  ],
+  "source": "miyazaki",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1650",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film fra 1979 var Miyazakis første animerte spillefilm som regissør?",
+  "answer": "Arsène Lupin og slottet Cagliostro",
+  "options": [
+   "Arsène Lupin og slottet Cagliostro",
+   "Nausicaä – prinsessen fra vindens dal",
+   "Laputa – himmelslottet",
+   "Min nabo Totoro"
+  ],
+  "source": "miyazaki",
+  "locator": "Før Studio Ghibli",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1651",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva er målet i det tradisjonelle kulespillet boccia?",
+  "answer": "Komme nærmest den lille målkulen",
+  "options": [
+   "Komme nærmest den lille målkulen",
+   "Kaste lengst mulig",
+   "Treffe en vegg",
+   "Velte flest kjegler"
+  ],
+  "source": "boccia",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1652",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilket språk kommer navnet på spillet boccia fra?",
+  "answer": "Italiensk",
+  "options": [
+   "Italiensk",
+   "Tysk",
+   "Svensk",
+   "Gresk"
+  ],
+  "source": "boccia",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1653",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvordan får et lag poeng i boccia etter at alle kuler er spilt?",
+  "answer": "Ett per kule nærmere målkulen enn motstanderens nærmeste",
+  "options": [
+   "Ett per kule nærmere målkulen enn motstanderens nærmeste",
+   "To per kule som berører målkulen",
+   "Tre per kule i ytterkant",
+   "Ett per meter kastelengde"
+  ],
+  "source": "boccia",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1654",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Fra hvilket år har det blitt arrangert VM i tradisjonell boccia ifølge Store norske leksikon?",
+  "answer": "1951",
+  "options": [
+   "1951",
+   "1931",
+   "1971",
+   "1991"
+  ],
+  "source": "boccia",
+  "locator": "Etter faktaboksen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1655",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket materiale er konkurransekulene i pétanque vanligvis laget av?",
+  "answer": "Metall",
+  "options": [
+   "Metall",
+   "Papir",
+   "Glass",
+   "Lær"
+  ],
+  "source": "petanque",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1656",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva kalles den lille målkulen i pétanque på norsk?",
+  "answer": "Gris",
+  "options": [
+   "Gris",
+   "Katt",
+   "Bukk",
+   "Hare"
+  ],
+  "source": "petanque",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1657",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange kuler har hver spiller i en trippelkamp i pétanque?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Tre",
+   "Fire",
+   "Seks"
+  ],
+  "source": "petanque",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1658",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hva het Norges Petanqueforbund da det ble stiftet i 1984?",
+  "answer": "Norges Bouleforbund",
+  "options": [
+   "Norges Bouleforbund",
+   "Norges Kuleforbund",
+   "Norsk Bocciaforbund",
+   "Norges Presisjonsspillforbund"
+  ],
+  "source": "petanque",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1659",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket utviklingsstadium kommer mellom larve og voksen sommerfugl?",
+  "answer": "Puppe",
+  "options": [
+   "Puppe",
+   "Egg",
+   "Nymfe",
+   "Foster"
+  ],
+  "source": "butterfly",
+  "locator": "Utvikling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1660",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvordan oppbevarer mange sommerfugler sugesnabelen når den ikke er i bruk?",
+  "answer": "Opprullet under hodet",
+  "options": [
+   "Opprullet under hodet",
+   "Inne i vingene",
+   "Rett ut fra hodet",
+   "Inne i beina"
+  ],
+  "source": "butterfly",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1661",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles det voksne stadiet av en sommerfugl med et biologisk faguttrykk?",
+  "answer": "Imago",
+  "options": [
+   "Imago",
+   "Nauplius",
+   "Gastrula",
+   "Polyp"
+  ],
+  "source": "butterfly",
+  "locator": "Utvikling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1662",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige navnet på insektordenen sommerfugler?",
+  "answer": "Lepidoptera",
+  "options": [
+   "Lepidoptera",
+   "Coleoptera",
+   "Diptera",
+   "Orthoptera"
+  ],
+  "source": "butterfly",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1663",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva skjer når to like magnetpoler føres mot hverandre?",
+  "answer": "De frastøter hverandre",
+  "options": [
+   "De frastøter hverandre",
+   "De tiltrekker hverandre",
+   "De blir begge sørpoler",
+   "De mister alltid magnetismen"
+  ],
+  "source": "magnetism",
+  "locator": "To modeller for magneter – Nord- og sørpol",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1664",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva skjer med polene dersom en vanlig stavmagnet deles i to?",
+  "answer": "Begge delene får en nordpol og en sørpol",
+  "options": [
+   "Begge delene får en nordpol og en sørpol",
+   "Én del får bare nordpol og én bare sørpol",
+   "Begge delene får bare nordpol",
+   "Begge delene mister alle poler"
+  ],
+  "source": "magnetism",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1665",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvem utga boka De magnete i 1600?",
+  "answer": "William Gilbert",
+  "options": [
+   "William Gilbert",
+   "Isaac Newton",
+   "Michael Faraday",
+   "James Clerk Maxwell"
+  ],
+  "source": "magnetism",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
+ },
+ {
+  "id": "1666",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva kalles stoffer som får en magnetisering som svekker det ytre magnetfeltet?",
+  "answer": "Diamagnetiske",
+  "options": [
+   "Diamagnetiske",
+   "Paramagnetiske",
+   "Ferromagnetiske",
+   "Piezoelektriske"
+  ],
+  "source": "magnetism",
+  "locator": "Teori – Diamagnetisme og paramagnetisme",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 13
  }
 ];

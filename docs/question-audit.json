@@ -1,64 +1,64 @@
 {
   "target": 1800,
-  "verified": 1475,
+  "verified": 1523,
   "legacyPending": 144,
   "byCategory": [
     [
-      61,
-      61,
-      61,
-      61
+      63,
+      63,
+      63,
+      63
     ],
     [
-      61,
-      61,
-      61,
-      61
+      63,
+      63,
+      63,
+      63
     ],
     [
-      61,
-      61,
-      61,
-      61
+      63,
+      63,
+      63,
+      63
     ],
     [
-      61,
-      61,
-      61,
-      61
+      63,
+      63,
+      63,
+      63
     ],
     [
-      61,
-      61,
-      61,
-      61
+      63,
+      63,
+      63,
+      63
     ],
     [
-      61,
-      61,
-      61,
-      61
+      63,
+      63,
+      63,
+      63
     ]
   ],
-  "sourceCount": 190,
+  "sourceCount": 203,
   "reviewDate": "2026-12-15",
-  "note": "New request: 480 from baseline 1320 to target 1800; batches 11–12 add 144 (6 per category/level). Reserve IDs retained. Difficulty estimated.",
-  "remaining": 336,
-  "activeBank": 1464,
+  "note": "New request: 480 from baseline 1320 to target 1800; batches 11–13 add 192 (8 per category/level). Reserve IDs retained. Difficulty estimated.",
+  "remaining": 288,
+  "activeBank": 1512,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
     "added": 48,
     "reviewDate": "2026-12-15",
-    "metadataCheckedSources": 18,
-    "scope": "Source passages and available author/date information reviewed; one elephant answer corrected using Smithsonian. Website sources with no identifiable date use u.å. No archived SNL versions verified."
+    "metadataCheckedSources": 13,
+    "scope": "Source passages and available author/date information reviewed. No named author uses title-first APA 7. No archived SNL versions verified."
   },
   "perCategory": 300,
   "perDifficulty": 75,
   "reserve": 11,
   "structuralReview": {
     "date": "2026-12-15",
-    "questions": 1475,
-    "sources": 190,
+    "questions": 1523,
+    "sources": 203,
     "issues": [],
     "note": "Structural checks only for older items."
   },

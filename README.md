@@ -74,3 +74,5 @@ Revisjon 10: 48 nye aktive spørsmål, 2 per kategori/nivå. Totalt 1320 aktive,
 Revisjon 11: 96 nye spørsmål fra 22 nye kildeoppføringer. Nytt mål etter bestilling: 1800 aktive, 75 per nivå og kategori. 1416 aktive nå; 384 gjenstår. Referansedata kontrollert mot artikkelsidene; versjonslenker ikke bekreftet. Ingen endring i spillmotoren.
 
 Revisjon 12: 48 nye spørsmål, 1464 aktive, 61 per kategori/nivå. 336 gjenstår av ny bestilling. 18 nye kildeoppføringer, inkludert museums-/reiselivskilder og fagartikler. Elefantens støttenner korrigert til fortenner med Smithsonian som kilde.
+
+Revisjon 13: 48 nye spørsmål. 1512 aktive, 63 per kategori/nivå, 288 gjenstår av ny bestilling. 13 nye kildeoppføringer. Referanser uten navngitt forfatter starter med artikkeltittel.
