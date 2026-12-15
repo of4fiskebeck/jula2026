@@ -78,5 +78,41 @@
   },
   "scalingBlocker": "Firestore room used/history and personal seen arrays currently limited to 1944 IDs. Must revise and emulator-test before reaching that number.",
   "interimTarget": 1940,
-  "interimRemaining": 0
+  "interimRemaining": 0,
+  "latestTargetedReview": {
+    "date": "2026-12-15",
+    "scope": "Julebukk og julehefter: gjeldende fulltekst, fasit og kildeplassering",
+    "questionIds": [
+      "682",
+      "683",
+      "684",
+      "685",
+      "824",
+      "825",
+      "826",
+      "827",
+      "828",
+      "1431",
+      "1432",
+      "1433",
+      "1434",
+      "1935",
+      "1936",
+      "1937"
+    ],
+    "correctedReferenceKeys": [
+      "bukk20",
+      "christmasComicsJune"
+    ],
+    "correctedLocatorIds": [
+      "684",
+      "1431",
+      "1432",
+      "1433",
+      "1434"
+    ],
+    "archiveVersionsVerified": false,
+    "remainingIndividualChecks": 1924,
+    "notes": "Ingen endring i fasiter eller spillbarhet. Doble kilde-ID-er beholdes for kompatibilitet. Fullrevisjon ikke fullført."
+  }
 }

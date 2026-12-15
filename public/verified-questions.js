@@ -8652,7 +8652,8 @@ export const verifiedQuestions = [
   "source": "bukk",
   "locator": "Julebukker i tidligere tider",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "683",
@@ -8669,7 +8670,8 @@ export const verifiedQuestions = [
   "source": "bukk",
   "locator": "Julebukker i tidligere tider",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "684",
@@ -8684,9 +8686,10 @@ export const verifiedQuestions = [
    "Belgia"
   ],
   "source": "bukk",
-  "locator": "Julebukktradisjoner utenfor Norge",
+  "locator": "Innledning",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "685",
@@ -8703,7 +8706,8 @@ export const verifiedQuestions = [
   "source": "bukk",
   "locator": "Julebukker i tidligere tider",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "686",
@@ -11074,7 +11078,8 @@ export const verifiedQuestions = [
   "source": "comics",
   "locator": "Innledning",
   "reviewed": "2026-12-15",
-  "reviewBatch": 3
+  "reviewBatch": 3,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "825",
@@ -11091,7 +11096,8 @@ export const verifiedQuestions = [
   "source": "comics",
   "locator": "Juleheftene ankommer Norge",
   "reviewed": "2026-12-15",
-  "reviewBatch": 3
+  "reviewBatch": 3,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "826",
@@ -11108,7 +11114,8 @@ export const verifiedQuestions = [
   "source": "comics",
   "locator": "Juleheftene ankommer Norge",
   "reviewed": "2026-12-15",
-  "reviewBatch": 3
+  "reviewBatch": 3,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "827",
@@ -11125,7 +11132,8 @@ export const verifiedQuestions = [
   "source": "comics",
   "locator": "Innledning",
   "reviewed": "2026-12-15",
-  "reviewBatch": 3
+  "reviewBatch": 3,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "828",
@@ -11142,7 +11150,8 @@ export const verifiedQuestions = [
   "source": "comics",
   "locator": "Juleheftene ankommer Norge",
   "reviewed": "2026-12-15",
-  "reviewBatch": 3
+  "reviewBatch": 3,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "829",
@@ -21391,9 +21400,10 @@ export const verifiedQuestions = [
    "Smørbukk"
   ],
   "source": "christmasComicsJune",
-  "locator": "Norske julehefter, Pondus",
+  "locator": "Den andre gullalderen",
   "reviewed": "2026-12-15",
-  "reviewBatch": 10
+  "reviewBatch": 10,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "1432",
@@ -21408,9 +21418,10 @@ export const verifiedQuestions = [
    "Knoll og Tott"
   ],
   "source": "christmasComicsJune",
-  "locator": "Norske julehefter, Vangsgutane",
+  "locator": "Juleheftene ankommer Norge",
   "reviewed": "2026-12-15",
-  "reviewBatch": 10
+  "reviewBatch": 10,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "1433",
@@ -21425,9 +21436,10 @@ export const verifiedQuestions = [
    "1947"
   ],
   "source": "christmasComicsJune",
-  "locator": "Norske julehefter, Nils og Blåmann",
+  "locator": "Juleheftene ankommer Norge",
   "reviewed": "2026-12-15",
-  "reviewBatch": 10
+  "reviewBatch": 10,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "1434",
@@ -21442,9 +21454,10 @@ export const verifiedQuestions = [
    "1964"
   ],
   "source": "christmasComicsJune",
-  "locator": "Norske julehefter, Tuss og Troll",
+  "locator": "Juleheftene ankommer Norge",
   "reviewed": "2026-12-15",
-  "reviewBatch": 10
+  "reviewBatch": 10,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "1435",
@@ -29961,7 +29974,8 @@ export const verifiedQuestions = [
   "source": "bukk20",
   "locator": "Julebukk i litteraturen",
   "reviewed": "2026-12-15",
-  "reviewBatch": 20
+  "reviewBatch": 20,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "1936",
@@ -29978,7 +29992,8 @@ export const verifiedQuestions = [
   "source": "bukk20",
   "locator": "Julebukker på fest, bildebeskrivelse",
   "reviewed": "2026-12-15",
-  "reviewBatch": 20
+  "reviewBatch": 20,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "1937",
@@ -29995,7 +30010,8 @@ export const verifiedQuestions = [
   "source": "bukk20",
   "locator": "Julebukker i tidligere tider",
   "reviewed": "2026-12-15",
-  "reviewBatch": 20
+  "reviewBatch": 20,
+  "fulltextChecked": "2026-12-15"
  },
  {
   "id": "1938",

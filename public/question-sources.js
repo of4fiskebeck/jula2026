@@ -93,7 +93,8 @@ export const sources = {
     "apa": "Lutro, S. (2026, 11. desember). Julebukk. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julebukk",
     "italic": "Store norske leksikon",
-    "metadataChecked": "2026-12-15"
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel og metadata kontrollert 15. desember 2026; arkivhistorikk utilgjengelig ved kontroll."
   },
   "cakes": {
     "apa": "Høberg, E. N. (2026, 3. august). Julekaker. I Store norske leksikon. Hentet 15. desember 2026 fra",
@@ -285,7 +286,8 @@ export const sources = {
     "apa": "Holen, Ø. (2026, 4. desember). Julehefter. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julehefter",
     "italic": "Store norske leksikon",
-    "metadataChecked": "2026-12-15"
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel og metadata kontrollert 15. desember 2026; arkivhistorikk utilgjengelig ved kontroll."
   },
   "mistle": {
     "apa": "Grindeland, J. M., Jørgensen, M. H., & Næss, E. (2026, 6. november). Misteltein. I Store norske leksikon. Hentet 15. desember 2026 fra",
@@ -852,10 +854,11 @@ export const sources = {
     "metadataChecked": "2026-12-15"
   },
   "christmasComicsJune": {
-    "apa": "Holen, Ø. (2026, 19. juni). Julehefter. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "apa": "Holen, Ø. (2026, 4. desember). Julehefter. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julehefter",
     "italic": "Store norske leksikon",
-    "metadataChecked": "2026-12-15"
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel og metadata kontrollert 15. desember 2026; arkivhistorikk utilgjengelig ved kontroll."
   },
   "japanGeo": {
     "apa": "Thuesen, N. P. (2026, 26. juli). Japan. I Store norske leksikon. Hentet 15. desember 2026 fra",
@@ -1668,11 +1671,11 @@ export const sources = {
     "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
   },
   "bukk20": {
-    "apa": "Lutro, S. (2025, 4. august). Julebukk. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "apa": "Lutro, S. (2026, 11. desember). Julebukk. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julebukk",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
-    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+    "versionStatus": "Gjeldende artikkel og metadata kontrollert 15. desember 2026; arkivhistorikk utilgjengelig ved kontroll."
   },
   "hyacinth20": {
     "apa": "Bjorå, C. S. (2026, 3. august). Hyasint. I Store norske leksikon. Hentet 15. desember 2026 fra",
