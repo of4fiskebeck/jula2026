@@ -43,7 +43,7 @@ service cloud.firestore {
       function changes(keys) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys); }
       function basic(d) {
         return d.keys().hasOnly(['host','count','order','members','names','scores','phase','turn','round','question','category','feedback','winner','used','history','markedAt','createdAt','finishedAt','difficulty','paused'])
-          && d.get('difficulty','mixed') in ['mixed','easy','medium','hard','expert'] && d.get('paused',false) is bool
+          && d.get('difficulty','mixed') in ['mixed','easy','medium','easy+medium','hard','easy+hard','medium+hard','easy+medium+hard','expert','easy+expert','medium+expert','easy+medium+expert','hard+expert','easy+hard+expert','medium+hard+expert'] && d.get('paused',false) is bool
           && d.count in [2,3,4] && d.order is list && d.order.size() >= 1 && d.order.size() <= d.count
           && d.order.toSet().size() == d.order.size() && d.order.hasOnly(['J','E','P','I'])
           && d.members is map && d.names is map && d.scores is map

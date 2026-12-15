@@ -1,7 +1,7 @@
 import {createIntro,paintIntro,clearIntroPaint} from './intro.js';
 import {firstSurpriseEligible,nextSurpriseStage,surpriseMarkup,surpriseStore,surpriseKey} from './surprise.js';
 import {dateLabel,moveInstruction,nextInstruction,dateStatusMarkup,settleCalendar,gateMarkup,calendarOverview,atGate,bonusMoveMarkup,feedbackAnswerMarkup,settleFeedbackAnswer} from './calendar-ui.js';
-import {difficultySelect,validMode,modeLabels} from './difficulty.js';
+import {difficultySelect,updateDifficulty,modeLabels} from './difficulty.js';
 import {profileStatsMarkup,championshipMarkup} from './statistics-ui.js';
 import {invitationUrl,qrSvg} from './room-qr.js';
 import {createRoomScanner} from './room-scanner.js';
@@ -175,7 +175,7 @@ async function saveMatch(){
 async function loadProfile(){const uid=user?.uid,g=authGeneration;if(!uid)return;const current=()=>user?.uid===uid&&g===authGeneration;loading=true;profileFailed=false;error='';render();try{const snap=await fs.getDoc(fs.doc(db,'quizUsers',uid));if(!current())return;profile=snap.exists()?snap.data():null;if(!validName(profile?.name))profile=null;if(profile){try{resumeCode=localStorage.getItem(codeKey())||''}catch{};await migrateRooms(uid,rememberedRooms());if(!current())return;const c=normalize(new URLSearchParams(location.search).get('room')||'');if(validCode(c))try{await join(c)}catch(err){if(current()){menuView='join';error='Kunne ikke åpne rommet: '+(err.code||err.message)}}}}catch(err){if(current()){profileFailed=true;setError(err)}}finally{if(current()){loading=false;render()}}}
 document.querySelector('.brand')?.addEventListener('click',e=>{if(room){e.preventDefault();if(confirm('Vil du gå til hovedmenyen? Spillet beholdes i Firebase.'))forget()}else if(user&&profile){e.preventDefault();menuView='home';error='';render()}});
 root.addEventListener('input',e=>{if(e.target.id==='profile-name')profileDraft=e.target.value;if(e.target.id==='join-code')joinDraft=e.target.value});
-document.addEventListener('change',e=>{if(e.target.matches('[data-difficulty]')&&validMode(e.target.value))difficulty=e.target.value});
+document.addEventListener('change',e=>{if(e.target.matches('[data-difficulty]'))difficulty=updateDifficulty(e.target,difficulty)});
 document.addEventListener('click',async e=>{
  const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.a;
  if(a==='intro-replay'&&user&&profile){multiIntro.replay(multiIntroScope());render();return}

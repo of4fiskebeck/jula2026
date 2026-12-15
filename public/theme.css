@@ -79,3 +79,6 @@ body.jula-app{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 5
 .jula-app .answer-screen .big-question{color:#aebfb3}
 
 .jula-app .feedback-answer{border-top:1px solid #b9a06d;border-bottom:1px solid #b9a06d;padding:15px 6px;margin:6px 0;display:grid;gap:8px}.jula-app .feedback-answer[hidden]{display:none}.jula-app .feedback-answer small{color:var(--gold);font-weight:750;letter-spacing:.12em}.jula-app .feedback-answer strong{font:700 clamp(24px,6vw,38px)/1.25 Georgia,serif;color:var(--cream);overflow-wrap:anywhere}
+
+/* Multi-select difficulty in the existing Christmas palette. */
+.jula-app .difficulty-picker{border:0;padding:0;margin:18px 0;min-width:0}.difficulty-picker legend{color:var(--cream);font-weight:700}.difficulty-picker p{margin:6px 0 10px}.difficulty-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.jula-app .difficulty-option{display:flex;align-items:center;gap:9px;min-height:48px;padding:10px 12px;border:1px solid #758d78;border-radius:11px;background:#14352b;cursor:pointer;font-size:15px;line-height:1.25}.jula-app .difficulty-option:has(input:checked){border-color:var(--gold);background:#315344;color:var(--cream)}.jula-app .difficulty-option input{appearance:auto;accent-color:#d6b775;width:20px;height:20px;min-height:0;margin:0;padding:0;flex:none;cursor:pointer}.difficulty-summary{font-size:13px}

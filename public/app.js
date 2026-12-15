@@ -1,7 +1,7 @@
 import {createIntro,paintIntro,clearIntroPaint} from './intro.js';
 import {firstSurpriseEligible,nextSurpriseStage,surpriseMarkup} from './surprise.js';
 import {dateLabel,moveInstruction,nextInstruction,dateStatusMarkup,settleCalendar,gateMarkup,calendarOverview,atGate,bonusMoveMarkup,feedbackAnswerMarkup,settleFeedbackAnswer} from './calendar-ui.js';
-import {difficultySelect,validMode,modeLabels} from './difficulty.js';
+import {difficultySelect,updateDifficulty,modeLabels} from './difficulty.js';
 import {profileStatsMarkup,championshipMarkup} from './statistics-ui.js';
 import {categories,questions,playableQuestions} from './questions.js';
 import {levelLabel,sourceMarkup} from './question-source-ui.js';
@@ -110,7 +110,7 @@ function tickLocal(){if(state?.phase!=='feedback')return;const ms=remainingLocal
 setInterval(tickLocal,200);
 document.addEventListener('input',e=>{const id=e.target.dataset.playerName;if(ids.includes(id))draftNames[id]=e.target.value});
 document.addEventListener('change',e=>{if(state)return;const el=e.target;if(el.dataset.seat!==undefined){const i=Number(el.dataset.seat),id=el.value,other=setupOrder.indexOf(id);if(!ids.includes(id)||i<0||i>=setupOrder.length)return;if(other>=0&&other!==i)setupOrder[other]=setupOrder[i];setupOrder[i]=id;render()}});
-document.addEventListener('change',e=>{if(e.target.matches('[data-local-difficulty]')&&validMode(e.target.value))difficulty=e.target.value});
+document.addEventListener('change',e=>{if(e.target.matches('[data-local-difficulty]'))difficulty=updateDifficulty(e.target,difficulty)});
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.act;if(b.dataset.count!==undefined&&!state){setCount(Number(b.dataset.count));return}
  if(a==='intro-replay'&&state){localIntro.replay(localIntroScope());render();return}
  if(a?.startsWith('intro-')){if(localIntro.action(localIntroScope(),a.slice(6)))render();return}

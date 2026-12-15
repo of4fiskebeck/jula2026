@@ -14,6 +14,12 @@ function room(n,legacy=false){let r=newRoom('host','Espen',n,123,[],'mixed');for
 async function markAs(db,uid,ok){return runTransaction(db,async tx=>{const snap=await tx.get(ref(db));const next=mark(snap.data(),uid,ok);tx.set(ref(db),{...next,markedAt:serverTimestamp()});return next})}
 let checks=0;
 try{
+ // Mixed difficulty subsets are valid persisted room settings.
+ const subsetDb=as('subsetHost'),subsetRef=doc(subsetDb,'quizRooms','ABCDEF0123456789');
+ await assertSucceeds(setDoc(subsetRef,newRoom('subsetHost','Test',2,123,[],'easy+hard')));
+ const subsetInvalid=doc(subsetDb,'quizRooms','ABCDEF0123456790');
+ await assertFails(setDoc(subsetInvalid,{...newRoom('subsetHost','Test',2,123),difficulty:'easy+easy'}));
+ console.log('Bestått: kombinerte vanskelighetsgrader.');
  // Active-room index: atomic creation/join, account isolation, legacy migration.
  const hostDb=as('indexHost'),guestDb=as('indexGuest'),outsiderDb=as('indexOutsider');
  const indexCode='ABCDEF1234567890', roomAt=db=>doc(db,'quizRooms',indexCode);
