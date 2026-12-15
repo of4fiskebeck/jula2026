@@ -27021,5 +27021,413 @@ export const verifiedQuestions = [
   "locator": "Tidevannsforskjeller",
   "reviewed": "2026-12-15",
   "reviewBatch": 15
+ },
+ {
+  "id": "1763",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken julekake får sin karakteristiske form ved at et hjørne av deigen trekkes gjennom et snitt i midten?",
+  "answer": "Fattigmann",
+  "options": [
+   "Fattigmann",
+   "Krumkake",
+   "Peppernøtt",
+   "Berlinerkrans"
+  ],
+  "source": "fattigmann16",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1764",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken del av egget fjernes delvis fra fattigmanndeigen for at kakene ikke skal bli for harde?",
+  "answer": "Eggehviten",
+  "options": [
+   "Eggehviten",
+   "Eggeplommen",
+   "Eggeskallet",
+   "Hele egget"
+  ],
+  "source": "fattigmann16",
+  "locator": "Tilberedelse og bruk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1765",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva heter kaker av typen fattigmann på fransk, et navn som betyr vidundere?",
+  "answer": "Merveilles",
+  "options": [
+   "Merveilles",
+   "Madeleines",
+   "Macarons",
+   "Financiers"
+  ],
+  "source": "fattigmann16",
+  "locator": "Historikk – Hvorfor navnet fattigmann?",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1766",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvor mange egg inngår i Hanna Winsnes' oppskrift på Fattigmands-Bakkelse fra 1846?",
+  "answer": "24",
+  "options": [
+   "24",
+   "8",
+   "12",
+   "36"
+  ],
+  "source": "fattigmann16",
+  "locator": "Historikk – En rekke varianter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1767",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket land tilhører Galápagosøyene?",
+  "answer": "Ecuador",
+  "options": [
+   "Ecuador",
+   "Peru",
+   "Chile",
+   "Colombia"
+  ],
+  "source": "galapagos",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1768",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket verdenshav ligger Galápagosøyene?",
+  "answer": "Stillehavet",
+  "options": [
+   "Stillehavet",
+   "Atlanterhavet",
+   "Indiahavet",
+   "Polhavet"
+  ],
+  "source": "galapagos",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1769",
+  "category": 1,
+  "difficulty": 2,
+  "question": "På hvilken av Galápagosøyene ligger den administrative hovedstaden Puerto Baquerizo Moreno?",
+  "answer": "San Cristóbal",
+  "options": [
+   "San Cristóbal",
+   "Santa Cruz",
+   "Isabela",
+   "Floreana"
+  ],
+  "source": "galapagos",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1770",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilken biskop er ifølge artikkelen den første som beskrev Galápagosøyene i 1535?",
+  "answer": "Tomás de Berlanga",
+  "options": [
+   "Tomás de Berlanga",
+   "Bartolomé de las Casas",
+   "Diego de Landa",
+   "Juan de Zumárraga"
+  ],
+  "source": "galapagos",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1771",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken type kunst er Hannah Ryggen særlig kjent for?",
+  "answer": "Tekstilkunst",
+  "options": [
+   "Tekstilkunst",
+   "Glasskunst",
+   "Fotokunst",
+   "Keramikk"
+  ],
+  "source": "ryggen",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1772",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken svensk by ble kunstneren Hannah Ryggen født?",
+  "answer": "Malmö",
+  "options": [
+   "Malmö",
+   "Uppsala",
+   "Göteborg",
+   "Karlstad"
+  ],
+  "source": "ryggen",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1773",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilket år representerte Hannah Ryggen Norge på Veneziabiennalen?",
+  "answer": "1964",
+  "options": [
+   "1964",
+   "1946",
+   "1954",
+   "1974"
+  ],
+  "source": "ryggen",
+  "locator": "Internasjonale utstillinger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1774",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken dansk kunstner studerte Hannah Ryggen maleri hos mens hun arbeidet som lærer?",
+  "answer": "Frederik Krebs",
+  "options": [
+   "Frederik Krebs",
+   "Peder Severin Krøyer",
+   "Vilhelm Hammershøi",
+   "Michael Ancher"
+  ],
+  "source": "ryggen",
+  "locator": "Bakgrunn, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1775",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken amerikansk sanger fikk tilnavnet The Queen of Soul?",
+  "answer": "Aretha Franklin",
+  "options": [
+   "Aretha Franklin",
+   "Diana Ross",
+   "Nina Simone",
+   "Tina Turner"
+  ],
+  "source": "aretha",
+  "locator": "Betydning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1776",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket plateselskap fikk Aretha Franklin sitt gjennombrudd hos i 1967?",
+  "answer": "Atlantic Records",
+  "options": [
+   "Atlantic Records",
+   "Motown",
+   "Stax Records",
+   "Capitol Records"
+  ],
+  "source": "aretha",
+  "locator": "Gjennombrudd og suksess med Atlantic Records",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1777",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken britisk sanger fremførte I Knew You Were Waiting (For Me) sammen med Aretha Franklin?",
+  "answer": "George Michael",
+  "options": [
+   "George Michael",
+   "Phil Collins",
+   "Rod Stewart",
+   "Tom Jones"
+  ],
+  "source": "aretha",
+  "locator": "Senere karriere",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1778",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem var produsenten Aretha Franklin samarbeidet med da hun fikk gjennombruddet i 1967?",
+  "answer": "Jerry Wexler",
+  "options": [
+   "Jerry Wexler",
+   "Phil Spector",
+   "Berry Gordy",
+   "George Martin"
+  ],
+  "source": "aretha",
+  "locator": "Gjennombrudd og suksess med Atlantic Records",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1779",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva prøver en spiller å treffe med frisbeen i diskgolf?",
+  "answer": "En metallkurv",
+  "options": [
+   "En metallkurv",
+   "Et fotballmål",
+   "En bowlingkjegle",
+   "En nettvegg"
+  ],
+  "source": "discGolf",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1780",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva kalles disker som er laget for lange kast i frisbeegolf?",
+  "answer": "Drivere",
+  "options": [
+   "Drivere",
+   "Puttere",
+   "Keepere",
+   "Sweeperne"
+  ],
+  "source": "discGolf",
+  "locator": "Utstyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1781",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilket særforbund organiserer frisbeegolf i Norge ifølge artikkelen?",
+  "answer": "Norges Amerikanske Idretters Forbund",
+  "options": [
+   "Norges Amerikanske Idretters Forbund",
+   "Norges Golfforbund",
+   "Norges Friidrettsforbund",
+   "Norges Klatreforbund"
+  ],
+  "source": "discGolf",
+  "locator": "Profesjonelt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1782",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hva står forkortelsen PDGA for i frisbeegolf?",
+  "answer": "Professional Disc Golf Association",
+  "options": [
+   "Professional Disc Golf Association",
+   "Professional Distance Games Association",
+   "Players Disc Golf Alliance",
+   "Precision Disc Games Authority"
+  ],
+  "source": "discGolf",
+  "locator": "Profesjonelt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1783",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket biologisk rike plasseres lav i?",
+  "answer": "Soppriket",
+  "options": [
+   "Soppriket",
+   "Planteriket",
+   "Dyreriket",
+   "Bakterieriket"
+  ],
+  "source": "lichen",
+  "locator": "Systematikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1784",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken prosess utfører algepartneren i lav for å danne organisk stoff?",
+  "answer": "Fotosyntese",
+  "options": [
+   "Fotosyntese",
+   "Fordamping",
+   "Sublimering",
+   "Forbrenning"
+  ],
+  "source": "lichen",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1785",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles den fotosyntetiserende partneren i en lav?",
+  "answer": "Fotobiont",
+  "options": [
+   "Fotobiont",
+   "Mykobiont",
+   "Sporangium",
+   "Rizoid"
+  ],
+  "source": "lichen",
+  "locator": "Innledningen, faktaboksen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
+ },
+ {
+  "id": "1786",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva kalles lav der sopppartneren tilhører sekksporesoppene?",
+  "answer": "Askuslaver",
+  "options": [
+   "Askuslaver",
+   "Basidielaver",
+   "Sporangielaver",
+   "Myksolaver"
+  ],
+  "source": "lichen",
+  "locator": "Systematikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 16
  }
 ];

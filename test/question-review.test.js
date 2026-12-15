@@ -6,7 +6,7 @@ test('random selection respects the remaining difficulty pool',()=>{const p=play
 
 test('active bank caps each category and difficulty at 250 without discarding reserve IDs',()=>{for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.ok(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length<=250);assert.ok(verifiedQuestions.filter(q=>q.reserve).every(q=>!playableQuestions.includes(q)));});
 
-test('balanced expansion: 1608 active questions, 67 per category and difficulty',()=>{assert.equal(playableQuestions.length,1608);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length,67)});
+test('balanced expansion: 1632 active questions, 68 per category and difficulty',()=>{assert.equal(playableQuestions.length,1632);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length,68)});
 
 test('batch 9 has three new questions in each category and difficulty with checked references',()=>{const added=playableQuestions.filter(q=>q.reviewBatch===9);assert.equal(added.length,72);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(added.filter(q=>q.category===c&&q.difficulty===d).length,3);for(const q of added){const s=referenceFor(q);assert.ok(s.metadataChecked);assert.ok(s.apa.includes('Hentet 15. desember 2026 fra'));assert.ok(s.url.startsWith('https://snl.no/'));assert.ok(s.locator)}});
 
@@ -21,3 +21,5 @@ test('batch 13 adds two questions per category and level, with reviewed referenc
 test('batch 14 adds two questions per category and level, with reviewed references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===14);assert.equal(a.length,48);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(a.filter(q=>q.category===c&&q.difficulty===d).length,2);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
 test('batch 15 adds two questions per category and level with source metadata and locator',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===15);assert.equal(a.length,48);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(a.filter(q=>q.category===c&&q.difficulty===d).length,2);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator);assert.ok(referenceFor(q).versionStatus)}});
+
+test('batch 16 adds one question per category and level with source metadata',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===16);assert.equal(a.length,24);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(a.filter(q=>q.category===c&&q.difficulty===d).length,1);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});

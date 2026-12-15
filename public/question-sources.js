@@ -1372,5 +1372,47 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "fattigmann16": {
+    "apa": "Høberg, E. N. (2026, 11. mai). Fattigmann. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/fattigmann",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke bekreftet; metadata fra åpnet artikkel."
+  },
+  "galapagos": {
+    "apa": "Jacobsen, E. (2025, 15. oktober). Galápagosøyene. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Gal%C3%A1pagos%C3%B8yene",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke bekreftet; metadata fra åpnet artikkel."
+  },
+  "ryggen": {
+    "apa": "Opstad, J.-L., & Linder, M. (2025, 10. juli). Hannah Ryggen. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Hannah_Ryggen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke bekreftet; metadata fra åpnet artikkel."
+  },
+  "aretha": {
+    "apa": "Bergan, J. V. (2026, 18. mai). Aretha Franklin. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Aretha_Franklin",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke bekreftet; metadata fra åpnet artikkel."
+  },
+  "discGolf": {
+    "apa": "Bø, M. (2025, 12. september). Frisbeegolf. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/frisbeegolf",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke bekreftet; metadata fra åpnet artikkel."
+  },
+  "lichen": {
+    "apa": "Gulden, G., Eckblad, F.-E., & Myhre, T. (2024, 26. november). Lav. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/lav",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke bekreftet; metadata fra åpnet artikkel."
   }
 };

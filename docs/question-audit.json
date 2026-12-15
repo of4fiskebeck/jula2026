@@ -1,64 +1,64 @@
 {
   "target": 6000,
-  "verified": 1619,
+  "verified": 1643,
   "legacyPending": 144,
   "byCategory": [
     [
-      67,
-      67,
-      67,
-      67
+      68,
+      68,
+      68,
+      68
     ],
     [
-      67,
-      67,
-      67,
-      67
+      68,
+      68,
+      68,
+      68
     ],
     [
-      67,
-      67,
-      67,
-      67
+      68,
+      68,
+      68,
+      68
     ],
     [
-      67,
-      67,
-      67,
-      67
+      68,
+      68,
+      68,
+      68
     ],
     [
-      67,
-      67,
-      67,
-      67
+      68,
+      68,
+      68,
+      68
     ],
     [
-      67,
-      67,
-      67,
-      67
+      68,
+      68,
+      68,
+      68
     ]
   ],
-  "sourceCount": 227,
+  "sourceCount": 233,
   "reviewDate": "2026-12-15",
-  "note": "Minimum target 6000 active; 1000/category, 250/category/level. Batch 15 adds 48 from 12 opened articles. Reserve IDs retained. Difficulty estimated. Prior bank not independently re-audited.",
-  "remaining": 4392,
-  "activeBank": 1608,
+  "note": "Minimum target 6000 active; 1000/category, 250/category/level. Batches 15–16 add 72 from 18 opened articles. Existing reserve IDs retained. Difficulty estimated. Prior bank not independently re-audited.",
+  "remaining": 4368,
+  "activeBank": 1632,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
-    "added": 48,
+    "added": 24,
     "reviewDate": "2026-12-15",
-    "metadataCheckedSources": 12,
-    "scope": "New items authored from inspected source passages; author and date from opened article. Archive version lists inaccessible; live URLs with retrieval date used as fallback. Full version-specific APA verification pending."
+    "metadataCheckedSources": 6,
+    "scope": "New items authored from inspected article passages; author/date from opened articles. Live URLs plus retrieval date, archive version not verified."
   },
   "perCategory": 1000,
   "perDifficulty": 250,
   "reserve": 11,
   "structuralReview": {
     "date": "2026-12-15",
-    "questions": 1619,
-    "sources": 227,
+    "questions": 1643,
+    "sources": 233,
     "issues": [],
     "note": "Structural checks only for older items."
   },
@@ -75,5 +75,6 @@
       "1329",
       "1353"
     ]
-  }
+  },
+  "scalingBlocker": "Firestore room used/history and personal seen arrays currently limited to 1944 IDs. Must revise and emulator-test before reaching that number."
 }
