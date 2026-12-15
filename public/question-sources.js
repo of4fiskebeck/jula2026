@@ -520,5 +520,107 @@ export const sources = {
     "url": "https://snl.no/middelalderen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "christmasCard": {
+    "apa": "Lutro, S. (2025, 2. oktober). julekort. I Store norske leksikon.",
+    "url": "https://snl.no/julekort",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "holly": {
+    "apa": "Larsen, Ø. S. (2026, 6. november). kristtorn. I Store norske leksikon.",
+    "url": "https://snl.no/kristtorn",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "asia": {
+    "apa": "Wedul, C. F., & Thuesen, N. P. (2026, 3. mai). Asia. I Store norske leksikon.",
+    "url": "https://snl.no/Asia",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "bond": {
+    "apa": "Svendsen, T. O., Sæle, O. O., & Aahlin, A. K. (2026, 22. april). James Bond. I Store norske leksikon.",
+    "url": "https://snl.no/James_Bond",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "potter": {
+    "apa": "Haugen, M. O. (2026, 19. august). Harry Potter. I Store norske leksikon.",
+    "url": "https://snl.no/Harry_Potter",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "hockey": {
+    "apa": "Bryhn, R. (2026, 22. juni). ishockey. I Store norske leksikon.",
+    "url": "https://snl.no/ishockey",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "digestion": {
+    "apa": "Aabakken, L., & Waaler, B. A. (2026, 4. februar). fordøyelsen. I Store medisinske leksikon.",
+    "url": "https://sml.snl.no/ford%C3%B8yelsen",
+    "italic": "Store medisinske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "munch": {
+    "apa": "Kirkholt, T. (2026, 5. oktober). Edvard Munch. I Store norske leksikon.",
+    "url": "https://snl.no/Edvard_Munch",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "ibsen": {
+    "apa": "Hagen, E. B., Ystad, V., & Alfsen, G. (2026, 21. september). Henrik Ibsen. I Store norske leksikon.",
+    "url": "https://snl.no/Henrik_Ibsen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "amundsen": {
+    "apa": "Barr, S. (2025, 4. juli). Roald Amundsen. I Store norske leksikon.",
+    "url": "https://snl.no/Roald_Amundsen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "nansen": {
+    "apa": "Barr, S., Østby, L., Tvedt, K. A., Brox, K. H., & Iversen, V. (2026, 13. november). Fridtjof Nansen. I Store norske leksikon.",
+    "url": "https://snl.no/Fridtjof_Nansen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "leonardo": {
+    "apa": "Kårstad, S. H., & Tschudi-Madsen, S. (2026, 3. oktober). Leonardo da Vinci. I Store norske leksikon.",
+    "url": "https://snl.no/Leonardo_da_Vinci",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "curie": {
+    "apa": "Pedersen, B. (2025, 25. mars). Marie Curie. I Store norske leksikon.",
+    "url": "https://snl.no/Marie_Curie",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "abba": {
+    "apa": "Bergan, J. V. (2026, 5. januar). ABBA. I Store norske leksikon.",
+    "url": "https://snl.no/ABBA",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "elvis": {
+    "apa": "Bergan, J. V. (2025, 13. august). Elvis Presley. I Store norske leksikon.",
+    "url": "https://snl.no/Elvis_Presley",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "tableTennis": {
+    "apa": "Bryhn, R., & Hervik, S. E. K. (2026, 7. desember). bordtennis. I Store norske leksikon.",
+    "url": "https://snl.no/bordtennis",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "golf": {
+    "apa": "Bryhn, R., Nordlie, H., & Askheim, S. (2025, 4. juli). golf (idrett). I Store norske leksikon.",
+    "url": "https://snl.no/golf_-_idrett",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };

@@ -59,3 +59,6 @@ Begge spillmodusene lar verten velge blandet eller ett av fire nivåer ved oppst
 Nye spill registrerer også riktige og gale svar per kategori; kategorioversikt på spillerprofilen oppgir hvor mange kamper som har slike data. Eldre data fylles ikke ut med antakelser. Tester for pause, nivåvalg, statistikk og angre er lagt til i test/features.test.js.
 
 Se `docs/technical-review.md` for utførte kontroller og gjenværende produksjonstester. Alle 82 kildeoppføringer har nå metadata-kontrolldato; full individuell fasitrevisjon gjenstår.
+
+## Spørsmålsbank – revisjon 7
+118 nye spørsmål, 1070 aktive av 1200. 18 kildeoppføringer gjennomgått, inkludert eksisterende Sør-Amerika-kilde. Full individuell APA 7-, fakta- og distraktorrevisjon er ikke ferdig. Kontobytte nullstiller resultatoversikten og forsinkede resultatforespørsler forkastes.

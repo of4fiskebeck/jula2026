@@ -12,3 +12,8 @@
 - Mesterskapet er kontobasert og bruker lagrede kamper, ikke en felles familiedatabase; navn kan kollidere og gamle kamper mangler svarstatistikk. Resultater er private, men eieren kan skrive egne resultatdokumenter; ikke egnet som manipulasjonssikker konkurransetavle.
 - Én-mobil-spill bruker lokal lagring; flerspillerhistorikk på konto er ikke samlet med lokal historikk på tvers av spill.
 - Full visuell nettlesertest og live-publisering ikke utført.
+
+## Ny gjennomgang
+- 1081 registrerte spørsmål kontrollert strukturelt. 130 aktive spørsmål mangler før mål. Kontroll av 18 kildeoppføringer og nye spørsmål, ikke alle gamle fasiter.
+- Rettet mulig visning av gamle resultatdata ved kontobytte. Forespørsler kontrollerer UID og sesjonsgenerasjon.
+- Full emulator-/mobiltest og uavhengig fagrevisjon gjenstår.
