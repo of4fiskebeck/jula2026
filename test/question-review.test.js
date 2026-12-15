@@ -59,3 +59,5 @@ test('calibrated representative levels',()=>{for(const [id,d] of Object.entries(
 import {questionRegions} from '../public/question-regions.js';
 test('geographic weighting is 70/15/15 when all groups are available',()=>{const p=[{id:'182',difficulty:0},{id:'183',difficulty:0},{id:'186',difficulty:0}],n={norway:0,nordic:0,world:0};for(let i=0;i<10000;i++)n[questionRegions[pickBalanced(p,()=> (i+.5)/10000).id]]++;assert.deepEqual(n,{norway:7000,nordic:1500,world:1500});assert.equal(pickBalanced([p[2]],()=>0).id,'186')});
 test('all active questions have a geographic tag',()=>{for(const q of playableQuestions)assert.ok(['norway','nordic','world'].includes(questionRegions[q.id]),q.id)});
+
+test('second calibration preserves representative family quiz thresholds',()=>{for(const [id,d] of Object.entries({'144':0,'772':0,'754':0,'2159':0,'774':2,'483':1,'2024':2,'2144':3,'1580':3,'1370':3,'734':1}))assert.equal(playableQuestions.find(q=>q.id===id).difficulty,d,id)});
