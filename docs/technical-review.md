@@ -27,3 +27,6 @@
 - 116 oppslagsverkreferanser standardisert med lesedato for uversjonerte lenker. Fire spørsmål presisert; 126 kildeoppføringer totalt. Full individuell kontroll av alle 1200 fasiter gjenstår.
 - Profiloppslag og innmelding/opprettelse av rom avgrenses til autentiseringsgenerasjon og bruker-ID. Syntakskontroll bestått. Nettleser-/Firebase-integrasjon må testes.
 - Tidligere punkter om manglende bankkvote er avløst: aktiv bank er komplett. Øvrige produksjonskontroller gjenstår.
+
+## Feilsøking: avvist svarregistrering
+Produksjonsfeilen kan skyldes ulike versjoner av hosting og Firestore-regler. Eldre scoreValid avviser categoryRight/categoryWrong. Aktiv regelversjon og romdata i produksjon er ikke tilgjengelig gjennom GitHub. Ingen sikkerhetsregler er svekket. Ny norsk feilmelding og separat emulatortest for svarregistrering, med og uten kategoristatistikk, 2–4 spillere, rett/galt, autorisasjon, angre og videreføring. Testfilen er syntakskontrollert, men emulatoren er ikke kjørt i utviklingsmiljøet. Kjør lokalt: npm install --no-save --package-lock=false firebase@10.14.1 @firebase/rules-unit-testing@3; npx firebase-tools@latest emulators:exec --only firestore --project demo-jula2026 "node scripts/firestore-check.mjs". Bruk demo-prosjektet, ikke produksjonsprosjektet, til testen.

@@ -1,0 +1,44 @@
+// Run only against a demo Firestore emulator, never production.
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {initializeTestEnvironment,assertSucceeds,assertFails} from '@firebase/rules-unit-testing';
+import {doc,setDoc,getDoc,serverTimestamp,Timestamp,runTransaction} from 'firebase/firestore';
+import {newRoom,joinRoom,startRoom,moveOne,mark,undoMark,nextTurn,answerSeat} from '../public/multi-core.js';
+if(!process.env.FIRESTORE_EMULATOR_HOST)throw Error('Start Firestore-emulatoren først.');
+const env=await initializeTestEnvironment({projectId:'demo-jula2026',firestore:{rules:readFileSync(new URL('../firestore.rules',import.meta.url),'utf8')}});
+const code='1234567890ABCDEF';
+const ref=db=>doc(db,'quizRooms',code);
+const as=uid=>env.authenticatedContext(uid).firestore();
+async function seed(r){await env.withSecurityRulesDisabled(async ctx=>setDoc(ref(ctx.firestore()),r))}
+function room(n,legacy=false){let r=newRoom('host','Espen',n,123,[],'mixed');for(let i=1;i<n;i++)r=joinRoom(r,'reader'+i,['','Joho','Per-Einar','Inger-Johanne'][i]);r=startRoom(r,'host');r=moveOne(r,'host');r={...r,phase:'question',round:r.round+1,question:'1352',category:5,used:['1352'],history:['1352']};if(legacy)for(const p of Object.values(r.scores)){delete p.categoryRight;delete p.categoryWrong}return r}
+async function markAs(db,uid,ok){return runTransaction(db,async tx=>{const snap=await tx.get(ref(db));const next=mark(snap.data(),uid,ok);tx.set(ref(db),{...next,markedAt:serverTimestamp()});return next})}
+let checks=0;
+try{
+ for(const n of [2,3,4])for(const legacy of [false,true])for(const ok of [false,true]){
+   const r=room(n,legacy),reader=as('reader1'),host=as('host'),outsider=as('outsider');
+   await seed(r);
+   const next=mark(r,'reader1',ok);
+   await assertFails(setDoc(ref(host),{...next,markedAt:serverTimestamp()}));
+   await assertFails(setDoc(ref(outsider),{...next,markedAt:serverTimestamp()}));
+   const id=answerSeat(r);
+   const fake={...next,scores:{...next.scores,[id]:{...next.scores[id],pos:20}}};
+   await assertFails(setDoc(ref(reader),{...fake,markedAt:serverTimestamp()}));
+   await assertSucceeds(markAs(reader,'reader1',ok));
+   const stored=(await getDoc(ref(reader))).data();
+   assert.equal(stored.phase,'feedback');assert.equal(stored.scores[id].pos,ok?3:1);
+   assert.equal(stored.scores[id].right,Number(ok));assert.equal(stored.scores[id].wrong,Number(!ok));
+   assert.ok(stored.markedAt instanceof Timestamp);
+   if(!legacy)assert.equal(stored.scores[id][ok?'categoryRight':'categoryWrong'][5],1);
+   // Seed a fresh server-equivalent timestamp to test undo without a network timing race.
+   const fresh={...stored,markedAt:Timestamp.now()};await seed(fresh);
+   await assertSucceeds(setDoc(ref(reader),undoMark(fresh,'reader1',Date.now())));
+   assert.deepEqual((await getDoc(ref(reader))).data().scores[id],r.scores[id]);
+   // Expired undo must be rejected; correct continuation must be accepted.
+   const expired={...stored,markedAt:Timestamp.fromMillis(Date.now()-20000)};await seed(expired);
+   await assertFails(setDoc(ref(reader),{...undoMark({...expired,markedAt:Date.now()},'reader1'),round:expired.round+1}));
+   await assertSucceeds(setDoc(ref(host),nextTurn(expired,'host',Date.now())));
+   assert.equal((await getDoc(ref(host))).data().phase,ok?'choose':'move');
+   checks++;
+ }
+ console.log('Bestått: '+checks+' scenarier for svarregistrering, autorisasjon, angre og videre spill.');
+}finally{await env.cleanup()}
