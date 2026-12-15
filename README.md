@@ -102,3 +102,6 @@ Begge spillmoduser viser hver spillers lagrede posisjon som desemberdato. Start 
 
 ## Privat juleoverraskelse
 Et humoristisk bonusinnslag utenfor spørsmålsbanken kan vises ved første kategoritrekk for en matchende spiller. Ingen poeng, historie eller kategorier endres. Én-mobil-modus lagrer fremdrift i det lokale spillet; flerspillermodus bruker lokal lagring avgrenset til rom og konto, ikke Firestore. Ved enhetsbytte før første ordinære svar kan innslaget gjentas. Redusert bevegelse respekteres.
+
+## Animert spillforklaring
+Seks korte animerte kort ved første nye spill/rominnmelding i nettleseren. Google-kontoen deler lokal fullføringsmarkør mellom moduser; gjestespill har én felles markør per nettleser. Tilbake, neste, hopp over og frivillig gjentakelse via spilleregler. Ingen endringer i Firestore, poeng, spillmotor eller juleoverraskelse. Ved ny enhet/slettet nettleserlagring kan introduksjonen vises igjen. Ingen krav om at alle fullfører før verten starter.
