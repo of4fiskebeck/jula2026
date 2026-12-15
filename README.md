@@ -9,3 +9,5 @@ Prosjekt: jula2026-1754b. Registrer en webapp hvis nødvendig, aktiver Authentic
 
 ## Personlige resultater (ny versjon)
 Opprett Cloud Firestore Standard edition, database (default), i produksjonsmodus i Firebase Console dersom databasen ikke finnes. For et nytt, dedikert prosjekt: `firebase deploy --only firestore:rules,hosting --project jula2026-1754b`. Hvis databasen allerede har regler for andre data, gjennomgå og flett reglene før deploy. Reglene tillater bare tilgang til egen profil og egne resultater. Resultater lagres med stabil spill-ID for å unngå duplikater ved nytt forsøk. Ingen offentlig resultatliste; klienten registrerer resultatet, ikke en autoritativ konkurranseserver. Pågående spill synkroniseres ikke mellom enheter. Test med to forskjellige Google-kontoer før bruk.
+
+Firestore-klienten bruker Firestore Lite (direkte REST-kall) for profil og historikk, med 30 sekunders tidsgrense og manuell oppdatering. Sikkerhetsreglene og datamodellen er uendret. Test profil, tom historikk og fullført spill på mobil etter Hosting-deploy.

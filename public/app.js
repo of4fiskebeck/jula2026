@@ -4,15 +4,15 @@ import {validName,makeResult} from './results.js';
 const symbols=['🎄','🌍','📚','🎵','🏆','🔬'];
 const app=document.getElementById('app'),account=document.getElementById('account');
 let auth=null,api=null,user=null,mode=null,state=null,error='',ready=false;
-let db=null,fs=null,profile=null,busy=false,profileError='',history=null,historyError='',showHistory=false,syncBusy=false,syncError='',session=0;
-const deadline=p=>{let timer;return Promise.race([p,new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('Tidsavbrudd – prøv igjen når du er på nett.')),12000)})]).finally(()=>clearTimeout(timer))};
+let db=null,fs=null,profile=null,busy=false,profileError='',history=null,historyError='',historyBusy=false,showHistory=false,syncBusy=false,syncError='',session=0;
+const deadline=p=>{let timer;return Promise.race([p,new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('Firebase svarte ikke innen 30 sekunder. Prøv igjen.')),30000)})]).finally(()=>clearTimeout(timer))};
 const active=(uid,epoch)=>mode==='google'&&user?.uid===uid&&session===epoch;
 const profileRef=uid=>fs.doc(db,'quizUsers',uid);
 const resultRef=(uid,id)=>fs.doc(db,'quizUsers',uid,'results',id);
 async function loadProfile(){
  if(mode!=='google'||!user||busy)return;
  const uid=user.uid,epoch=session;busy=true;profileError='';render();
- try{const snap=await deadline(fs.getDocFromServer(profileRef(uid)));if(!active(uid,epoch))return;profile=snap.exists()?snap.data():null;if(profile&&!validName(profile.name))profile=null}
+ try{const snap=await deadline(fs.getDoc(profileRef(uid)));if(!active(uid,epoch))return;profile=snap.exists()?snap.data():null;if(profile&&!validName(profile.name))profile=null}
  catch(err){if(active(uid,epoch))profileError='Kunne ikke hente profilen. '+(err.code||err.message)}
  finally{if(active(uid,epoch)){busy=false;render();if(profile&&state?.winner&&state.owner)syncResult()}}
 }
@@ -24,11 +24,11 @@ async function registerName(value){
  finally{if(active(uid,epoch)){busy=false;render();if(profile&&state?.winner&&state.owner)syncResult()}}
 }
 async function loadHistory(){
- if(mode!=='google'||!profile)return;
- const uid=user.uid,epoch=session;history=null;historyError='';render();
- try{const q=fs.query(fs.collection(db,'quizUsers',uid,'results'),fs.orderBy('finishedAt','desc'),fs.limit(50));const snap=await deadline(fs.getDocsFromServer(q));if(active(uid,epoch))history=snap.docs.map(d=>d.data())}
+ if(mode!=='google'||!profile||historyBusy)return;
+ const uid=user.uid,epoch=session;historyBusy=true;historyError='';render();
+ try{const q=fs.query(fs.collection(db,'quizUsers',uid,'results'),fs.orderBy('finishedAt','desc'),fs.limit(50));const snap=await deadline(fs.getDocs(q));if(active(uid,epoch))history=snap.docs.map(d=>d.data())}
  catch(err){if(active(uid,epoch))historyError='Kunne ikke hente resultater. '+(err.code||err.message)}
- finally{if(active(uid,epoch))render()}
+ finally{if(active(uid,epoch)){historyBusy=false;render()}}
 }
 async function syncResult(){
  if(mode!=='google'||!profile||!state?.winner||!state.owner||state.cloudSaved||syncBusy)return;
@@ -42,10 +42,10 @@ async function syncResult(){
 }
 function historyPanel(){
  if(!showHistory)return '';
- return '<section class="panel"><div class="actions"><button data-act="history-refresh">Oppdater</button><button data-act="history">Lukk</button></div><h2>Mine resultater</h2><p class="muted">Dine siste 50 fullførte spill, lagret på Google-kontoen din.</p>'+(historyError?'<p class="error">'+esc(historyError)+'</p>':history===null?'<p>Henter resultater …</p>':history.length?'<div class="result-list">'+history.map(r=>'<article><strong>'+esc(r.name)+' · '+(r.won?'🏆 Seier':'Fullført spill')+'</strong><div>'+esc(r.letter)+' · '+r.position+'/24 ruter · '+r.categories+'/6 kategorier</div><small>'+esc(new Date(r.finishedAt).toLocaleString('nb-NO'))+' · Vinner: '+esc(r.winner)+'</small></article>').join('')+'</div>':'<p>Ingen fullførte spill lagret ennå.</p>')+'</section>';
+ return '<section class="panel"><div class="actions"><button data-act="history-refresh" '+(historyBusy?'disabled':'')+'>'+(historyBusy?'Henter …':'Oppdater')+'</button><button data-act="history">Lukk</button></div><h2>Mine resultater</h2><p class="muted">Dine siste 50 fullførte spill, lagret i Firebase og knyttet til Google-kontoen din.</p>'+(historyError?'<p class="error">'+esc(historyError)+'</p>':history===null?'<p>Henter resultater …</p>':history.length?'<div class="result-list">'+history.map(r=>'<article><strong>'+esc(r.name)+' · '+(r.won?'🏆 Seier':'Fullført spill')+'</strong><div>'+esc(r.letter)+' · '+r.position+'/24 ruter · '+r.categories+'/6 kategorier</div><small>'+esc(new Date(r.finishedAt).toLocaleString('nb-NO'))+' · Vinner: '+esc(r.winner)+'</small></article>').join('')+'</div>':'<p>Ingen fullførte spill lagret ennå.</p>')+'</section>';
 }
 function ownerSelect(){return '<label>Hvilken brikke spiller du selv med?<select id="ownerletter" required><option value="">Velg brikke</option>'+ids.map(v=>'<option>'+v+'</option>').join('')+'</select></label>'}
-function resetSession(){session++;profile=null;busy=false;profileError='';history=null;historyError='';showHistory=false;syncBusy=false;syncError=''}
+function resetSession(){session++;profile=null;busy=false;profileError='';history=null;historyError='';historyBusy=false;showHistory=false;syncBusy=false;syncError=''}
 function attachOwner(letter){if(!ids.includes(letter))return false;state.owner={name:profile.name,letter};state.gameId=crypto.randomUUID();save();return true}
 function resultStatus(){if(mode!=='google')return '';return '<p class="muted">'+(state.cloudSaved?'✓ Ditt resultat er lagret i Firebase.':syncBusy?'Lagrer resultat …':'Resultatet er ikke bekreftet lagret i Firebase.')+'</p>'+(syncError?'<p class="error">'+esc(syncError)+'</p>':'')+(!state.cloudSaved&&!syncBusy?'<button data-act="sync">Prøv å lagre resultatet igjen</button>':'')}
 
@@ -78,4 +78,4 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
  if(a==='attach'){if(!attachOwner(document.getElementById('ownerletter').value)){document.getElementById('seaterror').textContent='Velg din egen brikke.';return}render();if(state.winner)syncResult();return}
  if(b.dataset.cat!==undefined){draw(state,Number(b.dataset.cat),questions);save();render();return}if(a==='guest'){startMode('guest');return}if(a==='login'){if(!auth)return;b.disabled=true;try{await api.signInWithPopup(auth,new api.GoogleAuthProvider())}catch(err){error='Innlogging mislyktes: '+(err.code||err.message);render()}return}if(a==='logout'){if(mode==='google'&&auth){try{await api.signOut(auth)}catch{error='Kunne ikke logge ut.';render();return}}resetSession();mode=null;state=null;render();return}if(a==='start'){const order=ids.map((_,i)=>document.getElementById('seat'+i).value);if(new Set(order).size!==4){document.getElementById('seaterror').textContent='Alle fire bokstavene må brukes én gang.';return}const letter=mode==='google'?document.getElementById('ownerletter').value:null;if(mode==='google'&&!ids.includes(letter)){document.getElementById('seaterror').textContent='Velg din egen brikke.';return}state=fresh(order);if(mode==='google')attachOwner(letter);save();render();return}if(a==='reset'){if(mode==='google'&&state?.winner&&!state.cloudSaved){syncResult();return}if(confirm('Vil du avslutte dette spillet og starte på nytt?')){state=null;try{localStorage.removeItem(key())}catch{}render()}return}if(a==='options'&&state.current&&!state.current.revealed){state.current.showOptions=!state.current.showOptions;save();render()}if(a==='reveal'&&state.current){state.current.revealed=true;save();render()}if((a==='right'||a==='wrong')&&state.current?.revealed&&!state.winner){const q=questions.find(q=>q.id===state.current.id);advance(state,a==='right',q.category);if(state.winner)state.finishedAt=Date.now();save();render();if(state.winner)syncResult()}});
 render();
-(async()=>{try{const response=await fetch('/__/firebase/init.json',{cache:'no-store'});if(!response.ok)throw Error('Firebase Hosting er ikke konfigurert');const config=await response.json();if(config.projectId!=='jula2026-1754b')throw Error('Feil Firebase-prosjekt');const [firebase,a,f]=await Promise.all([import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js')]);api=a;fs=f;const instance=firebase.initializeApp(config);db=fs.getFirestore(instance);auth=api.getAuth(instance);ready=true;api.onAuthStateChanged(auth,u=>{user=u;if(u){error='';startMode('google')}else if(mode==='google'){resetSession();mode=null;state=null;render()}else render()})}catch(err){ready=true;error='Google-innlogging er ikke tilgjengelig ennå. Du kan spille lokalt.';render()}})();
+(async()=>{try{const response=await fetch('/__/firebase/init.json',{cache:'no-store'});if(!response.ok)throw Error('Firebase Hosting er ikke konfigurert');const config=await response.json();if(config.projectId!=='jula2026-1754b')throw Error('Feil Firebase-prosjekt');const [firebase,a,f]=await Promise.all([import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-lite.js')]);api=a;fs=f;const instance=firebase.initializeApp(config);db=fs.getFirestore(instance);auth=api.getAuth(instance);ready=true;api.onAuthStateChanged(auth,u=>{user=u;if(u){error='';startMode('google')}else if(mode==='google'){resetSession();mode=null;state=null;render()}else render()})}catch(err){ready=true;error='Google-innlogging er ikke tilgjengelig ennå. Du kan spille lokalt.';render()}})();
