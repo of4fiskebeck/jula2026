@@ -5,3 +5,5 @@ input{font:inherit;border:1px solid var(--line);border-radius:10px;padding:12px;
 .count-choice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}.count-choice button{padding:10px 6px;font-weight:700}.seat select,#ownerletter{width:100%;min-height:46px;margin-bottom:8px}.count-choice button[aria-pressed=true]{background:var(--green);color:white}
 
 .seat-entry{padding:12px;border:1px solid var(--line);border-radius:12px;min-width:0}.seat-entry input{margin-bottom:0}.playerhead{flex-wrap:wrap;gap:5px}.player-name{font-size:14px;overflow-wrap:anywhere;flex:1;min-width:0}.playerhead>span:last-child{font-size:12px;white-space:nowrap}.seat-entry label+label{margin-top:6px}
+
+.question-source{margin-top:14px;border-top:1px solid #b8c9af;padding-top:10px;font-size:14px;line-height:1.5;overflow-wrap:anywhere}.question-source summary{cursor:pointer;font-weight:700;color:#163d32}.question-source p{margin:8px 0}.question-source a{color:#163d32;text-decoration:underline}.question-source small{letter-spacing:0;color:#536259}

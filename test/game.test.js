@@ -1,4 +1,4 @@
-import {test} from 'node:test';import assert from 'node:assert/strict';import {fresh,reader,advance,draw,allowed,validOrder} from '../public/game.js';import {questions,categories} from '../public/questions.js';
+import {test} from 'node:test';import assert from 'node:assert/strict';import {fresh,reader,advance,draw,allowed,validOrder} from '../public/game.js';import {legacyQuestions as questions,categories} from '../public/questions.js';
 const make=()=>fresh(['J','E','P','I']);
 test('right-hand reader and next turn',()=>{const s=make();assert.equal(reader(s).id,'E');advance(s,false,0);assert.equal(s.players[0].pos,0);assert.equal(s.turn,1);assert.equal(reader(s).id,'P')});
 test('correct gives step and badge once',()=>{const s=make();advance(s,true,0);s.turn=0;advance(s,true,0);assert.equal(s.players[0].pos,2);assert.deepEqual(s.players[0].earned,[0])});

@@ -1,3 +1,4 @@
+import {pickBalanced} from './question-review.js';
 import {ids} from './game.js';
 import {validName} from './results.js';
 export const emptyScore=()=>({pos:0,earned:[],right:0,wrong:0,streak:0,best:0});
@@ -33,7 +34,7 @@ export function chooseQuestion(r,uid,c,bank,random=Math.random){
  if(r.phase!=='choose'||role(r,uid)!=='answer'||!canChoose(r,c))throw Error('Det er ikke din tur til å velge.');
  let used=r.used,pool=bank.filter(q=>q.category===c&&!used.includes(q.id));if(!pool.length){const set=new Set(bank.filter(q=>q.category===c).map(q=>q.id));used=used.filter(id=>!set.has(id));pool=bank.filter(q=>q.category===c)}
  if(!pool.length)throw Error('Ingen spørsmål.');
- const q=pool[Math.floor(random()*pool.length)];
+ const q=pickBalanced(pool,random);
  return {...r,phase:'question',question:q.id,category:c,used:[...used,q.id],feedback:null,round:r.round+1};
 }
 export function drawCategory(r,uid,bank,random=Math.random){

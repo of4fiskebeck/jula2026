@@ -1,4 +1,5 @@
-import {categories,questions} from './questions.js';
+import {categories,questions,playableQuestions} from './questions.js';
+import {levelLabel,sourceMarkup} from './question-source-ui.js';
 import {validName} from './results.js';
 import {newRoom,mySeat,answerSeat,readSeat,role,joinRoom,reorder,startRoom,moveOne,drawCategory,mark,nextTurn,matchResult,standings} from './multi-core.js';
 import {soundOn,toggleSound,celebrate} from './effects.js';
@@ -48,8 +49,8 @@ function render(){
  }else if(room.phase==='question'&&(r==='answer'||r==='read')){
  const q=questions.find(q=>q.id===room.question);
  if(!q)out+='<section class="panel">Fant ikke spørsmålet. Oppdater siden.</section>';
- else if(r==='answer')out+='<section class="panel answer-screen"><p class="eyebrow">'+icons[q.category]+' '+categories[q.category]+' · '+name(reader)+' leser</p><div class="big-question">'+esc(q.question)+'</div><p class="muted">Svar muntlig. Leseren registrerer svaret.</p></section>';
- else out+='<section class="panel"><p class="eyebrow">Du leser for '+name(ans)+'</p><p>'+icons[q.category]+' '+categories[q.category]+'</p><div class="reader-question">'+esc(q.question)+'</div><div class="actions"><button data-a="options">'+(showOptions?'Skjul alternativer':'Vis alternativer')+'</button><button data-a="answer">'+(showAnswer?'Skjul fasit':'Vis fasit')+'</button></div>'+(showOptions?'<div class="answers">'+optionsFor(q,room.round).map((o,i)=>'<div class="option">'+String.fromCharCode(65+i)+'. '+esc(o)+'</div>').join('')+'</div>':'')+(showAnswer?'<div class="solution"><strong>Fasit: '+esc(q.answer)+'</strong></div>':'')+'<div class="multi-actions"><button class="primary" data-a="right" '+(busy||!showAnswer?'disabled':'')+'>✓ Riktig</button><button class="red" data-a="wrong" '+(busy||!showAnswer?'disabled':'')+'>✕ Feil</button></div><p class="muted">Vis fasiten før du registrerer svaret. Alternativer og fasit vises bare i leservisningen.</p></section>';
+ else if(r==='answer')out+='<section class="panel answer-screen"><p class="eyebrow">'+icons[q.category]+' '+categories[q.category]+levelLabel(q)+' · '+name(reader)+' leser</p><div class="big-question">'+esc(q.question)+'</div><p class="muted">Svar muntlig. Leseren registrerer svaret.</p></section>';
+ else out+='<section class="panel"><p class="eyebrow">Du leser for '+name(ans)+'</p><p>'+icons[q.category]+' '+categories[q.category]+levelLabel(q)+'</p><div class="reader-question">'+esc(q.question)+'</div><div class="actions"><button data-a="options">'+(showOptions?'Skjul alternativer':'Vis alternativer')+'</button><button data-a="answer">'+(showAnswer?'Skjul fasit':'Vis fasit')+'</button></div>'+(showOptions?'<div class="answers">'+optionsFor(q,room.round).map((o,i)=>'<div class="option">'+String.fromCharCode(65+i)+'. '+esc(o)+'</div>').join('')+'</div>':'')+(showAnswer?'<div class="solution"><strong>Fasit: '+esc(q.answer)+'</strong>'+sourceMarkup(q)+'</div>':'')+'<div class="multi-actions"><button class="primary" data-a="right" '+(busy||!showAnswer?'disabled':'')+'>✓ Riktig</button><button class="red" data-a="wrong" '+(busy||!showAnswer?'disabled':'')+'>✕ Feil</button></div><p class="muted">Vis fasiten før du registrerer svaret. Alternativer og fasit vises bare i leservisningen.</p></section>';
  }else out+='<section class="panel"><p class="eyebrow">'+(room.phase==='feedback'?'Venter på '+name(ans):r==='read'?'Du leser neste spørsmål':name(ans)+' har turen')+'</p><p class="muted">'+(room.phase==='move'?name(ans)+' flytter brikken.':room.phase==='choose'?name(ans)+' trekker kategori.':room.phase==='feedback'?'Spilleren ser tilbakemeldingen.':'Spørsmålet er i gang.')+'</p></section>'+wall(id);
  }
  if(listenerError)out+='<section class="panel room-error">'+esc(listenerError)+' <button data-a="refresh">Koble til på nytt</button></section>';
@@ -94,7 +95,7 @@ document.addEventListener('click',async e=>{
  const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.a;
  if(a==='sound'){toggleSound();render();return}
  if(b.dataset.count){count=Number(b.dataset.count);render();return}
- if(a==='move'||a==='draw'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return a==='move'?moveOne(r,user.uid):drawCategory(r,user.uid,questions)})}
+ if(a==='move'||a==='draw'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return a==='move'?moveOne(r,user.uid):drawCategory(r,user.uid,playableQuestions)})}
  if(b.dataset.move){const [i,d]=b.dataset.move.split(':').map(Number);return update(r=>reorder(r,user.uid,i,d))}
  if(a==='start')return update(r=>startRoom(r,user.uid));
  if(a==='right'||a==='wrong'){if(!showAnswer||revealing)return;const round=room.round;return update(r=>{if(r.round!==round)throw Error('Spørsmålet er allerede avsluttet.');return mark(r,user.uid,a==='right')})}

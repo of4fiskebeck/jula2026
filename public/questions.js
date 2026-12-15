@@ -1734,3 +1734,6 @@ import {verifiedQuestions} from './verified-questions.js';
 export {verifiedQuestions};
 export const questions=[...legacyQuestions,...verifiedQuestions];
 export const difficultyNames=["Enkel","Middels","Hard","Sinnsykt hard"];
+
+import {isReviewed} from './question-review.js';
+export const playableQuestions=verifiedQuestions.filter(isReviewed);

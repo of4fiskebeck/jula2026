@@ -1,0 +1,4 @@
+import {difficultyNames,referenceFor} from './question-review.js';
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export function levelLabel(q){return Number.isInteger(q?.difficulty)?' · '+e(difficultyNames[q.difficulty]):''}
+export function sourceMarkup(q){const s=referenceFor(q);if(!s)return '<p class="question-source">Eldre spørsmål – kilde ennå ikke kontrollert.</p>';const formatted=e(s.apa).replace('I Store norske leksikon.','I <i>Store norske leksikon</i>.');return '<details class="question-source"><summary>Kilde og fasitgrunnlag (APA 7)</summary><p>'+formatted+' <a href="'+e(s.url)+'" target="_blank" rel="noopener noreferrer">Åpne kilden</a></p><p><b>Kildeplassering:</b> '+e(s.locator)+'</p><small>Kontrollert '+e(s.reviewed)+'</small></details>'}

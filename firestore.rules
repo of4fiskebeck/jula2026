@@ -45,7 +45,7 @@ service cloud.firestore {
           && d.members.keys().toSet() == d.order.toSet() && d.names.keys().toSet() == d.order.toSet() && d.scores.keys().toSet() == d.order.toSet()
           && d.members.values().toSet().size() == d.order.size() && d.host in d.members.values()
           && d.turn is int && d.turn >= 0 && d.turn < d.order.size() && d.round is int && d.round >= 0
-          && d.used is list && d.used.size() <= 144;
+          && d.used is list && d.used.size() <= 1944;
       }
       function initialSeat(d,id) {
         return d.members[id] == request.auth.uid && validName(d.names[id])

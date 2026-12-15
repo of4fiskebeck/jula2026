@@ -563,7 +563,7 @@ export const verifiedQuestions = [
   "id": "179",
   "category": 0,
   "difficulty": 3,
-  "question": "I hvilket år stammer originalstykket Reisen til julestjernen fra?",
+  "question": "Fra hvilket år stammer originalstykket Reisen til julestjernen?",
   "answer": "1924",
   "options": [
    "1924",
@@ -595,7 +595,7 @@ export const verifiedQuestions = [
   "id": "181",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvilket dyr er konge i tittelen på eventyret Nøtteknekkeren bygger på?",
+  "question": "Hvilket dyr er konge i tittelen på E. T. A. Hoffmanns eventyr om Nøtteknekkeren?",
   "answer": "Mus",
   "options": [
    "Mus",
@@ -2643,7 +2643,7 @@ export const verifiedQuestions = [
   "id": "309",
   "category": 2,
   "difficulty": 1,
-  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1964?",
+  "question": "Hvem ble tildelt Nobelprisen i litteratur i 1964, men ønsket ikke å motta den?",
   "answer": "Jean-Paul Sartre",
   "options": [
    "Jean-Paul Sartre",
@@ -3811,7 +3811,7 @@ export const verifiedQuestions = [
   "id": "382",
   "category": 2,
   "difficulty": 0,
-  "question": "Hvilken konge tok navnet Haakon VII i 1905?",
+  "question": "Hvilken konge begynte sin regjeringstid i Norge i 1905?",
   "answer": "Haakon VII",
   "options": [
    "Haakon VII",
@@ -3875,7 +3875,7 @@ export const verifiedQuestions = [
   "id": "386",
   "category": 2,
   "difficulty": 1,
-  "question": "Hvem regjerte som Carl III Johan i Norge fra 1818?",
+  "question": "Hvilken norsk konge etterfulgte Carl II i 1818?",
   "answer": "Carl III Johan",
   "options": [
    "Carl III Johan",
