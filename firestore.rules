@@ -131,7 +131,7 @@ service cloud.firestore {
         return old.phase == 'question' && ownSeat(old,reader(old))
           && changes(['scores','phase','feedback','winner','finishedAt','round','markedAt']) && d.phase == 'feedback'
           && d.markedAt == request.time
-          && f is map && f.keys().hasOnly(['id','ok','category','newBadge','steps','before']) && f.before == before && f.id == id && f.ok is bool && f.category == old.category && f.newBadge == got
+          && f is map && f.keys().hasOnly(['id','ok','category','newBadge','steps','before','optionsUsed']) && (!('optionsUsed' in f) || f.optionsUsed is bool) && f.before == before && f.id == id && f.ok is bool && f.category == old.category && f.newBadge == got
           && d.scores.diff(old.scores).affectedKeys().hasOnly([id])
           && after.keys().hasOnly(['pos','earned','right','wrong','streak','best','categoryRight','categoryWrong','gateDraws'])
           && after.get('gateDraws',0) == before.get('gateDraws',0) + (before.earned.size() < 6 ? 1 : 0) && statsTransition(before,after,f.ok) && categoryTransition(before,after,old.category,f.ok)
@@ -181,6 +181,26 @@ service cloud.firestore {
       allow update: if signed() && !isMark(resource.data,request.resource.data)
         && basic(request.resource.data) && request.resource.data.round == resource.data.round + 1
         && phaseUpdate(resource.data,request.resource.data);
+    }
+    // Immutable per-round observation; no names or account IDs in the event payload.
+    match /quizRooms/{code}/questionAttempts/{roundId} {
+      function roomPath() { return /databases/$(database)/documents/quizRooms/$(code); }
+      function validAttempt() {
+        let before = get(roomPath()).data;
+        let after = getAfter(roomPath()).data;
+        let event = request.resource.data;
+        return request.auth != null && before.phase == 'feedback'
+          && before.members[before.order[before.turn]] == request.auth.uid
+          && roundId == string(before.round)
+          && after.round == before.round + 1 && after.phase in ['move','choose','finished']
+          && after.feedback == null && after.question == null
+          && (before.get('markedAt',null) == null || request.time >= before.markedAt + duration.value(3,'s'))
+          && event.keys().hasOnly(['question','correct','optionsUsed'])
+          && event.question == before.question && event.correct == before.feedback.ok
+          && event.optionsUsed == before.feedback.get('optionsUsed',null);
+      }
+      allow create: if validAttempt();
+      allow read, update, delete: if false;
     }
     match /quizUsers/{uid} {
       allow get: if owns(uid);

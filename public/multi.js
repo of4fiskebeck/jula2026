@@ -12,7 +12,7 @@ import {newRoom,mySeat,answerSeat,readSeat,role,joinRoom,reorder,startRoom,moveO
 import {soundOn,toggleSound,celebrate} from './effects.js';
 const icons=['🎄','🌍','📚','🎵','🏆','🔬'],root=document.querySelector('#multi'),account=document.querySelector('#account');
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let auth,authApi,fs,live,db,liveDb,user=null,profile=null,code='',room=null,unsub=null,loading=true,busy=false,error='',count=4,difficulty='mixed',showOptions=false,showAnswer=false,viewRound=-1,saved=false,saving=false,saveError='',epoch=0,listenerError='',profileDraft='',joinDraft='',profileFailed=false,pollTimer=null,lastLive=0,pollBusy=false,revealTimer=null,revealRound=-1,revealing=false,menuView='home',resumeCode='',clockOffset=0,clockReady=false,menuHistory=null,menuHistoryError='',authGeneration=0;
+let auth,authApi,fs,live,db,liveDb,user=null,profile=null,code='',room=null,unsub=null,loading=true,busy=false,error='',count=4,difficulty='mixed',showOptions=false,showAnswer=false,viewRound=-1,optionsUsed=false,saved=false,saving=false,saveError='',epoch=0,listenerError='',profileDraft='',joinDraft='',profileFailed=false,pollTimer=null,lastLive=0,pollBusy=false,revealTimer=null,revealRound=-1,revealing=false,menuView='home',resumeCode='',clockOffset=0,clockReady=false,menuHistory=null,menuHistoryError='',authGeneration=0;
 const params=new URLSearchParams(location.search);
 const validCode=x=>/^[A-F0-9]{16}$/.test(x);
 const normalize=x=>x.toUpperCase().replace(/[^A-F0-9]/g,'');
@@ -136,7 +136,7 @@ function accept(data){
  if(data.markedAt?.toMillis&&(!room||room.round!==data.round||!clockReady)){clockOffset=0;clockReady=true;}if(data.phase!=='feedback'){clockOffset=0;clockReady=false;}if(room&&JSON.stringify(data)===JSON.stringify(room)){if(listenerError){listenerError='';render()}return}
  if(room?.phase==='feedback'&&room.feedback?.ok===false&&data.phase==='move'&&data.round===room.round+1){previousWrongAnswer=questions.find(q=>q.id===room.question)||null}else if(!['move','choose'].includes(data.phase))previousWrongAnswer=null;
  room=data;
- if(viewRound!==room.round){viewRound=room.round;showOptions=false;showAnswer=false}
+ if(viewRound!==room.round){viewRound=room.round;showOptions=false;showAnswer=false;optionsUsed=false}
  if(room.phase==='question'&&revealRound!==room.round&&(role(room,user.uid)==='answer'||role(room,user.uid)==='read')){
   revealRound=room.round;revealing=true;if(revealTimer)clearTimeout(revealTimer);
   const e=epoch,round=room.round;
@@ -166,7 +166,7 @@ window.addEventListener('online',()=>{void syncRoom(true)});
 window.addEventListener('pageshow',()=>{void syncRoom(true)});
 async function update(change){
  if(!code||busy)return;busy=true;error='';render();const c=code,e=epoch;
- try{const data=await fs.runTransaction(db,async tx=>{const ref=roomRef(c),snap=await tx.get(ref);if(!snap.exists())throw Error('Rommet finnes ikke.');const old=snap.data(),next=change(old);if(next!==old){const marked=next.phase==='feedback'&&old.phase==='question';tx.set(ref,marked?{...next,markedAt:fs.serverTimestamp()}:next);if(next.phase==='question'&&old.phase==='choose'){for(const uid of Object.values(old.members))tx.set(seenRef(uid),{seen:fs.arrayUnion(next.question),room:c},{merge:true})}}return next});if(e===epoch){accept(data);void syncRoom(true)}}
+ try{const data=await fs.runTransaction(db,async tx=>{const ref=roomRef(c),snap=await tx.get(ref);if(!snap.exists())throw Error('Rommet finnes ikke.');const old=snap.data(),next=change(old);if(next!==old){const marked=next.phase==='feedback'&&old.phase==='question';tx.set(ref,marked?{...next,markedAt:fs.serverTimestamp()}:next);if(old.phase==='feedback'&&['move','choose','finished'].includes(next.phase)){tx.set(fs.doc(db,'quizRooms',c,'questionAttempts',String(old.round)),{question:old.question,correct:old.feedback.ok,optionsUsed:old.feedback.optionsUsed??null});}if(next.phase==='question'&&old.phase==='choose'){for(const uid of Object.values(old.members))tx.set(seenRef(uid),{seen:fs.arrayUnion(next.question),room:c},{merge:true})}}return next});if(e===epoch){accept(data);void syncRoom(true)}}
  catch(err){if(e===epoch){if(String(err.code||'').includes('permission-denied')||/missing or insufficient permissions/i.test(err.message||'')){setError(new Error('Firebase avviste oppdateringen. Svaret er ikke bekreftet lagret. Ikke flytt brikken ennå. Oppdater siden og prøv igjen. Hvis feilen fortsetter, må verten kontrollere at de nyeste Firestore-reglene er publisert.'))}else setError(err)}}finally{if(e===epoch){busy=false;render()}}
 }
 async function create(){const uid=user?.uid,g=authGeneration,name=profile?.name,n=count,level=difficulty;if(!uid||!validName(name))throw Error('Logg inn først.');const c=Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,'0')).join('').toUpperCase();const data=await fs.runTransaction(db,async tx=>{if(g!==authGeneration||user?.uid!==uid)throw Error('Kontoen er endret.');const ref=roomRef(c),snap=await tx.get(ref),h=await tx.get(seenRef(uid));if(snap.exists())throw Error('Prøv å opprette rommet igjen.');if(g!==authGeneration||user?.uid!==uid)throw Error('Kontoen er endret.');const next=newRoom(uid,name,n,Date.now(),h.exists()?h.data().seen:[],level);tx.set(ref,next);tx.set(activeRef(uid,c),{code:c});return next});if(g===authGeneration&&user?.uid===uid){listen(c);accept(data)}}
@@ -195,9 +195,9 @@ document.addEventListener('click',async e=>{
  if(a==='move'||a==='draw'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return a==='move'?moveOne(r,user.uid):drawCategory(r,user.uid,playableQuestions)})}
  if(b.dataset.move){const [i,d]=b.dataset.move.split(':').map(Number);return update(r=>reorder(r,user.uid,i,d))}
  if(a==='start')return update(r=>startRoom(r,user.uid));
- if(a==='right'||a==='wrong'){if(!showAnswer||revealing)return;const round=room.round;return update(r=>{if(r.round!==round)throw Error('Spørsmålet er allerede avsluttet.');return mark(r,user.uid,a==='right')})}
+ if(a==='right'||a==='wrong'){if(!showAnswer||revealing)return;const round=room.round;return update(r=>{if(r.round!==round)throw Error('Spørsmålet er allerede avsluttet.');return mark(r,user.uid,a==='right',Date.now(),optionsUsed)})}
  if(a==='next'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return nextTurn(r,user.uid,serverNow())})}
- if(a==='options'){showOptions=!showOptions;render();return}if(a==='answer'){showAnswer=!showAnswer;render();return}
+ if(a==='options'){showOptions=!showOptions;if(showOptions)optionsUsed=true;render();return}if(a==='answer'){showAnswer=!showAnswer;render();return}
  if(a==='save')return saveMatch();
  if(a==='leave'){if(confirm('Vil du gå til hovedmenyen? Spillet beholdes i Firebase.'))forget();return}
  if(a==='refresh'){await syncRoom(true);return}

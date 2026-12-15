@@ -1,0 +1,3 @@
+# Question-level observations
+
+Multiplayer clients write one immutable questionAttempts document per committed feedback round, atomically with the existing turn transition. Undo does not write an observation. Fields: question, correct, optionsUsed (null for legacy clients). No name or UID in payload. The room path is linkable to membership, so these are pseudonymous, not anonymous. Reads are denied to clients; aggregate using trusted Firebase Admin tooling only. Local mode and guest sessions are not uploaded. Do not infer unaided success from unknown options use; opening options is a proxy for reading them aloud. No automatic difficulty changes.
