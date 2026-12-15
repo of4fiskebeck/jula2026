@@ -55,3 +55,7 @@ test('representative sport questions explicitly name the sport or event',()=>{
 
 test('family draw weights are 50/35/12/3 and respect available levels',()=>{const p=[0,1,2,3].map(difficulty=>({difficulty}));const counts=[0,0,0,0];for(let i=0;i<10000;i++)counts[pickBalanced(p,()=> (i+.5)/10000).difficulty]++;assert.deepEqual(counts,[5000,3500,1200,300]);const sub=[p[0],p[2]];for(const v of [0,.5,.99])assert.ok(sub.includes(pickBalanced(sub,()=>v)));});
 test('calibrated representative levels',()=>{for(const [id,d] of Object.entries({'144':0,'194':1,'556':3,'725':1,'833':2,'855':0,'930':2,'1212':3,'1562':3}))assert.equal(playableQuestions.find(q=>q.id===id).difficulty,d,id)});
+
+import {questionRegions} from '../public/question-regions.js';
+test('geographic weighting is 70/15/15 when all groups are available',()=>{const p=[{id:'182',difficulty:0},{id:'183',difficulty:0},{id:'186',difficulty:0}],n={norway:0,nordic:0,world:0};for(let i=0;i<10000;i++)n[questionRegions[pickBalanced(p,()=> (i+.5)/10000).id]]++;assert.deepEqual(n,{norway:7000,nordic:1500,world:1500});assert.equal(pickBalanced([p[2]],()=>0).id,'186')});
+test('all active questions have a geographic tag',()=>{for(const q of playableQuestions)assert.ok(['norway','nordic','world'].includes(questionRegions[q.id]),q.id)});
