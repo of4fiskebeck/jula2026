@@ -1,23 +1,23 @@
 {
   "target": 6000,
-  "verified": 1967,
+  "verified": 2004,
   "legacyPending": 144,
   "byCategory": [
     [
       67,
-      38,
+      41,
       107,
       116
     ],
     [
-      39,
-      78,
+      42,
+      85,
       111,
       96
     ],
     [
-      40,
-      59,
+      41,
+      62,
       102,
       124
     ],
@@ -28,23 +28,23 @@
       125
     ],
     [
-      43,
-      62,
+      53,
+      64,
       109,
       113
     ],
     [
-      43,
-      54,
+      48,
+      57,
       94,
       135
     ]
   ],
-  "sourceCount": 321,
+  "sourceCount": 327,
   "reviewDate": "2026-12-15",
   "note": "Long-term target 6000; interim 1940 reached. Batches 20–22 add 164. Older IDs may consume history capacity. No rules changed.",
-  "remaining": 4044,
-  "activeBank": 1956,
+  "remaining": 4007,
+  "activeBank": 1993,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
     "added": 68,
@@ -5813,7 +5813,7 @@
           27
         ],
         [
-          20,
+          23,
           2,
           16
         ],
@@ -5830,12 +5830,12 @@
       ],
       [
         [
-          4,
+          7,
           4,
           31
         ],
         [
-          6,
+          13,
           7,
           65
         ],
@@ -5852,12 +5852,12 @@
       ],
       [
         [
-          23,
+          24,
           3,
           14
         ],
         [
-          24,
+          27,
           0,
           35
         ],
@@ -5896,12 +5896,12 @@
       ],
       [
         [
-          3,
+          13,
           0,
           40
         ],
         [
-          0,
+          2,
           1,
           61
         ],
@@ -5918,12 +5918,12 @@
       ],
       [
         [
-          0,
+          5,
           0,
           43
         ],
         [
-          2,
+          5,
           0,
           52
         ],
@@ -5939,5 +5939,48 @@
         ]
       ]
     ]
+  },
+  "norwegianExpansion": {
+    "date": "2026-12-15",
+    "ids": [
+      "2111",
+      "2112",
+      "2113",
+      "2114",
+      "2115",
+      "2116",
+      "2117",
+      "2118",
+      "2119",
+      "2120",
+      "2121",
+      "2122",
+      "2123",
+      "2124",
+      "2125",
+      "2126",
+      "2127",
+      "2128",
+      "2129",
+      "2130",
+      "2131",
+      "2132",
+      "2133",
+      "2134",
+      "2135",
+      "2136",
+      "2137",
+      "2138",
+      "2139",
+      "2140",
+      "2141",
+      "2142",
+      "2143",
+      "2144",
+      "2145",
+      "2146",
+      "2147"
+    ],
+    "scope": "First source-checked Norwegian batch. Source text and author/date inspected. Not a complete 600-item expansion."
   }
 }

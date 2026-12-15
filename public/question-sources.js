@@ -2033,5 +2033,47 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "norCounty": {
+    "apa": "Berg, O. T., Hansen, T., Tjernshaugen, A., & Bolstad, E. (2024, 26. november). Fylke. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/fylke",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert, arkivversjon ikke kontrollert."
+  },
+  "norCities": {
+    "apa": "Thorsnæs, G. (2026, 25. oktober). Byer i Norge. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/byer_i_Norge",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert, arkivversjon ikke kontrollert."
+  },
+  "norMoose": {
+    "apa": "Langvatn, R. (2026, 17. november). Elg. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/elg",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert, arkivversjon ikke kontrollert."
+  },
+  "norBear": {
+    "apa": "Rueness, E. K. (2026, 4. november). Bjørn. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/bj%C3%B8rn",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert, arkivversjon ikke kontrollert."
+  },
+  "norSports": {
+    "apa": "Bryhn, R. (2025, 6. januar). Sportsjournalistenes statuett. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Sportsjournalistenes_statuett",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert, arkivversjon ikke kontrollert."
+  },
+  "norFood": {
+    "apa": "Høberg, E. N. (2025, 3. oktober). Norsk julemat. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/norsk_julemat",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert, arkivversjon ikke kontrollert."
   }
 };

@@ -32953,5 +32953,634 @@ export const verifiedQuestions = [
   "locator": "Innledning",
   "reviewed": "2026-12-15",
   "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2111",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvor mange fylker har Norge hatt siden 1. januar 2024?",
+  "answer": "15",
+  "options": [
+   "15",
+   "11",
+   "19",
+   "17"
+  ],
+  "source": "norCounty",
+  "locator": "Norges fylker",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2112",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket fylke ble dannet ved sammenslåingen av Hedmark og Oppland?",
+  "answer": "Innlandet",
+  "options": [
+   "Innlandet",
+   "Akershus",
+   "Buskerud",
+   "Trøndelag"
+  ],
+  "source": "norCounty",
+  "locator": "Norges fylker",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2113",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket fylke består av de tidligere fylkene Hordaland og Sogn og Fjordane?",
+  "answer": "Vestland",
+  "options": [
+   "Vestland",
+   "Rogaland",
+   "Møre og Romsdal",
+   "Agder"
+  ],
+  "source": "norCounty",
+  "locator": "Norges fylker",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2114",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Hamar?",
+  "answer": "Innlandet",
+  "options": [
+   "Innlandet",
+   "Akershus",
+   "Buskerud",
+   "Telemark"
+  ],
+  "source": "norCities",
+  "locator": "Innlandet",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2115",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Larvik?",
+  "answer": "Vestfold",
+  "options": [
+   "Vestfold",
+   "Østfold",
+   "Agder",
+   "Rogaland"
+  ],
+  "source": "norCities",
+  "locator": "Vestfold",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2116",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Halden?",
+  "answer": "Østfold",
+  "options": [
+   "Østfold",
+   "Vestfold",
+   "Akershus",
+   "Innlandet"
+  ],
+  "source": "norCities",
+  "locator": "Østfold",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2117",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Kongsberg?",
+  "answer": "Buskerud",
+  "options": [
+   "Buskerud",
+   "Telemark",
+   "Innlandet",
+   "Akershus"
+  ],
+  "source": "norCities",
+  "locator": "Buskerud",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2118",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Jessheim?",
+  "answer": "Akershus",
+  "options": [
+   "Akershus",
+   "Innlandet",
+   "Østfold",
+   "Buskerud"
+  ],
+  "source": "norCities",
+  "locator": "Akershus",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2119",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Horten?",
+  "answer": "Vestfold",
+  "options": [
+   "Vestfold",
+   "Østfold",
+   "Agder",
+   "Telemark"
+  ],
+  "source": "norCities",
+  "locator": "Vestfold",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2120",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Elverum?",
+  "answer": "Innlandet",
+  "options": [
+   "Innlandet",
+   "Akershus",
+   "Trøndelag",
+   "Buskerud"
+  ],
+  "source": "norCities",
+  "locator": "Innlandet",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2121",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket norsk fylke er samtidig en kommune?",
+  "answer": "Oslo",
+  "options": [
+   "Oslo",
+   "Akershus",
+   "Vestfold",
+   "Agder"
+  ],
+  "source": "norCounty",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2122",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva kalles lederen av den statlige fylkesadministrasjonen?",
+  "answer": "Statsforvalter",
+  "options": [
+   "Statsforvalter",
+   "Ordfører",
+   "Statsråd",
+   "Fylkesordfører"
+  ],
+  "source": "norCounty",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2123",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år ble Nord-Trøndelag og Sør-Trøndelag samlet til ett fylke?",
+  "answer": "2018",
+  "options": [
+   "2018",
+   "2014",
+   "2020",
+   "2024"
+  ],
+  "source": "norCounty",
+  "locator": "Norges fylker",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2124",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket forvaltningsnivå har ansvar for fylkesveiene?",
+  "answer": "Fylkeskommunen",
+  "options": [
+   "Fylkeskommunen",
+   "Kommunen",
+   "Stortinget",
+   "Tingretten"
+  ],
+  "source": "norCounty",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2125",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett er Marit Bjørgen kjent for?",
+  "answer": "Langrenn",
+  "options": [
+   "Langrenn",
+   "Skiskyting",
+   "Alpint",
+   "Skøyter"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2005",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2126",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett er Ole Einar Bjørndalen kjent for?",
+  "answer": "Skiskyting",
+  "options": [
+   "Skiskyting",
+   "Langrenn",
+   "Alpint",
+   "Skøyter"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2002",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2127",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket spill er Magnus Carlsen verdensberømt for?",
+  "answer": "Sjakk",
+  "options": [
+   "Sjakk",
+   "Bridge",
+   "Poker",
+   "Backgammon"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2013",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2128",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett er Viktor Hovland kjent for?",
+  "answer": "Golf",
+  "options": [
+   "Golf",
+   "Tennis",
+   "Fotball",
+   "Roing"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2023",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2129",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett er Thor Hushovd kjent for?",
+  "answer": "Sykling",
+  "options": [
+   "Sykling",
+   "Langrenn",
+   "Svømming",
+   "Roing"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2010",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2130",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken motorsport er Petter Solberg særlig kjent for?",
+  "answer": "Rally",
+  "options": [
+   "Rally",
+   "Formel 1",
+   "Speedway",
+   "Motocross"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2003",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2131",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett er Alexander Dale Oen kjent for?",
+  "answer": "Svømming",
+  "options": [
+   "Svømming",
+   "Roing",
+   "Sykling",
+   "Stup"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2011",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2132",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett er Olaf Tufte kjent for?",
+  "answer": "Roing",
+  "options": [
+   "Roing",
+   "Padling",
+   "Seiling",
+   "Svømming"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2001",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2133",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken idrett er Tora Berger kjent for?",
+  "answer": "Skiskyting",
+  "options": [
+   "Skiskyting",
+   "Langrenn",
+   "Alpint",
+   "Hurtigløp på skøyter"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2012",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2134",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken idrett er Lasse Kjus kjent for?",
+  "answer": "Alpint",
+  "options": [
+   "Alpint",
+   "Langrenn",
+   "Skiskyting",
+   "Hurtigløp på skøyter"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 1999",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2135",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett er Ada Hegerberg kjent for?",
+  "answer": "Fotball",
+  "options": [
+   "Fotball",
+   "Håndball",
+   "Friidrett",
+   "Volleyball"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2016",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2136",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett er Erling Braut Haaland kjent for?",
+  "answer": "Fotball",
+  "options": [
+   "Fotball",
+   "Håndball",
+   "Tennis",
+   "Friidrett"
+  ],
+  "source": "norSports",
+  "locator": "Tabell, 2020",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2137",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles ungen til en elg?",
+  "answer": "Kalv",
+  "options": [
+   "Kalv",
+   "Lam",
+   "Føll",
+   "Killing"
+  ],
+  "source": "norMoose",
+  "locator": "Levevis",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2138",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles en voksen hann-elg?",
+  "answer": "Okse",
+  "options": [
+   "Okse",
+   "Bukk",
+   "Vær",
+   "Hingst"
+  ],
+  "source": "norMoose",
+  "locator": "Levevis",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2139",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles en voksen hunn-elg?",
+  "answer": "Ku",
+  "options": [
+   "Ku",
+   "Søye",
+   "Hoppe",
+   "Simle"
+  ],
+  "source": "norMoose",
+  "locator": "Levevis",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2140",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Spiser elgen hovedsakelig planter eller kjøtt?",
+  "answer": "Planter",
+  "options": [
+   "Planter",
+   "Kjøtt",
+   "Fisk",
+   "Insekter"
+  ],
+  "source": "norMoose",
+  "locator": "Leveområder og næring",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2141",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles stedet der brunbjørnen tilbringer vinteren?",
+  "answer": "Hi",
+  "options": [
+   "Hi",
+   "Reir",
+   "Tue",
+   "Bås"
+  ],
+  "source": "norBear",
+  "locator": "Vintersøvn",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2142",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva spiser brunbjørnen mest av, selv om den også kan spise kjøtt?",
+  "answer": "Planter",
+  "options": [
+   "Planter",
+   "Fisk",
+   "Smågnagere",
+   "Insekter"
+  ],
+  "source": "norBear",
+  "locator": "Næring",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2143",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles en hunnbjørn?",
+  "answer": "Binne",
+  "options": [
+   "Binne",
+   "Simle",
+   "Søye",
+   "Hoppe"
+  ],
+  "source": "norBear",
+  "locator": "Levevis",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2144",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvor mange grader synker brunbjørnens kroppstemperatur vanligvis under vintersøvnen?",
+  "answer": "4–5 grader",
+  "options": [
+   "4–5 grader",
+   "10–12 grader",
+   "15–20 grader",
+   "25–30 grader"
+  ],
+  "source": "norBear",
+  "locator": "Vintersøvn",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2145",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken julefisk har tradisjonelt stått sterkt på Sørlandet og Sør-Vestlandet?",
+  "answer": "Fersk torsk",
+  "options": [
+   "Fersk torsk",
+   "Fersk laks",
+   "Fersk makrell",
+   "Fersk sild"
+  ],
+  "source": "norFood",
+  "locator": "Regionale tradisjonar",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2146",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken historisk religiøs omveltning endret de gamle fastereglene for julemat i Norge?",
+  "answer": "Reformasjonen",
+  "options": [
+   "Reformasjonen",
+   "Kristningen av Norge",
+   "Unionen med Sverige",
+   "Industrialiseringen"
+  ],
+  "source": "norFood",
+  "locator": "Faste i advent",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2147",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken tradisjonell julemiddag står særlig sterkt i de norske områdene med korndyrking og svinehold?",
+  "answer": "Ribbe",
+  "options": [
+   "Ribbe",
+   "Pinnekjøtt",
+   "Lutefisk",
+   "Juletorsk"
+  ],
+  "source": "norFood",
+  "locator": "Regionale tradisjonar",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
  }
 ];
