@@ -40,7 +40,7 @@
       50
     ]
   ],
-  "sourceCount": 125,
+  "sourceCount": 126,
   "reviewDate": "2026-12-15",
   "note": "Target 200 per category, 50 per level. Excess highest-level questions retained as reserve with stable IDs. Difficulty judgement not calibrated. Prior batches not independently reverified.",
   "remaining": 0,
@@ -59,9 +59,22 @@
   "structuralReview": {
     "date": "2026-12-15",
     "questions": 1211,
-    "sources": 125,
+    "sources": 126,
     "issues": [],
     "note": "Structural review, not full factual or APA 7 audit."
   },
-  "fullIndividualReviewComplete": false
+  "fullIndividualReviewComplete": false,
+  "referenceFormatting": {
+    "date": "2026-12-15",
+    "entries": 126,
+    "changed": 116,
+    "method": "Kildekompasset APA 7th: oppslagsverk, lesedato for uversjonerte lenker. Ikke uavhengig fullrevisjon.",
+    "guide": "https://www.kildekompasset.no/references/artikler-i-oppslagsverk-leksika-ordboker-o-l-3/",
+    "correctedQuestions": [
+      "1232",
+      "1249",
+      "1329",
+      "1353"
+    ]
+  }
 }

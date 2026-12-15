@@ -1,18 +1,18 @@
 export const sources = {
   "jul": {
-    "apa": "Stovner, I. L., Lutro, S., & Groth, B. (2025, 10. desember). Jul. I Store norske leksikon.",
+    "apa": "Stovner, I. L., Lutro, S., & Groth, B. (2025, 10. desember). Jul. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/jul",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "tree": {
-    "apa": "Stovner, I. L., Skaar, A.-S. S., Lutro, S., Dybdahl, A., & Dalen, L. S. (2026, 17. november). Juletre. I Store norske leksikon.",
+    "apa": "Stovner, I. L., Skaar, A.-S. S., Lutro, S., Dybdahl, A., & Dalen, L. S. (2026, 17. november). Juletre. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/juletre",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "lucia": {
-    "apa": "Skaar, A.-S. S., & Stovner, I. L. (2026, 17. juni). Luciadagen. I Store norske leksikon.",
+    "apa": "Skaar, A.-S. S., & Stovner, I. L. (2026, 17. juni). Luciadagen. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/luciadagen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
@@ -30,7 +30,7 @@ export const sources = {
     "metadataChecked": "2026-12-15"
   },
   "nobel": {
-    "apa": "Iversen, V., & Hovde, K.-O. (2026, 8. oktober). Nobelprisen i litteratur. I Store norske leksikon.",
+    "apa": "Iversen, V., & Hovde, K.-O. (2026, 8. oktober). Nobelprisen i litteratur. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Nobelprisen_i_litteratur",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
@@ -42,13 +42,13 @@ export const sources = {
     "metadataChecked": "2026-12-15"
   },
   "euro": {
-    "apa": "Røe, K., & Bergan, J. V. (2026, 17. mai). Eurovision Song Contest. I Store norske leksikon.",
+    "apa": "Røe, K., & Bergan, J. V. (2026, 17. mai). Eurovision Song Contest. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Eurovision_Song_Contest",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "mgp": {
-    "apa": "Bergan, J. V. (2026, 20. juni). Vinnere av Melodi Grand Prix. I Store norske leksikon.",
+    "apa": "Bergan, J. V. (2026, 20. juni). Vinnere av Melodi Grand Prix. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Vinnere_av_Melodi_Grand_Prix",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
@@ -78,103 +78,103 @@ export const sources = {
     "metadataChecked": "2026-12-15"
   },
   "advent": {
-    "apa": "Stovner, I. L., & Thomassen, M. (2025, 24. februar). advent. I Store norske leksikon.",
+    "apa": "Stovner, I. L., & Thomassen, M. (2025, 24. februar). Advent. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/advent",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "romjul": {
-    "apa": "Dybdahl, A. (2026, 5. januar). romjul. I Store norske leksikon.",
+    "apa": "Dybdahl, A. (2026, 5. januar). Romjul. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/romjul",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "bukk": {
-    "apa": "Lutro, S. (2026, 11. desember). julebukk. I Store norske leksikon.",
+    "apa": "Lutro, S. (2026, 11. desember). Julebukk. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julebukk",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "cakes": {
-    "apa": "Høberg, E. N. (2026, 3. august). julekaker. I Store norske leksikon.",
+    "apa": "Høberg, E. N. (2026, 3. august). Julekaker. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julekaker",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "santa": {
-    "apa": "Alver, B., & Stovner, I. L. (2024, 20. november). julenissen. I Store norske leksikon.",
+    "apa": "Alver, B., & Stovner, I. L. (2024, 20. november). Julenissen. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julenissen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "pepper": {
-    "apa": "Høberg, E. N. (2026, 10. desember). pepperkaker. I Store norske leksikon.",
+    "apa": "Høberg, E. N. (2026, 10. desember). Pepperkaker. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/pepperkaker",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "glogg": {
-    "apa": "Bugge, A. B. (2024, 26. november). gløgg. I Store norske leksikon.",
+    "apa": "Bugge, A. B. (2024, 26. november). Gløgg. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/gl%C3%B8gg",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "calendar": {
-    "apa": "Emilsen, A.-S. S., Grav, T., Stovner, I. L., & Dybdahl, A. (2025, 14. desember). julekalender. I Store norske leksikon.",
+    "apa": "Emilsen, A.-S. S., Grav, T., Stovner, I. L., & Dybdahl, A. (2025, 14. desember). Julekalender. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julekalender",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "marzipan": {
-    "apa": "Normann, D.-A., & Nilsen, E. V. (2026, 11. desember). marsipan. I Store norske leksikon.",
+    "apa": "Normann, D.-A., & Nilsen, E. V. (2026, 11. desember). Marsipan. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/marsipan",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "pinne": {
-    "apa": "Høberg, E. N. (2025, 3. oktober). pinnekjøtt. I Store norske leksikon.",
+    "apa": "Høberg, E. N. (2025, 3. oktober). Pinnekjøtt. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/pinnekj%C3%B8tt",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "lussekatter": {
-    "apa": "Bugge, A. B. (2026, 13. mai). lussekatter. I Store norske leksikon.",
+    "apa": "Bugge, A. B. (2026, 13. mai). Lussekatter. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/lussekatter",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "askepott": {
-    "apa": "Fjærtoft, T., Emilsen, A.-S. S., Tørre, D. A., & Haug, U. (2026, 21. september). Tre nøtter til Askepott. I Store norske leksikon.",
+    "apa": "Fjærtoft, T., Emilsen, A.-S. S., Tørre, D. A., & Haug, U. (2026, 21. september). Tre nøtter til Askepott. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Tre_n%C3%B8tter_til_Askepott",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "julestjerne": {
-    "apa": "Helgesen, P. (2026, 21. august). Reisen til julestjernen. I Store norske leksikon.",
+    "apa": "Helgesen, P. (2026, 21. august). Reisen til julestjernen. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Reisen_til_julestjernen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "solvgutt": {
-    "apa": "Watne, Å. (2025, 12. desember). Sølvguttene. I Store norske leksikon.",
+    "apa": "Watne, Å. (2025, 12. desember). Sølvguttene. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/S%C3%B8lvguttene",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "pose": {
-    "apa": "Svendsen, T. O., & Tørre, D. A. (2024, 26. november). Tante Pose. I Store norske leksikon.",
+    "apa": "Svendsen, T. O., & Tørre, D. A. (2024, 26. november). Tante Pose. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Tante_Pose",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "nutcracker": {
-    "apa": "Kristensen, T. (2026, 6. januar). Nøtteknekkeren. I Store norske leksikon.",
+    "apa": "Kristensen, T. (2026, 6. januar). Nøtteknekkeren. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/N%C3%B8tteknekkeren",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "sukat": {
-    "apa": "Sukat. (2025, 21. februar). I Store norske leksikon.",
+    "apa": "Sukat. (2025, 21. februar). I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/sukat",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
@@ -186,235 +186,235 @@ export const sources = {
     "metadataChecked": "2026-12-15"
   },
   "football": {
-    "apa": "Holm, J. (2026, 31. mai). fotball. I Store norske leksikon.",
+    "apa": "Holm, J. (2026, 31. mai). Fotball. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/fotball",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "chess": {
-    "apa": "Stanford, S., Briseid, H. M., & Bryhn, R. (2025, 11. mars). sjakk. I Store norske leksikon.",
+    "apa": "Stanford, S., Briseid, H. M., & Bryhn, R. (2025, 11. mars). Sjakk. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/sjakk",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "handball": {
-    "apa": "Bryhn, R. (2026, 3. november). håndball. I Store norske leksikon.",
+    "apa": "Bryhn, R. (2026, 3. november). Håndball. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/h%C3%A5ndball",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "basketball": {
-    "apa": "Djupvik, O., & Bryhn, R. (2025, 3. november). basketball. I Store norske leksikon.",
+    "apa": "Djupvik, O., & Bryhn, R. (2025, 3. november). Basketball. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/basketball",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "grieg": {
-    "apa": "Benestad, F., & Andersen, R. J. (2025, 30. juni). Edvard Grieg. I Store norske leksikon.",
+    "apa": "Benestad, F., & Andersen, R. J. (2025, 30. juni). Edvard Grieg. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Edvard_Grieg",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "norhistory": {
-    "apa": "25 viktige årstall i norsk historie. (2025, 28. april). I Store norske leksikon.",
+    "apa": "25 viktige årstall i norsk historie. (2025, 28. april). I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/25_viktige_%C3%A5rstall_i_norsk_historie",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "norgegeo": {
-    "apa": "Thorsnæs, G. (2026, 2. september). Norges geografi. I Store norske leksikon.",
+    "apa": "Thorsnæs, G. (2026, 2. september). Norges geografi. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Norges_geografi",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "ocean": {
-    "apa": "Barthel, K. (2025, 28. august). verdenshav. I Store norske leksikon.",
+    "apa": "Barthel, K. (2025, 28. august). Verdenshav. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/verdenshav",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "aurora": {
-    "apa": "Holtet, J. A. (2026, 25. mars). nordlys. I Store norske leksikon.",
+    "apa": "Holtet, J. A. (2026, 25. mars). Nordlys. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/nordlys",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "polar": {
-    "apa": "Rueness, E. K. (2026, 5. november). isbjørn. I Store norske leksikon.",
+    "apa": "Rueness, E. K. (2026, 5. november). Isbjørn. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/isbj%C3%B8rn",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "kings3": {
-    "apa": "Aasgaard, R., Paus, M., & Dybdahl, A. (2024, 26. november). De hellige tre konger. I Store norske leksikon.",
+    "apa": "Aasgaard, R., Paus, M., & Dybdahl, A. (2024, 26. november). De hellige tre konger. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/de_hellige_tre_konger",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "songs": {
-    "apa": "Ruud, E. (2024, 17. desember). Julesanger. I Store norske leksikon.",
+    "apa": "Ruud, E. (2024, 17. desember). Julesanger. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julesanger",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "decor": {
-    "apa": "Falk, E. (2025, 5. desember). Julepynt. I Store norske leksikon.",
+    "apa": "Falk, E. (2025, 5. desember). Julepynt. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julepynt",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "sheaf": {
-    "apa": "Stovner, I. L. (2022, 15. desember). Julenek. I Store norske leksikon.",
+    "apa": "Stovner, I. L. (2022, 15. desember). Julenek. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julenek",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "poinsettia": {
-    "apa": "Grindeland, J. M. (2024, 26. november). Julestjerne. I Store norske leksikon.",
+    "apa": "Grindeland, J. M. (2024, 26. november). Julestjerne. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julestjerne",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "food": {
-    "apa": "Høberg, E. N. (2025, 3. oktober). Norsk julemat. I Store norske leksikon.",
+    "apa": "Høberg, E. N. (2025, 3. oktober). Norsk julemat. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/norsk_julemat",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "comics": {
-    "apa": "Holen, Ø. (2026, 4. desember). Julehefter. I Store norske leksikon.",
+    "apa": "Holen, Ø. (2026, 4. desember). Julehefter. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julehefter",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "mistle": {
-    "apa": "Grindeland, J. M., Jørgensen, M. H., & Næss, E. (2026, 6. november). Misteltein. I Store norske leksikon.",
+    "apa": "Grindeland, J. M., Jørgensen, M. H., & Næss, E. (2026, 6. november). Misteltein. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/misteltein",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "wcmen": {
-    "apa": "Mikkelsen, M. N., & Dokka, Å. G. (2026, 15. oktober). VM-vinnere i fotball (menn). I Store norske leksikon.",
+    "apa": "Mikkelsen, M. N., & Dokka, Å. G. (2026, 15. oktober). VM-vinnere i fotball (menn). I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/VM-vinnere_i_fotball_-_menn",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "wcwomen": {
-    "apa": "Dokka, Å. G. (2026, 15. oktober). VM-vinnere i fotball (kvinner). I Store norske leksikon.",
+    "apa": "Dokka, Å. G. (2026, 15. oktober). VM-vinnere i fotball (kvinner). I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/VM-vinnere_i_fotball_-_kvinner",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "anthem": {
-    "apa": "Arntzen, J. G., & Kydland, A. J. (2025, 14. oktober). Norges nasjonalsang. I Store norske leksikon.",
+    "apa": "Arntzen, J. G., & Kydland, A. J. (2025, 14. oktober). Norges nasjonalsang. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Norges_nasjonalsang",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "lakes": {
-    "apa": "Askheim, S., & Halleraker, J. H. (2026, 6. august). Norges største innsjøer. I Store norske leksikon.",
+    "apa": "Askheim, S., & Halleraker, J. H. (2026, 6. august). Norges største innsjøer. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Norges_st%C3%B8rste_innsj%C3%B8er",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "musical": {
-    "apa": "Larsen, S. E. L., Bikset, L., Andresen, C. B., Emilsen, A.-S. S., & Grøsfjell, S. S. (2025, 30. desember). Musikal. I Store norske leksikon.",
+    "apa": "Larsen, S. E. L., Bikset, L., Andresen, C. B., Emilsen, A.-S. S., & Grøsfjell, S. S. (2025, 30. desember). Musikal. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/musikal",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "skeleton": {
-    "apa": "Holck, P. (2026, 11. februar). Skjelettet. I Store medisinske leksikon.",
+    "apa": "Holck, P. (2026, 11. februar). Skjelettet. I Store medisinske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://sml.snl.no/skjelettet",
     "italic": "Store medisinske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "timeline": {
-    "apa": "Oversikt over Norges historie. (2026, 28. august). I Store norske leksikon.",
+    "apa": "Oversikt over Norges historie. (2026, 28. august). I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Oversikt_over_Norges_historie",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "newyear": {
-    "apa": "Skaar, A.-S. S., & Stovner, I. L. (2026, 7. januar). Nyttårsaften. I Store norske leksikon.",
+    "apa": "Skaar, A.-S. S., & Stovner, I. L. (2026, 7. januar). Nyttårsaften. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/nytt%C3%A5rsaften",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "twelfth": {
-    "apa": "Dybdahl, A., & Skaar, A.-S. S. (2026, 2. februar). Trettendedagen. I Store norske leksikon.",
+    "apa": "Dybdahl, A., & Skaar, A.-S. S. (2026, 2. februar). Trettendedagen. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/trettendedagen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "vikings": {
-    "apa": "Bandlien, B. (2026, 24. mars). Vikingtiden. I Store norske leksikon.",
+    "apa": "Bandlien, B. (2026, 24. mars). Vikingtiden. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/vikingtiden",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "plague": {
-    "apa": "Moseng, O. G. (2026, 5. november). Svartedauden. I Store norske leksikon.",
+    "apa": "Moseng, O. G. (2026, 5. november). Svartedauden. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/svartedauden",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "frenchrev": {
-    "apa": "Østberg, K. P., & Tønnesson, K. (2025, 17. desember). Den franske revolusjon. I Store norske leksikon.",
+    "apa": "Østberg, K. P., & Tønnesson, K. (2025, 17. desember). Den franske revolusjon. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/den_franske_revolusjon",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "chaplin": {
-    "apa": "Svendsen, T. O., & Emilsen, A.-S. S. (2026, 18. mai). Charlie Chaplin. I Store norske leksikon.",
+    "apa": "Svendsen, T. O., & Emilsen, A.-S. S. (2026, 18. mai). Charlie Chaplin. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Charlie_Chaplin",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "disney": {
-    "apa": "Strøm, G., & Emilsen, A.-S. S. (2025, 28. november). Walt Disney. I Store norske leksikon.",
+    "apa": "Strøm, G., & Emilsen, A.-S. S. (2025, 28. november). Walt Disney. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Walt_Disney",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "tennis": {
-    "apa": "Bryhn, R., & Francke, C. (2025, 13. november). Tennis. I Store norske leksikon.",
+    "apa": "Bryhn, R., & Francke, C. (2025, 13. november). Tennis. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/tennis",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "badminton": {
-    "apa": "Bryhn, R., Francke, C., & Hervik, S. E. K. (2026, 1. juli). Badminton. I Store norske leksikon.",
+    "apa": "Bryhn, R., Francke, C., & Hervik, S. E. K. (2026, 1. juli). Badminton. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/badminton",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "volley": {
-    "apa": "Sjursen, Ø., Bryhn, R., & Lillesvangstu, R. F. (2026, 23. september). Volleyball. I Store norske leksikon.",
+    "apa": "Sjursen, Ø., Bryhn, R., & Lillesvangstu, R. F. (2026, 23. september). Volleyball. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/volleyball",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "africa": {
-    "apa": "Thuesen, N. P., Leraand, D., Sæbø, M., & Theil, R. (2026, 25. april). Afrika. I Store norske leksikon.",
+    "apa": "Thuesen, N. P., Leraand, D., Sæbø, M., & Theil, R. (2026, 25. april). Afrika. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Afrika",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "europe": {
-    "apa": "Thuesen, N. P., Endresen, C., Lundbo, S., & Hofstad, K. (2025, 2. august). Europa. I Store norske leksikon.",
+    "apa": "Thuesen, N. P., Endresen, C., Lundbo, S., & Hofstad, K. (2025, 2. august). Europa. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Europa",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "photosyn": {
-    "apa": "Nyléhn, J. (2024, 25. november). Fotosyntese. I Store norske leksikon.",
+    "apa": "Nyléhn, J. (2024, 25. november). Fotosyntese. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/fotosyntese",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "heart": {
-    "apa": "Arnesen, H., Holck, P., & Hisdal, J. (2026, 30. mars). Hjertet. I Store medisinske leksikon.",
+    "apa": "Arnesen, H., Holck, P., & Hisdal, J. (2026, 30. mars). Hjertet. I Store medisinske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://sml.snl.no/hjertet",
     "italic": "Store medisinske leksikon",
     "metadataChecked": "2026-12-15"
@@ -432,320 +432,326 @@ export const sources = {
     "metadataChecked": "2026-12-15"
   },
   "julebord": {
-    "apa": "Stovner, I. L. (2026, 17. juni). julebord. I Store norske leksikon.",
+    "apa": "Stovner, I. L. (2026, 17. juni). Julebord. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julebord",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "julestri": {
-    "apa": "Klepp, I. G. (2025, 1. april). julestri. I Store norske leksikon.",
+    "apa": "Klepp, I. G. (2025, 1. april). Julestri. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julestri",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "julenatt": {
-    "apa": "Stovner, I. L. (2022, 15. desember). julenatt. I Store norske leksikon.",
+    "apa": "Stovner, I. L. (2022, 15. desember). Julenatt. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julenatt",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "langrenn": {
-    "apa": "Sundby, J. (2025, 29. september). langrenn. I Store norske leksikon.",
+    "apa": "Sundby, J. (2025, 29. september). Langrenn. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/langrenn",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "alpint": {
-    "apa": "Bryhn, R., & Jørgensen, H. J. (2026, 29. september). alpint. I Store norske leksikon.",
+    "apa": "Bryhn, R., & Jørgensen, H. J. (2026, 29. september). Alpint. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/alpint",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "samerica": {
-    "apa": "Thuesen, N. P. (2026, 23. august). Sør-Amerika. I Store norske leksikon.",
+    "apa": "Thuesen, N. P. (2026, 23. august). Sør-Amerika. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/S%C3%B8r-Amerika",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "hist1815": {
-    "apa": "Mardal, M. A., & Dørum, K. (2026, 15. september). Norges historie fra 1815 til 1905. I Store norske leksikon.",
+    "apa": "Mardal, M. A., & Dørum, K. (2026, 15. september). Norges historie fra 1815 til 1905. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Norges_historie_fra_1815_til_1905",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "storting": {
-    "apa": "Berg, O. T., & Gisle, J. (2025, 4. september). Stortinget. I Store norske leksikon.",
+    "apa": "Berg, O. T., & Gisle, J. (2025, 4. september). Stortinget. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Stortinget",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "beatles": {
-    "apa": "Bergan, J. V., & Forsgren, A. (2025, 16. september). The Beatles. I Store norske leksikon.",
+    "apa": "Bergan, J. V., & Forsgren, A. (2025, 16. september). The Beatles. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/The_Beatles",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "lungs": {
-    "apa": "Holck, P. (2025, 4. juli). lungene. I Store medisinske leksikon.",
+    "apa": "Holck, P. (2025, 4. juli). Lungene. I Store medisinske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://sml.snl.no/lungene",
     "italic": "Store medisinske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "julegaver": {
-    "apa": "Stovner, I. L. (2022, 14. desember). julegaver. I Store norske leksikon.",
+    "apa": "Stovner, I. L. (2022, 14. desember). Julegaver. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julegaver",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "juleol": {
-    "apa": "Sæthre, J. (2026, 7. desember). juleøl. I Store norske leksikon.",
+    "apa": "Sæthre, J. (2026, 7. desember). Juleøl. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/jule%C3%B8l",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "julevask": {
-    "apa": "Klepp, I. G. (2020, 21. desember). julevask. I Store norske leksikon.",
+    "apa": "Klepp, I. G. (2020, 21. desember). Julevask. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julevask",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "julaften": {
-    "apa": "Stovner, I. L. (2024, 26. november). julaften. I Store norske leksikon.",
+    "apa": "Stovner, I. L. (2024, 26. november). Julaften. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julaften",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "middelalderen": {
-    "apa": "Brégaint, D., Imsen, S., & Scott, I. (2024, 26. november). middelalderen. I Store norske leksikon.",
+    "apa": "Brégaint, D., Imsen, S., & Scott, I. (2024, 26. november). Middelalderen. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/middelalderen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "christmasCard": {
-    "apa": "Lutro, S. (2025, 2. oktober). julekort. I Store norske leksikon.",
+    "apa": "Lutro, S. (2025, 2. oktober). Julekort. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/julekort",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "holly": {
-    "apa": "Larsen, Ø. S. (2026, 6. november). kristtorn. I Store norske leksikon.",
+    "apa": "Larsen, Ø. S. (2026, 6. november). Kristtorn. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/kristtorn",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "asia": {
-    "apa": "Wedul, C. F., & Thuesen, N. P. (2026, 3. mai). Asia. I Store norske leksikon.",
+    "apa": "Wedul, C. F., & Thuesen, N. P. (2026, 3. mai). Asia. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Asia",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "bond": {
-    "apa": "Svendsen, T. O., Sæle, O. O., & Aahlin, A. K. (2026, 22. april). James Bond. I Store norske leksikon.",
+    "apa": "Svendsen, T. O., Sæle, O. O., & Aahlin, A. K. (2026, 22. april). James Bond. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/James_Bond",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "potter": {
-    "apa": "Haugen, M. O. (2026, 19. august). Harry Potter. I Store norske leksikon.",
+    "apa": "Haugen, M. O. (2026, 19. august). Harry Potter. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Harry_Potter",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "hockey": {
-    "apa": "Bryhn, R. (2026, 22. juni). ishockey. I Store norske leksikon.",
+    "apa": "Bryhn, R. (2026, 22. juni). Ishockey. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/ishockey",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "digestion": {
-    "apa": "Aabakken, L., & Waaler, B. A. (2026, 4. februar). fordøyelsen. I Store medisinske leksikon.",
+    "apa": "Aabakken, L., & Waaler, B. A. (2026, 4. februar). Fordøyelsen. I Store medisinske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://sml.snl.no/ford%C3%B8yelsen",
     "italic": "Store medisinske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "munch": {
-    "apa": "Kirkholt, T. (2026, 5. oktober). Edvard Munch. I Store norske leksikon.",
+    "apa": "Kirkholt, T. (2026, 5. oktober). Edvard Munch. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Edvard_Munch",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "ibsen": {
-    "apa": "Hagen, E. B., Ystad, V., & Alfsen, G. (2026, 21. september). Henrik Ibsen. I Store norske leksikon.",
+    "apa": "Hagen, E. B., Ystad, V., & Alfsen, G. (2026, 21. september). Henrik Ibsen. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Henrik_Ibsen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "amundsen": {
-    "apa": "Barr, S. (2025, 4. juli). Roald Amundsen. I Store norske leksikon.",
+    "apa": "Barr, S. (2025, 4. juli). Roald Amundsen. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Roald_Amundsen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "nansen": {
-    "apa": "Barr, S., Østby, L., Tvedt, K. A., Brox, K. H., & Iversen, V. (2026, 13. november). Fridtjof Nansen. I Store norske leksikon.",
+    "apa": "Barr, S., Østby, L., Tvedt, K. A., Brox, K. H., & Iversen, V. (2026, 13. november). Fridtjof Nansen. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Fridtjof_Nansen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "leonardo": {
-    "apa": "Kårstad, S. H., & Tschudi-Madsen, S. (2026, 3. oktober). Leonardo da Vinci. I Store norske leksikon.",
+    "apa": "Kårstad, S. H., & Tschudi-Madsen, S. (2026, 3. oktober). Leonardo da Vinci. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Leonardo_da_Vinci",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "curie": {
-    "apa": "Pedersen, B. (2025, 25. mars). Marie Curie. I Store norske leksikon.",
+    "apa": "Pedersen, B. (2025, 25. mars). Marie Curie. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Marie_Curie",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "abba": {
-    "apa": "Bergan, J. V. (2026, 5. januar). ABBA. I Store norske leksikon.",
+    "apa": "Bergan, J. V. (2026, 5. januar). ABBA. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/ABBA",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "elvis": {
-    "apa": "Bergan, J. V. (2025, 13. august). Elvis Presley. I Store norske leksikon.",
+    "apa": "Bergan, J. V. (2025, 13. august). Elvis Presley. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Elvis_Presley",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "tableTennis": {
-    "apa": "Bryhn, R., & Hervik, S. E. K. (2026, 7. desember). bordtennis. I Store norske leksikon.",
+    "apa": "Bryhn, R., & Hervik, S. E. K. (2026, 7. desember). Bordtennis. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/bordtennis",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "golf": {
-    "apa": "Bryhn, R., Nordlie, H., & Askheim, S. (2025, 4. juli). golf (idrett). I Store norske leksikon.",
+    "apa": "Bryhn, R., Nordlie, H., & Askheim, S. (2025, 4. juli). Golf (idrett). I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/golf_-_idrett",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "lutefisk": {
-    "apa": "Høberg, E. N. (2025, 3. oktober). lutefisk. I Store norske leksikon.",
+    "apa": "Høberg, E. N. (2025, 3. oktober). Lutefisk. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/lutefisk",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "ribbe": {
-    "apa": "Høberg, E. N. (2026, 19. november). ribbe. I Store norske leksikon.",
+    "apa": "Høberg, E. N. (2026, 19. november). Ribbe. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/ribbe",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "christmasDay": {
-    "apa": "Stovner, I. L., & Dybdahl, A. (2024, 26. november). første juledag. I Store norske leksikon.",
+    "apa": "Stovner, I. L., & Dybdahl, A. (2024, 26. november). Første juledag. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/f%C3%B8rste_juledag",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "namerica": {
-    "apa": "Nord-Amerika. (2026, 21. juli). I Store norske leksikon.",
+    "apa": "Nord-Amerika. (2026, 21. juli). I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Nord-Amerika",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "oceania": {
-    "apa": "Thuesen, N. P. (2026, 8. oktober). Oseania. I Store norske leksikon.",
+    "apa": "Thuesen, N. P. (2026, 8. oktober). Oseania. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Oseania",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "antarctica": {
-    "apa": "Njåstad, B. (2026, 29. august). Antarktis. I Store norske leksikon.",
+    "apa": "Njåstad, B. (2026, 29. august). Antarktis. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Antarktis",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "heyerdahl": {
-    "apa": "Håland, G. (2025, 23. juli). Thor Heyerdahl. I Store norske leksikon.",
+    "apa": "Håland, G. (2025, 23. juli). Thor Heyerdahl. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Thor_Heyerdahl",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "shakespeare": {
-    "apa": "Myklebost, S.-A., & Smidt, K. (2026, 18. mai). William Shakespeare. I Store norske leksikon.",
+    "apa": "Myklebost, S.-A., & Smidt, K. (2026, 18. mai). William Shakespeare. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/William_Shakespeare",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "lindgren": {
-    "apa": "Bjorvand, A.-M. (2026, 17. september). Astrid Lindgren. I Store norske leksikon.",
+    "apa": "Bjorvand, A.-M. (2026, 17. september). Astrid Lindgren. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Astrid_Lindgren",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "fairytales": {
-    "apa": "Beyer, E. (2024, 10. mai). Asbjørnsen og Moe. I Store norske leksikon.",
+    "apa": "Beyer, E. (2024, 10. mai). Asbjørnsen og Moe. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Asbj%C3%B8rnsen_og_Moe",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "rome": {
-    "apa": "Iddeng, J. W., Steen, T., & Tvedt, K. A. (2025, 10. september). Romerriket. I Store norske leksikon.",
+    "apa": "Iddeng, J. W., Steen, T., & Tvedt, K. A. (2025, 10. september). Romerriket. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Romerriket",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "aha": {
-    "apa": "Barstein, B. M. B. B., Bergan, J. V., & Paus, M. (2025, 4. juni). a-ha. I Store norske leksikon.",
+    "apa": "Barstein, B. M. B. B., Bergan, J. V., & Paus, M. (2025, 4. juni). A-ha. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/a-ha",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "queen": {
-    "apa": "Bergan, J. V. (2026, 29. juni). Queen. I Store norske leksikon.",
+    "apa": "Bergan, J. V. (2026, 29. juni). Queen. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Queen",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "jackson": {
-    "apa": "Holen, Ø., & Bergan, J. V. (2026, 29. juni). Michael Jackson. I Store norske leksikon.",
+    "apa": "Holen, Ø., & Bergan, J. V. (2026, 29. juni). Michael Jackson. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Michael_Jackson",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "elton": {
-    "apa": "Bergan, J. V., & Hansen, K. A. (2026, 6. juli). Elton John. I Store norske leksikon.",
+    "apa": "Bergan, J. V., & Hansen, K. A. (2026, 6. juli). Elton John. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Elton_John",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "flaaklypa": {
-    "apa": "Jansen, I. A. (2026, 20. november). Flåklypa Grand Prix. I Store norske leksikon.",
+    "apa": "Jansen, I. A. (2026, 20. november). Flåklypa Grand Prix. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/Fl%C3%A5klypa_Grand_Prix",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "curling": {
-    "apa": "Bryhn, R. (2026, 18. mai). curling. I Store norske leksikon.",
+    "apa": "Bryhn, R. (2026, 18. mai). Curling. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/curling",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "gymnastics": {
-    "apa": "Bryhn, R., & Cederstrøm, J. M. (2026, 30. oktober). turn. I Store norske leksikon.",
+    "apa": "Bryhn, R., & Cederstrøm, J. M. (2026, 30. oktober). Turn. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/turn",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "rowing": {
-    "apa": "Bryhn, R. (2026, 17. november). roing. I Store norske leksikon.",
+    "apa": "Bryhn, R. (2026, 17. november). Roing. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/roing",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "ears": {
-    "apa": "Holck, P. (2025, 17. februar). ørene. I Store medisinske leksikon.",
+    "apa": "Holck, P. (2025, 17. februar). Ørene. I Store medisinske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://sml.snl.no/%C3%B8rene",
     "italic": "Store medisinske leksikon",
     "metadataChecked": "2026-12-15"
   },
   "water": {
-    "apa": "Pedersen, B., Kaland, T., & Egeland, E. S. (2026, 12. februar). vatn. I Store norske leksikon.",
+    "apa": "Pedersen, B., Kaland, T., & Egeland, E. S. (2026, 12. februar). Vatn. I Store norske leksikon. Hentet 15. desember 2026 fra",
     "url": "https://snl.no/vatn",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "undulat": {
+    "apa": "Schandy, T. (2026, 13. august). Undulat. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/undulat",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
   }

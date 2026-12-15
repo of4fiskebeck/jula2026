@@ -18005,7 +18005,7 @@ export const verifiedQuestions = [
    "Ribbe",
    "Lutefisk",
    "Pinnekjøtt",
-   "Begge fiskerettene"
+   "Alle tre har like lang tradisjon"
   ],
   "source": "ribbe",
   "locator": "Innledningen",
@@ -18288,10 +18288,10 @@ export const verifiedQuestions = [
   "id": "1249",
   "category": 1,
   "difficulty": 0,
-  "question": "Hvilket land er Grønland en del av?",
-  "answer": "Danmark",
+  "question": "Hvilket kongerike er Grønland en del av?",
+  "answer": "Kongeriket Danmark",
   "options": [
-   "Danmark",
+   "Kongeriket Danmark",
    "Norge",
    "Island",
    "Finland"
@@ -19648,7 +19648,7 @@ export const verifiedQuestions = [
   "id": "1329",
   "category": 4,
   "difficulty": 1,
-  "question": "Hva er standarddistansen i ordinær konkurranserowing?",
+  "question": "Hva er standarddistansen i ordinær konkurranseroing?",
   "answer": "2000 meter",
   "options": [
    "2000 meter",
@@ -20056,16 +20056,16 @@ export const verifiedQuestions = [
   "id": "1353",
   "category": 5,
   "difficulty": 1,
-  "question": "Hvilken australsk fugl er kjent under navnet undulat?",
-  "answer": "En papegøyefugl",
+  "question": "Hvilken fugleorden tilhører undulaten?",
+  "answer": "Papegøyefugler",
   "options": [
-   "En papegøyefugl",
-   "En pingvin",
-   "En måke",
-   "En struts"
+   "Papegøyefugler",
+   "Pingviner",
+   "Måker",
+   "Strutsefugler"
   ],
-  "source": "oceania",
-  "locator": "Klima og dyreliv",
+  "source": "undulat",
+  "locator": "Systematikk, tabellrad Orden",
   "reviewed": "2026-12-15",
   "reviewBatch": 8
  },
