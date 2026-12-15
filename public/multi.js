@@ -86,7 +86,10 @@ const multiIntro=createIntro(()=>localStorage);
 const multiIntroScope=()=>user?'account:'+user.uid:null;
 function render(){
  if(menuView!=='join'||!user||!profile||room||busy)scanner.close();
- account.innerHTML=user?'<div class="account"><span class="account-name">'+esc(profile?.name||'Google-innlogget')+'</span><div class="account-actions">'+soundControl(true)+'<button class="logout-button" data-a="logout">Logg ut</button></div></div>':'';
+ const canPause=!!(user&&room&&user.uid===room.host&&['move','choose','question'].includes(room.phase));
+ const pauseLabel=room?.paused?'Fortsett spillet':'Sett spillet på pause';
+ const headerControls=room?'<button class="header-menu-button" data-a="leave">Hovedmeny</button>'+(canPause?'<button class="header-pause-button" data-a="pause" aria-label="'+pauseLabel+'" title="'+pauseLabel+'" '+(busy?'disabled':'')+'><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor">'+(room.paused?'<path d="M8 4v16l13-8z"/>':'<rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/>')+'</svg></button>':''):'';
+ account.innerHTML=user?'<div class="account"><span class="account-name">'+esc(profile?.name||'Google-innlogget')+'</span><div class="account-actions">'+soundControl(true)+headerControls+'<button class="logout-button" data-a="logout">Logg ut</button></div></div>':'';
  const intro=multiIntro.sync(multiIntroScope(),!!(user&&profile&&room&&(room.phase==='lobby'||(room.phase==='move'&&room.order.every(id=>room.scores[id].pos===0)))));
  if(intro&&user&&profile&&!loading){paintIntro(root,intro,'multi');return}clearIntroPaint(root);
  let out='';
@@ -96,8 +99,8 @@ function render(){
  else if(!room)out=menuPage();
  else{
  const id=mySeat(room,user.uid),r=role(room,user.uid),ans=answerSeat(room),reader=readSeat(room);
- out='<section class="panel room-meta"><span><b>'+name(id)+'</b> · brikke '+esc(id)+' · rom '+esc(code.slice(0,4))+'…</span><button data-a="leave">Hovedmeny</button></section>';
- out+='<p class="muted room-difficulty">Nivå: '+esc(modeLabels[room.difficulty||'mixed'])+'</p>';if(user.uid===room.host&&['move','choose','question'].includes(room.phase))out+='<button class="wide pause-button" data-a="pause" '+(busy?'disabled':'')+'>'+(room.paused?'▶ Fortsett spillet':'Ⅱ Sett spillet på pause')+'</button>';if(room.paused)out+='<section class="panel feedback-screen"><h2>Spillet er på pause</h2><p>Fremdriften er lagret. Verten kan fortsette når dere er klare.</p></section>'+wall(id);
+ out='<section class="panel room-meta"><span><b>'+name(id)+'</b> · brikke '+esc(id)+' · rom '+esc(code.slice(0,4))+'…</span></section>';
+ out+='<p class="muted room-difficulty">Nivå: '+esc(modeLabels[room.difficulty||'mixed'])+'</p>';if(room.paused)out+='<section class="panel feedback-screen"><h2>Spillet er på pause</h2><p>Fremdriften er lagret. Verten kan fortsette når dere er klare.</p></section>'+wall(id);
  else if(room.phase==='lobby')out+=room.host===user.uid?lobby()+howTo():waitingLobby();
  else if(room.phase==='finished'){
  out+=ceremony()+wall(id);
