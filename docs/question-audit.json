@@ -1,11 +1,11 @@
 {
   "target": 6000,
-  "verified": 2022,
+  "verified": 2043,
   "legacyPending": 144,
   "byCategory": [
     [
-      67,
-      41,
+      69,
+      46,
       107,
       116
     ],
@@ -17,19 +17,19 @@
     ],
     [
       42,
-      65,
+      66,
       102,
       124
     ],
     [
-      41,
-      70,
+      44,
+      75,
       94,
       125
     ],
     [
-      53,
-      64,
+      55,
+      67,
       109,
       113
     ],
@@ -40,11 +40,11 @@
       135
     ]
   ],
-  "sourceCount": 332,
+  "sourceCount": 338,
   "reviewDate": "2026-12-15",
   "note": "Long-term target 6000; interim 1940 reached. Batches 20–22 add 164. Older IDs may consume history capacity. No rules changed.",
-  "remaining": 3989,
-  "activeBank": 2011,
+  "remaining": 3968,
+  "activeBank": 2032,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
     "added": 68,
@@ -5808,12 +5808,12 @@
     "counts": [
       [
         [
-          37,
+          39,
           3,
           27
         ],
         [
-          23,
+          28,
           2,
           16
         ],
@@ -5857,7 +5857,7 @@
           14
         ],
         [
-          30,
+          31,
           0,
           35
         ],
@@ -5874,12 +5874,12 @@
       ],
       [
         [
-          10,
+          13,
           3,
           28
         ],
         [
-          16,
+          21,
           1,
           53
         ],
@@ -5896,12 +5896,12 @@
       ],
       [
         [
-          13,
+          15,
           0,
           40
         ],
         [
-          2,
+          5,
           1,
           61
         ],
@@ -5997,39 +5997,64 @@
       "2162",
       "2163",
       "2164",
-      "2165"
+      "2165",
+      "2166",
+      "2167",
+      "2168",
+      "2169",
+      "2170",
+      "2171",
+      "2172",
+      "2173",
+      "2174",
+      "2175",
+      "2176",
+      "2177",
+      "2178",
+      "2179",
+      "2180",
+      "2181",
+      "2182",
+      "2183",
+      "2184",
+      "2185",
+      "2186"
     ],
     "scope": "First source-checked Norwegian batch. Source text and author/date inspected. Not a complete 600-item expansion.",
     "latestBatch": {
       "date": "2026-12-15",
       "ids": [
-        "2148",
-        "2149",
-        "2150",
-        "2151",
-        "2152",
-        "2153",
-        "2154",
-        "2155",
-        "2156",
-        "2157",
-        "2158",
-        "2159",
-        "2160",
-        "2161",
-        "2162",
-        "2163",
-        "2164",
-        "2165"
+        "2166",
+        "2167",
+        "2168",
+        "2169",
+        "2170",
+        "2171",
+        "2172",
+        "2173",
+        "2174",
+        "2175",
+        "2176",
+        "2177",
+        "2178",
+        "2179",
+        "2180",
+        "2181",
+        "2182",
+        "2183",
+        "2184",
+        "2185",
+        "2186"
       ],
       "sourceKeys": [
-        "vadso23",
-        "samiDay23",
-        "delillos23",
-        "dipper23",
-        "stoat23"
+        "nisse24",
+        "olsen24",
+        "postgiro24",
+        "waitz24",
+        "henie24",
+        "tvjul24"
       ],
-      "scope": "Relevant source passages and author/update dates checked against SNL; archive versions not checked."
+      "scope": "Inspected relevant article passages and displayed author/update metadata; archive versions not checked."
     }
   }
 }

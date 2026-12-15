@@ -33888,5 +33888,362 @@ export const verifiedQuestions = [
   "locator": "Innledning",
   "reviewed": "2026-12-15",
   "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2166",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva la man tradisjonelt midt i grøten til fjøsnissen på julaften?",
+  "answer": "Smør",
+  "options": [
+   "Smør",
+   "Syltetøy",
+   "Honning",
+   "Brunost"
+  ],
+  "source": "nisse24",
+  "locator": "Egenskaper og utseende",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2167",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken type skjegg hadde fjøsnissen gjerne i norsk folketro?",
+  "answer": "Hvitt eller grått skjegg",
+  "options": [
+   "Hvitt eller grått skjegg",
+   "Svart skjegg",
+   "Rødt skjegg",
+   "Blondt skjegg"
+  ],
+  "source": "nisse24",
+  "locator": "Egenskaper og utseende",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2168",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva håpet gårdsfolk at fjøsnissen skulle gjøre når han fikk julegrøt?",
+  "answer": "Hjelpe til med gårdsarbeidet",
+  "options": [
+   "Hjelpe til med gårdsarbeidet",
+   "Bringe snø",
+   "Finne gull",
+   "Passe på kirkeklokkene"
+  ],
+  "source": "nisse24",
+  "locator": "Egenskaper og utseende",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2169",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket helgennavn er Nis og Nils kortformer av ifølge en forklaring på nissens tilknytning til jul?",
+  "answer": "Nikolaus",
+  "options": [
+   "Nikolaus",
+   "Stefanus",
+   "Olav",
+   "Laurentius"
+  ],
+  "source": "nisse24",
+  "locator": "Nissen blir julenisse",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2170",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva het julekalenderen NRK sendte i 1979 og flere ganger på 1980-tallet?",
+  "answer": "Jul i Skomakergata",
+  "options": [
+   "Jul i Skomakergata",
+   "Jul i Blåfjell",
+   "Jul på Månetoppen",
+   "Snøfall"
+  ],
+  "source": "tvjul24",
+  "locator": "Tabell, 1979",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2171",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken TV-kanal sendte Nissene på låven i 2001?",
+  "answer": "TVNorge",
+  "options": [
+   "TVNorge",
+   "NRK",
+   "TV 2",
+   "TV3"
+  ],
+  "source": "tvjul24",
+  "locator": "Tabell, 2001",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2172",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva het NRKs julekalender som ble sendt i 2016 og 2019, og fikk en oppfølger i 2023?",
+  "answer": "Snøfall",
+  "options": [
+   "Snøfall",
+   "Stjernestøv",
+   "Julekongen",
+   "Jul i Svingen"
+  ],
+  "source": "tvjul24",
+  "locator": "Tabell, 2016",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2173",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva heter lederen for den klassiske norske Olsenbanden?",
+  "answer": "Egon Olsen",
+  "options": [
+   "Egon Olsen",
+   "Benny",
+   "Kjell",
+   "Dynamitt-Harry"
+  ],
+  "source": "olsen24",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2174",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken skuespiller spilte Egon Olsen i den opprinnelige norske filmserien?",
+  "answer": "Arve Opsahl",
+  "options": [
+   "Arve Opsahl",
+   "Sverre Holm",
+   "Carsten Byhring",
+   "Harald Heide Steen jr."
+  ],
+  "source": "olsen24",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2175",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem spilte Benny i de opprinnelige norske Olsenbanden-filmene?",
+  "answer": "Sverre Holm",
+  "options": [
+   "Sverre Holm",
+   "Arve Opsahl",
+   "Carsten Byhring",
+   "Knut Bohwim"
+  ],
+  "source": "olsen24",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2176",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter sønnen til Kjell og Valborg i de fleste klassiske norske Olsenbanden-filmene?",
+  "answer": "Basse",
+  "options": [
+   "Basse",
+   "Egon",
+   "Benny",
+   "Harry"
+  ],
+  "source": "olsen24",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2177",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken bydel i Oslo holder Kjell og Valborg til i i den klassiske Olsenbanden?",
+  "answer": "Kampen",
+  "options": [
+   "Kampen",
+   "Frogner",
+   "Sagene",
+   "Grünerløkka"
+  ],
+  "source": "olsen24",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2178",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket norsk band er kjent for sangen Idyll?",
+  "answer": "Postgirobygget",
+  "options": [
+   "Postgirobygget",
+   "deLillos",
+   "DumDum Boys",
+   "DDE"
+  ],
+  "source": "postgiro24",
+  "locator": "Utgivelser og hits",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2179",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilken norsk by ble bandet Postgirobygget dannet?",
+  "answer": "Trondheim",
+  "options": [
+   "Trondheim",
+   "Oslo",
+   "Bergen",
+   "Tromsø"
+  ],
+  "source": "postgiro24",
+  "locator": "Oppstart",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2180",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter albumet fra 1996 med Postgirobyggets Idyll og En solskinnsdag?",
+  "answer": "Melis",
+  "options": [
+   "Melis",
+   "Tidløs",
+   "Supertanker",
+   "Essensuell"
+  ],
+  "source": "postgiro24",
+  "locator": "Utgivelser og hits",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2181",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken type løping er Grete Waitz særlig kjent for?",
+  "answer": "Langdistanseløping",
+  "options": [
+   "Langdistanseløping",
+   "Sprint",
+   "Hekkeløp",
+   "Stafett"
+  ],
+  "source": "waitz24",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2182",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken amerikansk by vant Grete Waitz det store maratonløpet ni ganger?",
+  "answer": "New York",
+  "options": [
+   "New York",
+   "Boston",
+   "Chicago",
+   "Los Angeles"
+  ],
+  "source": "waitz24",
+  "locator": "Maratonløper og forbilde",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2183",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken medalje tok Grete Waitz i maraton under OL i 1984?",
+  "answer": "Sølv",
+  "options": [
+   "Sølv",
+   "Gull",
+   "Bronse",
+   "Ingen medalje"
+  ],
+  "source": "waitz24",
+  "locator": "Maratonløper og forbilde",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2184",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett ble Sonja Henie verdensberømt for?",
+  "answer": "Kunstløp",
+  "options": [
+   "Kunstløp",
+   "Langrenn",
+   "Alpint",
+   "Hurtigløp på skøyter"
+  ],
+  "source": "henie24",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2185",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange OL-gull vant Sonja Henie i kunstløp?",
+  "answer": "Tre",
+  "options": [
+   "Tre",
+   "Ett",
+   "To",
+   "Fem"
+  ],
+  "source": "henie24",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2186",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva heter kunstsenteret som Sonja Henie og Niels Onstad grunnla?",
+  "answer": "Henie Onstad Kunstsenter",
+  "options": [
+   "Henie Onstad Kunstsenter",
+   "Munchmuseet",
+   "Kistefos",
+   "Astrup Fearnley Museet"
+  ],
+  "source": "henie24",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
  }
 ];

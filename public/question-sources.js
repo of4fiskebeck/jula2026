@@ -2110,5 +2110,47 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "nisse24": {
+    "apa": "Stovner, I. L. (2024, 25. november). Nisse. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/nisse",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Artikkeltekst og vist metadata kontrollert; arkivversjon ikke kontrollert."
+  },
+  "olsen24": {
+    "apa": "Svendsen, T. O. (2024, 26. november). Olsenbanden. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Olsenbanden",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Artikkeltekst og vist metadata kontrollert; arkivversjon ikke kontrollert."
+  },
+  "postgiro24": {
+    "apa": "Bergan, J. V. (2026, 30. juni). Postgirobygget – popgruppe. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Postgirobygget_-_popgruppe",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Artikkeltekst og vist metadata kontrollert; arkivversjon ikke kontrollert."
+  },
+  "waitz24": {
+    "apa": "Bolme, M., & Bryhn, R. (2026, 2. oktober). Grete Waitz. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Grete_Waitz",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Artikkeltekst og vist metadata kontrollert; arkivversjon ikke kontrollert."
+  },
+  "henie24": {
+    "apa": "Larsen, S. E. L., & Korslund, K. (2026, 27. mai). Sonja Henie. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Sonja_Henie",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Artikkeltekst og vist metadata kontrollert; arkivversjon ikke kontrollert."
+  },
+  "tvjul24": {
+    "apa": "Redaksjonen i Store norske leksikon. (2026, 4. november). Julekalendere på TV. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/julekalendere_p%C3%A5_TV",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Artikkeltekst og vist metadata kontrollert; arkivversjon ikke kontrollert."
   }
 };
