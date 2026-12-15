@@ -41,6 +41,15 @@
             "value": "no-cache"
           }
         ]
+      },
+      {
+        "source": "/theme.css",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
       }
     ]
   },
