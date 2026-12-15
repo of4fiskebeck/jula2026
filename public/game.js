@@ -1,10 +1,18 @@
 import {pickBalanced} from './question-review.js';
 export const ids=['J','E','P','I'];
 export const validOrder=order=>Array.isArray(order)&&order.length>=2&&order.length<=4&&new Set(order).size===order.length&&order.every(id=>ids.includes(id));
-export const fresh=order=>{if(!validOrder(order))throw new Error('Velg 2–4 ulike brikker');return ({version:1,players:order.map(id=>({id,pos:0,earned:[]})),turn:0,used:[],current:null,winner:null})};
+export const fresh=order=>{if(!validOrder(order))throw new Error('Velg 2–4 ulike brikker');return {version:1,ruleVersion:2,players:order.map(id=>({id,pos:0,earned:[]})),turn:0,phase:'move',used:[],current:null,feedback:null,winner:null}};
 export const player=s=>s.players[s.turn];
 export const reader=s=>s.players[(s.turn+1)%s.players.length];
-export const allowed=(s,c)=>!(player(s).pos===23&&player(s).earned.length<6&&player(s).earned.includes(c));
-export function advance(s,ok,c){if(s.winner)return s;const p=player(s);if(ok){if(!p.earned.includes(c))p.earned.push(c);p.pos=Math.min(p.earned.length===6?24:23,p.pos+1);if(p.pos===24)s.winner=p.id}if(!s.winner)s.turn=(s.turn+1)%s.players.length;s.current=null;return s}
-export function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-export function draw(s,c,questions){if(s.current||s.winner||!allowed(s,c))return;let pool=questions.filter(q=>q.category===c&&!s.used.includes(q.id));if(!pool.length){const old=new Set(questions.filter(q=>q.category===c).map(q=>q.id));s.used=s.used.filter(id=>!old.has(id));pool=questions.filter(q=>q.category===c)}if(!pool.length)return;const q=pickBalanced(pool);s.used.push(q.id);s.current={id:q.id,options:shuffle(q.options),showOptions:false,revealed:false}}
+export const allowed=(s,c)=>Number.isInteger(c)&&c>=0&&c<6&&!(player(s).pos===23&&player(s).earned.length<6&&player(s).earned.includes(c));
+export const moveTarget=(s,steps=1)=>Math.min(player(s).earned.length===6?24:23,player(s).pos+steps);
+export function migrateGame(s){if(s.ruleVersion===2)return s;s.ruleVersion=2;s.phase=s.winner?'finished':s.current?'question':'move';s.feedback=null;return s}
+export function moveOneLocal(s,now=Date.now()){if(s.winner||s.phase!=='move')return false;const p=player(s);p.pos=moveTarget(s);if(p.pos===24){s.winner=p.id;s.finishedAt=now;s.phase='finished'}else s.phase='choose';return true}
+export function shuffle(a,random=Math.random){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+export function eligibleLocal(s,questions){const pool=questions.filter(q=>allowed(s,q.category));const fresh=pool.filter(q=>!s.used.includes(q.id));return fresh.length?fresh:pool}
+export function draw(s,c,questions,random=Math.random){if(s.phase!=='choose'||s.current||s.winner||!allowed(s,c))return false;const pool=eligibleLocal(s,questions).filter(q=>q.category===c);if(!pool.length)return false;const q=pickBalanced(pool,random);if(!q)return false;if(!s.used.includes(q.id))s.used.push(q.id);s.current={id:q.id,options:shuffle(q.options,random),showOptions:false,revealed:false};s.phase='question';return true}
+export function drawRandomLocal(s,questions,random=Math.random){if(s.phase!=='choose')return false;const cats=[...new Set(eligibleLocal(s,questions).map(q=>q.category))];return cats.length?draw(s,cats[Math.floor(random()*cats.length)],questions,random):false}
+export function advance(s,ok,c,now=Date.now()){if(s.winner||s.phase!=='question'||!s.current?.revealed||typeof ok!=='boolean'||!allowed(s,c))return false;const p=player(s),before={pos:p.pos,earned:[...p.earned]};if(ok){if(!p.earned.includes(c))p.earned.push(c);p.pos=moveTarget(s,2)}s.feedback={ok,category:c,steps:p.pos-before.pos,before,markedAt:now};s.phase='feedback';return true}
+export const remainingLocal=(s,now=Date.now())=>s?.phase==='feedback'?Math.max(0,s.feedback.markedAt+10000-now):0;
+export function undoLocal(s,now=Date.now()){if(s.phase!=='feedback'||remainingLocal(s,now)<=0)return false;const p=player(s);p.pos=s.feedback.before.pos;p.earned=[...s.feedback.before.earned];s.feedback=null;s.phase='question';return true}
+export function continueLocal(s,now=Date.now()){if(s.phase!=='feedback'||remainingLocal(s,now)>0)return false;const ok=s.feedback.ok;s.feedback=null;s.current=null;if(player(s).pos===24){s.winner=player(s).id;s.finishedAt=now;s.phase='finished'}else if(ok)s.phase='choose';else{s.turn=(s.turn+1)%s.players.length;s.phase='move'}return true}
