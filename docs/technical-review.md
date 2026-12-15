@@ -21,3 +21,9 @@
 ## Fullført bankkvote
 - 1200 aktive, 11 reserve; strukturell kontroll av alle 1211 registrerte spørsmål, 125 kildeoppføringer.
 - Innholds- og referansegjennomgang av nye spørsmål mot åpnet kildegrunnlag. Ikke uavhengig fullrevisjon av alle tidligere fasiter.
+
+## Avsluttende kontroll 15.12.2026
+- 40 av 40 synkrone JS-testtilfeller bestått i isolert JS-kjøremiljø. Dette er ikke kjøring av Node CLI eller Firestore-emulator. Nye tester dekker alle fire nivåer i begge moduser, pause i spørsmålsfase, samt sesonggrenser.
+- 116 oppslagsverkreferanser standardisert med lesedato for uversjonerte lenker. Fire spørsmål presisert; 126 kildeoppføringer totalt. Full individuell kontroll av alle 1200 fasiter gjenstår.
+- Profiloppslag og innmelding/opprettelse av rom avgrenses til autentiseringsgenerasjon og bruker-ID. Syntakskontroll bestått. Nettleser-/Firebase-integrasjon må testes.
+- Tidligere punkter om manglende bankkvote er avløst: aktiv bank er komplett. Øvrige produksjonskontroller gjenstår.
