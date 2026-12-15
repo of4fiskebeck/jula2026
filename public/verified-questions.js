@@ -11224,7 +11224,7 @@ export const verifiedQuestions = [
  {
   "id": "833",
   "category": 1,
-  "difficulty": 0,
+  "difficulty": 2,
   "question": "Hva heter Norges største uregulerte innsjø?",
   "answer": "Femunden",
   "options": [
