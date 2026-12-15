@@ -22,3 +22,6 @@ Ved hver ny tur flytter spilleren én rute, bekrefter flyttingen og trekker en t
 
 ## Juleeffekter og resultatseremoni
 Flerspillermodus har originale syntetiserte klokkelyder, konfetti og vibrasjon der nettleseren støtter det. Lyd/vibrasjon kan slås av på hver mobil; redusert bevegelse respekteres. Nye rom teller riktige/feil svar, løpende og beste svarrekke; historiske rom uten statistikk viser –. Rangering: vinner, ruter, kategorier, riktige svar; lik score gir delt plass. Fullførte spill lagrer statistikken under hver deltakers konto. Publiser nye regler sammen med Hosting. Opprett nytt rom for komplett statistikk.
+
+## Installerbar nettapp
+Manifest, originale ikoner (180/192/512 px), iOS-hjemskjermmetadata og standalone-appvisning. Åpne multi.html i Safari eller Chrome og velg Legg til på hjemskjermen/Installer. Spillet krever nett og Google-innlogging; service worker cacher ikke autentisering, spørsmål eller live-data. Ved nettbrudd vises en enkel ny-tilkoblingsside. Test innlogging og lyd i installert modus på faktiske enheter.
