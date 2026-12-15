@@ -48,7 +48,7 @@ export function chooseQuestion(r,uid,c,bank,random=Math.random){if(r.paused)thro
  const {pool}=eligibleQuestions(r,bank,c);
  const candidates=pool.filter(q=>q.category===c);if(!candidates.length)throw Error('Ingen ubrukte spørsmål i kategorien.');
  const q=pickBalanced(candidates,random);if(!q)throw Error('Ingen spørsmål.');
- return {...r,phase:'question',question:q.id,category:c,used:mergeSeen(r.used,[q.id]),history:mergeSeen(r.history||[],[q.id]),feedback:null,round:r.round+1};
+ return {...r,phase:'question',question:q.id,category:c,used:mergeSeen(r.used,[q.id]),history:mergeSeen(r.history||[],[q.id]),feedback:null,optionsRequested:false,round:r.round+1};
 }
 export function drawCategory(r,uid,bank,random=Math.random){if(r.paused)throw Error('Spillet er på pause.');
  if(r.phase!=='choose'||role(r,uid)!=='answer')throw Error('Det er ikke din tur.');
@@ -56,10 +56,11 @@ export function drawCategory(r,uid,bank,random=Math.random){if(r.paused)throw Er
  if(!pool.length)throw Error('Ingen tilgjengelige kategorier.');
  return chooseQuestion(r,uid,pool[Math.floor(random()*pool.length)],bank,random);
 }
+export function requestOptions(r,uid){if(r.paused||r.phase!=='question'||role(r,uid)!=='read')throw Error('Bare leseren kan registrere bruk av alternativer.');if(r.optionsRequested)return r;return {...r,optionsRequested:true,round:r.round+1}}
 export function mark(r,uid,ok,now=Date.now(),optionsUsed=null){if(r.paused)throw Error('Spillet er på pause.');
  if(r.phase!=='question'||role(r,uid)!=='read'||typeof ok!=='boolean')throw Error('Bare leseren kan registrere svaret.');
  const id=answerSeat(r),old=r.scores[id],earned=ok?[...new Set([...old.earned,r.category])]:old.earned;
- const pos=ok?Math.min(earned.length===6?24:23,old.pos+2):old.pos;
+ optionsUsed=r.optionsRequested===true||optionsUsed===true;const pos=ok?Math.min(earned.length===6?24:23,old.pos+(optionsUsed?1:2)):old.pos;
  const stats=scoreStats(old);const streak=ok?(stats?.streak??0)+1:0;const counts=stats?{right:stats.right+Number(ok),wrong:stats.wrong+Number(!ok),streak,best:Math.max(stats.best,streak)}:{};
  return {...r,scores:{...r.scores,[id]:{...old,pos,earned,...counts,...countCategory(old,r.category,ok),...(old.earned.length<6?{gateDraws:(old.gateDraws??0)+1}:{})}},phase:'feedback',round:r.round+1,feedback:{id,ok,...(typeof optionsUsed==='boolean'?{optionsUsed}:{}),category:r.category,newBadge:ok&&!old.earned.includes(r.category),steps:pos-old.pos,before:{...old}},markedAt:now,winner:pos===24?id:null,finishedAt:pos===24?now:null};
 }
@@ -67,7 +68,7 @@ export function undoMark(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet 
  if(r.phase!=='feedback'||role(r,uid)!=='read'||undoRemaining(r,now)<=0)throw Error('Angrefristen er utløpt eller du er ikke leseren.');
  return {...r,round:r.round+1,scores:{...r.scores,[r.feedback.id]:r.feedback.before},phase:'question',feedback:null,markedAt:null,winner:null,finishedAt:null};
 }
-export function nextTurn(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet er på pause.');if(r.phase!=='feedback'||role(r,uid)!=='answer')throw Error('Vent på spilleren som svarte.');if(undoRemaining(r,now)>0)throw Error('Vent til angrefristen er ute.');return {...r,round:r.round+1,phase:r.winner?'finished':r.feedback.ok?'choose':'move',turn:r.winner||r.feedback.ok?r.turn:(r.turn+1)%r.order.length,question:null,category:null,feedback:null,markedAt:null}}
+export function nextTurn(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet er på pause.');if(r.phase!=='feedback'||role(r,uid)!=='answer')throw Error('Vent på spilleren som svarte.');if(undoRemaining(r,now)>0)throw Error('Vent til angrefristen er ute.');return {...r,round:r.round+1,phase:r.winner?'finished':r.feedback.ok?'choose':'move',turn:r.winner||r.feedback.ok?r.turn:(r.turn+1)%r.order.length,question:null,category:null,feedback:null,optionsRequested:false,markedAt:null}}
 export function matchResult(r,name){if(!r.winner||!r.finishedAt||!validName(name))return null;return {type:'match',name:name.trim(),winner:r.winner,finishedAt:r.finishedAt,players:Object.fromEntries(r.order.map(id=>[id,{name:r.names[id],position:r.scores[id].pos,categories:r.scores[id].earned.length,...(scoreStats(r.scores[id])?{stats:scoreStats(r.scores[id])}:{}),...(categoryCounts(r.scores[id])?{categoryStats:categoryCounts(r.scores[id])}:{})}]))}}
 
 export function pauseRoom(r,uid,value){if(uid!==r.host||typeof value!=='boolean'||!['move','choose','question'].includes(r.phase))throw Error('Bare verten kan pause mellom registrerte svar.');if(Boolean(r.paused)===value)return r;return {...r,paused:value,round:r.round+1}}
