@@ -31509,5 +31509,1161 @@ export const verifiedQuestions = [
   "locator": "Innledningen",
   "reviewed": "2026-12-15",
   "reviewBatch": 21
+ },
+ {
+  "id": "2027",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken fruktgruppe tilhører klementinen, som mange spiser til jul?",
+  "answer": "Sitrusfrukter",
+  "options": [
+   "Sitrusfrukter",
+   "Steinfrukter",
+   "Meloner",
+   "Nøtter"
+  ],
+  "source": "clementine22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2028",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken fransk misjonær har gitt navn til klementinen?",
+  "answer": "Clément Rodier",
+  "options": [
+   "Clément Rodier",
+   "Louis Pasteur",
+   "Jean Calvé",
+   "Jules Ferry"
+  ],
+  "source": "clementine22",
+  "locator": "Klementinens opprinnelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2029",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket år ble klementinen introdusert på det norske markedet ifølge Opplysningskontoret for frukt og grønt?",
+  "answer": "1963",
+  "options": [
+   "1963",
+   "1938",
+   "1979",
+   "1995"
+  ],
+  "source": "clementine22",
+  "locator": "Innledningen, norsk import",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2030",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken annen sitrusfrukt er krysset med klementin i sorten Clausselina?",
+  "answer": "Satsuma",
+  "options": [
+   "Satsuma",
+   "Sitron",
+   "Pomelo",
+   "Grapefrukt"
+  ],
+  "source": "clementine22",
+  "locator": "Klementinsorter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2031",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva er hovedformålet med tradisjonelle veldedige julemerker på brev?",
+  "answer": "Å samle inn penger til gode formål",
+  "options": [
+   "Å samle inn penger til gode formål",
+   "Å betale merverdiavgift",
+   "Å vise avsenderens alder",
+   "Å erstatte postnummeret"
+  ],
+  "source": "sealsXmas22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2032",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket land utga verdens første julemerke i 1904 ifølge artikkelens bildebeskrivelse?",
+  "answer": "Danmark",
+  "options": [
+   "Danmark",
+   "Island",
+   "Italia",
+   "Norge"
+  ],
+  "source": "sealsXmas22",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2033",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket år ble julemerkets 50-årshistorie markert med en utstilling i Oslo?",
+  "answer": "1955",
+  "options": [
+   "1955",
+   "1935",
+   "1965",
+   "1975"
+  ],
+  "source": "sealsXmas22",
+  "locator": "Motiv og kunstnere",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2034",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva het den danske postekspeditøren som fikk ideen om å selge julemerker til humanitære formål?",
+  "answer": "Einar Holbøll",
+  "options": [
+   "Einar Holbøll",
+   "Hans Christian Ørsted",
+   "Georg Brandes",
+   "Peter Andreas Munch"
+  ],
+  "source": "sealsXmas22",
+  "locator": "Historikk, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2035",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva brukes tradisjonelt til å dekorere kransekakeringene?",
+  "answer": "Melisglasur",
+  "options": [
+   "Melisglasur",
+   "Tomatsaus",
+   "Vaniljesaus",
+   "Sennep"
+  ],
+  "source": "ringcake22",
+  "locator": "Tilberedelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2036",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva kan man legge sammen med kransekaken ved oppbevaring for å bevare den seige konsistensen?",
+  "answer": "En brødskalk",
+  "options": [
+   "En brødskalk",
+   "En rå potet",
+   "En løk",
+   "En bit sukkerfri tyggegummi"
+  ],
+  "source": "ringcake22",
+  "locator": "Tilberedelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2037",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken norsk kokebokforfatter beskrev kransekake på midten av 1800-tallet?",
+  "answer": "Hanna Winsnes",
+  "options": [
+   "Hanna Winsnes",
+   "Ingrid Espelid Hovig",
+   "Margit Vea",
+   "Aase Strømstad"
+  ],
+  "source": "ringcake22",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2038",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilket materiale ble brukt til å dekke storslåtte marsipankaker i britiske kilder fra 1885?",
+  "answer": "Bladgull",
+  "options": [
+   "Bladgull",
+   "Sølvfolie",
+   "Kobbertråd",
+   "Perlemor"
+  ],
+  "source": "ringcake22",
+  "locator": "Historikk, avsnitt om viktoriatiden",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2039",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket land ligger Bretagne?",
+  "answer": "Frankrike",
+  "options": [
+   "Frankrike",
+   "Spania",
+   "Belgia",
+   "Italia"
+  ],
+  "source": "brittany22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2040",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken by er administrativ hovedstad i Bretagne?",
+  "answer": "Rennes",
+  "options": [
+   "Rennes",
+   "Brest",
+   "Nantes",
+   "Rouen"
+  ],
+  "source": "brittany22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2041",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilke bergarter dominerer i Bretagnes berggrunn?",
+  "answer": "Gneis og granitt",
+  "options": [
+   "Gneis og granitt",
+   "Kalkstein og dolomitt",
+   "Basalt og pimpstein",
+   "Sandstein og leirskifer"
+  ],
+  "source": "brittany22",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2042",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilket av disse departementene er en del av regionen Bretagne?",
+  "answer": "Finistère",
+  "options": [
+   "Finistère",
+   "Calvados",
+   "Dordogne",
+   "Gironde"
+  ],
+  "source": "brittany22",
+  "locator": "Innledningen, departementene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2043",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket land er Tasmania en delstat i?",
+  "answer": "Australia",
+  "options": [
+   "Australia",
+   "New Zealand",
+   "Canada",
+   "Sør-Afrika"
+  ],
+  "source": "tasmania22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2044",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter hovedstaden i Tasmania?",
+  "answer": "Hobart",
+  "options": [
+   "Hobart",
+   "Darwin",
+   "Perth",
+   "Adelaide"
+  ],
+  "source": "tasmania22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2045",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilket sund ligger mellom Tasmania og det australske fastlandet?",
+  "answer": "Bass Strait",
+  "options": [
+   "Bass Strait",
+   "Torresstredet",
+   "Cookstredet",
+   "Foveauxstredet"
+  ],
+  "source": "tasmania22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2046",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilken australsk fjellkjede regnes Tasmania som den sørligste utløperen av?",
+  "answer": "Great Dividing Range",
+  "options": [
+   "Great Dividing Range",
+   "MacDonnell Ranges",
+   "Flinders Ranges",
+   "Hamersley Range"
+  ],
+  "source": "tasmania22",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2047",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken elv er Frankrikes lengste?",
+  "answer": "Loire",
+  "options": [
+   "Loire",
+   "Seinen",
+   "Rhône",
+   "Garonne"
+  ],
+  "source": "loire22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2048",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Ved hvilken by munner Loire ut i Atlanterhavet?",
+  "answer": "Saint-Nazaire",
+  "options": [
+   "Saint-Nazaire",
+   "Marseille",
+   "Bordeaux",
+   "Calais"
+  ],
+  "source": "loire22",
+  "locator": "Elvetilløp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2049",
+  "category": 1,
+  "difficulty": 2,
+  "question": "I hvilket fransk fjellområde ligger Loires kilder?",
+  "answer": "Massif central",
+  "options": [
+   "Massif central",
+   "Jura",
+   "Vosges",
+   "Ardennene"
+  ],
+  "source": "loire22",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2050",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter den viktigste sideelva til Loire fra høyre side ifølge SNL?",
+  "answer": "Maine",
+  "options": [
+   "Maine",
+   "Cher",
+   "Allier",
+   "Vienne"
+  ],
+  "source": "loire22",
+  "locator": "Elvetilløp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2051",
+  "category": 2,
+  "difficulty": 0,
+  "question": "I hvilken oldtidssivilisasjon var Hatshepsut hersker?",
+  "answer": "Egypt",
+  "options": [
+   "Egypt",
+   "Mesopotamia",
+   "Hellas",
+   "Roma"
+  ],
+  "source": "hatshepsut22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2052",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket dynasti tilhørte farao Hatshepsut?",
+  "answer": "Det 18. dynasti",
+  "options": [
+   "Det 18. dynasti",
+   "Det 4. dynasti",
+   "Det 12. dynasti",
+   "Det 26. dynasti"
+  ],
+  "source": "hatshepsut22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2053",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Ved hvilket sted nær Teben ligger Hatshepsuts gravtempel?",
+  "answer": "Deir el-Bahri",
+  "options": [
+   "Deir el-Bahri",
+   "Abu Simbel",
+   "Sakkara",
+   "Edfu"
+  ],
+  "source": "hatshepsut22",
+  "locator": "Farao, bildetekst",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2054",
+  "category": 2,
+  "difficulty": 3,
+  "question": "I hvilket år ble mumien som ble funnet i 1903, identifisert som Hatshepsut?",
+  "answer": "2007",
+  "options": [
+   "2007",
+   "1922",
+   "1975",
+   "2018"
+  ],
+  "source": "hatshepsut22",
+  "locator": "Mumie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2055",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken amerikansk borgerrettsforkjemper nektet å gi fra seg bussplassen sin i Montgomery i 1955?",
+  "answer": "Rosa Parks",
+  "options": [
+   "Rosa Parks",
+   "Harriet Tubman",
+   "Angela Davis",
+   "Maya Angelou"
+  ],
+  "source": "rosa22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2056",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken delstat ligger Montgomery, der Rosa Parks ble arrestert?",
+  "answer": "Alabama",
+  "options": [
+   "Alabama",
+   "Georgia",
+   "Mississippi",
+   "Louisiana"
+  ],
+  "source": "rosa22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2057",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Til hvilken by flyttet Rosa Parks og ektemannen i 1957?",
+  "answer": "Detroit",
+  "options": [
+   "Detroit",
+   "Boston",
+   "Seattle",
+   "Denver"
+  ],
+  "source": "rosa22",
+  "locator": "Politikk og aktivisme",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2058",
+  "category": 2,
+  "difficulty": 3,
+  "question": "For hvilken kongressrepresentant arbeidet Rosa Parks som sekretær fra 1965 til 1988?",
+  "answer": "John Conyers",
+  "options": [
+   "John Conyers",
+   "John Lewis",
+   "Adam Clayton Powell Jr.",
+   "Charles Rangel"
+  ],
+  "source": "rosa22",
+  "locator": "Politikk og aktivisme",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2059",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken britisk filosof skrev A Vindication of the Rights of Woman?",
+  "answer": "Mary Wollstonecraft",
+  "options": [
+   "Mary Wollstonecraft",
+   "Jane Austen",
+   "George Eliot",
+   "Virginia Woolf"
+  ],
+  "source": "wollstonecraft22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2060",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilket år reiste Mary Wollstonecraft i Skandinavia?",
+  "answer": "1795",
+  "options": [
+   "1795",
+   "1776",
+   "1814",
+   "1848"
+  ],
+  "source": "wollstonecraft22",
+  "locator": "Innledningen, reiseskildringen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2061",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken opplysningsfilosofs kvinnesyn kritiserte Wollstonecraft spesielt i sitt hovedverk?",
+  "answer": "Jean-Jacques Rousseau",
+  "options": [
+   "Jean-Jacques Rousseau",
+   "David Hume",
+   "Immanuel Kant",
+   "John Locke"
+  ],
+  "source": "wollstonecraft22",
+  "locator": "Feministiske idéer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2062",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken amerikansk komponist har vunnet fem Oscar-priser for filmmusikk og var dirigent for Boston Pops Orchestra?",
+  "answer": "John Williams",
+  "options": [
+   "John Williams",
+   "Howard Shore",
+   "Hans Zimmer",
+   "Alan Silvestri"
+  ],
+  "source": "williams22",
+  "locator": "Utmerkelser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2063",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket orkester var John Williams sjefsdirigent for fra 1980 til 1993?",
+  "answer": "Boston Pops Orchestra",
+  "options": [
+   "Boston Pops Orchestra",
+   "Berlinfilharmonien",
+   "Wienfilharmonien",
+   "Chicago Symphony Orchestra"
+  ],
+  "source": "williams22",
+  "locator": "Konsertvirksomhet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2064",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken amerikansk poet skrev tekstene til John Williams' sangsyklus Seven for Luck?",
+  "answer": "Rita Dove",
+  "options": [
+   "Rita Dove",
+   "Emily Dickinson",
+   "Sylvia Plath",
+   "Maya Angelou"
+  ],
+  "source": "williams22",
+  "locator": "Konsertvirksomhet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2065",
+  "category": 3,
+  "difficulty": 3,
+  "question": "I hvilket år mottok John Williams National Medal of Arts?",
+  "answer": "2009",
+  "options": [
+   "2009",
+   "1999",
+   "2015",
+   "1989"
+  ],
+  "source": "williams22",
+  "locator": "Utmerkelser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2066",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken sanger portretterte Marion Cotillard i filmen La vie en rose?",
+  "answer": "Édith Piaf",
+  "options": [
+   "Édith Piaf",
+   "Dalida",
+   "Françoise Hardy",
+   "Juliette Gréco"
+  ],
+  "source": "cotillard22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2067",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem regisserte Big Fish fra 2003, der Marion Cotillard medvirket?",
+  "answer": "Tim Burton",
+  "options": [
+   "Tim Burton",
+   "Ridley Scott",
+   "Christopher Nolan",
+   "Luc Besson"
+  ],
+  "source": "cotillard22",
+  "locator": "Karriere, avsnitt om tidlige filmer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2068",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem regisserte gangsterfilmen Public Enemies fra 2009 med Marion Cotillard?",
+  "answer": "Michael Mann",
+  "options": [
+   "Michael Mann",
+   "Martin Scorsese",
+   "David Fincher",
+   "Brian De Palma"
+  ],
+  "source": "cotillard22",
+  "locator": "Karriere, avsnitt om 2009–2011",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2069",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva kalles delen av et trekkspill som trekkes ut og presses sammen for å skape luftstrøm?",
+  "answer": "Belg",
+  "options": [
+   "Belg",
+   "Bue",
+   "Pedal",
+   "Munnstykke"
+  ],
+  "source": "accordion22",
+  "locator": "Instrumentets oppbygning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2070",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken type lydgivende element av metall brukes i trekkspill?",
+  "answer": "Fritunger",
+  "options": [
+   "Fritunger",
+   "Strenger",
+   "Membraner",
+   "Labialpiper"
+  ],
+  "source": "accordion22",
+  "locator": "Instrumentets oppbygning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2071",
+  "category": 3,
+  "difficulty": 2,
+  "question": "I hvilken by søkte Cyrill Demian patent på trekkspill i 1829?",
+  "answer": "Wien",
+  "options": [
+   "Wien",
+   "Berlin",
+   "Praha",
+   "Paris"
+  ],
+  "source": "accordion22",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2072",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem konstruerte et tidlig trekkspill i Berlin i 1822 ifølge SNL?",
+  "answer": "Christian Friedrich Ludwig Buschmann",
+  "options": [
+   "Christian Friedrich Ludwig Buschmann",
+   "Theobald Boehm",
+   "Adolphe Sax",
+   "Bartolomeo Cristofori"
+  ],
+  "source": "accordion22",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2073",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken farge begynner i brettspillet go?",
+  "answer": "Svart",
+  "options": [
+   "Svart",
+   "Hvit",
+   "Rød",
+   "Blå"
+  ],
+  "source": "go22",
+  "locator": "Spilleregler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2074",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilket land regnes go å ha oppstått?",
+  "answer": "Kina",
+  "options": [
+   "Kina",
+   "India",
+   "Japan",
+   "Mongolia"
+  ],
+  "source": "go22",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2075",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilket år ble forbundet Go i Norge stiftet?",
+  "answer": "1977",
+  "options": [
+   "1977",
+   "1965",
+   "1989",
+   "2001"
+  ],
+  "source": "go22",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2076",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble det internasjonale go-forbundet stiftet i Japan?",
+  "answer": "1982",
+  "options": [
+   "1982",
+   "1972",
+   "1992",
+   "2002"
+  ],
+  "source": "go22",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2077",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles stupkonkurransen der to utøvere skal utføre stup samtidig?",
+  "answer": "Synkronstup",
+  "options": [
+   "Synkronstup",
+   "Parsvømming",
+   "Dobbeltstafett",
+   "Tandemvending"
+  ],
+  "source": "diving22",
+  "locator": "Bedømming",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2078",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Fra hvilken høyde konkurreres det i olympisk tårnstup?",
+  "answer": "10 meter",
+  "options": [
+   "10 meter",
+   "5 meter",
+   "15 meter",
+   "20 meter"
+  ],
+  "source": "diving22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2079",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvor mange dommere brukes til å bedømme synkronstup i OL ifølge SNL?",
+  "answer": "Ni",
+  "options": [
+   "Ni",
+   "Fem",
+   "Sju",
+   "Elleve"
+  ],
+  "source": "diving22",
+  "locator": "Bedømming",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2080",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles svømmestilen som normalt brukes i frisvømming fordi den er raskest?",
+  "answer": "Krål",
+  "options": [
+   "Krål",
+   "Brystsvømming",
+   "Ryggsvømming",
+   "Hundesvømming"
+  ],
+  "source": "swim22",
+  "locator": "Øvelser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2081",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva heter konkurranseformen der distansen deles i fire svømmestiler?",
+  "answer": "Medley",
+  "options": [
+   "Medley",
+   "Sprint",
+   "Maraton",
+   "Duett"
+  ],
+  "source": "swim22",
+  "locator": "Øvelser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2082",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilket år ble butterfly en egen olympisk svømmeøvelse?",
+  "answer": "1956",
+  "options": [
+   "1956",
+   "1936",
+   "1968",
+   "1980"
+  ],
+  "source": "swim22",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2083",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble det internasjonale svømmeforbundet FINA grunnlagt?",
+  "answer": "1908",
+  "options": [
+   "1908",
+   "1896",
+   "1924",
+   "1948"
+  ],
+  "source": "swim22",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2084",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken dyreklasse tilhører flaggermus?",
+  "answer": "Pattedyr",
+  "options": [
+   "Pattedyr",
+   "Fugler",
+   "Reptiler",
+   "Amfibier"
+  ],
+  "source": "bats22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2085",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er et annet norsk navn på flaggermus ifølge SNL?",
+  "answer": "Skinnvenge",
+  "options": [
+   "Skinnvenge",
+   "Flygemus",
+   "Nattvinge",
+   "Lærfugl"
+  ],
+  "source": "bats22",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2086",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken pattedyrorden har flere kjente arter enn flaggermus?",
+  "answer": "Gnagere",
+  "options": [
+   "Gnagere",
+   "Primater",
+   "Rovdyr",
+   "Hvaler"
+  ],
+  "source": "bats22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2087",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige navnet på flaggermusenes orden?",
+  "answer": "Chiroptera",
+  "options": [
+   "Chiroptera",
+   "Rodentia",
+   "Carnivora",
+   "Lagomorpha"
+  ],
+  "source": "bats22",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2088",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles vanndråpene som ofte dannes på gress under kjølige netter?",
+  "answer": "Dugg",
+  "options": [
+   "Dugg",
+   "Hagl",
+   "Sludd",
+   "Yr"
+  ],
+  "source": "dew22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2089",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken temperatur må en overflate være kaldere enn for at dugg skal dannes på den?",
+  "answer": "Duggpunktstemperaturen",
+  "options": [
+   "Duggpunktstemperaturen",
+   "Kokepunktet",
+   "Luftens frysepunkt",
+   "Vannets trippelpunkt"
+  ],
+  "source": "dew22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2090",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket vær fremmer særlig dannelsen av dugg om natten?",
+  "answer": "Stille og klart vær",
+  "options": [
+   "Stille og klart vær",
+   "Sterk vind og tett skydekke",
+   "Kraftig snøfall",
+   "Tordenvær"
+  ],
+  "source": "dew22",
+  "locator": "Innledningen, nattlig utstråling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2091",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva heter instrumentet som måler duggavsetting?",
+  "answer": "Drosometer",
+  "options": [
+   "Drosometer",
+   "Anemometer",
+   "Barometer",
+   "Seismograf"
+  ],
+  "source": "dew22",
+  "locator": "Innledningen, måling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2092",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles jordas naturlige satellitt?",
+  "answer": "Månen",
+  "options": [
+   "Månen",
+   "Sola",
+   "Mars",
+   "Venus"
+  ],
+  "source": "satellite22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2093",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken type satellitt brukes til å bestemme posisjon og rute?",
+  "answer": "Navigasjonssatellitt",
+  "options": [
+   "Navigasjonssatellitt",
+   "Romteleskop",
+   "Værsatellitt",
+   "Kommunikasjonssatellitt"
+  ],
+  "source": "satellite22",
+  "locator": "Innledningen, bruksområder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
+ },
+ {
+  "id": "2094",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles innsamling av informasjon om et objekt uten fysisk kontakt med det?",
+  "answer": "Fjernmåling",
+  "options": [
+   "Fjernmåling",
+   "Seismikk",
+   "Titrering",
+   "Elektrolyse"
+  ],
+  "source": "satellite22",
+  "locator": "Fjernmåling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 22
  }
 ];

@@ -94,3 +94,5 @@ Revisjon 19: 48 nye spørsmål. 1776 aktive, 74 per kategori/nivå, 164 gjenstå
 Revisjon 20: 48 nye spørsmål, 1824 aktive, 76 per kategori/nivå. 116 gjenstår til delmålet. 15 kildeoppføringer med kontrollert vist metadata. Eldre ID-er kan fortsatt fylle historikkgrensen. Ingen regelendring.
 
 Revisjon 21: 48 nye spørsmål, 1872 aktive, 78 per kategori/nivå. 68 gjenstår. 13 nye kildeoppføringer. Ingen regelendring.
+
+Revisjon 22: 68 nye spørsmål. Delmålet på 1940 aktive spørsmål er nådd. 485 på hvert nivå, 323–324 per kategori. 18 nye kildeoppføringer. Videre utvidelse krever vurdering av Firestore-historikkgrensen; ingen regelendring.

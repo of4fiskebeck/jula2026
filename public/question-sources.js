@@ -1862,5 +1862,131 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "clementine22": {
+    "apa": "Jørgensen, M. H. (2026, 5. mai). Klementin. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/klementin",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "sealsXmas22": {
+    "apa": "Seglsten, J. (2024, 26. november). Julemerker. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/julemerker",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "ringcake22": {
+    "apa": "Høberg, E. N. (2024, 26. november). Kransekake. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/kransekake",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "brittany22": {
+    "apa": "Lima, G. (2026, 29. januar). Bretagne. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Bretagne",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "tasmania22": {
+    "apa": "Næverdal, C., & Lundbo, S. (2026, 14. april). Tasmania. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Tasmania",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "loire22": {
+    "apa": "Lima, G. (2026, 4. februar). Loire (elv). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Loire_-_elv",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "hatshepsut22": {
+    "apa": "Bettum, A. (2024, 26. november). Hatshepsut. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Hatshepsut",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "rosa22": {
+    "apa": "Notaker, H. (2025, 16. oktober). Rosa Parks. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Rosa_Parks",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "wollstonecraft22": {
+    "apa": "Simensen, A. S. (2026, 11. juni). Mary Wollstonecraft. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Mary_Wollstonecraft",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "williams22": {
+    "apa": "Nergaard, K. (2025, 21. februar). John Williams (filmkomponist). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/John_Williams_-_filmkomponist",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "cotillard22": {
+    "apa": "Svendsen, T. O., & Emilsen, A.-S. S. (2024, 26. november). Marion Cotillard. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Marion_Cotillard",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "accordion22": {
+    "apa": "Svendsrud, H. (2026, 17. juli). Trekkspill. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/trekkspill",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "go22": {
+    "apa": "Bryhn, R. (2024, 26. november). Go. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/go",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "diving22": {
+    "apa": "Bryhn, R. (2024, 9. desember). Stuping. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/stuping",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "swim22": {
+    "apa": "Bryhn, R., & Aamaas, N. S. (2025, 8. april). Svømmesport. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/sv%C3%B8mmesport",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "bats22": {
+    "apa": "Frafjord, K. (2026, 2. august). Flaggermus. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/flaggermus",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "dew22": {
+    "apa": "Sivle, A. D. (2024, 26. november). Dugg. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/dugg",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "satellite22": {
+    "apa": "Birkeland, R. (2026, 23. april). Satellitt. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/satellitt",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
   }
 };
