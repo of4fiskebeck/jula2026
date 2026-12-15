@@ -160,7 +160,7 @@ document.addEventListener('click',async e=>{
  if(a==='retry-profile')return loadProfile();
  if(busy)return;busy=true;error='';render();
  try{
- if(a==='login')await authApi.signInWithPopup(auth,new authApi.GoogleAuthProvider());
+ if(a==='login'){const provider=new authApi.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});await authApi.signInWithPopup(auth,provider);}
  if(a==='logout'){await authApi.signOut(auth);stop();profile=null;profileDraft='';joinDraft='';resumeCode='';menuView='home';menuHistory=null;}
  if(a==='name'){if(!validName(profileDraft))throw Error('Skriv et navn med 2–60 tegn.');await fs.setDoc(profileRef(),{name:profileDraft.trim()});profile={name:profileDraft.trim()};if(validCode(normalize(joinDraft)))await join(normalize(joinDraft))}
  if(a==='create')await create();
