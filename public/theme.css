@@ -77,3 +77,5 @@ body.jula-app{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 5
 
 /* Answerer's copy is deliberately quieter; the reader keeps the original question typography. */
 .jula-app .answer-screen .big-question{color:#aebfb3}
+
+.jula-app .feedback-answer{border-top:1px solid #b9a06d;border-bottom:1px solid #b9a06d;padding:15px 6px;margin:6px 0;display:grid;gap:8px}.jula-app .feedback-answer[hidden]{display:none}.jula-app .feedback-answer small{color:var(--gold);font-weight:750;letter-spacing:.12em}.jula-app .feedback-answer strong{font:700 clamp(24px,6vw,38px)/1.25 Georgia,serif;color:var(--cream);overflow-wrap:anywhere}

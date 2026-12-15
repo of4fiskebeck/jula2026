@@ -5,7 +5,7 @@ export const introSteps=[
  {title:'Snurr kategorihjulet',text:'Trekk en tilfeldig kategori. Spilleren til høyre for deg leser spørsmålet og registrerer svaret. Med to spillere leser dere for hverandre.',visual:'wheel'},
  {title:'Riktig svar: +2 dager',text:'Vent til angrefristen på 3 sekunder er ute. Flytt til datoen appen viser, og trekk igjen. Du beholder turen – uten et nytt +1-steg.',visual:'right'},
  {title:'Feil svar: neste spiller',text:'Du blir stående på samme dato. Neste spiller flytter én dag frem og trekker kategori. Leseren kan angre et registrert svar i 3 sekunder.',visual:'wrong'},
- {title:'Alle seks før julaften',text:'Mangler du kategorier på 23. desember, blir du stående og fortsetter å trekke tilfeldig blant alle seks kategorier. Når den siste er samlet, flytter du til 24. desember og vinner!',visual:'gate'}
+ {title:'Alle seks før julaften',text:'Mangler du kategorier på 23. desember, blir du stående og trekker annenhver gang blant kategoriene du mangler, og ellers tilfeldig blant alle seks. Når den siste er samlet, flytter du til 24. desember og vinner!',visual:'gate'}
 ];
 const icons=['🎄','🌍','📚','🎵','🏆','🔬'];
 const names=['Jul','Geografi','Historie','Musikk og film','Sport og spill','Natur'];

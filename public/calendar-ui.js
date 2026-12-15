@@ -19,7 +19,7 @@ export function settleCalendar(root,pending){
 export function gateMarkup(p,categories,icons){
  if(!atGate(p))return '';
  const missing=missingCategories(p);
- return '<section class="calendar-gate"><p class="calendar-kicker">23. DESEMBER · SPERRET</p><h3>Du må samle alle seks kategoriene</h3><p>Du får ikke flytte til 24. desember før du har svart riktig i '+(missing.length===1?'kategorien du mangler':'alle kategoriene du mangler')+'. Alle seks kategorier kan fortsatt trekkes. Du mangler:</p><div class="calendar-missing">'+missing.map(i=>'<span>'+escape(icons[i])+' '+escape(categories[i])+'</span>').join('')+'</div><p>Riktig svar gir fortsatt tur. Feil svar gir turen videre. Når siste kategori er samlet, kan du flytte til julaften.</p></section>';
+ return '<section class="calendar-gate"><p class="calendar-kicker">23. DESEMBER · SPERRET</p><h3>Du må samle alle seks kategoriene</h3><p>Du får ikke flytte til 24. desember før du har svart riktig i '+(missing.length===1?'kategorien du mangler':'alle kategoriene du mangler')+'. Annenhver trekning er blant kategoriene du mangler. De øvrige trekningene er blant alle seks. Du mangler:</p><div class="calendar-missing">'+missing.map(i=>'<span>'+escape(icons[i])+' '+escape(categories[i])+'</span>').join('')+'</div><p>Riktig svar gir fortsatt tur. Feil svar gir turen videre. Når siste kategori er samlet, kan du flytte til julaften.</p></section>';
 }
 export function calendarOverview(rows,active,before=null){
  return '<section class="panel calendar-overview"><h3>Alle spillernes desemberdato</h3><div class="calendar-rows">'+rows.map(p=>'<div class="calendar-row '+(p.id===active?'calendar-active':'')+'"><div class="calendar-person"><span class="token">'+escape(p.id)+'</span><div><strong>'+escape(p.name)+'</strong>'+(p.id===active?'<small>Har turen</small>':'')+'</div></div><div class="calendar-score">'+dateStatusMarkup(p,p.id===active?before:null)+'<small>'+p.earned.length+'/6 kategorier'+(atGate(p)?' · Sperret':'')+'</small></div></div>').join('')+'</div></section>';
@@ -30,3 +30,6 @@ export function bonusMoveMarkup(from,to,pending,mode){
  const steps=to-from,attr=mode==='local'?'data-local-move':'data-move-instruction',instruction=moveInstruction(from,to);
  return '<div class="move-banner calendar-bonus"><span>+'+steps+'</span><b '+attr+'="'+escape(instruction)+'">'+escape(pending?'Vent med å flytte brikken til angrefristen er ute.':instruction)+'</b><div class="calendar-target"><small>'+(steps?'MÅLDATO':'BLI STÅENDE')+'</small><strong class="calendar-destination">'+escape(dateLabel(to))+'</strong></div></div>';
 }
+
+export function feedbackAnswerMarkup(q,pending){return q?'<div class="feedback-answer" data-feedback-answer'+(pending?' hidden':'')+'><small>RIKTIG SVAR</small><strong>'+escape(q.answer)+'</strong></div>':'';}
+export function settleFeedbackAnswer(root,pending){for(const el of root.querySelectorAll('[data-feedback-answer]'))el.hidden=pending;}
