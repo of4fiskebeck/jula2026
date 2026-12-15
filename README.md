@@ -34,3 +34,6 @@ Flerspiller har ny julemeny med opprett, bli med, fortsett sist brukte rom, spil
 
 ## Felles design og navigasjon
 Forsiden `/` og `/multi.html` viser samme flerspillermeny. Den tidligere én-mobil-versjonen ligger på `/single.html` og kan åpnes fra hovedmenyen, med eksisterende lokale data bevart. Begge bruker samme header, footer og felles tema i `theme.css`. Én-mobil-versjonen beholder sine tidligere spilleregler. PWA-startadresse beholdes for eksisterende installasjoner.
+
+## QR-invitasjon
+Spillrommet viser en lokal QR-kode som peker til den offentlige Firebase-adressen med romkoden. Den har en hvit stille sone, og ingen tredjepart mottar invitasjonskoden. Mobilens kamera åpner lenken; eksisterende innlogging eller profilregistrering etterfølges av automatisk innmelding. Del-knappen bruker mobilens delingsmeny når tilgjengelig, ellers kopieres lenken. QR-matrisen er sammenlignet med en uavhengig referansematrise. Test skanning og innmelding på faktiske mobiler etter publisering.
