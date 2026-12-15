@@ -3,8 +3,8 @@ export const introSteps=[
  {title:'Først til julaften!',text:'Bruk det fysiske brettet og mobilen sammen. Målet er 24. desember – med alle seks kategoriene samlet.',visual:'welcome'},
  {title:'Din tur: +1 dag',text:'Flytt brikken én dag frem når turen starter. Første gang går du fra Start til 1. desember. Bekreft flyttingen på mobilen.',visual:'move'},
  {title:'Snurr kategorihjulet',text:'Trekk en tilfeldig kategori. Spilleren til høyre for deg leser spørsmålet og registrerer svaret. Med to spillere leser dere for hverandre.',visual:'wheel'},
- {title:'Riktig svar: +2 dager',text:'Vent til angrefristen på 10 sekunder er ute. Flytt til datoen appen viser, og trekk igjen. Du beholder turen – uten et nytt +1-steg.',visual:'right'},
- {title:'Feil svar: neste spiller',text:'Du blir stående på samme dato. Neste spiller flytter én dag frem og trekker kategori. Leseren kan angre et registrert svar i 10 sekunder.',visual:'wrong'},
+ {title:'Riktig svar: +2 dager',text:'Vent til angrefristen på 7 sekunder er ute. Flytt til datoen appen viser, og trekk igjen. Du beholder turen – uten et nytt +1-steg.',visual:'right'},
+ {title:'Feil svar: neste spiller',text:'Du blir stående på samme dato. Neste spiller flytter én dag frem og trekker kategori. Leseren kan angre et registrert svar i 7 sekunder.',visual:'wrong'},
  {title:'Alle seks før julaften',text:'Mangler du kategorier på 23. desember, blir du stående og trekker bare blant dem du mangler. Når den siste er samlet, flytter du til 24. desember og vinner!',visual:'gate'}
 ];
 const icons=['🎄','🌍','📚','🎵','🏆','🔬'];

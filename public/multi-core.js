@@ -8,7 +8,7 @@ export function scoreStats(p){if(!['right','wrong','streak','best'].every(k=>Num
 export function standings(r){const rows=r.order.map(id=>({id,name:r.names[id],pos:r.scores[id].pos,categories:r.scores[id].earned.length,stats:scoreStats(r.scores[id])}));rows.sort((a,b)=>Number(b.id===r.winner)-Number(a.id===r.winner)||b.pos-a.pos||b.categories-a.categories||(b.stats?.right??-1)-(a.stats?.right??-1));let rank=0;return rows.map((p,i)=>{const prev=rows[i-1];if(!prev||prev.id===r.winner||p.pos!==prev.pos||p.categories!==prev.categories||(p.stats?.right??-1)!==(prev.stats?.right??-1))rank=i+1;return {...p,rank}})}
 export const mergeSeen=(...lists)=>[...new Set(lists.flat().filter(x=>typeof x==='string'))];
 export const millis=v=>typeof v==='number'?v:v?.toMillis?.()??0;
-export const undoRemaining=(r,now=Date.now())=>r.phase==='feedback'&&r.feedback?.before&&r.markedAt?Math.max(0,millis(r.markedAt)+10000-now):0;
+export const undoRemaining=(r,now=Date.now())=>r.phase==='feedback'&&r.feedback?.before&&r.markedAt?Math.max(0,millis(r.markedAt)+7000-now):0;
 export function newRoom(uid,name,count,now=Date.now(),seen=[],difficulty='mixed'){
  if(![2,3,4].includes(count)||!validName(name)||!validMode(difficulty))throw Error('Velg antall spillere og navn.');
  const id=ids.includes(name.trim()[0].toUpperCase())?name.trim()[0].toUpperCase():ids[0];

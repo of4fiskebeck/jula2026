@@ -141,13 +141,13 @@ service cloud.firestore {
       function undoValid(old,d) {
         let id = answer(old);
         return old.phase == 'feedback' && ownSeat(old,reader(old))
-          && old.get('markedAt',null) is timestamp && request.time < old.markedAt + duration.value(10,'s')
+          && old.get('markedAt',null) is timestamp && request.time < old.markedAt + duration.value(7,'s')
           && changes(['scores','phase','feedback','round','markedAt','winner','finishedAt'])
           && d.phase == 'question' && d.feedback == null && d.markedAt == null && d.winner == null && d.finishedAt == null
           && d.scores.diff(old.scores).affectedKeys().hasOnly([id]) && d.scores[id] == old.feedback.before;
       }
       function nextValid(old,d) {
-        return old.phase == 'feedback' && ownSeat(old,answer(old)) && (old.get('markedAt',null) == null || request.time >= old.markedAt + duration.value(10,'s')) && changes(['phase','turn','question','category','feedback','round','markedAt']) && d.get('markedAt',null) == null
+        return old.phase == 'feedback' && ownSeat(old,answer(old)) && (old.get('markedAt',null) == null || request.time >= old.markedAt + duration.value(7,'s')) && changes(['phase','turn','question','category','feedback','round','markedAt']) && d.get('markedAt',null) == null
           && d.question == null && d.category == null && d.feedback == null
           && (old.winner != null ? (d.phase == 'finished' && d.turn == old.turn) : (old.feedback.ok ? (d.phase == 'choose' && d.turn == old.turn) : (d.phase == 'move' && d.turn == (old.turn + 1) % old.order.size())));
       }
