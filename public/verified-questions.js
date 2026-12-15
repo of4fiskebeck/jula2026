@@ -9389,18 +9389,19 @@ export const verifiedQuestions = [
   "id": "726",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvem skrev librettoen til den opprinnelige balletten Nøtteknekkeren?",
-  "answer": "Alexandre Dumas",
+  "question": "I hvilken by ble balletten Nøtteknekkeren oppført første gang i 1892?",
+  "answer": "St. Petersburg",
   "options": [
-   "Alexandre Dumas",
-   "Victor Hugo",
-   "Jules Verne",
-   "Émile Zola"
+   "St. Petersburg",
+   "Moskva",
+   "Wien",
+   "Paris"
   ],
   "source": "nutcracker",
-  "locator": "Innledning",
+  "locator": "Innledning – urpremiere i 1892",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "revisionNote": "Replaced potentially disputed librettist attribution; stable ID retained."
  },
  {
   "id": "727",

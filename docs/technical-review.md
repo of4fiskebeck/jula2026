@@ -1,0 +1,14 @@
+# Teknisk revisjon 15.12.2026
+
+## Utført
+- 36 JS-testtilfeller besto i isolert kjøremiljø med testmoduler, herunder de tre nye regresjonstestene for nivå, pause, statistikk og angre. Node CLI og Firestore-emulator er ikke kjørt.
+- Kontrollerte bankens 939 registrerte spørsmål og 82 referanseoppføringer for ID, fire ulike alternativer, fasit i alternativene, kildekobling, kildeplassering og nivåkvoter.
+- 13 tidligere umarkerte kildeoppføringer kontrollert på metadata. Ny fasitkontroll gjelder nye spørsmål og særskilt korrigert spørsmål, ikke alle eldre spørsmål.
+
+## Gjenstår før produksjonsgodkjenning
+- Full individuell fakta-, distraktor- og APA 7-gjennomgang av alle eldre spørsmål; 272 nye spørsmål for målet 1 200.
+- Kjør `npm test` i lokal Node-installasjon og test Firestore-regler i emulator, spesielt autorisasjon, samtidig registrering, pauser, historikk og resultatskriving.
+- Test 2/3/4 enheter, QR-innmelding, gjenopptakelse, tap av nett, appinstallasjon og Google-innlogging på iOS og Android.
+- Mesterskapet er kontobasert og bruker lagrede kamper, ikke en felles familiedatabase; navn kan kollidere og gamle kamper mangler svarstatistikk. Resultater er private, men eieren kan skrive egne resultatdokumenter; ikke egnet som manipulasjonssikker konkurransetavle.
+- Én-mobil-spill bruker lokal lagring; flerspillerhistorikk på konto er ikke samlet med lokal historikk på tvers av spill.
+- Full visuell nettlesertest og live-publisering ikke utført.

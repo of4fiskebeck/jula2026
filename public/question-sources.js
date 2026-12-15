@@ -1,55 +1,81 @@
 export const sources = {
   "jul": {
     "apa": "Stovner, I. L., Lutro, S., & Groth, B. (2025, 10. desember). Jul. I Store norske leksikon.",
-    "url": "https://snl.no/jul"
+    "url": "https://snl.no/jul",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   },
   "tree": {
     "apa": "Stovner, I. L., Skaar, A.-S. S., Lutro, S., Dybdahl, A., & Dalen, L. S. (2026, 17. november). Juletre. I Store norske leksikon.",
-    "url": "https://snl.no/juletre"
+    "url": "https://snl.no/juletre",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   },
   "lucia": {
     "apa": "Skaar, A.-S. S., & Stovner, I. L. (2026, 17. juni). Luciadagen. I Store norske leksikon.",
-    "url": "https://snl.no/luciadagen"
+    "url": "https://snl.no/luciadagen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   },
   "capital": {
     "apa": "WorldData.info. (u.å.). All capitals in the world. Hentet 15. desember 2026 fra",
-    "url": "https://www.worlddata.info/capital-cities.php"
+    "url": "https://www.worlddata.info/capital-cities.php",
+    "italic": "All capitals in the world",
+    "metadataChecked": "2026-12-15"
   },
   "kings": {
-    "apa": "Det norske kongehus. (u.å.). Norges regenter: Kongerekken. Hentet 15. desember 2026 fra",
-    "url": "https://www.kongehuset.no/historie/kongerekken"
+    "apa": "Det norske kongehus. (u.å.). Norges regenter: kongerekken. Hentet 15. desember 2026 fra",
+    "url": "https://www.kongehuset.no/historie/kongerekken",
+    "italic": "Norges regenter: kongerekken",
+    "metadataChecked": "2026-12-15"
   },
   "nobel": {
     "apa": "Iversen, V., & Hovde, K.-O. (2026, 8. oktober). Nobelprisen i litteratur. I Store norske leksikon.",
-    "url": "https://snl.no/Nobelprisen_i_litteratur"
+    "url": "https://snl.no/Nobelprisen_i_litteratur",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   },
   "oscar": {
     "apa": "Academy of Motion Picture Arts and Sciences. (u.å.). The Academy Awards database. Hentet 15. desember 2026 fra",
-    "url": "https://awardsdatabase.oscars.org/search/getresults?query=%7B%22Sort%22%3A%223-Award+Category-Chron%22%2C%22AwardCategory%22%3A%5B%2219%22%5D%2C%22AwardShowNumberFrom%22%3A1%2C%22AwardShowNumberTo%22%3A94%2C%22Search%22%3A30%2C%22IsWinnersOnly%22%3Atrue%7D"
+    "url": "https://awardsdatabase.oscars.org/search/getresults?query=%7B%22Sort%22%3A%223-Award%20Category-Chron%22%2C%22AwardCategory%22%3A%5B%2219%22%5D%2C%22AwardShowNumberFrom%22%3A1%2C%22AwardShowNumberTo%22%3A94%2C%22Search%22%3A30%2C%22IsWinnersOnly%22%3Atrue%7D",
+    "italic": "The Academy Awards database",
+    "metadataChecked": "2026-12-15"
   },
   "euro": {
     "apa": "Røe, K., & Bergan, J. V. (2026, 17. mai). Eurovision Song Contest. I Store norske leksikon.",
-    "url": "https://snl.no/Eurovision_Song_Contest"
+    "url": "https://snl.no/Eurovision_Song_Contest",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   },
   "mgp": {
     "apa": "Bergan, J. V. (2026, 20. juni). Vinnere av Melodi Grand Prix. I Store norske leksikon.",
-    "url": "https://snl.no/Vinnere_av_Melodi_Grand_Prix"
+    "url": "https://snl.no/Vinnere_av_Melodi_Grand_Prix",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   },
   "summer": {
     "apa": "Topend Sports. (u.å.). Host cities of the Olympic Games. Hentet 15. desember 2026 fra",
-    "url": "https://www.topendsports.com/events/summer/hosts/list.htm"
+    "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+    "italic": "Host cities of the Olympic Games",
+    "metadataChecked": "2026-12-15"
   },
   "winter": {
     "apa": "Topend Sports. (u.å.). Winter Olympics host city list. Hentet 15. desember 2026 fra",
-    "url": "https://www.topendsports.com/events/winter/hosts/index.htm"
+    "url": "https://www.topendsports.com/events/winter/hosts/index.htm",
+    "italic": "Winter Olympics host city list",
+    "metadataChecked": "2026-12-15"
   },
   "chem": {
     "apa": "Commission on Isotopic Abundances and Atomic Weights. (u.å.). Standard atomic weights. Hentet 15. desember 2026 fra",
-    "url": "https://ciaaw.org/atomic-weights.htm"
+    "url": "https://ciaaw.org/atomic-weights.htm",
+    "italic": "Standard atomic weights",
+    "metadataChecked": "2026-12-15"
   },
   "planet": {
     "apa": "Barnett, A. (2025, 22. april). Planet sizes and locations in our solar system. NASA Science.",
-    "url": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/"
+    "url": "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
+    "italic": "Planet sizes and locations in our solar system",
+    "metadataChecked": "2026-12-15"
   },
   "advent": {
     "apa": "Stovner, I. L., & Thomassen, M. (2025, 24. februar). advent. I Store norske leksikon.",

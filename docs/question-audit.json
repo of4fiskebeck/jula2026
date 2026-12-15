@@ -51,9 +51,21 @@
     "reserved": 0,
     "metadataCheckedSources": 10,
     "reviewDate": "2026-12-15",
-    "scope": "New questions based on inspected source passages. Earlier questions checked structurally only; full individual factual audit incomplete."
+    "scope": "New questions based on inspected source passages. Earlier questions checked structurally only; full individual factual audit incomplete.",
+    "recheckedOlderSourceMetadata": 13,
+    "revisedQuestionIds": [
+      "726"
+    ]
   },
   "perCategory": 200,
   "perDifficulty": 50,
-  "reserve": 11
+  "reserve": 11,
+  "structuralReview": {
+    "date": "2026-12-15",
+    "questions": 939,
+    "sources": 82,
+    "issues": [],
+    "note": "Structural validation is not an individual factual verification. Source metadata for the 13 initially unmarked sources was checked in this pass; 69 other entries retain prior metadata flags. Question 726 replaced with unambiguous premiere-location question."
+  },
+  "fullIndividualReviewComplete": false
 }
