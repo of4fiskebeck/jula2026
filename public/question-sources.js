@@ -1414,5 +1414,89 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Arkivversjon ikke bekreftet; metadata fra åpnet artikkel."
+  },
+  "berliner17": {
+    "apa": "Høberg, E. N. (2022, 19. desember). Berlinerkranser. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/berlinerkranser",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "smultring17": {
+    "apa": "Høberg, E. N. (2026, 11. mai). Smultring. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/smultring",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "shetland17": {
+    "apa": "Shetland. (2025, 3. september). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Shetland",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "patagonia17": {
+    "apa": "Stølen, K. A., & Svalestuen, G. (2026, 24. februar). Patagonia. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Patagonia",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "undset17": {
+    "apa": "Hamm, C. (2026, 12. mars). Sigrid Undset. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Sigrid_Undset",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "hansa17": {
+    "apa": "Melve, L. (2026, 15. april). Hansaforbundet. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/hansaforbundet",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "clarinet17": {
+    "apa": "Aksdal, B. (2025, 22. februar). Klarinett. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/klarinett",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "verdi17": {
+    "apa": "Andersen, R. J. (2025, 2. juli). Giuseppe Verdi. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Giuseppe_Verdi",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "sudoku17": {
+    "apa": "Sudoku. (2024, 25. november). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/sudoku",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "bridge17": {
+    "apa": "Bryhn, R. (2026, 22. april). Bridge. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/bridge",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "starfish17": {
+    "apa": "Sømme, L. S. (2026, 4. mai). Sjøstjerner. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/sj%C3%B8stjerner",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "earthquake17": {
+    "apa": "Bungum, H., & Fossen, H. (2026, 28. juli). Jordskjelv. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/jordskjelv",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
   }
 };

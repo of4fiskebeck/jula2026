@@ -27429,5 +27429,821 @@ export const verifiedQuestions = [
   "locator": "Systematikk",
   "reviewed": "2026-12-15",
   "reviewBatch": 16
+ },
+ {
+  "id": "1787",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva strøs tradisjonelt over berlinerkransene før steking?",
+  "answer": "Perlesukker",
+  "options": [
+   "Perlesukker",
+   "Kokosmel",
+   "Sesamfrø",
+   "Kanelstang"
+  ],
+  "source": "berliner17",
+  "locator": "Tilberedelse og bruk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1788",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken del av egget brukes både rå og hardkokt i deigen til berlinerkranser?",
+  "answer": "Eggeplommen",
+  "options": [
+   "Eggeplommen",
+   "Eggehviten",
+   "Skallet",
+   "Eggehinnen"
+  ],
+  "source": "berliner17",
+  "locator": "Tilberedelse og bruk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1789",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken type komfyr bidro til utbredelsen av ovnsbakte julekaker mot slutten av 1800-tallet?",
+  "answer": "Støpejernkomfyren",
+  "options": [
+   "Støpejernkomfyren",
+   "Mikrobølgeovnen",
+   "Induksjonskomfyren",
+   "Dampovnen"
+  ],
+  "source": "berliner17",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1790",
+  "category": 0,
+  "difficulty": 3,
+  "question": "På hvilken dag mente man ved en prestegård i Lom omkring 1850 at bakingen ikke ville lykkes?",
+  "answer": "Solvervsdagen",
+  "options": [
+   "Solvervsdagen",
+   "Luciadagen",
+   "Olsok",
+   "Mikkelsmesse"
+  ],
+  "source": "berliner17",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1791",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva kalles den amerikanske varianten av smultringer?",
+  "answer": "Donuts",
+  "options": [
+   "Donuts",
+   "Bagels",
+   "Pretzels",
+   "Muffins"
+  ],
+  "source": "smultring17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1792",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket krydder brukes gjerne som smakstilsetning i tradisjonelle smultringer?",
+  "answer": "Kardemomme",
+  "options": [
+   "Kardemomme",
+   "Dill",
+   "Spisskummen",
+   "Rosmarin"
+  ],
+  "source": "smultring17",
+  "locator": "Tilberedning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1793",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilket hevemiddel brukes i den tradisjonelle smultringdeigen som beskrives i leksikonet?",
+  "answer": "Hjortetakksalt",
+  "options": [
+   "Hjortetakksalt",
+   "Tørrgjær",
+   "Surdeig",
+   "Eggeskallpulver"
+  ],
+  "source": "smultring17",
+  "locator": "Tilberedning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1794",
+  "category": 0,
+  "difficulty": 3,
+  "question": "I hvilket tiår kom smultringmaskinen for flytende røre på markedet ifølge artikkelen?",
+  "answer": "1950-årene",
+  "options": [
+   "1950-årene",
+   "1920-årene",
+   "1970-årene",
+   "1990-årene"
+  ],
+  "source": "smultring17",
+  "locator": "Flytende røre",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1795",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken skotsk øygruppe er kjent for en svært liten hesterase?",
+  "answer": "Shetland",
+  "options": [
+   "Shetland",
+   "Hebridene",
+   "Orknøyene",
+   "Arran"
+  ],
+  "source": "shetland17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1796",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter administrasjonssenteret på Shetland?",
+  "answer": "Lerwick",
+  "options": [
+   "Lerwick",
+   "Kirkwall",
+   "Stornoway",
+   "Oban"
+  ],
+  "source": "shetland17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1797",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken havstrøm bidrar til Shetlands milde maritime klima?",
+  "answer": "Golfstrømmen",
+  "options": [
+   "Golfstrømmen",
+   "Labradorstrømmen",
+   "Benguelastrømmen",
+   "Humboldtstrømmen"
+  ],
+  "source": "shetland17",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1798",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter stedet på Shetland med en stor petroleumsterminal?",
+  "answer": "Sullom Voe",
+  "options": [
+   "Sullom Voe",
+   "Jarlshof",
+   "Voe",
+   "Scalloway"
+  ],
+  "source": "shetland17",
+  "locator": "Næringsliv",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1799",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilke to land deler landskapsregionen Patagonia?",
+  "answer": "Argentina og Chile",
+  "options": [
+   "Argentina og Chile",
+   "Peru og Bolivia",
+   "Brasil og Uruguay",
+   "Colombia og Ecuador"
+  ],
+  "source": "patagonia17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1800",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken fjellkjede preger den vestlige delen av Patagonia?",
+  "answer": "Andesfjellene",
+  "options": [
+   "Andesfjellene",
+   "Atlasfjellene",
+   "Appalachene",
+   "Alpene"
+  ],
+  "source": "patagonia17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1801",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilke istidsavsetninger har demmet opp en rekke innsjøer ved foten av Andesfjellene i Patagonia?",
+  "answer": "Morener",
+  "options": [
+   "Morener",
+   "Korallrev",
+   "Lavasjøer",
+   "Sanddyner"
+  ],
+  "source": "patagonia17",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1802",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter det store skiferfeltet i den argentinske provinsen Neuquén?",
+  "answer": "Vaca Muerta",
+  "options": [
+   "Vaca Muerta",
+   "Forties",
+   "Ghawar",
+   "Ekofisk"
+  ],
+  "source": "patagonia17",
+  "locator": "Næringsliv",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1803",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem skrev den historiske trilogien om Kristin Lavransdatter?",
+  "answer": "Sigrid Undset",
+  "options": [
+   "Sigrid Undset",
+   "Amalie Skram",
+   "Cora Sandel",
+   "Camilla Collett"
+  ],
+  "source": "undset17",
+  "locator": "Biografi; omtale av gjennombruddet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1804",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken dansk by ble Sigrid Undset født?",
+  "answer": "Kalundborg",
+  "options": [
+   "Kalundborg",
+   "Odense",
+   "Aalborg",
+   "Roskilde"
+  ],
+  "source": "undset17",
+  "locator": "Biografi, fødested",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1805",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva heter det andre bindet i trilogien om Kristin Lavransdatter?",
+  "answer": "Husfrue",
+  "options": [
+   "Husfrue",
+   "Kransen",
+   "Korset",
+   "Jenny"
+  ],
+  "source": "undset17",
+  "locator": "Avsnitt om Kristin Lavransdatter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1806",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva heter Sigrid Undsets selvbiografiske fortelling fra 1934?",
+  "answer": "Elleve aar",
+  "options": [
+   "Elleve aar",
+   "Lykkelige dager",
+   "Tilbake til fremtiden",
+   "Fru Marta Oulie"
+  ],
+  "source": "undset17",
+  "locator": "Biografi, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1807",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken norsk by hadde et viktig handelskontor for hanseatene?",
+  "answer": "Bergen",
+  "options": [
+   "Bergen",
+   "Hamar",
+   "Kongsberg",
+   "Tønsberg"
+  ],
+  "source": "hansa17",
+  "locator": "Bergen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1808",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken norsk eksportvare ble i stor grad byttet mot korn gjennom hanseatenes handel?",
+  "answer": "Tørrfisk",
+  "options": [
+   "Tørrfisk",
+   "Kull",
+   "Bomull",
+   "Kaffe"
+  ],
+  "source": "hansa17",
+  "locator": "Bergen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1809",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken by var kjent for saltkildene som Lübeck delvis kontrollerte?",
+  "answer": "Lüneburg",
+  "options": [
+   "Lüneburg",
+   "Kiel",
+   "Rostock",
+   "Potsdam"
+  ],
+  "source": "hansa17",
+  "locator": "Hansaforbundet i Lübeck",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1810",
+  "category": 2,
+  "difficulty": 3,
+  "question": "I hvilket år ble hansakontoret i Brugge formelt grunnlagt?",
+  "answer": "1347",
+  "options": [
+   "1347",
+   "1247",
+   "1447",
+   "1547"
+  ],
+  "source": "hansa17",
+  "locator": "Brugge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1811",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken instrumentgruppe tilhører klarinetten?",
+  "answer": "Treblåsere",
+  "options": [
+   "Treblåsere",
+   "Messingblåsere",
+   "Strengeinstrumenter",
+   "Slagverk"
+  ],
+  "source": "clarinet17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1812",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken eldre instrumenttype ble klarinetten utviklet fra?",
+  "answer": "Chalumeau",
+  "options": [
+   "Chalumeau",
+   "Saksofon",
+   "Flygelhorn",
+   "Sousafon"
+  ],
+  "source": "clarinet17",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1813",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken instrumentmaker regnes som klarinettens oppfinner omkring 1700?",
+  "answer": "Johann Christoph Denner",
+  "options": [
+   "Johann Christoph Denner",
+   "Adolphe Sax",
+   "Antonio Stradivari",
+   "Bartolomeo Cristofori"
+  ],
+  "source": "clarinet17",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1814",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hva kalles klaffesystemet som Auguste Buffet og Hyacinthe Klosé tilpasset klarinetten i 1844?",
+  "answer": "Böhmsystemet",
+  "options": [
+   "Böhmsystemet",
+   "Oehler-systemet",
+   "Albertsystemet",
+   "Ventilsystemet"
+  ],
+  "source": "clarinet17",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1815",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem komponerte operaen Aida?",
+  "answer": "Giuseppe Verdi",
+  "options": [
+   "Giuseppe Verdi",
+   "Giacomo Puccini",
+   "Gioachino Rossini",
+   "Gaetano Donizetti"
+  ],
+  "source": "verdi17",
+  "locator": "Komponist, bonde og mesen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1816",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter operaen av Verdi fra 1851 som har en hoffnarr som tittelfigur?",
+  "answer": "Rigoletto",
+  "options": [
+   "Rigoletto",
+   "Falstaff",
+   "Otello",
+   "Aida"
+  ],
+  "source": "verdi17",
+  "locator": "Komponist, bonde og mesen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1817",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken av Verdis operaer fra 1859 bygger på mordet på Gustav 3. av Sverige?",
+  "answer": "Maskeradeballet",
+  "options": [
+   "Maskeradeballet",
+   "Skjebnens makt",
+   "Trubaduren",
+   "Don Carlos"
+  ],
+  "source": "verdi17",
+  "locator": "Komponist, bonde og mesen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1818",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hva het sangerinnen som Verdi giftet seg med i 1859?",
+  "answer": "Giuseppina Strepponi",
+  "options": [
+   "Giuseppina Strepponi",
+   "Maria Malibran",
+   "Jenny Lind",
+   "Adelina Patti"
+  ],
+  "source": "verdi17",
+  "locator": "Komponist, bonde og mesen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1819",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange ruter har et vanlig sudoku-brett i hver rad?",
+  "answer": "Ni",
+  "options": [
+   "Ni",
+   "Åtte",
+   "Ti",
+   "Tolv"
+  ],
+  "source": "sudoku17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1820",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange ruter er det i hver av de ni små blokkene i en vanlig sudoku?",
+  "answer": "Ni",
+  "options": [
+   "Ni",
+   "Seks",
+   "Åtte",
+   "Tolv"
+  ],
+  "source": "sudoku17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1821",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilket land oppstod sudoku i på 1970-tallet, før spillet ble populært i Japan?",
+  "answer": "USA",
+  "options": [
+   "USA",
+   "Kina",
+   "Frankrike",
+   "India"
+  ],
+  "source": "sudoku17",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1822",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hva betyr det japanske leddet doku i navnet sudoku?",
+  "answer": "Alene",
+  "options": [
+   "Alene",
+   "Sammen",
+   "Telle",
+   "Kvadrat"
+  ],
+  "source": "sudoku17",
+  "locator": "Faktaboks, etymologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1823",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange kort får hver spiller ved utdelingen i bridge?",
+  "answer": "13",
+  "options": [
+   "13",
+   "10",
+   "12",
+   "15"
+  ],
+  "source": "bridge17",
+  "locator": "Oversikt over spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1824",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva kalles spill uten trumf i bridge?",
+  "answer": "Grand",
+  "options": [
+   "Grand",
+   "Slem",
+   "Robber",
+   "Renons"
+  ],
+  "source": "bridge17",
+  "locator": "Oversikt over spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1825",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva kalles en kontrakt på seks trekk som meldes og vinnes i bridge?",
+  "answer": "Lilleslem",
+  "options": [
+   "Lilleslem",
+   "Storeslem",
+   "Utgang",
+   "Delkontrakt"
+  ],
+  "source": "bridge17",
+  "locator": "Regnskapet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1826",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvor mange bonuspoeng gir en vunnet storeslem i faresonen?",
+  "answer": "1500",
+  "options": [
+   "1500",
+   "500",
+   "750",
+   "1000"
+  ],
+  "source": "bridge17",
+  "locator": "Regnskap, bonuspoeng for slem",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1827",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvor mange armer har de fleste sjøstjernearter?",
+  "answer": "Fem",
+  "options": [
+   "Fem",
+   "Tre",
+   "Fire",
+   "Seks"
+  ],
+  "source": "starfish17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1828",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken dyrerekke tilhører sjøstjernene?",
+  "answer": "Pigghuder",
+  "options": [
+   "Pigghuder",
+   "Leddyr",
+   "Bløtdyr",
+   "Nesledyr"
+  ],
+  "source": "starfish17",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1829",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvor sitter de små lysfølsomme øyeflekkene hos sjøstjerner?",
+  "answer": "Ytterst på armene",
+  "options": [
+   "Ytterst på armene",
+   "Midt på oversiden",
+   "Rundt munnen",
+   "Inne i magesekken"
+  ],
+  "source": "starfish17",
+  "locator": "Sanseorganer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1830",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva kalles silplaten som forbinder sjøstjernens vannkanalsystem med overflaten?",
+  "answer": "Madreporplate",
+  "options": [
+   "Madreporplate",
+   "Operculum",
+   "Radula",
+   "Notokord"
+  ],
+  "source": "starfish17",
+  "locator": "Munnen, vannkanalsystemet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1831",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles vibrasjonene i jordskorpen som oppstår ved plutselige brudd i berggrunnen?",
+  "answer": "Jordskjelv",
+  "options": [
+   "Jordskjelv",
+   "Tidevann",
+   "Nordlys",
+   "Jordrotasjon"
+  ],
+  "source": "earthquake17",
+  "locator": "Innledningen og jordskjelvsoner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1832",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilket instrument registrerer bevegelsene under et jordskjelv?",
+  "answer": "Seismograf",
+  "options": [
+   "Seismograf",
+   "Barometer",
+   "Hygrometer",
+   "Anemometer"
+  ],
+  "source": "earthquake17",
+  "locator": "Avsnitt om skalaer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1833",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken skala har i vitenskapelig bruk i stor grad erstattet Richterskalaen?",
+  "answer": "Moment-magnitudeskalaen",
+  "options": [
+   "Moment-magnitudeskalaen",
+   "Beaufortskalaen",
+   "Mohsskalaen",
+   "Kelvinskalaen"
+  ],
+  "source": "earthquake17",
+  "locator": "Avsnitt om skalaer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
+ },
+ {
+  "id": "1834",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Omtrent hvor mange ganger øker frigjort energi ved en økning på én magnitudenhet?",
+  "answer": "32 ganger",
+  "options": [
+   "32 ganger",
+   "2 ganger",
+   "10 ganger",
+   "100 ganger"
+  ],
+  "source": "earthquake17",
+  "locator": "Avsnitt om skalaer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 17
  }
 ];

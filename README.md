@@ -83,3 +83,6 @@ Revisjon 14: 48 nye spørsmål. 1560 aktive, 65 per kategori/nivå, 240 gjenstå
 1000 per kategori og 250 på hvert nivå per kategori. Revisjon 15: 48 nye spørsmål, 1608 aktive, 67 per kategori/nivå; 4392 gjenstår. 12 nye kildeoppføringer. Kildeversjonenes historikk kunne ikke åpnes, så oppdateringsdato fra åpnet artikkel, levende URL og lesedato er dokumentert. Ingen endring i spillmotor eller sikkerhetsregler. Før banken når målet må grensene i spørsmålshistorikken og Firestore testes for 6000 ID-er.
 
 Revisjon 16: 24 nye spørsmål. 1632 aktive, 68 per kategori/nivå, 4368 gjenstår til 6000. Seks nye kildeoppføringer. Firestore har i dag eksplisitt grense på 1944 ID-er i used/history/seen; dette må revideres og emulatortestes før banken passerer grensen. Ingen endring i spillmotor eller Firebase-regler.
+
+## Midlertidig mål: 1940 aktive spørsmål
+Langsiktig mål 6000 beholdes. Revisjon 17: 48 nye, 1680 aktive, 260 gjenstår til delmålet. Historikkgrensen gjelder også gamle ID-er; 1940 aktive er ikke i seg selv garanti for at ingen historikk kan overskride 1944. Ingen endring i sikkerhetsregler. Nye referanser kontrollert mot åpnet tekst; arkivlenker ikke bekreftet.
