@@ -3947,7 +3947,8 @@ export const verifiedQuestions = [
   ],
   "source": "kings",
   "locator": "Kongerekken",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "reserve": true
  },
  {
   "id": "390",
@@ -3963,7 +3964,8 @@ export const verifiedQuestions = [
   ],
   "source": "kings",
   "locator": "Kongerekken",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "reserve": true
  },
  {
   "id": "391",
@@ -8411,7 +8413,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 116",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "reserve": true
  },
  {
   "id": "669",
@@ -8427,7 +8430,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 117",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "reserve": true
  },
  {
   "id": "670",
@@ -9634,7 +9638,8 @@ export const verifiedQuestions = [
   "source": "norhistory",
   "locator": "1645",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "reserve": true
  },
  {
   "id": "741",
@@ -9651,7 +9656,8 @@ export const verifiedQuestions = [
   "source": "norhistory",
   "locator": "1660",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "reserve": true
  },
  {
   "id": "742",
@@ -9668,7 +9674,8 @@ export const verifiedQuestions = [
   "source": "norhistory",
   "locator": "1163",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "reserve": true
  },
  {
   "id": "743",
@@ -9685,7 +9692,8 @@ export const verifiedQuestions = [
   "source": "norhistory",
   "locator": "1152/1153",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "reserve": true
  },
  {
   "id": "744",
@@ -10229,7 +10237,8 @@ export const verifiedQuestions = [
   "source": "norgegeo",
   "locator": "Vann- og landformer",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "reserve": true
  },
  {
   "id": "776",
@@ -10365,7 +10374,8 @@ export const verifiedQuestions = [
   "source": "polar",
   "locator": "Faktaboks: Vitenskapelig navn",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "reserve": true
  },
  {
   "id": "784",
@@ -10416,6 +10426,2149 @@ export const verifiedQuestions = [
   "source": "aurora",
   "locator": "Farge",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "reserve": true
+ },
+ {
+  "id": "787",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva fulgte de vise menn på reisen til Jesusbarnet ifølge Matteusevangeliet?",
+  "answer": "En stjerne",
+  "options": [
+   "En stjerne",
+   "En regnbue",
+   "En komet i en drøm",
+   "En sky"
+  ],
+  "source": "kings3",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "788",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken av disse gavene forbindes med de vise menn?",
+  "answer": "Myrra",
+  "options": [
+   "Myrra",
+   "Sølv",
+   "Kanel",
+   "Silke"
+  ],
+  "source": "kings3",
+  "locator": "Tradisjoner og betydning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "789",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket evangelium forteller om de vise menn fra øst?",
+  "answer": "Matteus",
+  "options": [
+   "Matteus",
+   "Markus",
+   "Lukas",
+   "Johannes"
+  ],
+  "source": "kings3",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "790",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva heter de vise menn ifølge den tradisjonelle navnelisten?",
+  "answer": "Kaspar, Melkior og Baltasar",
+  "options": [
+   "Kaspar, Melkior og Baltasar",
+   "Peter, Paulus og Johannes",
+   "Moses, Aron og Josva",
+   "Abraham, Isak og Jakob"
+  ],
+  "source": "kings3",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "791",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvor mange vise menn oppgir Matteusevangeliet at det var?",
+  "answer": "Antallet er ikke oppgitt",
+  "options": [
+   "Antallet er ikke oppgitt",
+   "Tre",
+   "Fire",
+   "Tolv"
+  ],
+  "source": "kings3",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "792",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Fra hvilket århundre er de tradisjonelle navnene på de vise menn først kjent?",
+  "answer": "500-tallet",
+  "options": [
+   "500-tallet",
+   "100-tallet",
+   "900-tallet",
+   "1200-tallet"
+  ],
+  "source": "kings3",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "793",
+  "category": 0,
+  "difficulty": 3,
+  "question": "I hvilken by ligger relikvieskrinet som ifølge tradisjonen inneholder levningene etter de vise menn?",
+  "answer": "Köln",
+  "options": [
+   "Köln",
+   "Wien",
+   "Praha",
+   "Roma"
+  ],
+  "source": "kings3",
+  "locator": "Tradisjoner og betydning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "794",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken keiser forbindes med overføringen av de angivelige levningene fra Milano i 1164?",
+  "answer": "Fredrik Barbarossa",
+  "options": [
+   "Fredrik Barbarossa",
+   "Karl den store",
+   "Otto I",
+   "Henrik IV"
+  ],
+  "source": "kings3",
+  "locator": "Tradisjoner og betydning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "795",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva heter det norske middelalderteppet med scener fra fortellingen om de vise menn?",
+  "answer": "Høylandteppet",
+  "options": [
+   "Høylandteppet",
+   "Baldisholteppet",
+   "Osebergteppet",
+   "Bayørteppet"
+  ],
+  "source": "kings3",
+  "locator": "De hellige tre konger i kunsten",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "796",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvem skrev Julekveldsvisa?",
+  "answer": "Alf Prøysen",
+  "options": [
+   "Alf Prøysen",
+   "Evert Taube",
+   "Erik Bye",
+   "Bjørnstjerne Bjørnson"
+  ],
+  "source": "songs",
+  "locator": "Folkemusikk og visesang",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "797",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken artist ga ut All I Want for Christmas Is You i 1994?",
+  "answer": "Mariah Carey",
+  "options": [
+   "Mariah Carey",
+   "Madonna",
+   "Céline Dion",
+   "Whitney Houston"
+  ],
+  "source": "songs",
+  "locator": "Populærmusikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "798",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvem skrev teksten til Det lyser i stille grender?",
+  "answer": "Jakob Sande",
+  "options": [
+   "Jakob Sande",
+   "Arne Garborg",
+   "Olav H. Hauge",
+   "Henrik Wergeland"
+  ],
+  "source": "songs",
+  "locator": "Folkemusikk og visesang",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "799",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken norsk artist ga ut Home for Christmas i 2010?",
+  "answer": "Maria Mena",
+  "options": [
+   "Maria Mena",
+   "Sissel Kyrkjebø",
+   "Lene Marlin",
+   "Sigrid"
+  ],
+  "source": "songs",
+  "locator": "Populærmusikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "800",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken sanger ga ut julealbumet Glade jul i 1987?",
+  "answer": "Sissel Kyrkjebø",
+  "options": [
+   "Sissel Kyrkjebø",
+   "Wenche Myhre",
+   "Anita Skorgan",
+   "Benedicte Adrian"
+  ],
+  "source": "songs",
+  "locator": "Julealbum",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "801",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvem står bak julealbumet Vårres jul?",
+  "answer": "Hans Rotmo",
+  "options": [
+   "Hans Rotmo",
+   "Halvdan Sivertsen",
+   "Jan Eggum",
+   "Åge Aleksandersen"
+  ],
+  "source": "songs",
+  "locator": "Julealbum",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "802",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken høytid ble Händels Messias opprinnelig skrevet for?",
+  "answer": "Påske",
+  "options": [
+   "Påske",
+   "Jul",
+   "Pinse",
+   "Allehelgensdag"
+  ],
+  "source": "songs",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "803",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvor mange kantater består Bachs Juleoratorium av?",
+  "answer": "Seks",
+  "options": [
+   "Seks",
+   "Fire",
+   "Åtte",
+   "Tolv"
+  ],
+  "source": "songs",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "804",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvem skrev teksten til Mitt hjerte alltid vanker?",
+  "answer": "Hans Adolph Brorson",
+  "options": [
+   "Hans Adolph Brorson",
+   "Thomas Kingo",
+   "Petter Dass",
+   "N. F. S. Grundtvig"
+  ],
+  "source": "songs",
+  "locator": "Folkemusikk og visesang",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "805",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken biskop skrev adventsalmen Folkefrelser til oss kom på 300-tallet?",
+  "answer": "Ambrosius av Milano",
+  "options": [
+   "Ambrosius av Milano",
+   "Augustin av Hippo",
+   "Nikolaus av Myra",
+   "Gregor den store"
+  ],
+  "source": "songs",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "806",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken norsk pianist ga ut It's Snowing on My Piano i 1997?",
+  "answer": "Bugge Wesseltoft",
+  "options": [
+   "Bugge Wesseltoft",
+   "Ketil Bjørnstad",
+   "Leif Ove Andsnes",
+   "Tord Gustavsen"
+  ],
+  "source": "songs",
+  "locator": "Julealbum",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "807",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken farge forbindes tradisjonelt med advent i kirken?",
+  "answer": "Lilla",
+  "options": [
+   "Lilla",
+   "Oransje",
+   "Turkis",
+   "Rosa"
+  ],
+  "source": "decor",
+  "locator": "Adventsstakene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "808",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva setter mange på graver på julaften?",
+  "answer": "Lys",
+  "options": [
+   "Lys",
+   "Ballonger",
+   "Julegaver",
+   "Flaggstenger"
+  ],
+  "source": "decor",
+  "locator": "Lys på graven",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "809",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilken del av 1800-tallet ble pyntede juletrær vanlige i Norge?",
+  "answer": "Andre halvdel",
+  "options": [
+   "Andre halvdel",
+   "Første tiår",
+   "1820-årene",
+   "1830-årene"
+  ],
+  "source": "decor",
+  "locator": "Juletreet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "810",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva kaltes tradisjonen med å tegne eller skjære geometriske mønstre på vegger til jul?",
+  "answer": "Kroting",
+  "options": [
+   "Kroting",
+   "Rosemaling",
+   "Smiing",
+   "Tæging"
+  ],
+  "source": "decor",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "811",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilket redskap markerer tjuende dag jul på mange primstaver?",
+  "answer": "Sopelime",
+  "options": [
+   "Sopelime",
+   "Hammer",
+   "Ljå",
+   "Saks"
+  ],
+  "source": "decor",
+  "locator": "Avslutningen på julen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "812",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Frem til hvilket år var helligtrekongersdag en offentlig høytidsdag i Norge?",
+  "answer": "1770",
+  "options": [
+   "1770",
+   "1814",
+   "1905",
+   "1537"
+  ],
+  "source": "decor",
+  "locator": "Helligetrekongers lys",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "813",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvem er juleneket først og fremst beregnet på?",
+  "answer": "Fuglene",
+  "options": [
+   "Fuglene",
+   "Kattene",
+   "Hestene",
+   "Sauene"
+  ],
+  "source": "sheaf",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "814",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket av disse ordene er et annet navn på julenek?",
+  "answer": "Kornbånd",
+  "options": [
+   "Kornbånd",
+   "Vedkubbe",
+   "Granris",
+   "Julekrans"
+  ],
+  "source": "sheaf",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "815",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvem malte Norsk juleskik fra 1846, der et julenek er plassert på stabburet?",
+  "answer": "Adolph Tidemand",
+  "options": [
+   "Adolph Tidemand",
+   "Hans Gude",
+   "Christian Krohg",
+   "Erik Werenskiold"
+  ],
+  "source": "sheaf",
+  "locator": "Varsler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "816",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvem skrev om julenek i Norges Naturlige Historie fra 1753?",
+  "answer": "Erik Pontoppidan",
+  "options": [
+   "Erik Pontoppidan",
+   "Eilert Sundt",
+   "Peder Claussøn Friis",
+   "Gerhard Schøning"
+  ],
+  "source": "sheaf",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "817",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva het den norske planteforedleren som bidro til å utvikle moderne julestjerner som potteplanter?",
+  "answer": "Thormod Hegg",
+  "options": [
+   "Thormod Hegg",
+   "Ivar Aasen",
+   "Carl von Linné",
+   "Christian Schou"
+  ],
+  "source": "poinsettia",
+  "locator": "Thormod Hegg",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "818",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva het julestjernesorten Thormod Hegg presenterte i 1967?",
+  "answer": "Annette Hegg",
+  "options": [
+   "Annette Hegg",
+   "Ingrid Hegg",
+   "Sofie Hegg",
+   "Marie Hegg"
+  ],
+  "source": "poinsettia",
+  "locator": "Thormod Hegg",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "819",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva er julestjernens vitenskapelige navn?",
+  "answer": "Euphorbia pulcherrima",
+  "options": [
+   "Euphorbia pulcherrima",
+   "Viscum album",
+   "Ilex aquifolium",
+   "Cyclamen persicum"
+  ],
+  "source": "poinsettia",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "820",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken type mat var tillatt under den katolske førjulsfasten i Norge ifølge leksikonet?",
+  "answer": "Fisk",
+  "options": [
+   "Fisk",
+   "Svinekjøtt",
+   "Lammekjøtt",
+   "Storfe"
+  ],
+  "source": "food",
+  "locator": "Historikk – Faste i advent",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "821",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken landsdel har særlig sterk tradisjon for pinnekjøtt på julaften?",
+  "answer": "Vestlandet",
+  "options": [
+   "Vestlandet",
+   "Østlandet",
+   "Sørlandet",
+   "Svalbard"
+  ],
+  "source": "food",
+  "locator": "Regionale juletradisjoner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "822",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilke områder forbindes med opphavet til fersk juletorsk som tradisjonsmat?",
+  "answer": "Sørlandet og Sør-Vestlandet",
+  "options": [
+   "Sørlandet og Sør-Vestlandet",
+   "Indre Østlandet",
+   "Finnmarksvidda",
+   "Nord-Trøndelag"
+  ],
+  "source": "food",
+  "locator": "Regionale juletradisjoner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "823",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken dato begynte førjulsfasten etter den eldre katolske ordningen omtalt i artikkelen?",
+  "answer": "1. desember",
+  "options": [
+   "1. desember",
+   "11. november",
+   "13. desember",
+   "20. desember"
+  ],
+  "source": "food",
+  "locator": "Historikk – Faste i advent",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "824",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken type innhold dominerer moderne norske julehefter?",
+  "answer": "Tegneserier",
+  "options": [
+   "Tegneserier",
+   "Kart",
+   "Oppskrifter",
+   "Lovtekster"
+  ],
+  "source": "comics",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "825",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken norsk tegneserie ble utviklet fra svenske 91:an Karlsson?",
+  "answer": "Stomperud",
+  "options": [
+   "Stomperud",
+   "Vangsgutane",
+   "Smørbukk",
+   "Tuss og Troll"
+  ],
+  "source": "comics",
+  "locator": "Juleheftene ankommer Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "826",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken av disse nynorske tegneseriene begynte i 1938?",
+  "answer": "Smørbukk",
+  "options": [
+   "Smørbukk",
+   "Vangsgutane",
+   "Tuss og Troll",
+   "Ingeniør Knut Berg på eventyr"
+  ],
+  "source": "comics",
+  "locator": "Juleheftene ankommer Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "827",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva het det tidlige norske illustrerte julebladet som kom ut i 1883?",
+  "answer": "Juleaften",
+  "options": [
+   "Juleaften",
+   "Juleroser",
+   "Joletre",
+   "Jul i Finnmark"
+  ],
+  "source": "comics",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "828",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvem skapte tegneserien Nils og Blåmann?",
+  "answer": "Ivar Mauritz-Hansen",
+  "options": [
+   "Ivar Mauritz-Hansen",
+   "Jan Lunde",
+   "Kjell Aukrust",
+   "Fredrik Stabel"
+  ],
+  "source": "comics",
+  "locator": "Juleheftene ankommer Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "829",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva er det ifølge en kjent juletradisjon lov å gjøre under mistelteinen?",
+  "answer": "Kysse",
+  "options": [
+   "Kysse",
+   "Kaste snøball",
+   "Danse polka",
+   "Pakke inn gaver"
+  ],
+  "source": "mistle",
+  "locator": "Kyssing",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "830",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken farge har mistelteinens modne bær?",
+  "answer": "Hvit",
+  "options": [
+   "Hvit",
+   "Blå",
+   "Svart",
+   "Oransje"
+  ],
+  "source": "mistle",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "831",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Ved hvilken norsk fjord har mistelteinen tradisjonelt sin viktigste utbredelse?",
+  "answer": "Oslofjorden",
+  "options": [
+   "Oslofjorden",
+   "Varangerfjorden",
+   "Sognefjorden",
+   "Trondheimsfjorden"
+  ],
+  "source": "mistle",
+  "locator": "Utbredelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "832",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige navnet på misteltein?",
+  "answer": "Viscum album",
+  "options": [
+   "Viscum album",
+   "Ilex aquifolium",
+   "Hedera helix",
+   "Euphorbia pulcherrima"
+  ],
+  "source": "mistle",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "833",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter Norges største uregulerte innsjø?",
+  "answer": "Femunden",
+  "options": [
+   "Femunden",
+   "Mjøsa",
+   "Røssvatnet",
+   "Tyrifjorden"
+  ],
+  "source": "lakes",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "834",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Røssvatnet?",
+  "answer": "Nordland",
+  "options": [
+   "Nordland",
+   "Troms",
+   "Finnmark",
+   "Innlandet"
+  ],
+  "source": "lakes",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "835",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Tyrifjorden?",
+  "answer": "Buskerud",
+  "options": [
+   "Buskerud",
+   "Telemark",
+   "Vestland",
+   "Trøndelag"
+  ],
+  "source": "lakes",
+  "locator": "Norges største innsjøer – Tyrifjorden",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "836",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Snåsavatnet?",
+  "answer": "Trøndelag",
+  "options": [
+   "Trøndelag",
+   "Nordland",
+   "Agder",
+   "Rogaland"
+  ],
+  "source": "lakes",
+  "locator": "Norges største innsjøer – Snåsavatnet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "837",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilket fylke ligger Randsfjorden?",
+  "answer": "Innlandet",
+  "options": [
+   "Innlandet",
+   "Vestfold",
+   "Østfold",
+   "Troms"
+  ],
+  "source": "lakes",
+  "locator": "Norges største innsjøer – Randsfjorden",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "838",
+  "category": 1,
+  "difficulty": 2,
+  "question": "I hvilket fylke ligger Altevatnet?",
+  "answer": "Troms",
+  "options": [
+   "Troms",
+   "Nordland",
+   "Finnmark",
+   "Trøndelag"
+  ],
+  "source": "lakes",
+  "locator": "Norges største innsjøer – Altevatnet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "839",
+  "category": 1,
+  "difficulty": 2,
+  "question": "I hvilket fylke ligger Møsvatn?",
+  "answer": "Telemark",
+  "options": [
+   "Telemark",
+   "Vestland",
+   "Buskerud",
+   "Agder"
+  ],
+  "source": "lakes",
+  "locator": "Norges største innsjøer – Møsvatn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "840",
+  "category": 1,
+  "difficulty": 2,
+  "question": "I hvilket fylke ligger Iešjávri?",
+  "answer": "Finnmark",
+  "options": [
+   "Finnmark",
+   "Troms",
+   "Nordland",
+   "Innlandet"
+  ],
+  "source": "lakes",
+  "locator": "Norges største innsjøer – Iešjávri",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "841",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilke to fylker ligger Blåsjø i?",
+  "answer": "Rogaland og Agder",
+  "options": [
+   "Rogaland og Agder",
+   "Telemark og Vestland",
+   "Trøndelag og Nordland",
+   "Buskerud og Innlandet"
+  ],
+  "source": "lakes",
+  "locator": "Norges største innsjøer – Blåsjø",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "842",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilke to fylker ligger Øyeren i?",
+  "answer": "Akershus og Østfold",
+  "options": [
+   "Akershus og Østfold",
+   "Vestfold og Telemark",
+   "Buskerud og Innlandet",
+   "Troms og Finnmark"
+  ],
+  "source": "lakes",
+  "locator": "Norges største innsjøer – Øyeren",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "843",
+  "category": 1,
+  "difficulty": 2,
+  "question": "I hvilket fylke ligger innsjøen Nisser?",
+  "answer": "Telemark",
+  "options": [
+   "Telemark",
+   "Nordland",
+   "Rogaland",
+   "Innlandet"
+  ],
+  "source": "lakes",
+  "locator": "Norges største innsjøer – Nisser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "844",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva heter Norges nasjonalsang?",
+  "answer": "Ja, vi elsker dette landet",
+  "options": [
+   "Ja, vi elsker dette landet",
+   "Sønner av Norge",
+   "Norge i rødt, hvitt og blått",
+   "Kongesangen"
+  ],
+  "source": "anthem",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "845",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år ble Ja, vi elsker fremført for første gang?",
+  "answer": "1864",
+  "options": [
+   "1864",
+   "1814",
+   "1905",
+   "1945"
+  ],
+  "source": "anthem",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "846",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem skrev barnesangen Vi ere en Nation vi med?",
+  "answer": "Henrik Wergeland",
+  "options": [
+   "Henrik Wergeland",
+   "Alf Prøysen",
+   "Henrik Ibsen",
+   "Johan Herman Wessel"
+  ],
+  "source": "anthem",
+  "locator": "Andre norske nasjonalsanger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "847",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem skrev teksten til Sønner af Norge?",
+  "answer": "Henrik Anker Bjerregaard",
+  "options": [
+   "Henrik Anker Bjerregaard",
+   "Bjørnstjerne Bjørnson",
+   "Johan Nordahl Brun",
+   "Nordahl Grieg"
+  ],
+  "source": "anthem",
+  "locator": "Andre norske nasjonalsanger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "848",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken komponist skrev melodien til Sønner af Norge?",
+  "answer": "Christian Blom",
+  "options": [
+   "Christian Blom",
+   "Rikard Nordraak",
+   "Edvard Grieg",
+   "Ole Bull"
+  ],
+  "source": "anthem",
+  "locator": "Andre norske nasjonalsanger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "849",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket land var Norge i union med frem til 1814?",
+  "answer": "Danmark",
+  "options": [
+   "Danmark",
+   "Tyskland",
+   "Frankrike",
+   "Island"
+  ],
+  "source": "timeline",
+  "locator": "1905 og 1814",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "850",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket land okkuperte Norge under andre verdenskrig?",
+  "answer": "Tyskland",
+  "options": [
+   "Tyskland",
+   "Italia",
+   "Storbritannia",
+   "Sovjetunionen"
+  ],
+  "source": "timeline",
+  "locator": "1940–1945",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "851",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken internasjonal organisasjon var Norge med på å grunnlegge i 1945?",
+  "answer": "FN",
+  "options": [
+   "FN",
+   "EU",
+   "NATO",
+   "OECD"
+  ],
+  "source": "timeline",
+  "locator": "1945",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "852",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken konge innledet en omfattende kristning av nordmennene mot slutten av 900-tallet?",
+  "answer": "Olav Tryggvason",
+  "options": [
+   "Olav Tryggvason",
+   "Magnus Lagabøte",
+   "Harald Hardråde",
+   "Eirik Blodøks"
+  ],
+  "source": "timeline",
+  "locator": "Slutten av 900-tallet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "853",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år fikk Norge sitt eget universitet?",
+  "answer": "1811",
+  "options": [
+   "1811",
+   "1789",
+   "1850",
+   "1905"
+  ],
+  "source": "timeline",
+  "locator": "1811",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "854",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år ble bilrasjoneringen opphevet i Norge?",
+  "answer": "1960",
+  "options": [
+   "1960",
+   "1945",
+   "1952",
+   "1972"
+  ],
+  "source": "timeline",
+  "locator": "1960",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "855",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem var Norges første kvinnelige statsminister?",
+  "answer": "Gro Harlem Brundtland",
+  "options": [
+   "Gro Harlem Brundtland",
+   "Erna Solberg",
+   "Kåre Willoch",
+   "Kirsti Kolle Grøndahl"
+  ],
+  "source": "timeline",
+  "locator": "1981",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "856",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken stor trygdeordning fikk Norge lov om i 1967?",
+  "answer": "Folketrygden",
+  "options": [
+   "Folketrygden",
+   "Studielånet",
+   "Barnetrygden",
+   "Dagpengeordningen"
+  ],
+  "source": "timeline",
+  "locator": "1967",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "857",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilket år ble obligatorisk konfirmasjon innført i Danmark-Norge?",
+  "answer": "1736",
+  "options": [
+   "1736",
+   "1636",
+   "1836",
+   "1936"
+  ],
+  "source": "timeline",
+  "locator": "1736",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "858",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilket år kom loven om opprettelse av allmueskoler?",
+  "answer": "1739",
+  "options": [
+   "1739",
+   "1639",
+   "1839",
+   "1939"
+  ],
+  "source": "timeline",
+  "locator": "1739",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "859",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilke lover ga grunnlag for kommunalt selvstyre i 1837?",
+  "answer": "Formannskapslovene",
+  "options": [
+   "Formannskapslovene",
+   "Landsloven",
+   "Konventikkelplakaten",
+   "Grunnloven"
+  ],
+  "source": "timeline",
+  "locator": "1837",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "860",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken sak førte til regjeringsskiftet i Norge i 1963?",
+  "answer": "Kings Bay-saken",
+  "options": [
+   "Kings Bay-saken",
+   "Alta-saken",
+   "EF-avstemningen",
+   "Konsulatsaken"
+  ],
+  "source": "timeline",
+  "locator": "1963",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "861",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem innledet sin omfattende legmannsvirksomhet i 1796?",
+  "answer": "Hans Nielsen Hauge",
+  "options": [
+   "Hans Nielsen Hauge",
+   "Hans Egede",
+   "Eilert Sundt",
+   "Johan Nordahl Brun"
+  ],
+  "source": "timeline",
+  "locator": "1796",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "862",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva het Norges første sparebank?",
+  "answer": "Christiania Sparebank",
+  "options": [
+   "Christiania Sparebank",
+   "Bergens Privatbank",
+   "Trondhjems Sparebank",
+   "Drammens Sparebank"
+  ],
+  "source": "timeline",
+  "locator": "1822",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "863",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilket skandinavisk flyselskap ble dannet i 1951?",
+  "answer": "SAS",
+  "options": [
+   "SAS",
+   "Widerøe",
+   "Norwegian",
+   "Braathens"
+  ],
+  "source": "timeline",
+  "locator": "1951",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "864",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvor bred økonomisk sone opprettet Norge i 1977?",
+  "answer": "200 nautiske mil",
+  "options": [
+   "200 nautiske mil",
+   "12 nautiske mil",
+   "50 nautiske mil",
+   "100 nautiske mil"
+  ],
+  "source": "timeline",
+  "locator": "1977",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "865",
+  "category": 3,
+  "difficulty": 0,
+  "question": "I hvilken indisk by ligger hovedsetet for Bollywood?",
+  "answer": "Mumbai",
+  "options": [
+   "Mumbai",
+   "Delhi",
+   "Kolkata",
+   "Chennai"
+  ],
+  "source": "musical",
+  "locator": "Bollywood",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "866",
+  "category": 3,
+  "difficulty": 0,
+  "question": "I hvilken by ligger teatergaten Broadway?",
+  "answer": "New York",
+  "options": [
+   "New York",
+   "Chicago",
+   "Boston",
+   "Los Angeles"
+  ],
+  "source": "musical",
+  "locator": "Teatrale musikaler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "867",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem skapte musikkteateruniverset Kaptein Sabeltann?",
+  "answer": "Terje Formoe",
+  "options": [
+   "Terje Formoe",
+   "Thorbjørn Egner",
+   "Alf Prøysen",
+   "Kjell Aukrust"
+  ],
+  "source": "musical",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "868",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken av disse barnemusikalene er skrevet av Thorbjørn Egner?",
+  "answer": "Folk og røvere i Kardemomme by",
+  "options": [
+   "Folk og røvere i Kardemomme by",
+   "Fyrtøyet",
+   "Which Witch",
+   "Bør Børson jr."
+  ],
+  "source": "musical",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "869",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken regissør sto bak filmen Elvis fra 2022?",
+  "answer": "Baz Luhrmann",
+  "options": [
+   "Baz Luhrmann",
+   "James Cameron",
+   "Steven Spielberg",
+   "Peter Jackson"
+  ],
+  "source": "musical",
+  "locator": "Musikkfilm",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "870",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva het duoen Ingrid Bjørnov og Benedicte Adrian dannet?",
+  "answer": "Dollie de Luxe",
+  "options": [
+   "Dollie de Luxe",
+   "Bobbysocks",
+   "ABBA",
+   "Charmed"
+  ],
+  "source": "musical",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "871",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken operamusikal av Ingrid Bjørnov og Benedicte Adrian hadde urpremiere i London i 1992?",
+  "answer": "Which Witch",
+  "options": [
+   "Which Witch",
+   "Cats",
+   "Evita",
+   "Chess"
+  ],
+  "source": "musical",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "872",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken musikal fra 1943 innledet samarbeidet mellom Richard Rodgers og Oscar Hammerstein II?",
+  "answer": "Oklahoma!",
+  "options": [
+   "Oklahoma!",
+   "Show Boat",
+   "My Fair Lady",
+   "Hair"
+  ],
+  "source": "musical",
+  "locator": "Tidlige scenemusikaler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "873",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem regisserte Walk the Line fra 2005?",
+  "answer": "James Mangold",
+  "options": [
+   "James Mangold",
+   "Baz Luhrmann",
+   "Bryan Singer",
+   "Martin Scorsese"
+  ],
+  "source": "musical",
+  "locator": "Musikkfilm",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "874",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken komponist skrev musikken til Fyrtøyet fra 1960?",
+  "answer": "Bjarne Amdahl",
+  "options": [
+   "Bjarne Amdahl",
+   "Finn Ludt",
+   "Egil Monn-Iversen",
+   "Terje Formoe"
+  ],
+  "source": "musical",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "875",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem komponerte musikken til Trost i taklampa som musikal?",
+  "answer": "Finn Ludt",
+  "options": [
+   "Finn Ludt",
+   "Edvard Grieg",
+   "Kåre Kolberg",
+   "Ole Paus"
+  ],
+  "source": "musical",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "876",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken komponist står bak familiemusikalen Felix' fantastiske orkester?",
+  "answer": "Julian Berntzen",
+  "options": [
+   "Julian Berntzen",
+   "Julian Skar",
+   "Gisle Kverndokk",
+   "Mattias Luppichini"
+  ],
+  "source": "musical",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "877",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken musikal av Gisle Kverndokk og Øystein Wiik fikk sitt norske gjennombrudd ved Det Norske Teatret i 2003?",
+  "answer": "Frendelaus",
+  "options": [
+   "Frendelaus",
+   "Sofies verden",
+   "Vincent van Gogh",
+   "Farlige forbindelser"
+  ],
+  "source": "musical",
+  "locator": "I Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "878",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket herrelandslag har vunnet fem VM-titler i fotball?",
+  "answer": "Brasil",
+  "options": [
+   "Brasil",
+   "Argentina",
+   "Italia",
+   "England"
+  ],
+  "source": "wcmen",
+  "locator": "Antall VM-seiere",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "879",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvem vant fotball-VM for menn i 1966?",
+  "answer": "England",
+  "options": [
+   "England",
+   "Brasil",
+   "Italia",
+   "Spania"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1966",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "880",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvem vant fotball-VM for menn i 2010?",
+  "answer": "Spania",
+  "options": [
+   "Spania",
+   "Nederland",
+   "Brasil",
+   "Tyskland"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 2010",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "881",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilket lag slo Brasil i finalen i fotball-VM i 1998?",
+  "answer": "Frankrike",
+  "options": [
+   "Frankrike",
+   "Italia",
+   "Tyskland",
+   "Argentina"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1998",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "882",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilket land møtte Brasil i finalen i 2002?",
+  "answer": "Tyskland",
+  "options": [
+   "Tyskland",
+   "England",
+   "Frankrike",
+   "Italia"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 2002",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "883",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilket land arrangerte fotball-VM for menn i 1970?",
+  "answer": "Mexico",
+  "options": [
+   "Mexico",
+   "Brasil",
+   "England",
+   "Argentina"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1970",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "884",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvem vant fotball-VM for menn i 1986?",
+  "answer": "Argentina",
+  "options": [
+   "Argentina",
+   "Vest-Tyskland",
+   "Brasil",
+   "Frankrike"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1986",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "885",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilket land møtte Brasil i VM-finalen i 1958?",
+  "answer": "Sverige",
+  "options": [
+   "Sverige",
+   "Sveits",
+   "Ungarn",
+   "England"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1958",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "886",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvem vant herrefinalen i fotball-VM i 1974?",
+  "answer": "Vest-Tyskland",
+  "options": [
+   "Vest-Tyskland",
+   "Nederland",
+   "Argentina",
+   "Italia"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1974",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "887",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilket land tapte VM-finalen for menn i 2006 på straffespark?",
+  "answer": "Frankrike",
+  "options": [
+   "Frankrike",
+   "Tyskland",
+   "Brasil",
+   "Portugal"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 2006",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "888",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble VM-finalen for menn i 1982 spilt?",
+  "answer": "Madrid",
+  "options": [
+   "Madrid",
+   "Barcelona",
+   "Sevilla",
+   "Valencia"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1982",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "889",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvem scoret Spanias vinnermål i VM-finalen i 2010?",
+  "answer": "Andrés Iniesta",
+  "options": [
+   "Andrés Iniesta",
+   "Xavi",
+   "David Villa",
+   "Fernando Torres"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 2010",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "890",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken sveitsisk by ble VM-finalen i 1954 spilt?",
+  "answer": "Bern",
+  "options": [
+   "Bern",
+   "Zürich",
+   "Basel",
+   "Genève"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1954",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "891",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilket landslag tapte mot Brasil i VM-finalen i 1962?",
+  "answer": "Tsjekkoslovakia",
+  "options": [
+   "Tsjekkoslovakia",
+   "Ungarn",
+   "Sverige",
+   "Jugoslavia"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1962",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "892",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvem scoret det eneste målet i VM-finalen i 1990?",
+  "answer": "Andreas Brehme",
+  "options": [
+   "Andreas Brehme",
+   "Lothar Matthäus",
+   "Rudi Völler",
+   "Jürgen Klinsmann"
+  ],
+  "source": "wcmen",
+  "locator": "VM-finaler – 1990",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "893",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket land har vunnet fire VM-titler i kvinnefotball?",
+  "answer": "USA",
+  "options": [
+   "USA",
+   "Tyskland",
+   "Norge",
+   "Japan"
+  ],
+  "source": "wcwomen",
+  "locator": "Antall VM-seiere",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "894",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvem vant fotball-VM for kvinner i 2023?",
+  "answer": "Spania",
+  "options": [
+   "Spania",
+   "England",
+   "USA",
+   "Sverige"
+  ],
+  "source": "wcwomen",
+  "locator": "VM-finaler – 2023",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "895",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilket land vant kvinne-VM i 2011?",
+  "answer": "Japan",
+  "options": [
+   "Japan",
+   "USA",
+   "Tyskland",
+   "Norge"
+  ],
+  "source": "wcwomen",
+  "locator": "VM-finaler – 2011",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "896",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilket lag tapte finalen mot USA i kvinne-VM i 2019?",
+  "answer": "Nederland",
+  "options": [
+   "Nederland",
+   "Frankrike",
+   "England",
+   "Sverige"
+  ],
+  "source": "wcwomen",
+  "locator": "VM-finaler – 2019",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "897",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvem vant kvinne-VM i 2003?",
+  "answer": "Tyskland",
+  "options": [
+   "Tyskland",
+   "Sverige",
+   "USA",
+   "Brasil"
+  ],
+  "source": "wcwomen",
+  "locator": "VM-finaler – 2003",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "898",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilket land ble kvinne-VM arrangert i 2007?",
+  "answer": "Kina",
+  "options": [
+   "Kina",
+   "Japan",
+   "USA",
+   "Canada"
+  ],
+  "source": "wcwomen",
+  "locator": "VM-finaler – 2007",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "899",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken canadisk by ble kvinnefinalen i 2015 spilt?",
+  "answer": "Vancouver",
+  "options": [
+   "Vancouver",
+   "Toronto",
+   "Montréal",
+   "Ottawa"
+  ],
+  "source": "wcwomen",
+  "locator": "VM-finaler – 2015",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "900",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvem scoret Spanias vinnermål i kvinnefinalen i 2023?",
+  "answer": "Olga Carmona",
+  "options": [
+   "Olga Carmona",
+   "Alexia Putellas",
+   "Aitana Bonmatí",
+   "Jennifer Hermoso"
+  ],
+  "source": "wcwomen",
+  "locator": "VM-finaler – 2023",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "901",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilken amerikansk spiller scoret tre mål i kvinnefinalen i 2015?",
+  "answer": "Carli Lloyd",
+  "options": [
+   "Carli Lloyd",
+   "Alex Morgan",
+   "Abby Wambach",
+   "Megan Rapinoe"
+  ],
+  "source": "wcwomen",
+  "locator": "VM-finaler – 2015",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "902",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvor mange knokler har et voksent menneske normalt?",
+  "answer": "206",
+  "options": [
+   "206",
+   "106",
+   "306",
+   "406"
+  ],
+  "source": "skeleton",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "903",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvor i kroppen produseres røde og hvite blodceller ifølge artikkelen?",
+  "answer": "Beinmargen",
+  "options": [
+   "Beinmargen",
+   "Magesekken",
+   "Galleblæren",
+   "Luftrøret"
+  ],
+  "source": "skeleton",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "904",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket mineral er skjelettet kroppens viktigste lager for?",
+  "answer": "Kalsium",
+  "options": [
+   "Kalsium",
+   "Jod",
+   "Natrium",
+   "Kalium"
+  ],
+  "source": "skeleton",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "905",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles et skjelett som ligger utenpå kroppen hos et dyr?",
+  "answer": "Eksoskjelett",
+  "options": [
+   "Eksoskjelett",
+   "Endoskjelett",
+   "Ryggsøyle",
+   "Brystkasse"
+  ],
+  "source": "skeleton",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "906",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det norske navnet på knokkelen som heter femur?",
+  "answer": "Lårbeinet",
+  "options": [
+   "Lårbeinet",
+   "Overarmsbeinet",
+   "Kragebeinet",
+   "Skinnebeinet"
+  ],
+  "source": "skeleton",
+  "locator": "Generell skjelettoversikt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "907",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det norske navnet på clavicula?",
+  "answer": "Kragebeinet",
+  "options": [
+   "Kragebeinet",
+   "Skulderbladet",
+   "Brystbeinet",
+   "Halebeinet"
+  ],
+  "source": "skeleton",
+  "locator": "Generell skjelettoversikt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "908",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter brystbeinet på latin?",
+  "answer": "Sternum",
+  "options": [
+   "Sternum",
+   "Scapula",
+   "Humerus",
+   "Sacrum"
+  ],
+  "source": "skeleton",
+  "locator": "Generell skjelettoversikt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "909",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva er det norske navnet på ulna?",
+  "answer": "Albuebeinet",
+  "options": [
+   "Albuebeinet",
+   "Spolebeinet",
+   "Skinnebeinet",
+   "Leggbeinet"
+  ],
+  "source": "skeleton",
+  "locator": "Generell skjelettoversikt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "910",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter skulderbladet på latin?",
+  "answer": "Scapula",
+  "options": [
+   "Scapula",
+   "Clavicula",
+   "Fibula",
+   "Radius"
+  ],
+  "source": "skeleton",
+  "locator": "Generell skjelettoversikt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "911",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter underkjeven på latin?",
+  "answer": "Mandibula",
+  "options": [
+   "Mandibula",
+   "Calvarium",
+   "Pelvis",
+   "Sternum"
+  ],
+  "source": "skeleton",
+  "locator": "Generell skjelettoversikt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
+ },
+ {
+  "id": "912",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles ledd som bare har liten bevegelse, slik som flere håndrotsledd?",
+  "answer": "Amfiartroser",
+  "options": [
+   "Amfiartroser",
+   "Synapser",
+   "Alveoler",
+   "Kapillarer"
+  ],
+  "source": "skeleton",
+  "locator": "Ledd",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 3
  }
 ];

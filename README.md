@@ -40,3 +40,6 @@ Spillrommet viser en lokal QR-kode som peker til den offentlige Firebase-adresse
 
 ## Spørsmålsbank – revisjon 2
 117 nye spørsmål med direkte kilder, totalt 643 aktive. 14 generelle julereferanser er erstattet av konkrete artikler. Nye referanser viser full nettadresse og kursiv på oppslagsverket eller nettsidetittelen. Kildenes forfattere og oppdateringsdatoer er kontrollert for nye oppslag. Tidligere kildeoppføringer er ikke alle kontrollert på nytt; kildevisningen skiller disse. Spørsmåls-ID-er er bevart for historikken. Ingen fiktive sidetall. Se docs/question-audit.json for omfang.
+
+## Spørsmålsbank – revisjon 3
+Nytt mål: 1200 aktive spørsmål (200 per kategori, 50 per nivå). 126 nye spørsmål basert på åpnet kildetekst og forfatter-/datokontroll. 11 tidligere spørsmål utover nivåkvoten beholdes som reserve med samme ID, men trekkes ikke i nye spill. 758 aktive spørsmål nå. Tidligere kilder er ikke individuelt revidert på nytt. Se docs/question-audit.json.

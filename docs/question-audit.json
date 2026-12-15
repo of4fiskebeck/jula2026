@@ -1,56 +1,59 @@
 {
-  "target": 1800,
-  "verified": 643,
+  "target": 1200,
+  "verified": 769,
   "legacyPending": 144,
   "byCategory": [
     [
-      23,
-      22,
-      19,
-      17
-    ],
-    [
-      22,
-      27,
+      33,
+      32,
       29,
-      51
+      33
     ],
     [
-      8,
-      17,
-      24,
-      56
+      23,
+      31,
+      35,
+      50
     ],
     [
       12,
       24,
+      34,
+      50
+    ],
+    [
+      16,
+      27,
+      39,
+      41
+    ],
+    [
+      19,
+      29,
+      30,
+      26
+    ],
+    [
       35,
-      39
-    ],
-    [
-      14,
-      23,
-      22,
-      21
-    ],
-    [
-      32,
-      24,
-      28,
-      54
+      27,
+      33,
+      50
     ]
   ],
-  "sourceCount": 41,
+  "sourceCount": 56,
   "reviewDate": "2026-12-15",
-  "note": "First batch 526, second batch adds source-backed questions and replaces generic Christmas references. No independent reviewer; difficulty estimates and near-duplicate review remain.",
-  "remaining": 1157,
-  "activeBank": 643,
+  "note": "Target 200 per category, 50 per level. Excess highest-level questions retained as reserve with stable IDs. Difficulty judgement not calibrated. Prior batches not independently reverified.",
+  "remaining": 442,
+  "activeBank": 758,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
-    "added": 117,
-    "correctedReferences": 14,
-    "metadataCheckedSources": 28,
+    "added": 126,
+    "reserved": 11,
+    "metadataCheckedSources": 15,
     "reviewDate": "2026-12-15",
-    "scope": "New questions and 14 previously generic Christmas citations. Older source metadata and answers not individually rechecked in this batch."
-  }
+    "scope": "New batch checked against opened source excerpts and author/date records. Existing entries not individually re-audited."
+  },
+  "perCategory": 200,
+  "perDifficulty": 50,
+  "reserve": 11
 }

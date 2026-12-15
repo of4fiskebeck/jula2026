@@ -218,5 +218,95 @@ export const sources = {
     "url": "https://snl.no/isbj%C3%B8rn",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "kings3": {
+    "apa": "Aasgaard, R., Paus, M., & Dybdahl, A. (2024, 26. november). De hellige tre konger. I Store norske leksikon.",
+    "url": "https://snl.no/de_hellige_tre_konger",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "songs": {
+    "apa": "Ruud, E. (2024, 17. desember). Julesanger. I Store norske leksikon.",
+    "url": "https://snl.no/julesanger",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "decor": {
+    "apa": "Falk, E. (2025, 5. desember). Julepynt. I Store norske leksikon.",
+    "url": "https://snl.no/julepynt",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "sheaf": {
+    "apa": "Stovner, I. L. (2022, 15. desember). Julenek. I Store norske leksikon.",
+    "url": "https://snl.no/julenek",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "poinsettia": {
+    "apa": "Grindeland, J. M. (2024, 26. november). Julestjerne. I Store norske leksikon.",
+    "url": "https://snl.no/julestjerne",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "food": {
+    "apa": "Høberg, E. N. (2025, 3. oktober). Norsk julemat. I Store norske leksikon.",
+    "url": "https://snl.no/norsk_julemat",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "comics": {
+    "apa": "Holen, Ø. (2026, 4. desember). Julehefter. I Store norske leksikon.",
+    "url": "https://snl.no/julehefter",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "mistle": {
+    "apa": "Grindeland, J. M., Jørgensen, M. H., & Næss, E. (2026, 6. november). Misteltein. I Store norske leksikon.",
+    "url": "https://snl.no/misteltein",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "wcmen": {
+    "apa": "Mikkelsen, M. N., & Dokka, Å. G. (2026, 15. oktober). VM-vinnere i fotball (menn). I Store norske leksikon.",
+    "url": "https://snl.no/VM-vinnere_i_fotball_-_menn",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "wcwomen": {
+    "apa": "Dokka, Å. G. (2026, 15. oktober). VM-vinnere i fotball (kvinner). I Store norske leksikon.",
+    "url": "https://snl.no/VM-vinnere_i_fotball_-_kvinner",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "anthem": {
+    "apa": "Arntzen, J. G., & Kydland, A. J. (2025, 14. oktober). Norges nasjonalsang. I Store norske leksikon.",
+    "url": "https://snl.no/Norges_nasjonalsang",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "lakes": {
+    "apa": "Askheim, S., & Halleraker, J. H. (2026, 6. august). Norges største innsjøer. I Store norske leksikon.",
+    "url": "https://snl.no/Norges_st%C3%B8rste_innsj%C3%B8er",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "musical": {
+    "apa": "Larsen, S. E. L., Bikset, L., Andresen, C. B., Emilsen, A.-S. S., & Grøsfjell, S. S. (2025, 30. desember). Musikal. I Store norske leksikon.",
+    "url": "https://snl.no/musikal",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "skeleton": {
+    "apa": "Holck, P. (2026, 11. februar). Skjelettet. I Store medisinske leksikon.",
+    "url": "https://sml.snl.no/skjelettet",
+    "italic": "Store medisinske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "timeline": {
+    "apa": "Oversikt over Norges historie. (2026, 28. august). I Store norske leksikon.",
+    "url": "https://snl.no/Oversikt_over_Norges_historie",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };
