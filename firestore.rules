@@ -116,7 +116,7 @@ service cloud.firestore {
       allow update: if signed() && basic(request.resource.data)
         && (joinValid(resource.data,request.resource.data) || (member(resource.data) &&
           (hostAction(resource.data,request.resource.data) || chooseValid(resource.data,request.resource.data)
-          || scoreValid(resource.data,request.resource.data) || nextValid(resource.data,request.resource.data))));
+          || (resource.data.phase == 'question' && scoreValid(resource.data,request.resource.data)) || nextValid(resource.data,request.resource.data))));
     }
     match /quizUsers/{uid} {
       allow get: if owns(uid);
