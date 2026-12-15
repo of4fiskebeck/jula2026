@@ -99,3 +99,6 @@ Revisjon 22: 68 nye spørsmål. Delmålet på 1940 aktive spørsmål er nådd. 4
 
 ## Digital desemberfremdrift
 Begge spillmoduser viser hver spillers lagrede posisjon som desemberdato. Start er før 1. desember. Turstart og bonus viser nøyaktig måldato, og bonusflytting avventes i angrefristen. Ved 23. desember vises de manglende kategoriene og bare disse kan trekkes; siste kategori åpner 24. desember. Ingen endring i datamodell, forflytningslogikk, spørsmålsbank eller Firestore-regler.
+
+## Privat juleoverraskelse
+Et humoristisk bonusinnslag utenfor spørsmålsbanken kan vises ved første kategoritrekk for en matchende spiller. Ingen poeng, historie eller kategorier endres. Én-mobil-modus lagrer fremdrift i det lokale spillet; flerspillermodus bruker lokal lagring avgrenset til rom og konto, ikke Firestore. Ved enhetsbytte før første ordinære svar kan innslaget gjentas. Redusert bevegelse respekteres.

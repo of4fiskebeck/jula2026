@@ -1,3 +1,4 @@
+import {firstSurpriseEligible,nextSurpriseStage,surpriseMarkup,surpriseStore,surpriseKey} from './surprise.js';
 import {dateLabel,moveInstruction,nextInstruction,dateStatusMarkup,settleCalendar,gateMarkup,calendarOverview,atGate,bonusMoveMarkup} from './calendar-ui.js';
 import {difficultySelect,validMode,modeLabels} from './difficulty.js';
 import {profileStatsMarkup,championshipMarkup} from './statistics-ui.js';
@@ -49,6 +50,10 @@ function menuPage(){
  return '<section class="christmas-home"><p class="home-kicker">VELKOMMEN TIL JULEQUIZEN</p><img class="home-emblem" src="/icons/jula-192.png" width="124" height="124" alt=""><h2>JULA <span>2026</span></h2><p class="home-sub">24 ruter · 6 kategorier · én vinner</p><div class="home-snow" aria-hidden="true">✦</div><p class="home-welcome">Velkommen, '+esc(profile.name)+'!</p><div class="christmas-menu">'+menuItem('menu-create','▶','Opprett nytt spill','Inviter 2–4 deltakere',true)+menuItem('menu-join','↗','Bli med i spill','Bruk invitasjonskode')+(resumeCode?menuItem('resume','↻','Fortsett spill','Åpne sist brukte spillrom'):'')+singleMenuItem()+menuItem('menu-championship','🏆','Julemesterskapet','Se resultater fra juleferien')+menuItem('menu-profile','♙','Min spillerprofil','Navn og tidligere resultater')+menuItem('menu-rules','▤','Spilleregler','Slik spiller dere')+menuItem('menu-settings','⚙','Innstillinger','Lyd og appvisning')+'</div></section>';
 }
 async function loadMenuHistory(){const uid=user?.uid,e=epoch;if(!uid)return;menuHistory=null;menuHistoryError='';render();try{const q=fs.query(fs.collection(db,'quizUsers',uid,'results'),fs.orderBy('finishedAt','desc'));const rows=(await fs.getDocs(q)).docs.map(d=>d.data());if(user?.uid!==uid||epoch!==e)return;menuHistory=rows}catch(err){if(user?.uid!==uid||epoch!==e)return;menuHistoryError='Kunne ikke hente resultater: '+(err.code||err.message)}render()}
+const surpriseProgress=surpriseStore(()=>localStorage);
+function multiSurpriseEligible(){return !!(room&&user&&code&&!busy&&role(room,user.uid)==='answer'&&firstSurpriseEligible(room.names[answerSeat(room)],room.scores[answerSeat(room)],room.phase,room.paused))}
+function multiSurpriseStage(){return room&&user&&code&&role(room,user.uid)==='answer'&&firstSurpriseEligible(room.names[answerSeat(room)],room.scores[answerSeat(room)],room.phase,room.paused)?surpriseProgress.get(surpriseKey(code,user.uid)):''}
+function multiSurpriseAction(action){if(!multiSurpriseEligible())return false;const old=multiSurpriseStage(),next=nextSurpriseStage(old,action);if(next===old||!next)return false;surpriseProgress.set(surpriseKey(code,user.uid),next);render();return true}
 function render(){
  account.innerHTML=user?'<div class="account"><span class="account-name">'+esc(profile?.name||'Google-innlogget')+'</span><div class="account-actions">'+soundControl(true)+'<button class="logout-button" data-a="logout">Logg ut</button></div></div>':'';
  let out='';
@@ -72,6 +77,7 @@ function render(){
  }else if(room.phase==='move'&&r==='answer'){
  const p=room.scores[id],target=Math.min(p.earned.length===6?24:23,p.pos+1),step=target-p.pos;
  out+='<section class="panel feedback-screen"><p class="eyebrow">Din tur · '+name(reader)+' leser</p><div class="move-banner"><span>+'+step+'</span><b>'+(step?moveInstruction(p.pos,target):'Du står på 23. desember')+'</b></div><h2>'+dateLabel(target)+'</h2><p>'+(step?'Fra '+dateLabel(p.pos)+' til '+dateLabel(target)+'. Flytt den fysiske brikken og bekreft.':'Ingen flytting nå.')+'</p>'+(step?'':gateMarkup(p,categories,icons))+'<button class="primary wide" data-a="move" '+(busy?'disabled':'')+'>'+(step?'Jeg har flyttet':'Fortsett til kategorivelgeren')+'</button></section>'+wall(id);
+ }else if(['question','reveal'].includes(multiSurpriseStage())){out+=surpriseMarkup(multiSurpriseStage(),'multi');
  }else if(room.phase==='choose'&&r==='answer'){
  out+='<section class="panel draw-panel"><p class="eyebrow">'+dateLabel(room.scores[id].pos)+' · '+name(reader)+' leser</p><h2>Kategorivelgeren</h2><p>'+(atGate(room.scores[id])?'Trekk blant kategoriene du mangler.':'Hvilken kategori får du denne gangen?')+'</p>'+gateMarkup(room.scores[id],categories,icons)+(eligibleQuestions(room,playableQuestions).repeating?'<p class="muted">Alle tilgjengelige nye spørsmål er brukt. Kategorivelgeren gjenbruker tidligere spørsmål.</p>':'')+'<div class="draw-wheel">'+icons.map((s,i)=>'<span style="--i:'+i+'">'+s+'</span>').join('')+'<b>?</b></div><button class="primary wide draw-button" data-a="draw" '+(busy?'disabled':'')+'>'+(atGate(room.scores[id])?'✦ Trekk manglende kategori':'✦ Trekk kategori')+'</button></section>'+wall(id);
  }else if(room.phase==='question'&&(r==='answer'||r==='read')&&revealing){
@@ -126,6 +132,8 @@ root.addEventListener('input',e=>{if(e.target.id==='profile-name')profileDraft=e
 document.addEventListener('change',e=>{if(e.target.matches('[data-difficulty]')&&validMode(e.target.value))difficulty=e.target.value});
 document.addEventListener('click',async e=>{
  const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.a;
+ if(a==='surprise-reveal'||a==='surprise-finish'){multiSurpriseAction(a==='surprise-reveal'?'reveal':'finish');return}
+ if(a==='draw'&&multiSurpriseEligible()&&multiSurpriseStage()!=='done'){if(!multiSurpriseStage())multiSurpriseAction('draw');return}
  if(a==='sound'){toggleSound();render();return}
  if(a==='menu-home'){menuView='home';error='';render();return}
  if(a?.startsWith('menu-')){menuView=a.slice(5);error='';if(['profile','championship'].includes(menuView))return loadMenuHistory();render();return}
