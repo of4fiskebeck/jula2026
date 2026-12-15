@@ -1,9 +1,9 @@
 import {categories,questions} from './questions.js';
 import {validName} from './results.js';
-import {newRoom,mySeat,answerSeat,readSeat,role,joinRoom,reorder,startRoom,canChoose,chooseQuestion,mark,nextTurn,matchResult} from './multi-core.js';
+import {newRoom,mySeat,answerSeat,readSeat,role,joinRoom,reorder,startRoom,moveOne,drawCategory,mark,nextTurn,matchResult} from './multi-core.js';
 const icons=['🎄','🌍','📚','🎵','🏆','🔬'],root=document.querySelector('#multi'),account=document.querySelector('#account');
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let auth,authApi,fs,live,db,liveDb,user=null,profile=null,code='',room=null,unsub=null,loading=true,busy=false,error='',count=4,showOptions=false,showAnswer=false,viewRound=-1,saved=false,saving=false,saveError='',epoch=0,listenerError='',profileDraft='',joinDraft='',profileFailed=false,pollTimer=null,lastLive=0,pollBusy=false;
+let auth,authApi,fs,live,db,liveDb,user=null,profile=null,code='',room=null,unsub=null,loading=true,busy=false,error='',count=4,showOptions=false,showAnswer=false,viewRound=-1,saved=false,saving=false,saveError='',epoch=0,listenerError='',profileDraft='',joinDraft='',profileFailed=false,pollTimer=null,lastLive=0,pollBusy=false,revealTimer=null,revealRound=-1,revealing=false;
 const params=new URLSearchParams(location.search);
 const validCode=x=>/^[A-F0-9]{16}$/.test(x);
 const normalize=x=>x.toUpperCase().replace(/[^A-F0-9]/g,'');
@@ -12,10 +12,11 @@ const codeKey=()=> 'jula2026-room:'+user.uid;
 const roomRef=c=>fs.doc(db,'quizRooms',c);
 const profileRef=()=>fs.doc(db,'quizUsers',user.uid);
 function setError(e){error=e?.message||String(e);render()}
-function stop(){epoch++;if(unsub)unsub();unsub=null;if(pollTimer)clearInterval(pollTimer);pollTimer=null;lastLive=0;pollBusy=false;room=null;code='';busy=false;saving=false;saved=false;saveError='';listenerError='';showOptions=false;showAnswer=false;viewRound=-1}
-function forget(){joinDraft=code||joinDraft;const url=new URL(location.href);url.searchParams.delete('room');history.replaceState(null,'',url);if(user)try{localStorage.removeItem(codeKey())}catch{};stop();error='';render()}
+function stop(){epoch++;if(revealTimer)clearTimeout(revealTimer);revealTimer=null;revealing=false;revealRound=-1;if(unsub)unsub();unsub=null;if(pollTimer)clearInterval(pollTimer);pollTimer=null;lastLive=0;pollBusy=false;room=null;code='';busy=false;saving=false;saved=false;saveError='';listenerError='';showOptions=false;showAnswer=false;viewRound=-1}
+function forget(){joinDraft=code||joinDraft;const url=new URL(location.href);url.searchParams.delete('room');window.history.replaceState(null,'',url);if(user)try{localStorage.removeItem(codeKey())}catch{};stop();error='';render()}
 function name(id){return esc(room?.names[id]||id)}
 function wall(id){const p=room.scores[id];return '<section class="panel"><div class="room-meta"><h2>'+name(id)+'</h2><span class="token">'+esc(id)+'</span></div><p class="scoreline">'+p.pos+'/24 ruter · '+p.earned.length+'/6 kategorier</p><div class="category-wall">'+categories.map((c,i)=>'<div class="cat-tile '+(p.earned.includes(i)?'collected':'')+'"><span class="symbol">'+icons[i]+'</span><b>'+c+'</b><small>'+(p.earned.includes(i)?'✓ Samlet':'Mangler')+'</small></div>').join('')+'</div></section>'}
+function howTo(){return '<section class="panel rules-mini"><h3>Slik spiller dere</h3><p><b>1.</b> Flytt én rute når turen starter.</p><p><b>2.</b> Trykk på Kategorivelgeren – en kategori trekkes tilfeldig.</p><p><b>3.</b> Riktig svar: flytt to ekstra ruter og trekk igjen. Feil svar: turen går videre.</p><p><b>4.</b> Samle alle seks kategorier for å nå julaften.</p></section>'}
 function lobby(){return '<section class="panel"><p class="eyebrow">Spillrom · '+room.order.length+'/'+room.count+' deltakere</p><h2>Inviter de andre</h2><p>Åpne Jula 2026 på hver mobil og bruk koden under. Alle må logge inn med sin egen Google-konto.</p><div class="room-code">'+esc(code)+'</div><div class="actions"><button data-a="share">Kopier invitasjonslenke</button></div><h3>Sitterekkefølge</h3><p class="muted">Neste i listen sitter til høyre. Brikken tildeles automatisk, helst etter forbokstaven i navnet.</p>'+room.order.map((id,i)=>'<div class="lobby-person"><span class="token">'+id+'</span><strong>'+name(id)+(room.members[id]===user.uid?' (deg)':'')+'</strong>'+(room.host===user.uid?'<button data-move="'+i+':-1" '+(i===0||busy?'disabled':'')+' aria-label="Flytt opp">↑</button><button data-move="'+i+':1" '+(i===room.order.length-1||busy?'disabled':'')+' aria-label="Flytt ned">↓</button>':'')+'</div>').join('')+(room.host===user.uid?'<button class="primary wide" data-a="start" '+(room.order.length!==room.count||busy?'disabled':'')+'>Start julequizen</button>':'<p class="muted">Venter på at verten starter.</p>')+'</section>'}
 function render(){
  account.innerHTML=user?'<div class="account">'+esc(profile?.name||'Google-innlogget')+' <button data-a="logout">Logg ut</button></div>':'';
@@ -27,27 +28,46 @@ function render(){
  else{
  const id=mySeat(room,user.uid),r=role(room,user.uid),ans=answerSeat(room),reader=readSeat(room);
  out='<section class="panel room-meta"><span><b>'+name(id)+'</b> · brikke '+esc(id)+' · rom '+esc(code.slice(0,4))+'…</span><button data-a="leave">Forlat visning</button></section>';
- if(room.phase==='lobby')out+=lobby();
+ if(room.phase==='lobby')out+=lobby()+howTo();
  else if(room.phase==='finished'){
  out+='<section class="panel feedback-screen"><div class="feedback-icon">🏆</div><h2>'+name(room.winner)+' vant!</h2><p>Alle seks kategorier og julaften er nådd.</p><p>'+ (saved?'✓ Spillresultatet er lagret på kontoen din.':saving?'Lagrer resultat …':'Resultatet er ikke bekreftet lagret.')+'</p>'+(saveError?'<p class="room-error">'+esc(saveError)+'</p>':'')+(!saved&&!saving?'<button data-a="save">Prøv å lagre igjen</button>':'')+'</section>'+wall(id);
  }else if(room.phase==='feedback'&&r==='answer'){
- const f=room.feedback,ok=f.ok;
- out+='<section class="panel feedback-screen '+(ok?'feedback-right':'feedback-wrong')+'"><p class="eyebrow">'+name(id)+'</p><div class="feedback-icon">'+(ok?icons[f.category]:'💪')+'</div><h2>'+(ok?'Helt riktig!':'Det var dessverre feil')+'</h2><p><strong>'+(ok?(f.newBadge?'Du samlet '+categories[f.category]+'!':'Bra jobbet – enda et riktig svar!'):'Neste spørsmål er en ny sjanse!')+'</strong></p><p>'+(ok?'Fantastisk innsats! Fortsett slik.':'Stå på – du har fortsatt mange muligheter på veien mot jul.')+'</p><p>'+room.scores[id].pos+'/24 ruter · '+room.scores[id].earned.length+'/6 kategorier</p><button class="primary wide" data-a="next" '+(busy?'disabled':'')+'>Fortsett</button></section>';
+ const f=room.feedback,ok=f.ok,steps=f.steps??(ok?1:0);
+ const moveText=steps===2?'Flytt brikken to ruter frem!':steps===1?'Flytt brikken én rute frem!':'Bli stående på rute 23 til du har alle kategoriene.';
+ out+='<section class="panel feedback-screen '+(ok?'feedback-right':'feedback-wrong')+'"><p class="eyebrow">'+name(id)+'</p><div class="feedback-icon">'+(ok?icons[f.category]:'💪')+'</div><h2>'+(ok?'Helt riktig!':'Ikke helt denne gangen!')+'</h2><p><strong>'+(ok?(f.newBadge?'Du samlet '+categories[f.category]+'!':'Bra jobbet – enda et riktig svar!'):'Neste spørsmål er en ny sjanse!')+'</strong></p>'+(ok?'<div class="move-banner"><span>+'+steps+'</span><b>'+moveText+'</b></div><p>'+(room.winner?'Du har nådd julaften!':'Du beholder turen og får et nytt spørsmål.')+'</p>':'<p>Stå på! Neste gang det er din tur, flytter du én rute frem som vanlig.</p>')+'<p>'+room.scores[id].pos+'/24 ruter · '+room.scores[id].earned.length+'/6 kategorier</p><button class="primary wide" data-a="next" '+(busy?'disabled':'')+'>'+(room.winner?'Se resultatet':ok?'Neste kategoritrekk':'Gi turen videre')+'</button></section>';
+ }else if(room.phase==='move'&&r==='answer'){
+ const p=room.scores[id],target=Math.min(p.earned.length===6?24:23,p.pos+1),step=target-p.pos;
+ out+='<section class="panel feedback-screen"><p class="eyebrow">Din tur · '+name(reader)+' leser</p><div class="move-banner"><span>+'+step+'</span><b>'+(step?'Flytt brikken én rute frem!':'Samle kategoriene du mangler!')+'</b></div><h2>Rute '+target+'</h2><p>'+(step?'Flytt den fysiske brikken først.':'Du må ha alle seks kategoriene før rute 24.')+'</p><button class="primary wide" data-a="move" '+(busy?'disabled':'')+'>'+(step?'Jeg har flyttet':'Fortsett til kategorivelgeren')+'</button></section>'+wall(id);
  }else if(room.phase==='choose'&&r==='answer'){
- out+='<section class="panel"><p class="eyebrow">Din tur · '+name(reader)+' leser</p><h2>Velg kategori</h2><div class="cats">'+categories.map((c,i)=>'<button data-category="'+i+'" '+(!canChoose(room,i)||busy?'disabled':'')+'><b>'+icons[i]+' '+c+'</b><span class="muted">'+(room.scores[id].earned.includes(i)?'✓ Samlet':'Mangler')+'</span></button>').join('')+'</div></section>'+wall(id);
+ out+='<section class="panel draw-panel"><p class="eyebrow">Rute '+room.scores[id].pos+' · '+name(reader)+' leser</p><h2>Kategorivelgeren</h2><p>Hvilken kategori får du denne gangen?</p><div class="draw-wheel">'+icons.map((s,i)=>'<span style="--i:'+i+'">'+s+'</span>').join('')+'<b>?</b></div><button class="primary wide draw-button" data-a="draw" '+(busy?'disabled':'')+'>✦ Trekk kategori</button></section>'+wall(id);
+ }else if(room.phase==='question'&&(r==='answer'||r==='read')&&revealing){
+ out+='<section class="panel reveal-panel"><p class="eyebrow">Kategorivelgeren</p><div class="reveal-orb">'+icons.map((s,i)=>'<span style="--i:'+i+'">'+s+'</span>').join('')+'<b>'+icons[room.category]+'</b></div><h2 class="reveal-label">'+categories[room.category]+'</h2><p class="muted">Gjør deg klar …</p></section>';
  }else if(room.phase==='question'&&(r==='answer'||r==='read')){
  const q=questions.find(q=>q.id===room.question);
  if(!q)out+='<section class="panel">Fant ikke spørsmålet. Oppdater siden.</section>';
  else if(r==='answer')out+='<section class="panel answer-screen"><p class="eyebrow">'+icons[q.category]+' '+categories[q.category]+' · '+name(reader)+' leser</p><div class="big-question">'+esc(q.question)+'</div><p class="muted">Svar muntlig. Leseren registrerer svaret.</p></section>';
  else out+='<section class="panel"><p class="eyebrow">Du leser for '+name(ans)+'</p><p>'+icons[q.category]+' '+categories[q.category]+'</p><div class="reader-question">'+esc(q.question)+'</div><div class="actions"><button data-a="options">'+(showOptions?'Skjul alternativer':'Vis alternativer')+'</button><button data-a="answer">'+(showAnswer?'Skjul fasit':'Vis fasit')+'</button></div>'+(showOptions?'<div class="answers">'+optionsFor(q,room.round).map((o,i)=>'<div class="option">'+String.fromCharCode(65+i)+'. '+esc(o)+'</div>').join('')+'</div>':'')+(showAnswer?'<div class="solution"><strong>Fasit: '+esc(q.answer)+'</strong></div>':'')+'<div class="multi-actions"><button class="primary" data-a="right" '+(busy||!showAnswer?'disabled':'')+'>✓ Riktig</button><button class="red" data-a="wrong" '+(busy||!showAnswer?'disabled':'')+'>✕ Feil</button></div><p class="muted">Vis fasiten før du registrerer svaret. Alternativer og fasit vises bare i leservisningen.</p></section>';
- }else out+='<section class="panel"><p class="eyebrow">'+(room.phase==='feedback'?'Venter på '+name(ans):r==='read'?'Du leser neste spørsmål':name(ans)+' har turen')+'</p><p class="muted">'+(room.phase==='choose'?name(ans)+' velger kategori.':room.phase==='feedback'?'Spilleren ser tilbakemeldingen.':'Spørsmålet er i gang.')+'</p></section>'+wall(id);
+ }else out+='<section class="panel"><p class="eyebrow">'+(room.phase==='feedback'?'Venter på '+name(ans):r==='read'?'Du leser neste spørsmål':name(ans)+' har turen')+'</p><p class="muted">'+(room.phase==='move'?name(ans)+' flytter brikken.':room.phase==='choose'?name(ans)+' trekker kategori.':room.phase==='feedback'?'Spilleren ser tilbakemeldingen.':'Spørsmålet er i gang.')+'</p></section>'+wall(id);
  }
  if(listenerError)out+='<section class="panel room-error">'+esc(listenerError)+' <button data-a="refresh">Koble til på nytt</button></section>';
  if(error)out+='<p class="room-error" role="alert">'+esc(error)+'</p>';
  root.innerHTML=out;
 }
 function optionsFor(q,round){const a=[...q.options];let seed=(round*7919+Number(q.id)*31)>>>0;for(let i=a.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=seed%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
-function accept(data){if(!user)return;if(room){const phaseRank={lobby:0,choose:1,question:2,feedback:3,finished:4};if(data.round<room.round||(data.round===room.round&&((room.phase==='choose'&&data.phase==='feedback'&&data.turn!==room.turn)||(data.turn===room.turn&&phaseRank[data.phase]<phaseRank[room.phase]))))return}if(!mySeat(data,user.uid)){forget();return}room=data;if(viewRound!==room.round){viewRound=room.round;showOptions=false;showAnswer=false}listenerError='';render();if(room.phase==='finished')saveMatch()}
+function accept(data){
+ if(!user)return;
+ if(room&&data.round<room.round)return;
+ if(!mySeat(data,user.uid)){forget();return}
+ if(room&&JSON.stringify(data)===JSON.stringify(room)){if(listenerError){listenerError='';render()}return}
+ room=data;
+ if(viewRound!==room.round){viewRound=room.round;showOptions=false;showAnswer=false}
+ if(room.phase==='question'&&revealRound!==room.round&&(role(room,user.uid)==='answer'||role(room,user.uid)==='read')){
+  revealRound=room.round;revealing=true;if(revealTimer)clearTimeout(revealTimer);
+  const e=epoch,round=room.round;
+  revealTimer=setTimeout(()=>{if(e===epoch&&room?.round===round){revealing=false;render()}},matchMedia('(prefers-reduced-motion: reduce)').matches?300:1900);
+ }else if(room.phase!=='question'){revealing=false;if(revealTimer)clearTimeout(revealTimer);revealTimer=null}
+ listenerError='';render();if(room.phase==='finished')saveMatch()
+}
 function listen(c){
  stop();code=c;try{localStorage.setItem(codeKey(),c)}catch{};const e=epoch;
  lastLive=Date.now();
@@ -70,10 +90,10 @@ root.addEventListener('input',e=>{if(e.target.id==='profile-name')profileDraft=e
 document.addEventListener('click',async e=>{
  const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.a;
  if(b.dataset.count){count=Number(b.dataset.count);render();return}
- if(b.dataset.category!==undefined){const c=Number(b.dataset.category),round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return chooseQuestion(r,user.uid,c,questions)})}
+ if(a==='move'||a==='draw'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return a==='move'?moveOne(r,user.uid):drawCategory(r,user.uid,questions)})}
  if(b.dataset.move){const [i,d]=b.dataset.move.split(':').map(Number);return update(r=>reorder(r,user.uid,i,d))}
  if(a==='start')return update(r=>startRoom(r,user.uid));
- if(a==='right'||a==='wrong'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Spørsmålet er allerede avsluttet.');return mark(r,user.uid,a==='right')})}
+ if(a==='right'||a==='wrong'){if(!showAnswer||revealing)return;const round=room.round;return update(r=>{if(r.round!==round)throw Error('Spørsmålet er allerede avsluttet.');return mark(r,user.uid,a==='right')})}
  if(a==='next'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return nextTurn(r,user.uid)})}
  if(a==='options'){showOptions=!showOptions;render();return}if(a==='answer'){showAnswer=!showAnswer;render();return}
  if(a==='save')return saveMatch();
