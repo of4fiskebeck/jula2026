@@ -1771,5 +1771,96 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "begonia21": {
+    "apa": "Vik, U., & Grindeland, J. M. (2024, 26. november). Juleglede. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/juleglede",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "chimes21": {
+    "apa": "Eiriksson, T., & Holter, S. W. (2024, 26. november). Det kimer nå til julefest. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Det_kimer_n%C3%A5_til_julefest",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "fjordHymn21": {
+    "apa": "Eiriksson, T., & Holter, S. W. (2024, 26. november). Fra fjord og fjære. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Fra_fjord_og_fj%C3%A6re",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "greenland21": {
+    "apa": "Thuesen, N. P., & Pihl, R. (2026, 21. juli). Grønland. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Gr%C3%B8nland",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "agder21": {
+    "apa": "Thorsnæs, G. (2026, 4. mars). Agder. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Agder",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "montessori21": {
+    "apa": "Simensen, A. S. (2025, 22. februar). Maria Montessori. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Maria_Montessori",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "lovelace21": {
+    "apa": "Jackson, I., Dyrhaug, E., & Rossen, E. (2025, 6. august). Ada Lovelace. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Ada_Lovelace",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "bach21": {
+    "apa": "Gaukstad, Ø., Holen, A., & Fretland, J. A. (2024, 25. november). Johann Sebastian Bach. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Johann_Sebastian_Bach",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "parker21": {
+    "apa": "Bergh, J. (2025, 22. februar). Charlie Parker. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Charlie_Parker",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "monopoly21": {
+    "apa": "Bryhn, R. (2025, 22. februar). Monopol (brettspill). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Monopol_-_brettspill",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "paddling21": {
+    "apa": "Askjem, V., Bryhn, R., & Nordal, O. (2024, 25. november). Padling. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/padling",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "gold21": {
+    "apa": "Kofstad, P. K., Pedersen, B., Kaland, T., & Hofstad, K. (2026, 22. juni). Gull. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/gull",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "evap21": {
+    "apa": "Ormestad, H., & Pedersen, B. (2024, 26. november). Fordamping. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/fordamping",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
   }
 };

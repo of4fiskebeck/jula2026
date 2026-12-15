@@ -92,3 +92,5 @@ Revisjon 18: 48 nye spørsmål. 1728 aktive, 72 per kategori/nivå, 212 gjenstå
 Revisjon 19: 48 nye spørsmål. 1776 aktive, 74 per kategori/nivå, 164 gjenstår til midlertidig mål 1940. Nye referanser kontrollert mot åpne artikkelpassasjer; arkivversjoner ikke bekreftet. Ny regresjonstest for delmålets maksimale antall. Ingen endringer i spillmotor eller sikkerhetsregler.
 
 Revisjon 20: 48 nye spørsmål, 1824 aktive, 76 per kategori/nivå. 116 gjenstår til delmålet. 15 kildeoppføringer med kontrollert vist metadata. Eldre ID-er kan fortsatt fylle historikkgrensen. Ingen regelendring.
+
+Revisjon 21: 48 nye spørsmål, 1872 aktive, 78 per kategori/nivå. 68 gjenstår. 13 nye kildeoppføringer. Ingen regelendring.

@@ -30693,5 +30693,821 @@ export const verifiedQuestions = [
   "locator": "Faktaboks, krystallsystem",
   "reviewed": "2026-12-15",
   "reviewBatch": 20
+ },
+ {
+  "id": "1979",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken planteslekt tilhører den tradisjonelle juleplanten juleglede?",
+  "answer": "Begonia",
+  "options": [
+   "Begonia",
+   "Tulipan",
+   "Orkidé",
+   "Geranium"
+  ],
+  "source": "begonia21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1980",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilket land ble juleglede først krysset frem?",
+  "answer": "Frankrike",
+  "options": [
+   "Frankrike",
+   "Nederland",
+   "Danmark",
+   "Norge"
+  ],
+  "source": "begonia21",
+  "locator": "Opprinnelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1981",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket år ble juleglede første gang krysset frem?",
+  "answer": "1891",
+  "options": [
+   "1891",
+   "1791",
+   "1931",
+   "1981"
+  ],
+  "source": "begonia21",
+  "locator": "Opprinnelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1982",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilke to begoniaarter ble krysset for å få juleglede?",
+  "answer": "B. socotrana og B. dregei",
+  "options": [
+   "B. socotrana og B. dregei",
+   "B. rex og B. maculata",
+   "B. bowerae og B. rex",
+   "B. masoniana og B. maculata"
+  ],
+  "source": "begonia21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1983",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilket kirkelig instrument viser ordet kimer til i Det kimer nå til julefest?",
+  "answer": "Kirkeklokker",
+  "options": [
+   "Kirkeklokker",
+   "Orgel",
+   "Trompet",
+   "Harpe"
+  ],
+  "source": "chimes21",
+  "locator": "Teksten",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1984",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvem skrev julesalmen Det kimer nå til julefest i 1817?",
+  "answer": "N. F. S. Grundtvig",
+  "options": [
+   "N. F. S. Grundtvig",
+   "Magnus Brostrup Landstad",
+   "Jakob Sande",
+   "Petter Dass"
+  ],
+  "source": "chimes21",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1985",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvem komponerte melodien til Det kimer nå til julefest i 1850?",
+  "answer": "Carl Christian Nicolai Balle",
+  "options": [
+   "Carl Christian Nicolai Balle",
+   "Ludvig Mathias Lindeman",
+   "Hardenack Otto Conrad Zinck",
+   "Christian Sinding"
+  ],
+  "source": "chimes21",
+  "locator": "Melodien",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1986",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken norsk julesalme ble først trykt i Landstads Jule-Salmer i 1856 og synges vanligvis til melodien På Gud alene?",
+  "answer": "Fra fjord og fjære",
+  "options": [
+   "Fra fjord og fjære",
+   "Deilig er jorden",
+   "Glade jul",
+   "Mitt hjerte alltid vanker"
+  ],
+  "source": "fjordHymn21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1987",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken klimatype preger hele Grønland?",
+  "answer": "Polarklima",
+  "options": [
+   "Polarklima",
+   "Monsunklima",
+   "Tropisk klima",
+   "Middelhavsklima"
+  ],
+  "source": "greenland21",
+  "locator": "Natur og klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1988",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Omtrent hvor stor andel av Grønlands areal er dekket av is hele året?",
+  "answer": "81 prosent",
+  "options": [
+   "81 prosent",
+   "31 prosent",
+   "51 prosent",
+   "99 prosent"
+  ],
+  "source": "greenland21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1989",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter Grønlands høyeste fjell?",
+  "answer": "Gunnbjørns Fjeld",
+  "options": [
+   "Gunnbjørns Fjeld",
+   "Kebnekaise",
+   "Galdhøpiggen",
+   "Mount Logan"
+  ],
+  "source": "greenland21",
+  "locator": "Natur og klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1990",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter det nordligste punktet på Grønland?",
+  "answer": "Kapp Morris Jesup",
+  "options": [
+   "Kapp Morris Jesup",
+   "Kapp Farvel",
+   "Kapp York",
+   "Kapp Verde"
+  ],
+  "source": "greenland21",
+  "locator": "Natur og klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1991",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilke to tidligere fylker ble slått sammen til Agder i 2020?",
+  "answer": "Aust-Agder og Vest-Agder",
+  "options": [
+   "Aust-Agder og Vest-Agder",
+   "Telemark og Vestfold",
+   "Rogaland og Hordaland",
+   "Buskerud og Akershus"
+  ],
+  "source": "agder21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1992",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket treslag er motiv i Agders fylkesvåpen?",
+  "answer": "Eik",
+  "options": [
+   "Eik",
+   "Bjørk",
+   "Furu",
+   "Gran"
+  ],
+  "source": "agder21",
+  "locator": "Namn og fylkesvåpen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1993",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter Agders høyeste fjell?",
+  "answer": "Sæbyggjenuten",
+  "options": [
+   "Sæbyggjenuten",
+   "Gaustatoppen",
+   "Hårteigen",
+   "Hallingskarvet"
+  ],
+  "source": "agder21",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1994",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvem lanserte betegnelsen Sørlandet i 1902?",
+  "answer": "Vilhelm Krag",
+  "options": [
+   "Vilhelm Krag",
+   "Gabriel Scott",
+   "Knut Hamsun",
+   "Hans E. Kinck"
+  ],
+  "source": "agder21",
+  "locator": "Namn og fylkesvåpen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1995",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket land kom pedagogen Maria Montessori fra?",
+  "answer": "Italia",
+  "options": [
+   "Italia",
+   "Frankrike",
+   "Spania",
+   "Tyskland"
+  ],
+  "source": "montessori21",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1996",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket yrke forlot Montessori for å arbeide med pedagogikk?",
+  "answer": "Lege",
+  "options": [
+   "Lege",
+   "Advokat",
+   "Arkitekt",
+   "Journalist"
+  ],
+  "source": "montessori21",
+  "locator": "Pedagogiske studier",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1997",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilken by åpnet Montessoris første Casa dei Bambini i 1907?",
+  "answer": "Roma",
+  "options": [
+   "Roma",
+   "Milano",
+   "Napoli",
+   "Firenze"
+  ],
+  "source": "montessori21",
+  "locator": "Casa dei Bambini",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1998",
+  "category": 2,
+  "difficulty": 3,
+  "question": "I hvilket fag var Maria Montessori professor fra 1904 til 1908?",
+  "answer": "Antropologi",
+  "options": [
+   "Antropologi",
+   "Fysikk",
+   "Økonomi",
+   "Språkvitenskap"
+  ],
+  "source": "montessori21",
+  "locator": "Pedagogiske studier",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "1999",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken britisk matematiker forbindes med tidlig dataprogrammering og har et programmeringsspråk oppkalt etter seg?",
+  "answer": "Ada Lovelace",
+  "options": [
+   "Ada Lovelace",
+   "Mary Shelley",
+   "Jane Austen",
+   "Florence Nightingale"
+  ],
+  "source": "lovelace21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2000",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken britisk dikter var Ada Lovelaces far?",
+  "answer": "Lord Byron",
+  "options": [
+   "Lord Byron",
+   "William Wordsworth",
+   "John Keats",
+   "Robert Burns"
+  ],
+  "source": "lovelace21",
+  "locator": "Biografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2001",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva het Charles Babbages mekaniske datamaskin som Ada Lovelace skrev instruksjoner til?",
+  "answer": "The Analytical Engine",
+  "options": [
+   "The Analytical Engine",
+   "Colossus",
+   "ENIAC",
+   "UNIVAC"
+  ],
+  "source": "lovelace21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2002",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva het matematikeren som ga Ada Lovelace privatundervisning?",
+  "answer": "Augustus De Morgan",
+  "options": [
+   "Augustus De Morgan",
+   "George Boole",
+   "Alan Turing",
+   "Joseph Fourier"
+  ],
+  "source": "lovelace21",
+  "locator": "Biografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2003",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem komponerte de seks Brandenburgerkonsertene?",
+  "answer": "Johann Sebastian Bach",
+  "options": [
+   "Johann Sebastian Bach",
+   "Joseph Haydn",
+   "Antonio Vivaldi",
+   "Georg Philipp Telemann"
+  ],
+  "source": "bach21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2004",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken musikalsk epoke forbindes Johann Sebastian Bach særlig med?",
+  "answer": "Barokken",
+  "options": [
+   "Barokken",
+   "Romantikken",
+   "Impresjonismen",
+   "Modernismen"
+  ],
+  "source": "bach21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2005",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilket Bach-verk fra 1742 består av variasjoner og har navn etter Goldberg?",
+  "answer": "Goldbergvariasjonene",
+  "options": [
+   "Goldbergvariasjonene",
+   "Diabellivariasjonene",
+   "Enigmavariasjonene",
+   "Variasjoner over et tema av Haydn"
+  ],
+  "source": "bach21",
+  "locator": "Hovudverk, Klaver",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2006",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvor mange korte koralforspill består Bachs Orgelbüchlein av ifølge verkslisten?",
+  "answer": "46",
+  "options": [
+   "46",
+   "12",
+   "24",
+   "64"
+  ],
+  "source": "bach21",
+  "locator": "Hovudverk, Orgel",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2007",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken jazzmusiker hadde kallenavnet Bird?",
+  "answer": "Charlie Parker",
+  "options": [
+   "Charlie Parker",
+   "Louis Armstrong",
+   "Duke Ellington",
+   "Count Basie"
+  ],
+  "source": "parker21",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2008",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket instrument var Charlie Parker særlig kjent for å spille?",
+  "answer": "Altsaksofon",
+  "options": [
+   "Altsaksofon",
+   "Trompet",
+   "Piano",
+   "Kontrabass"
+  ],
+  "source": "parker21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2009",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken jazzstil var Charlie Parker og Dizzy Gillespie sentrale i å utvikle?",
+  "answer": "Bebop",
+  "options": [
+   "Bebop",
+   "Ragtime",
+   "Dixieland",
+   "Smooth jazz"
+  ],
+  "source": "parker21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2010",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken norsk jazzmusiker er nevnt som medvirkende på Charlie Parker in Sweden fra 1950?",
+  "answer": "Rowland Greenberg",
+  "options": [
+   "Rowland Greenberg",
+   "Jan Garbarek",
+   "Arild Andersen",
+   "Terje Rypdal"
+  ],
+  "source": "parker21",
+  "locator": "Et utvalg album",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2011",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket brettspill handler om å kjøpe eiendom og kreve leie fra motspillerne?",
+  "answer": "Monopol",
+  "options": [
+   "Monopol",
+   "Ludo",
+   "Yatzy",
+   "Dam"
+  ],
+  "source": "monopoly21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2012",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange terninger kastes vanligvis for å flytte brikken i Monopol?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Én",
+   "Tre",
+   "Fire"
+  ],
+  "source": "monopoly21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2013",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange padlere sitter i en kajakk med betegnelsen K-2?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Én",
+   "Tre",
+   "Fire"
+  ],
+  "source": "paddling21",
+  "locator": "Konkurransebåter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2014",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva skiller åren i konkurransekano fra en vanlig kajakkåre?",
+  "answer": "Den har ett blad",
+  "options": [
+   "Den har ett blad",
+   "Den har tre blader",
+   "Den er uten blad",
+   "Den har fire blader"
+  ],
+  "source": "paddling21",
+  "locator": "Konkurransebåter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2015",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken maksimal lengde oppgis for en K-4-kajakk i leksikonets tabell?",
+  "answer": "11 meter",
+  "options": [
+   "11 meter",
+   "5,2 meter",
+   "6,5 meter",
+   "15 meter"
+  ],
+  "source": "paddling21",
+  "locator": "Konkurransebåter, kajakktabell",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2016",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken stilling har padlerne tradisjonelt i konkurransekano på bane?",
+  "answer": "De står på kne",
+  "options": [
+   "De står på kne",
+   "De ligger på magen",
+   "De står med begge føtter i bunnen",
+   "De ligger på ryggen"
+  ],
+  "source": "paddling21",
+  "locator": "Konkurransebåter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2017",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilken minstevekt oppgir leksikonets tabell for en K-2-kajakk?",
+  "answer": "18 kg",
+  "options": [
+   "18 kg",
+   "12 kg",
+   "30 kg",
+   "45 kg"
+  ],
+  "source": "paddling21",
+  "locator": "Konkurransebåter, kajakktabell",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2018",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilken lengde oppgir leksikonets tabell for en C-4-konkurransekano?",
+  "answer": "9 meter",
+  "options": [
+   "9 meter",
+   "5,2 meter",
+   "6,5 meter",
+   "11 meter"
+  ],
+  "source": "paddling21",
+  "locator": "Konkurransebåter, kanotabell",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2019",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket metall dekker speilene i James Webb-romteleskopet?",
+  "answer": "Gull",
+  "options": [
+   "Gull",
+   "Sølv",
+   "Kobber",
+   "Jern"
+  ],
+  "source": "gold21",
+  "locator": "Vern mot stråling, bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2020",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Fra hvilket latinsk ord kommer det kjemiske symbolet Au?",
+  "answer": "Aurum",
+  "options": [
+   "Aurum",
+   "Argentum",
+   "Ferrum",
+   "Cuprum"
+  ],
+  "source": "gold21",
+  "locator": "Faktaboks, etymologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2021",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva er omtrent massetettheten til rent gull?",
+  "answer": "19,32 g/cm³",
+  "options": [
+   "19,32 g/cm³",
+   "2,65 g/cm³",
+   "7,87 g/cm³",
+   "1,00 g/cm³"
+  ],
+  "source": "gold21",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2022",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilken gullisotop er den eneste stabile?",
+  "answer": "197Au",
+  "options": [
+   "197Au",
+   "195Au",
+   "198Au",
+   "200Au"
+  ],
+  "source": "gold21",
+  "locator": "Isotopar",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2023",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva skjer med en væske når den fordamper?",
+  "answer": "Den går over til gass",
+  "options": [
+   "Den går over til gass",
+   "Den blir alltid fast stoff",
+   "Den blir til plasma",
+   "Den spaltes alltid i grunnstoffer"
+  ],
+  "source": "evap21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2024",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvorfor virker fordamping kjølende når det ikke tilføres energi utenfra?",
+  "answer": "Energien tas fra stoffet som fordamper",
+  "options": [
+   "Energien tas fra stoffet som fordamper",
+   "Væsken produserer ispartikler",
+   "Lufttrykket øker alltid",
+   "Gassen slutter å bevege seg"
+  ],
+  "source": "evap21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2025",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva skjer med kokepunktet til en væske når trykket reduseres?",
+  "answer": "Det synker",
+  "options": [
+   "Det synker",
+   "Det stiger alltid",
+   "Det forblir alltid uendret",
+   "Det blir nøyaktig null"
+  ],
+  "source": "evap21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
+ },
+ {
+  "id": "2026",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva kalles teknikken der redusert trykk brukes til å skille stoffer som kan ødelegges ved vanlig koking?",
+  "answer": "Vakuumdestillasjon",
+  "options": [
+   "Vakuumdestillasjon",
+   "Krystallisering",
+   "Filtrering",
+   "Sentrifugering"
+  ],
+  "source": "evap21",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 21
  }
 ];
