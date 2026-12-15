@@ -1,0 +1,8418 @@
+export const verifiedQuestions = [
+ {
+  "id": "144",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken dato er julaften i Norge?",
+  "answer": "24. desember",
+  "options": [
+   "24. desember",
+   "23. desember",
+   "25. desember",
+   "26. desember"
+  ],
+  "source": "jul",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "145",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken begivenhet minnes kristne i julen?",
+  "answer": "Jesu fødsel",
+  "options": [
+   "Jesu fødsel",
+   "Jesu dåp",
+   "Jesu himmelfart",
+   "Pinse"
+  ],
+  "source": "jul",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "146",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken dato er første juledag?",
+  "answer": "25. desember",
+  "options": [
+   "25. desember",
+   "24. desember",
+   "26. desember",
+   "31. desember"
+  ],
+  "source": "jul",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "147",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilket århundre ble mange av dagens juletradisjoner vanlige?",
+  "answer": "1800-tallet",
+  "options": [
+   "1800-tallet",
+   "1500-tallet",
+   "1600-tallet",
+   "1900-tallet"
+  ],
+  "source": "jul",
+  "locator": "Juletradisjoner",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "148",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Når åpnes julegavene vanligvis i Norden?",
+  "answer": "Om kvelden på julaften",
+  "options": [
+   "Om kvelden på julaften",
+   "Om morgenen 1. januar",
+   "På luciadagen",
+   "På første søndag i advent"
+  ],
+  "source": "jul",
+  "locator": "Juletradisjoner",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "149",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Fra hvilket århundre er den tyske juletreskikken kjent?",
+  "answer": "1500-tallet",
+  "options": [
+   "1500-tallet",
+   "1200-tallet",
+   "1700-tallet",
+   "1900-tallet"
+  ],
+  "source": "jul",
+  "locator": "Juletradisjoner",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "150",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken norrøn form ligger bak ordet jul?",
+  "answer": "jól",
+  "options": [
+   "jól",
+   "jarn",
+   "vetr",
+   "sumar"
+  ],
+  "source": "jul",
+  "locator": "Faktaboks: Etymologi",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "151",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken britisk avis publiserte illustrasjonen av Victoria og Albert ved juletreet i 1848?",
+  "answer": "Illustrated London News",
+  "options": [
+   "Illustrated London News",
+   "The Guardian",
+   "The Times Literary Supplement",
+   "Daily Telegraph"
+  ],
+  "source": "jul",
+  "locator": "Juletradisjoner",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "152",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva er vanlig å sette øverst i juletreet i dag?",
+  "answer": "En stjerne",
+  "options": [
+   "En stjerne",
+   "En klokke",
+   "En kurv",
+   "En krans"
+  ],
+  "source": "tree",
+  "locator": "Juletrepynt",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "153",
+  "category": 0,
+  "difficulty": 0,
+  "question": "På hvilken dato er tjuende dag jul?",
+  "answer": "13. januar",
+  "options": [
+   "13. januar",
+   "6. januar",
+   "1. januar",
+   "20. januar"
+  ],
+  "source": "tree",
+  "locator": "Å ta ned juletreet",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "154",
+  "category": 0,
+  "difficulty": 1,
+  "question": "På hvilket torg i London står julegranen fra Oslo?",
+  "answer": "Trafalgar Square",
+  "options": [
+   "Trafalgar Square",
+   "Leicester Square",
+   "Piccadilly Circus",
+   "Parliament Square"
+  ],
+  "source": "tree",
+  "locator": "Offentlige juletrær",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "155",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken dato er trettende dag jul?",
+  "answer": "6. januar",
+  "options": [
+   "6. januar",
+   "13. januar",
+   "3. januar",
+   "10. januar"
+  ],
+  "source": "tree",
+  "locator": "Å ta ned juletreet",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "156",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Siden hvilket år har Oslo sendt en julegran til London?",
+  "answer": "1947",
+  "options": [
+   "1947",
+   "1945",
+   "1952",
+   "1960"
+  ],
+  "source": "tree",
+  "locator": "Offentlige juletrær",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "157",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilken amerikansk by ble et moderne offentlig utendørs juletre satt opp i 1912?",
+  "answer": "New York",
+  "options": [
+   "New York",
+   "Boston",
+   "Chicago",
+   "Philadelphia"
+  ],
+  "source": "tree",
+  "locator": "Offentlige juletrær",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "158",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken dansk dikter beskrev skikken med å gå rundt juletreet i 1818?",
+  "answer": "Bernhard Severin Ingemann",
+  "options": [
+   "Bernhard Severin Ingemann",
+   "Adam Oehlenschläger",
+   "H.C. Andersen",
+   "N.F.S. Grundtvig"
+  ],
+  "source": "tree",
+  "locator": "Å gå rundt juletreet",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "159",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva kalles den trearmede lysestaken som tidligere kunne stå på toppen av treet?",
+  "answer": "Trekongelys",
+  "options": [
+   "Trekongelys",
+   "Adventsstake",
+   "Primstav",
+   "Julekrone"
+  ],
+  "source": "tree",
+  "locator": "Juletrepynt",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "160",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken organisasjon overtok julegrantradisjonen på Universitetsplassen i Oslo i 1919?",
+  "answer": "Frelsesarmeen",
+  "options": [
+   "Frelsesarmeen",
+   "Røde Kors",
+   "Norsk Folkehjelp",
+   "Kirkens Nødhjelp"
+  ],
+  "source": "tree",
+  "locator": "Offentlige juletrær",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "161",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken måned feires luciadagen?",
+  "answer": "Desember",
+  "options": [
+   "Desember",
+   "November",
+   "Januar",
+   "Februar"
+  ],
+  "source": "lucia",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "162",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva heter bakverket som særlig forbindes med luciadagen?",
+  "answer": "Lussekatter",
+  "options": [
+   "Lussekatter",
+   "Krumkaker",
+   "Goro",
+   "Berlinerkranser"
+  ],
+  "source": "lucia",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "163",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilket land oppstod den moderne luciafeiringen på 1920-tallet?",
+  "answer": "Sverige",
+  "options": [
+   "Sverige",
+   "Danmark",
+   "Italia",
+   "Norge"
+  ],
+  "source": "lucia",
+  "locator": "Bakgrunn for luciafeiringen",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "164",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken by skal helgenen Lucia ha kommet fra ifølge legenden?",
+  "answer": "Siracusa",
+  "options": [
+   "Siracusa",
+   "Napoli",
+   "Firenze",
+   "Verona"
+  ],
+  "source": "lucia",
+  "locator": "Den hellige Lucia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "165",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva heter skikkelsen fra nordisk folketro som forbindes med lussinatten?",
+  "answer": "Lussi",
+  "options": [
+   "Lussi",
+   "Huldra",
+   "Nøkken",
+   "Draugen"
+  ],
+  "source": "lucia",
+  "locator": "Bakgrunn for luciafeiringen",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "166",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken romersk keiser regjerte da Lucia ifølge legenden ble drept i 303?",
+  "answer": "Diokletian",
+  "options": [
+   "Diokletian",
+   "Augustus",
+   "Nero",
+   "Trajan"
+  ],
+  "source": "lucia",
+  "locator": "Den hellige Lucia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "167",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvem malte den svenske akvarellen Lucedagen på Koberg fra 1848?",
+  "answer": "Fritz von Dardel",
+  "options": [
+   "Fritz von Dardel",
+   "Carl Larsson",
+   "Anders Zorn",
+   "Bruno Liljefors"
+  ],
+  "source": "lucia",
+  "locator": "Moderne luciafeiring",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "168",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvor mange luker har en vanlig julekalender?",
+  "answer": "24",
+  "options": [
+   "24",
+   "12",
+   "25",
+   "31"
+  ],
+  "source": "xmas",
+  "locator": "Julekalender",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "169",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken nøtt brukes i marsipan?",
+  "answer": "Mandel",
+  "options": [
+   "Mandel",
+   "Hasselnøtt",
+   "Valnøtt",
+   "Pistasj"
+  ],
+  "source": "xmas",
+  "locator": "Marsipan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "170",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilket dyr kommer pinnekjøtt fra?",
+  "answer": "Sau",
+  "options": [
+   "Sau",
+   "Gris",
+   "Storfe",
+   "Hjort"
+  ],
+  "source": "xmas",
+  "locator": "Pinnekjøtt",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "171",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilket krydder gir lussekatter gul farge?",
+  "answer": "Safran",
+  "options": [
+   "Safran",
+   "Kanel",
+   "Nellik",
+   "Pepper"
+  ],
+  "source": "xmas",
+  "locator": "Lussekatter",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "172",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket evangelium inneholder fortellingen som vanligvis kalles juleevangeliet?",
+  "answer": "Lukas",
+  "options": [
+   "Lukas",
+   "Markus",
+   "Johannes",
+   "Apostlenes gjerninger"
+  ],
+  "source": "xmas",
+  "locator": "Juleevangeliet",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "173",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvor mange slag julekaker skulle man tradisjonelt bake?",
+  "answer": "Sju",
+  "options": [
+   "Sju",
+   "Tre",
+   "Fem",
+   "Tolv"
+  ],
+  "source": "xmas",
+  "locator": "Julekaker",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "174",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Fra hvilket år er den østtysk-tsjekkoslovakiske filmen Tre nøtter til Askepott?",
+  "answer": "1973",
+  "options": [
+   "1973",
+   "1963",
+   "1983",
+   "1993"
+  ],
+  "source": "xmas",
+  "locator": "Tre nøtter til Askepott",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "175",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvem skrev teaterstykket Reisen til julestjernen?",
+  "answer": "Sverre Brandt",
+  "options": [
+   "Sverre Brandt",
+   "Henrik Ibsen",
+   "Alf Prøysen",
+   "Thorbjørn Egner"
+  ],
+  "source": "xmas",
+  "locator": "Reisen til julestjernen",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "176",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvem grunnla Sølvguttene i 1940?",
+  "answer": "Torstein Grythe",
+  "options": [
+   "Torstein Grythe",
+   "Egil Hovland",
+   "Knut Nystedt",
+   "Arne Nordheim"
+  ],
+  "source": "xmas",
+  "locator": "Sølvguttene",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "177",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Fra hvilket år er den norske filmen Tante Pose?",
+  "answer": "1940",
+  "options": [
+   "1940",
+   "1930",
+   "1950",
+   "1960"
+  ],
+  "source": "xmas",
+  "locator": "Tante Pose",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "178",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva består sukat hovedsakelig av?",
+  "answer": "Syltet sitrusskall",
+  "options": [
+   "Syltet sitrusskall",
+   "Tørket eple",
+   "Knuste mandler",
+   "Kandisert ingefær"
+  ],
+  "source": "xmas",
+  "locator": "Sukat",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "179",
+  "category": 0,
+  "difficulty": 3,
+  "question": "I hvilket år stammer originalstykket Reisen til julestjernen fra?",
+  "answer": "1924",
+  "options": [
+   "1924",
+   "1914",
+   "1934",
+   "1944"
+  ],
+  "source": "xmas",
+  "locator": "Reisen til julestjernen",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "180",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken forfatter skrev eventyret som balletten Nøtteknekkeren bygger løselig på?",
+  "answer": "E. T. A. Hoffmann",
+  "options": [
+   "E. T. A. Hoffmann",
+   "Brødrene Grimm",
+   "Charles Perrault",
+   "H.C. Andersen"
+  ],
+  "source": "xmas",
+  "locator": "Nøtteknekkeren",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "181",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilket dyr er konge i tittelen på eventyret Nøtteknekkeren bygger på?",
+  "answer": "Mus",
+  "options": [
+   "Mus",
+   "Rotte",
+   "Katt",
+   "Rev"
+  ],
+  "source": "xmas",
+  "locator": "Nøtteknekkeren",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "182",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Norge?",
+  "answer": "Oslo",
+  "options": [
+   "Oslo",
+   "Stockholm",
+   "København",
+   "Helsingfors"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Norge",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "183",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Sverige?",
+  "answer": "Stockholm",
+  "options": [
+   "Stockholm",
+   "Paris",
+   "Berlin",
+   "Roma"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Sverige",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "184",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Danmark?",
+  "answer": "København",
+  "options": [
+   "København",
+   "Madrid",
+   "London",
+   "Athen"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Danmark",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "185",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Finland?",
+  "answer": "Helsingfors",
+  "options": [
+   "Helsingfors",
+   "Reykjavík",
+   "Tokyo",
+   "Canberra"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Finland",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "186",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Frankrike?",
+  "answer": "Paris",
+  "options": [
+   "Paris",
+   "Ottawa",
+   "Washington, D.C.",
+   "Lisboa"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Frankrike",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "187",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Tyskland?",
+  "answer": "Berlin",
+  "options": [
+   "Berlin",
+   "Dublin",
+   "Brussel",
+   "Wien"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Tyskland",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "188",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Italia?",
+  "answer": "Roma",
+  "options": [
+   "Roma",
+   "Warszawa",
+   "Praha",
+   "Budapest"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Italia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "189",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Spania?",
+  "answer": "Madrid",
+  "options": [
+   "Madrid",
+   "București",
+   "Kyiv",
+   "Amsterdam"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Spania",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "190",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Storbritannia?",
+  "answer": "London",
+  "options": [
+   "London",
+   "Tallinn",
+   "Riga",
+   "Sofia"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Storbritannia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "191",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Hellas?",
+  "answer": "Athen",
+  "options": [
+   "Athen",
+   "Zagreb",
+   "Beograd",
+   "Bangkok"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Hellas",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "192",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Island?",
+  "answer": "Reykjavík",
+  "options": [
+   "Reykjavík",
+   "Seoul",
+   "Hanoi",
+   "Brasília"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Island",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "193",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Japan?",
+  "answer": "Tokyo",
+  "options": [
+   "Tokyo",
+   "Havanna",
+   "Santiago",
+   "Bogotá"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Japan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "194",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Australia?",
+  "answer": "Canberra",
+  "options": [
+   "Canberra",
+   "Kairo",
+   "Nairobi",
+   "Rabat"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Australia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "195",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Canada?",
+  "answer": "Ottawa",
+  "options": [
+   "Ottawa",
+   "Bratislava",
+   "Ljubljana",
+   "Tirana"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Canada",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "196",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i USA?",
+  "answer": "Washington, D.C.",
+  "options": [
+   "Washington, D.C.",
+   "Podgorica",
+   "Skopje",
+   "Chișinău"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – USA",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "197",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Portugal?",
+  "answer": "Lisboa",
+  "options": [
+   "Lisboa",
+   "Sarajevo",
+   "Jerevan",
+   "Baku"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Portugal",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "198",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Irland?",
+  "answer": "Dublin",
+  "options": [
+   "Dublin",
+   "Astana",
+   "Tasjkent",
+   "Dhaka"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Irland",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "199",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er hovedstaden i Belgia?",
+  "answer": "Brussel",
+  "options": [
+   "Brussel",
+   "Amman",
+   "Beirut",
+   "Quito"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Belgia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "200",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Østerrike?",
+  "answer": "Wien",
+  "options": [
+   "Wien",
+   "Montevideo",
+   "Caracas",
+   "San José"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Østerrike",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "201",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Polen?",
+  "answer": "Warszawa",
+  "options": [
+   "Warszawa",
+   "Addis Abeba",
+   "Abuja",
+   "Accra"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Polen",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "202",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Tsjekkia?",
+  "answer": "Praha",
+  "options": [
+   "Praha",
+   "Dakar",
+   "Dodoma",
+   "Kampala"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Tsjekkia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "203",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Ungarn?",
+  "answer": "Budapest",
+  "options": [
+   "Budapest",
+   "Lusaka",
+   "Harare",
+   "Thimphu"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Ungarn",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "204",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Romania?",
+  "answer": "București",
+  "options": [
+   "București",
+   "Bandar Seri Begawan",
+   "Bisjkek",
+   "Dusjanbe"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Romania",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "205",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Ukraina?",
+  "answer": "Kyiv",
+  "options": [
+   "Kyiv",
+   "Asjkhabad",
+   "Vientiane",
+   "Malé"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Ukraina",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "206",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Nederland?",
+  "answer": "Amsterdam",
+  "options": [
+   "Amsterdam",
+   "Manama",
+   "Porto-Novo",
+   "Ouagadougou"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Nederland",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "207",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Estland?",
+  "answer": "Tallinn",
+  "options": [
+   "Tallinn",
+   "Gitega",
+   "Yaoundé",
+   "Praia"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Estland",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "208",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Latvia?",
+  "answer": "Riga",
+  "options": [
+   "Riga",
+   "N'Djamena",
+   "Moroni",
+   "Asmara"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Latvia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "209",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Bulgaria?",
+  "answer": "Sofia",
+  "options": [
+   "Sofia",
+   "Libreville",
+   "Banjul",
+   "Conakry"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Bulgaria",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "210",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Kroatia?",
+  "answer": "Zagreb",
+  "options": [
+   "Zagreb",
+   "Bissau",
+   "Maseru",
+   "Monrovia"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Kroatia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "211",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Serbia?",
+  "answer": "Beograd",
+  "options": [
+   "Beograd",
+   "Antananarivo",
+   "Lilongwe",
+   "Nouakchott"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Serbia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "212",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Thailand?",
+  "answer": "Bangkok",
+  "options": [
+   "Bangkok",
+   "Port Louis",
+   "Maputo",
+   "Windhoek"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Thailand",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "213",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Sør-Korea?",
+  "answer": "Seoul",
+  "options": [
+   "Seoul",
+   "Niamey",
+   "Kigali",
+   "São Tomé"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Sør-Korea",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "214",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Vietnam?",
+  "answer": "Hanoi",
+  "options": [
+   "Hanoi",
+   "Victoria",
+   "Freetown",
+   "Mogadishu"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Vietnam",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "215",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Brasil?",
+  "answer": "Brasília",
+  "options": [
+   "Brasília",
+   "Juba",
+   "Lomé",
+   "Paramaribo"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Brasil",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "216",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Cuba?",
+  "answer": "Havanna",
+  "options": [
+   "Havanna",
+   "Georgetown",
+   "Roseau",
+   "Basseterre"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Cuba",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "217",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Chile?",
+  "answer": "Santiago",
+  "options": [
+   "Santiago",
+   "Castries",
+   "Kingstown",
+   "Port of Spain"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Chile",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "218",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Colombia?",
+  "answer": "Bogotá",
+  "options": [
+   "Bogotá",
+   "Majuro",
+   "Port Moresby",
+   "Apia"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Colombia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "219",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Egypt?",
+  "answer": "Kairo",
+  "options": [
+   "Kairo",
+   "Honiara",
+   "Nukuʻalofa",
+   "Funafuti"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Egypt",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "220",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Kenya?",
+  "answer": "Nairobi",
+  "options": [
+   "Nairobi",
+   "Warszawa",
+   "Praha",
+   "Budapest"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Kenya",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "221",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er hovedstaden i Marokko?",
+  "answer": "Rabat",
+  "options": [
+   "Rabat",
+   "București",
+   "Kyiv",
+   "Amsterdam"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Marokko",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "222",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Slovakia?",
+  "answer": "Bratislava",
+  "options": [
+   "Bratislava",
+   "Baku",
+   "Astana",
+   "Tasjkent"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Slovakia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "223",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Slovenia?",
+  "answer": "Ljubljana",
+  "options": [
+   "Ljubljana",
+   "Dhaka",
+   "Amman",
+   "Beirut"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Slovenia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "224",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Albania?",
+  "answer": "Tirana",
+  "options": [
+   "Tirana",
+   "Quito",
+   "Montevideo",
+   "Caracas"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Albania",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "225",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Montenegro?",
+  "answer": "Podgorica",
+  "options": [
+   "Podgorica",
+   "San José",
+   "Addis Abeba",
+   "Abuja"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Montenegro",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "226",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Nord-Makedonia?",
+  "answer": "Skopje",
+  "options": [
+   "Skopje",
+   "Accra",
+   "Dakar",
+   "Dodoma"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Nord-Makedonia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "227",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Moldova?",
+  "answer": "Chișinău",
+  "options": [
+   "Chișinău",
+   "Kampala",
+   "Lusaka",
+   "Harare"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Moldova",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "228",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Bosnia-Hercegovina?",
+  "answer": "Sarajevo",
+  "options": [
+   "Sarajevo",
+   "Wien",
+   "Warszawa",
+   "Praha"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Bosnia-Hercegovina",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "229",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Armenia?",
+  "answer": "Jerevan",
+  "options": [
+   "Jerevan",
+   "Budapest",
+   "București",
+   "Kyiv"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Armenia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "230",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Aserbajdsjan?",
+  "answer": "Baku",
+  "options": [
+   "Baku",
+   "Amsterdam",
+   "Tallinn",
+   "Riga"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Aserbajdsjan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "231",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Kasakhstan?",
+  "answer": "Astana",
+  "options": [
+   "Astana",
+   "Sofia",
+   "Zagreb",
+   "Beograd"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Kasakhstan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "232",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Usbekistan?",
+  "answer": "Tasjkent",
+  "options": [
+   "Tasjkent",
+   "Bangkok",
+   "Seoul",
+   "Hanoi"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Usbekistan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "233",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Bangladesh?",
+  "answer": "Dhaka",
+  "options": [
+   "Dhaka",
+   "Brasília",
+   "Havanna",
+   "Santiago"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Bangladesh",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "234",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Jordan?",
+  "answer": "Amman",
+  "options": [
+   "Amman",
+   "Bogotá",
+   "Kairo",
+   "Nairobi"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Jordan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "235",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Libanon?",
+  "answer": "Beirut",
+  "options": [
+   "Beirut",
+   "Rabat",
+   "Thimphu",
+   "Bandar Seri Begawan"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Libanon",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "236",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Ecuador?",
+  "answer": "Quito",
+  "options": [
+   "Quito",
+   "Bisjkek",
+   "Dusjanbe",
+   "Asjkhabad"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Ecuador",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "237",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Uruguay?",
+  "answer": "Montevideo",
+  "options": [
+   "Montevideo",
+   "Vientiane",
+   "Malé",
+   "Manama"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Uruguay",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "238",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Venezuela?",
+  "answer": "Caracas",
+  "options": [
+   "Caracas",
+   "Porto-Novo",
+   "Ouagadougou",
+   "Gitega"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Venezuela",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "239",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Costa Rica?",
+  "answer": "San José",
+  "options": [
+   "San José",
+   "Yaoundé",
+   "Praia",
+   "N'Djamena"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Costa Rica",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "240",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Etiopia?",
+  "answer": "Addis Abeba",
+  "options": [
+   "Addis Abeba",
+   "Moroni",
+   "Asmara",
+   "Libreville"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Etiopia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "241",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Nigeria?",
+  "answer": "Abuja",
+  "options": [
+   "Abuja",
+   "Banjul",
+   "Conakry",
+   "Bissau"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Nigeria",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "242",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Ghana?",
+  "answer": "Accra",
+  "options": [
+   "Accra",
+   "Maseru",
+   "Monrovia",
+   "Antananarivo"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Ghana",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "243",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Senegal?",
+  "answer": "Dakar",
+  "options": [
+   "Dakar",
+   "Lilongwe",
+   "Nouakchott",
+   "Port Louis"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Senegal",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "244",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Tanzania?",
+  "answer": "Dodoma",
+  "options": [
+   "Dodoma",
+   "Maputo",
+   "Windhoek",
+   "Niamey"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Tanzania",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "245",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Uganda?",
+  "answer": "Kampala",
+  "options": [
+   "Kampala",
+   "Kigali",
+   "São Tomé",
+   "Victoria"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Uganda",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "246",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Zambia?",
+  "answer": "Lusaka",
+  "options": [
+   "Lusaka",
+   "Freetown",
+   "Mogadishu",
+   "Juba"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Zambia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "247",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva er hovedstaden i Zimbabwe?",
+  "answer": "Harare",
+  "options": [
+   "Harare",
+   "Lomé",
+   "Paramaribo",
+   "Georgetown"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Zimbabwe",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "248",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Bhutan?",
+  "answer": "Thimphu",
+  "options": [
+   "Thimphu",
+   "Zagreb",
+   "Beograd",
+   "Bangkok"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Bhutan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "249",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Brunei?",
+  "answer": "Bandar Seri Begawan",
+  "options": [
+   "Bandar Seri Begawan",
+   "Seoul",
+   "Hanoi",
+   "Brasília"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Brunei",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "250",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Kirgisistan?",
+  "answer": "Bisjkek",
+  "options": [
+   "Bisjkek",
+   "Havanna",
+   "Santiago",
+   "Bogotá"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Kirgisistan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "251",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Tadsjikistan?",
+  "answer": "Dusjanbe",
+  "options": [
+   "Dusjanbe",
+   "Kairo",
+   "Nairobi",
+   "Rabat"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Tadsjikistan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "252",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Turkmenistan?",
+  "answer": "Asjkhabad",
+  "options": [
+   "Asjkhabad",
+   "Oslo",
+   "Stockholm",
+   "København"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Turkmenistan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "253",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Laos?",
+  "answer": "Vientiane",
+  "options": [
+   "Vientiane",
+   "Helsingfors",
+   "Paris",
+   "Berlin"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Laos",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "254",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Maldivene?",
+  "answer": "Malé",
+  "options": [
+   "Malé",
+   "Roma",
+   "Madrid",
+   "London"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Maldivene",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "255",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Bahrain?",
+  "answer": "Manama",
+  "options": [
+   "Manama",
+   "Athen",
+   "Reykjavík",
+   "Tokyo"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Bahrain",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "256",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Benin?",
+  "answer": "Porto-Novo",
+  "options": [
+   "Porto-Novo",
+   "Canberra",
+   "Ottawa",
+   "Washington, D.C."
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Benin",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "257",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Burkina Faso?",
+  "answer": "Ouagadougou",
+  "options": [
+   "Ouagadougou",
+   "Lisboa",
+   "Dublin",
+   "Brussel"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Burkina Faso",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "258",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Burundi?",
+  "answer": "Gitega",
+  "options": [
+   "Gitega",
+   "Bisjkek",
+   "Dusjanbe",
+   "Asjkhabad"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Burundi",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "259",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Kamerun?",
+  "answer": "Yaoundé",
+  "options": [
+   "Yaoundé",
+   "Vientiane",
+   "Malé",
+   "Manama"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Kamerun",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "260",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Kapp Verde?",
+  "answer": "Praia",
+  "options": [
+   "Praia",
+   "Porto-Novo",
+   "Ouagadougou",
+   "Gitega"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Kapp Verde",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "261",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Tsjad?",
+  "answer": "N'Djamena",
+  "options": [
+   "N'Djamena",
+   "Yaoundé",
+   "Praia",
+   "Moroni"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Tsjad",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "262",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Komorene?",
+  "answer": "Moroni",
+  "options": [
+   "Moroni",
+   "Asmara",
+   "Libreville",
+   "Banjul"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Komorene",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "263",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Eritrea?",
+  "answer": "Asmara",
+  "options": [
+   "Asmara",
+   "Conakry",
+   "Bissau",
+   "Maseru"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Eritrea",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "264",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Gabon?",
+  "answer": "Libreville",
+  "options": [
+   "Libreville",
+   "Monrovia",
+   "Antananarivo",
+   "Lilongwe"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Gabon",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "265",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Gambia?",
+  "answer": "Banjul",
+  "options": [
+   "Banjul",
+   "Nouakchott",
+   "Port Louis",
+   "Maputo"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Gambia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "266",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Guinea?",
+  "answer": "Conakry",
+  "options": [
+   "Conakry",
+   "Windhoek",
+   "Niamey",
+   "Kigali"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Guinea",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "267",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Guinea-Bissau?",
+  "answer": "Bissau",
+  "options": [
+   "Bissau",
+   "São Tomé",
+   "Victoria",
+   "Freetown"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Guinea-Bissau",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "268",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Lesotho?",
+  "answer": "Maseru",
+  "options": [
+   "Maseru",
+   "Mogadishu",
+   "Juba",
+   "Lomé"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Lesotho",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "269",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Liberia?",
+  "answer": "Monrovia",
+  "options": [
+   "Monrovia",
+   "Paramaribo",
+   "Georgetown",
+   "Roseau"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Liberia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "270",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Madagaskar?",
+  "answer": "Antananarivo",
+  "options": [
+   "Antananarivo",
+   "Basseterre",
+   "Castries",
+   "Kingstown"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Madagaskar",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "271",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Malawi?",
+  "answer": "Lilongwe",
+  "options": [
+   "Lilongwe",
+   "Port of Spain",
+   "Majuro",
+   "Port Moresby"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Malawi",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "272",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Mauritania?",
+  "answer": "Nouakchott",
+  "options": [
+   "Nouakchott",
+   "Apia",
+   "Honiara",
+   "Nukuʻalofa"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Mauritania",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "273",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Mauritius?",
+  "answer": "Port Louis",
+  "options": [
+   "Port Louis",
+   "Funafuti",
+   "Port Vila",
+   "Bratislava"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Mauritius",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "274",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Mosambik?",
+  "answer": "Maputo",
+  "options": [
+   "Maputo",
+   "Ljubljana",
+   "Tirana",
+   "Podgorica"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Mosambik",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "275",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Namibia?",
+  "answer": "Windhoek",
+  "options": [
+   "Windhoek",
+   "Skopje",
+   "Chișinău",
+   "Sarajevo"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Namibia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "276",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Niger?",
+  "answer": "Niamey",
+  "options": [
+   "Niamey",
+   "Jerevan",
+   "Baku",
+   "Astana"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Niger",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "277",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Rwanda?",
+  "answer": "Kigali",
+  "options": [
+   "Kigali",
+   "Tasjkent",
+   "Dhaka",
+   "Amman"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Rwanda",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "278",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i São Tomé og Príncipe?",
+  "answer": "São Tomé",
+  "options": [
+   "São Tomé",
+   "Beirut",
+   "Quito",
+   "Montevideo"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – São Tomé og Príncipe",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "279",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Seychellene?",
+  "answer": "Victoria",
+  "options": [
+   "Victoria",
+   "Caracas",
+   "San José",
+   "Addis Abeba"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Seychellene",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "280",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Sierra Leone?",
+  "answer": "Freetown",
+  "options": [
+   "Freetown",
+   "Abuja",
+   "Accra",
+   "Dakar"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Sierra Leone",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "281",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Somalia?",
+  "answer": "Mogadishu",
+  "options": [
+   "Mogadishu",
+   "Dodoma",
+   "Kampala",
+   "Lusaka"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Somalia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "282",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Sør-Sudan?",
+  "answer": "Juba",
+  "options": [
+   "Juba",
+   "Harare",
+   "Wien",
+   "Warszawa"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Sør-Sudan",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "283",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Togo?",
+  "answer": "Lomé",
+  "options": [
+   "Lomé",
+   "Praha",
+   "Budapest",
+   "București"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Togo",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "284",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Surinam?",
+  "answer": "Paramaribo",
+  "options": [
+   "Paramaribo",
+   "Kyiv",
+   "Amsterdam",
+   "Tallinn"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Surinam",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "285",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Guyana?",
+  "answer": "Georgetown",
+  "options": [
+   "Georgetown",
+   "Riga",
+   "Sofia",
+   "Zagreb"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Guyana",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "286",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Dominica?",
+  "answer": "Roseau",
+  "options": [
+   "Roseau",
+   "Beograd",
+   "Bangkok",
+   "Seoul"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Dominica",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "287",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Saint Kitts og Nevis?",
+  "answer": "Basseterre",
+  "options": [
+   "Basseterre",
+   "Hanoi",
+   "Brasília",
+   "Havanna"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Saint Kitts og Nevis",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "288",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Saint Lucia?",
+  "answer": "Castries",
+  "options": [
+   "Castries",
+   "Santiago",
+   "Bogotá",
+   "Kairo"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Saint Lucia",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "289",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Saint Vincent og Grenadinene?",
+  "answer": "Kingstown",
+  "options": [
+   "Kingstown",
+   "Nairobi",
+   "Rabat",
+   "Oslo"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Saint Vincent og Grenadinene",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "290",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Trinidad og Tobago?",
+  "answer": "Port of Spain",
+  "options": [
+   "Port of Spain",
+   "Stockholm",
+   "København",
+   "Helsingfors"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Trinidad og Tobago",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "291",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Marshalløyene?",
+  "answer": "Majuro",
+  "options": [
+   "Majuro",
+   "Paris",
+   "Berlin",
+   "Roma"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Marshalløyene",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "292",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Papua Ny-Guinea?",
+  "answer": "Port Moresby",
+  "options": [
+   "Port Moresby",
+   "Madrid",
+   "London",
+   "Athen"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Papua Ny-Guinea",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "293",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Samoa?",
+  "answer": "Apia",
+  "options": [
+   "Apia",
+   "Reykjavík",
+   "Tokyo",
+   "Canberra"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Samoa",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "294",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Salomonøyene?",
+  "answer": "Honiara",
+  "options": [
+   "Honiara",
+   "Ottawa",
+   "Washington, D.C.",
+   "Lisboa"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Salomonøyene",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "295",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Tonga?",
+  "answer": "Nukuʻalofa",
+  "options": [
+   "Nukuʻalofa",
+   "Thimphu",
+   "Bandar Seri Begawan",
+   "Bisjkek"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Tonga",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "296",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Tuvalu?",
+  "answer": "Funafuti",
+  "options": [
+   "Funafuti",
+   "Dusjanbe",
+   "Asjkhabad",
+   "Vientiane"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Tuvalu",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "297",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva er hovedstaden i Vanuatu?",
+  "answer": "Port Vila",
+  "options": [
+   "Port Vila",
+   "Malé",
+   "Manama",
+   "Porto-Novo"
+  ],
+  "source": "capital",
+  "locator": "Tabell over hovedsteder – Vanuatu",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "298",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1903?",
+  "answer": "Bjørnstjerne Bjørnson",
+  "options": [
+   "Bjørnstjerne Bjørnson",
+   "Knut Hamsun",
+   "Sigrid Undset",
+   "Jon Fosse"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1903",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "299",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1920?",
+  "answer": "Knut Hamsun",
+  "options": [
+   "Knut Hamsun",
+   "Selma Lagerlöf",
+   "Rudyard Kipling",
+   "George Bernard Shaw"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1920",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "300",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1928?",
+  "answer": "Sigrid Undset",
+  "options": [
+   "Sigrid Undset",
+   "Thomas Mann",
+   "Hermann Hesse",
+   "William Faulkner"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1928",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "301",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2023?",
+  "answer": "Jon Fosse",
+  "options": [
+   "Jon Fosse",
+   "Bertrand Russell",
+   "Jean-Paul Sartre",
+   "Pablo Neruda"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2023",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "302",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1909?",
+  "answer": "Selma Lagerlöf",
+  "options": [
+   "Selma Lagerlöf",
+   "Sigrid Undset",
+   "Jon Fosse",
+   "Sully Prudhomme"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1909",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "303",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1907?",
+  "answer": "Rudyard Kipling",
+  "options": [
+   "Rudyard Kipling",
+   "Theodor Mommsen",
+   "Rabindranath Tagore",
+   "William Butler Yeats"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1907",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "304",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1925?",
+  "answer": "George Bernard Shaw",
+  "options": [
+   "George Bernard Shaw",
+   "Sinclair Lewis",
+   "Eugene O'Neill",
+   "Pearl Buck"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1925",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "305",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1929?",
+  "answer": "Thomas Mann",
+  "options": [
+   "Thomas Mann",
+   "Gabriela Mistral",
+   "T. S. Eliot",
+   "Samuel Beckett"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1929",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "306",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1946?",
+  "answer": "Hermann Hesse",
+  "options": [
+   "Hermann Hesse",
+   "Aleksandr Solzjenitsyn",
+   "José Saramago",
+   "Günter Grass"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1946",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "307",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1949?",
+  "answer": "William Faulkner",
+  "options": [
+   "William Faulkner",
+   "Harold Pinter",
+   "Orhan Pamuk",
+   "Doris Lessing"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1949",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "308",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1950?",
+  "answer": "Bertrand Russell",
+  "options": [
+   "Bertrand Russell",
+   "Mario Vargas Llosa",
+   "Alice Munro",
+   "Kazuo Ishiguro"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1950",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "309",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1964?",
+  "answer": "Jean-Paul Sartre",
+  "options": [
+   "Jean-Paul Sartre",
+   "Henryk Sienkiewicz",
+   "Giosuè Carducci",
+   "Rudolf Eucken"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1964",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "310",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1971?",
+  "answer": "Pablo Neruda",
+  "options": [
+   "Pablo Neruda",
+   "Paul Heyse",
+   "Maurice Maeterlinck",
+   "Gerhart Hauptmann"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1971",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "311",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1982?",
+  "answer": "Gabriel García Márquez",
+  "options": [
+   "Gabriel García Márquez",
+   "Romain Rolland",
+   "Verner von Heidenstam",
+   "Carl Spitteler"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1982",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "312",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2016?",
+  "answer": "Bob Dylan",
+  "options": [
+   "Bob Dylan",
+   "Anatole France",
+   "Jacinto Benavente",
+   "Władysław Stanisław Reymont"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2016",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "313",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1901?",
+  "answer": "Sully Prudhomme",
+  "options": [
+   "Sully Prudhomme",
+   "Ivan Bunin",
+   "Luigi Pirandello",
+   "Roger Martin du Gard"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1901",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "314",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1902?",
+  "answer": "Theodor Mommsen",
+  "options": [
+   "Theodor Mommsen",
+   "Frans Eemil Sillanpää",
+   "Johannes Vilhelm Jensen",
+   "André Gide"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1902",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "315",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1913?",
+  "answer": "Rabindranath Tagore",
+  "options": [
+   "Rabindranath Tagore",
+   "Pär Lagerkvist",
+   "Miguel Ángel Asturias",
+   "Yasunari Kawabata"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1913",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "316",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1923?",
+  "answer": "William Butler Yeats",
+  "options": [
+   "William Butler Yeats",
+   "Heinrich Böll",
+   "Patrick White",
+   "Eugenio Montale"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1923",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "317",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1930?",
+  "answer": "Sinclair Lewis",
+  "options": [
+   "Sinclair Lewis",
+   "Saul Bellow",
+   "Vicente Aleixandre",
+   "Isaac Bashevis Singer"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1930",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "318",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1936?",
+  "answer": "Eugene O'Neill",
+  "options": [
+   "Eugene O'Neill",
+   "Odysseas Elytis",
+   "Czesław Miłosz",
+   "Elias Canetti"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1936",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "319",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1938?",
+  "answer": "Pearl Buck",
+  "options": [
+   "Pearl Buck",
+   "William Golding",
+   "Jaroslav Seifert",
+   "Gao Xingjian"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1938",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "320",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1945?",
+  "answer": "Gabriela Mistral",
+  "options": [
+   "Gabriela Mistral",
+   "V. S. Naipaul",
+   "Imre Kertész",
+   "J. M. Coetzee"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1945",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "321",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1948?",
+  "answer": "T. S. Eliot",
+  "options": [
+   "T. S. Eliot",
+   "Elfriede Jelinek",
+   "J. M. G. Le Clézio",
+   "Herta Müller"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1948",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "322",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1969?",
+  "answer": "Samuel Beckett",
+  "options": [
+   "Samuel Beckett",
+   "Tomas Tranströmer",
+   "Mo Yan",
+   "Patrick Modiano"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1969",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "323",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1970?",
+  "answer": "Aleksandr Solzjenitsyn",
+  "options": [
+   "Aleksandr Solzjenitsyn",
+   "Svetlana Aleksijevitsj",
+   "Olga Tokarczuk",
+   "Peter Handke"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1970",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "324",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1998?",
+  "answer": "José Saramago",
+  "options": [
+   "José Saramago",
+   "Louise Glück",
+   "Bjørnstjerne Bjørnson",
+   "Knut Hamsun"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1998",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "325",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1999?",
+  "answer": "Günter Grass",
+  "options": [
+   "Günter Grass",
+   "Sully Prudhomme",
+   "Theodor Mommsen",
+   "Rabindranath Tagore"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1999",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "326",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2005?",
+  "answer": "Harold Pinter",
+  "options": [
+   "Harold Pinter",
+   "William Butler Yeats",
+   "Sinclair Lewis",
+   "Eugene O'Neill"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2005",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "327",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2006?",
+  "answer": "Orhan Pamuk",
+  "options": [
+   "Orhan Pamuk",
+   "Pearl Buck",
+   "Gabriela Mistral",
+   "T. S. Eliot"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2006",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "328",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2007?",
+  "answer": "Doris Lessing",
+  "options": [
+   "Doris Lessing",
+   "Samuel Beckett",
+   "Aleksandr Solzjenitsyn",
+   "José Saramago"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2007",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "329",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2010?",
+  "answer": "Mario Vargas Llosa",
+  "options": [
+   "Mario Vargas Llosa",
+   "Günter Grass",
+   "Harold Pinter",
+   "Orhan Pamuk"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2010",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "330",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2013?",
+  "answer": "Alice Munro",
+  "options": [
+   "Alice Munro",
+   "Doris Lessing",
+   "Mario Vargas Llosa",
+   "Kazuo Ishiguro"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2013",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "331",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2017?",
+  "answer": "Kazuo Ishiguro",
+  "options": [
+   "Kazuo Ishiguro",
+   "Selma Lagerlöf",
+   "Rudyard Kipling",
+   "George Bernard Shaw"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2017",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "332",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1905?",
+  "answer": "Henryk Sienkiewicz",
+  "options": [
+   "Henryk Sienkiewicz",
+   "Pär Lagerkvist",
+   "Miguel Ángel Asturias",
+   "Yasunari Kawabata"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1905",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "333",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1906?",
+  "answer": "Giosuè Carducci",
+  "options": [
+   "Giosuè Carducci",
+   "Heinrich Böll",
+   "Patrick White",
+   "Eugenio Montale"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1906",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "334",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1908?",
+  "answer": "Rudolf Eucken",
+  "options": [
+   "Rudolf Eucken",
+   "Saul Bellow",
+   "Vicente Aleixandre",
+   "Isaac Bashevis Singer"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1908",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "335",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1910?",
+  "answer": "Paul Heyse",
+  "options": [
+   "Paul Heyse",
+   "Odysseas Elytis",
+   "Czesław Miłosz",
+   "Elias Canetti"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1910",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "336",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1911?",
+  "answer": "Maurice Maeterlinck",
+  "options": [
+   "Maurice Maeterlinck",
+   "William Golding",
+   "Jaroslav Seifert",
+   "Gao Xingjian"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1911",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "337",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1912?",
+  "answer": "Gerhart Hauptmann",
+  "options": [
+   "Gerhart Hauptmann",
+   "V. S. Naipaul",
+   "Imre Kertész",
+   "J. M. Coetzee"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1912",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "338",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1915?",
+  "answer": "Romain Rolland",
+  "options": [
+   "Romain Rolland",
+   "Elfriede Jelinek",
+   "J. M. G. Le Clézio",
+   "Herta Müller"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1915",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "339",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1916?",
+  "answer": "Verner von Heidenstam",
+  "options": [
+   "Verner von Heidenstam",
+   "Tomas Tranströmer",
+   "Mo Yan",
+   "Patrick Modiano"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1916",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "340",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1919?",
+  "answer": "Carl Spitteler",
+  "options": [
+   "Carl Spitteler",
+   "Svetlana Aleksijevitsj",
+   "Olga Tokarczuk",
+   "Peter Handke"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1919",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "341",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1921?",
+  "answer": "Anatole France",
+  "options": [
+   "Anatole France",
+   "Louise Glück",
+   "Sully Prudhomme",
+   "Theodor Mommsen"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1921",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "342",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1922?",
+  "answer": "Jacinto Benavente",
+  "options": [
+   "Jacinto Benavente",
+   "Rabindranath Tagore",
+   "William Butler Yeats",
+   "Sinclair Lewis"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1922",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "343",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1924?",
+  "answer": "Władysław Stanisław Reymont",
+  "options": [
+   "Władysław Stanisław Reymont",
+   "Eugene O'Neill",
+   "Pearl Buck",
+   "Gabriela Mistral"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1924",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "344",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1926?",
+  "answer": "Grazia Deledda",
+  "options": [
+   "Grazia Deledda",
+   "T. S. Eliot",
+   "Samuel Beckett",
+   "Aleksandr Solzjenitsyn"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1926",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "345",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1927?",
+  "answer": "Henri Bergson",
+  "options": [
+   "Henri Bergson",
+   "José Saramago",
+   "Günter Grass",
+   "Harold Pinter"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1927",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "346",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1931?",
+  "answer": "Erik Axel Karlfeldt",
+  "options": [
+   "Erik Axel Karlfeldt",
+   "Orhan Pamuk",
+   "Doris Lessing",
+   "Mario Vargas Llosa"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1931",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "347",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1932?",
+  "answer": "John Galsworthy",
+  "options": [
+   "John Galsworthy",
+   "Alice Munro",
+   "Kazuo Ishiguro",
+   "Selma Lagerlöf"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1932",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "348",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1933?",
+  "answer": "Ivan Bunin",
+  "options": [
+   "Ivan Bunin",
+   "Rudyard Kipling",
+   "George Bernard Shaw",
+   "Thomas Mann"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1933",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "349",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1934?",
+  "answer": "Luigi Pirandello",
+  "options": [
+   "Luigi Pirandello",
+   "Hermann Hesse",
+   "William Faulkner",
+   "Bertrand Russell"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1934",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "350",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1937?",
+  "answer": "Roger Martin du Gard",
+  "options": [
+   "Roger Martin du Gard",
+   "Jean-Paul Sartre",
+   "Pablo Neruda",
+   "Gabriel García Márquez"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1937",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "351",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1939?",
+  "answer": "Frans Eemil Sillanpää",
+  "options": [
+   "Frans Eemil Sillanpää",
+   "Bob Dylan",
+   "Bjørnstjerne Bjørnson",
+   "Knut Hamsun"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1939",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "352",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1944?",
+  "answer": "Johannes Vilhelm Jensen",
+  "options": [
+   "Johannes Vilhelm Jensen",
+   "Henryk Sienkiewicz",
+   "Giosuè Carducci",
+   "Rudolf Eucken"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1944",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "353",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1947?",
+  "answer": "André Gide",
+  "options": [
+   "André Gide",
+   "Paul Heyse",
+   "Maurice Maeterlinck",
+   "Gerhart Hauptmann"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1947",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "354",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1951?",
+  "answer": "Pär Lagerkvist",
+  "options": [
+   "Pär Lagerkvist",
+   "Romain Rolland",
+   "Verner von Heidenstam",
+   "Carl Spitteler"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1951",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "355",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1967?",
+  "answer": "Miguel Ángel Asturias",
+  "options": [
+   "Miguel Ángel Asturias",
+   "Anatole France",
+   "Jacinto Benavente",
+   "Władysław Stanisław Reymont"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1967",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "356",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1968?",
+  "answer": "Yasunari Kawabata",
+  "options": [
+   "Yasunari Kawabata",
+   "Grazia Deledda",
+   "Henri Bergson",
+   "Erik Axel Karlfeldt"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1968",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "357",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1972?",
+  "answer": "Heinrich Böll",
+  "options": [
+   "Heinrich Böll",
+   "John Galsworthy",
+   "Ivan Bunin",
+   "Luigi Pirandello"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1972",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "358",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1973?",
+  "answer": "Patrick White",
+  "options": [
+   "Patrick White",
+   "Roger Martin du Gard",
+   "Frans Eemil Sillanpää",
+   "Johannes Vilhelm Jensen"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1973",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "359",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1975?",
+  "answer": "Eugenio Montale",
+  "options": [
+   "Eugenio Montale",
+   "André Gide",
+   "Pär Lagerkvist",
+   "Miguel Ángel Asturias"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1975",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "360",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1976?",
+  "answer": "Saul Bellow",
+  "options": [
+   "Saul Bellow",
+   "Yasunari Kawabata",
+   "Heinrich Böll",
+   "Patrick White"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1976",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "361",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1977?",
+  "answer": "Vicente Aleixandre",
+  "options": [
+   "Vicente Aleixandre",
+   "Eugenio Montale",
+   "Saul Bellow",
+   "Isaac Bashevis Singer"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1977",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "362",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1978?",
+  "answer": "Isaac Bashevis Singer",
+  "options": [
+   "Isaac Bashevis Singer",
+   "Odysseas Elytis",
+   "Czesław Miłosz",
+   "Elias Canetti"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1978",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "363",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1979?",
+  "answer": "Odysseas Elytis",
+  "options": [
+   "Odysseas Elytis",
+   "William Golding",
+   "Jaroslav Seifert",
+   "Gao Xingjian"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1979",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "364",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1980?",
+  "answer": "Czesław Miłosz",
+  "options": [
+   "Czesław Miłosz",
+   "V. S. Naipaul",
+   "Imre Kertész",
+   "J. M. Coetzee"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1980",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "365",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1981?",
+  "answer": "Elias Canetti",
+  "options": [
+   "Elias Canetti",
+   "Elfriede Jelinek",
+   "J. M. G. Le Clézio",
+   "Herta Müller"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1981",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "366",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1983?",
+  "answer": "William Golding",
+  "options": [
+   "William Golding",
+   "Tomas Tranströmer",
+   "Mo Yan",
+   "Patrick Modiano"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1983",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "367",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 1984?",
+  "answer": "Jaroslav Seifert",
+  "options": [
+   "Jaroslav Seifert",
+   "Svetlana Aleksijevitsj",
+   "Olga Tokarczuk",
+   "Peter Handke"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 1984",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "368",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2000?",
+  "answer": "Gao Xingjian",
+  "options": [
+   "Gao Xingjian",
+   "Louise Glück",
+   "Sully Prudhomme",
+   "Theodor Mommsen"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2000",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "369",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2001?",
+  "answer": "V. S. Naipaul",
+  "options": [
+   "V. S. Naipaul",
+   "Rabindranath Tagore",
+   "William Butler Yeats",
+   "Sinclair Lewis"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2001",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "370",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2002?",
+  "answer": "Imre Kertész",
+  "options": [
+   "Imre Kertész",
+   "Eugene O'Neill",
+   "Pearl Buck",
+   "Gabriela Mistral"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2002",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "371",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2003?",
+  "answer": "J. M. Coetzee",
+  "options": [
+   "J. M. Coetzee",
+   "T. S. Eliot",
+   "Samuel Beckett",
+   "Aleksandr Solzjenitsyn"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2003",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "372",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2004?",
+  "answer": "Elfriede Jelinek",
+  "options": [
+   "Elfriede Jelinek",
+   "José Saramago",
+   "Günter Grass",
+   "Harold Pinter"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2004",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "373",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2008?",
+  "answer": "J. M. G. Le Clézio",
+  "options": [
+   "J. M. G. Le Clézio",
+   "Orhan Pamuk",
+   "Doris Lessing",
+   "Mario Vargas Llosa"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2008",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "374",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2009?",
+  "answer": "Herta Müller",
+  "options": [
+   "Herta Müller",
+   "Alice Munro",
+   "Kazuo Ishiguro",
+   "Selma Lagerlöf"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2009",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "375",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2011?",
+  "answer": "Tomas Tranströmer",
+  "options": [
+   "Tomas Tranströmer",
+   "Rudyard Kipling",
+   "George Bernard Shaw",
+   "Thomas Mann"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2011",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "376",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2012?",
+  "answer": "Mo Yan",
+  "options": [
+   "Mo Yan",
+   "Hermann Hesse",
+   "William Faulkner",
+   "Bertrand Russell"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2012",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "377",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2014?",
+  "answer": "Patrick Modiano",
+  "options": [
+   "Patrick Modiano",
+   "Jean-Paul Sartre",
+   "Pablo Neruda",
+   "Gabriel García Márquez"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2014",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "378",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2015?",
+  "answer": "Svetlana Aleksijevitsj",
+  "options": [
+   "Svetlana Aleksijevitsj",
+   "Bob Dylan",
+   "Bjørnstjerne Bjørnson",
+   "Knut Hamsun"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2015",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "379",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2018?",
+  "answer": "Olga Tokarczuk",
+  "options": [
+   "Olga Tokarczuk",
+   "Henryk Sienkiewicz",
+   "Giosuè Carducci",
+   "Rudolf Eucken"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2018",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "380",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2019?",
+  "answer": "Peter Handke",
+  "options": [
+   "Peter Handke",
+   "Paul Heyse",
+   "Maurice Maeterlinck",
+   "Gerhart Hauptmann"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2019",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "381",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ble tildelt Nobelprisen i litteratur for 2020?",
+  "answer": "Louise Glück",
+  "options": [
+   "Louise Glück",
+   "Romain Rolland",
+   "Verner von Heidenstam",
+   "Carl Spitteler"
+  ],
+  "source": "nobel",
+  "locator": "Prisvinnere – 2020",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "382",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken konge tok navnet Haakon VII i 1905?",
+  "answer": "Haakon VII",
+  "options": [
+   "Haakon VII",
+   "Olav V",
+   "Harald V",
+   "Oscar II"
+  ],
+  "source": "kings",
+  "locator": "Kongerekken",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "383",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem ble norsk konge i 1957?",
+  "answer": "Olav V",
+  "options": [
+   "Olav V",
+   "Haakon VII",
+   "Harald V",
+   "Oscar II"
+  ],
+  "source": "kings",
+  "locator": "Kongerekken",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "384",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken konge var kjent som Hårfagre?",
+  "answer": "Harald I",
+  "options": [
+   "Harald I",
+   "Harald II",
+   "Olav I",
+   "Magnus I"
+  ],
+  "source": "kings",
+  "locator": "Kongerekken",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "385",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket tilnavn hadde Eirik Haraldsson?",
+  "answer": "Blodøks",
+  "options": [
+   "Blodøks",
+   "Lagabøte",
+   "Krokrygg",
+   "Herdebrei"
+  ],
+  "source": "kings",
+  "locator": "Kongerekken",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "386",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem regjerte som Carl III Johan i Norge fra 1818?",
+  "answer": "Carl III Johan",
+  "options": [
+   "Carl III Johan",
+   "Oscar I",
+   "Christian Frederik",
+   "Carl IV"
+  ],
+  "source": "kings",
+  "locator": "Kongerekken",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "387",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken konge hadde tilnavnet Lagabøte?",
+  "answer": "Magnus VI",
+  "options": [
+   "Magnus VI",
+   "Håkon V",
+   "Eirik II",
+   "Magnus VII"
+  ],
+  "source": "kings",
+  "locator": "Kongerekken",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "388",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken regent var kjent som Erik av Pommern?",
+  "answer": "Eirik III",
+  "options": [
+   "Eirik III",
+   "Eirik II",
+   "Christian I",
+   "Carl I"
+  ],
+  "source": "kings",
+  "locator": "Kongerekken",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "389",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken baglerkonge regjerte fra 1207 til 1217?",
+  "answer": "Filippus Simonsson",
+  "options": [
+   "Filippus Simonsson",
+   "Erling Steinvegg",
+   "Guttorm Sigurdsson",
+   "Håkon III"
+  ],
+  "source": "kings",
+  "locator": "Kongerekken",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "390",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem regjerte som norsk konge i 1204 før Inge II Bårdsson?",
+  "answer": "Guttorm Sigurdsson",
+  "options": [
+   "Guttorm Sigurdsson",
+   "Håkon IV Håkonsson",
+   "Magnus VI Lagabøte",
+   "Eirik II Magnusson"
+  ],
+  "source": "kings",
+  "locator": "Kongerekken",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "391",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1997 (utdelingen året etter)?",
+  "answer": "Titanic",
+  "options": [
+   "Titanic",
+   "Forrest Gump",
+   "Gladiator",
+   "Braveheart"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1997",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "392",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1994 (utdelingen året etter)?",
+  "answer": "Forrest Gump",
+  "options": [
+   "Forrest Gump",
+   "The English Patient",
+   "A Beautiful Mind",
+   "Chicago"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1994",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "393",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2000 (utdelingen året etter)?",
+  "answer": "Gladiator",
+  "options": [
+   "Gladiator",
+   "Slumdog Millionaire",
+   "The King's Speech",
+   "Argo"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2000",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "394",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1995 (utdelingen året etter)?",
+  "answer": "Braveheart",
+  "options": [
+   "Braveheart",
+   "The Sound of Music",
+   "Titanic",
+   "Forrest Gump"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1995",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "395",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1996 (utdelingen året etter)?",
+  "answer": "The English Patient",
+  "options": [
+   "The English Patient",
+   "Gladiator",
+   "Shakespeare in Love",
+   "American Beauty"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1996",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "396",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2001 (utdelingen året etter)?",
+  "answer": "A Beautiful Mind",
+  "options": [
+   "A Beautiful Mind",
+   "No Country for Old Men",
+   "The Hurt Locker",
+   "The Artist"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2001",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "397",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2002 (utdelingen året etter)?",
+  "answer": "Chicago",
+  "options": [
+   "Chicago",
+   "Ordinary People",
+   "Chariots of Fire",
+   "Terms of Endearment"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2002",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "398",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2008 (utdelingen året etter)?",
+  "answer": "Slumdog Millionaire",
+  "options": [
+   "Slumdog Millionaire",
+   "Out of Africa",
+   "Platoon",
+   "The Last Emperor"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2008",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "399",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2010 (utdelingen året etter)?",
+  "answer": "The King's Speech",
+  "options": [
+   "The King's Speech",
+   "Rain Man",
+   "Driving Miss Daisy",
+   "Lawrence of Arabia"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2010",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "400",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2012 (utdelingen året etter)?",
+  "answer": "Argo",
+  "options": [
+   "Argo",
+   "My Fair Lady",
+   "Oliver!",
+   "Midnight Cowboy"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2012",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "401",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2013 (utdelingen året etter)?",
+  "answer": "12 Years a Slave",
+  "options": [
+   "12 Years a Slave",
+   "Patton",
+   "The French Connection",
+   "Casablanca"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2013",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "402",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1984 (utdelingen året etter)?",
+  "answer": "Amadeus",
+  "options": [
+   "Amadeus",
+   "Mrs. Miniver",
+   "Going My Way",
+   "The Lost Weekend"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1984",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "403",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1982 (utdelingen året etter)?",
+  "answer": "Gandhi",
+  "options": [
+   "Gandhi",
+   "The Best Years of Our Lives",
+   "Gentleman's Agreement",
+   "Hamlet"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1982",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "404",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1965 (utdelingen året etter)?",
+  "answer": "The Sound of Music",
+  "options": [
+   "The Sound of Music",
+   "All the King's Men",
+   "All About Eve",
+   "An American in Paris"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1965",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "405",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1998 (utdelingen året etter)?",
+  "answer": "Shakespeare in Love",
+  "options": [
+   "Shakespeare in Love",
+   "Titanic",
+   "Forrest Gump",
+   "Gladiator"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1998",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "406",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1999 (utdelingen året etter)?",
+  "answer": "American Beauty",
+  "options": [
+   "American Beauty",
+   "The Hurt Locker",
+   "The Artist",
+   "Ordinary People"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1999",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "407",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2007 (utdelingen året etter)?",
+  "answer": "No Country for Old Men",
+  "options": [
+   "No Country for Old Men",
+   "Chariots of Fire",
+   "Terms of Endearment",
+   "Out of Africa"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2007",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "408",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2009 (utdelingen året etter)?",
+  "answer": "The Hurt Locker",
+  "options": [
+   "The Hurt Locker",
+   "Platoon",
+   "The Last Emperor",
+   "Rain Man"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2009",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "409",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 2011 (utdelingen året etter)?",
+  "answer": "The Artist",
+  "options": [
+   "The Artist",
+   "Driving Miss Daisy",
+   "Lawrence of Arabia",
+   "My Fair Lady"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2011",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "410",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1980 (utdelingen året etter)?",
+  "answer": "Ordinary People",
+  "options": [
+   "Ordinary People",
+   "Oliver!",
+   "Midnight Cowboy",
+   "Patton"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1980",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "411",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1981 (utdelingen året etter)?",
+  "answer": "Chariots of Fire",
+  "options": [
+   "Chariots of Fire",
+   "The French Connection",
+   "Casablanca",
+   "Braveheart"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1981",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "412",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1983 (utdelingen året etter)?",
+  "answer": "Terms of Endearment",
+  "options": [
+   "Terms of Endearment",
+   "The English Patient",
+   "A Beautiful Mind",
+   "Chicago"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1983",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "413",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1985 (utdelingen året etter)?",
+  "answer": "Out of Africa",
+  "options": [
+   "Out of Africa",
+   "Slumdog Millionaire",
+   "The King's Speech",
+   "Argo"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1985",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "414",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1986 (utdelingen året etter)?",
+  "answer": "Platoon",
+  "options": [
+   "Platoon",
+   "12 Years a Slave",
+   "Amadeus",
+   "Gandhi"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1986",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "415",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1987 (utdelingen året etter)?",
+  "answer": "The Last Emperor",
+  "options": [
+   "The Last Emperor",
+   "The Sound of Music",
+   "Mrs. Miniver",
+   "Going My Way"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1987",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "416",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1988 (utdelingen året etter)?",
+  "answer": "Rain Man",
+  "options": [
+   "Rain Man",
+   "The Lost Weekend",
+   "The Best Years of Our Lives",
+   "Gentleman's Agreement"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1988",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "417",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1989 (utdelingen året etter)?",
+  "answer": "Driving Miss Daisy",
+  "options": [
+   "Driving Miss Daisy",
+   "Hamlet",
+   "All the King's Men",
+   "All About Eve"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1989",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "418",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1962 (utdelingen året etter)?",
+  "answer": "Lawrence of Arabia",
+  "options": [
+   "Lawrence of Arabia",
+   "An American in Paris",
+   "Tom Jones",
+   "A Man for All Seasons"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1962",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "419",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1964 (utdelingen året etter)?",
+  "answer": "My Fair Lady",
+  "options": [
+   "My Fair Lady",
+   "In the Heat of the Night",
+   "Titanic",
+   "Forrest Gump"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1964",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "420",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1968 (utdelingen året etter)?",
+  "answer": "Oliver!",
+  "options": [
+   "Oliver!",
+   "American Beauty",
+   "No Country for Old Men",
+   "The Hurt Locker"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1968",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "421",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1969 (utdelingen året etter)?",
+  "answer": "Midnight Cowboy",
+  "options": [
+   "Midnight Cowboy",
+   "The Artist",
+   "Ordinary People",
+   "Chariots of Fire"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1969",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "422",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1970 (utdelingen året etter)?",
+  "answer": "Patton",
+  "options": [
+   "Patton",
+   "Terms of Endearment",
+   "Out of Africa",
+   "Platoon"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1970",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "423",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1971 (utdelingen året etter)?",
+  "answer": "The French Connection",
+  "options": [
+   "The French Connection",
+   "The Last Emperor",
+   "Rain Man",
+   "Driving Miss Daisy"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1971",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "424",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1943 (utdelingen året etter)?",
+  "answer": "Casablanca",
+  "options": [
+   "Casablanca",
+   "Lawrence of Arabia",
+   "My Fair Lady",
+   "Oliver!"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1943",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "425",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1942 (utdelingen året etter)?",
+  "answer": "Mrs. Miniver",
+  "options": [
+   "Mrs. Miniver",
+   "Ordinary People",
+   "Chariots of Fire",
+   "Terms of Endearment"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1942",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "426",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1944 (utdelingen året etter)?",
+  "answer": "Going My Way",
+  "options": [
+   "Going My Way",
+   "Out of Africa",
+   "Platoon",
+   "The Last Emperor"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1944",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "427",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1945 (utdelingen året etter)?",
+  "answer": "The Lost Weekend",
+  "options": [
+   "The Lost Weekend",
+   "Rain Man",
+   "Driving Miss Daisy",
+   "Lawrence of Arabia"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1945",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "428",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1946 (utdelingen året etter)?",
+  "answer": "The Best Years of Our Lives",
+  "options": [
+   "The Best Years of Our Lives",
+   "My Fair Lady",
+   "Oliver!",
+   "Midnight Cowboy"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1946",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "429",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1947 (utdelingen året etter)?",
+  "answer": "Gentleman's Agreement",
+  "options": [
+   "Gentleman's Agreement",
+   "Patton",
+   "The French Connection",
+   "Casablanca"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1947",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "430",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1948 (utdelingen året etter)?",
+  "answer": "Hamlet",
+  "options": [
+   "Hamlet",
+   "Braveheart",
+   "The English Patient",
+   "A Beautiful Mind"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1948",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "431",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1949 (utdelingen året etter)?",
+  "answer": "All the King's Men",
+  "options": [
+   "All the King's Men",
+   "Chicago",
+   "Slumdog Millionaire",
+   "The King's Speech"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1949",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "432",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1950 (utdelingen året etter)?",
+  "answer": "All About Eve",
+  "options": [
+   "All About Eve",
+   "Argo",
+   "12 Years a Slave",
+   "Amadeus"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1950",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "433",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1951 (utdelingen året etter)?",
+  "answer": "An American in Paris",
+  "options": [
+   "An American in Paris",
+   "Gandhi",
+   "The Sound of Music",
+   "Titanic"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1951",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "434",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1963 (utdelingen året etter)?",
+  "answer": "Tom Jones",
+  "options": [
+   "Tom Jones",
+   "Mrs. Miniver",
+   "Going My Way",
+   "The Lost Weekend"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1963",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "435",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1966 (utdelingen året etter)?",
+  "answer": "A Man for All Seasons",
+  "options": [
+   "A Man for All Seasons",
+   "The Best Years of Our Lives",
+   "Gentleman's Agreement",
+   "Hamlet"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1966",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "436",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken film vant Oscar for beste film for filmåret 1967 (utdelingen året etter)?",
+  "answer": "In the Heat of the Night",
+  "options": [
+   "In the Heat of the Night",
+   "All the King's Men",
+   "All About Eve",
+   "An American in Paris"
+  ],
+  "source": "oscar",
+  "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1967",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "437",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Waterloo»?",
+  "answer": "ABBA",
+  "options": [
+   "ABBA",
+   "Sandie Shaw",
+   "Brotherhood of Man",
+   "Lys Assia"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Waterloo",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "438",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Puppet on a String»?",
+  "answer": "Sandie Shaw",
+  "options": [
+   "Sandie Shaw",
+   "Teach-In",
+   "Udo Jürgens",
+   "France Gall"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Puppet on a String",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "439",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Save Your Kisses for Me»?",
+  "answer": "Brotherhood of Man",
+  "options": [
+   "Brotherhood of Man",
+   "Corry Brokken",
+   "André Claveau",
+   "Teddy Scholten"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Save Your Kisses for Me",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "440",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Refrain»?",
+  "answer": "Lys Assia",
+  "options": [
+   "Lys Assia",
+   "Jean Claude Pascal",
+   "Isabelle Aubret",
+   "Grethe og Jørgen Ingmann"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Refrain",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "441",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Ding-a-Dong»?",
+  "answer": "Teach-In",
+  "options": [
+   "Teach-In",
+   "Gigliola Cinquetti",
+   "Massiel",
+   "Dana"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Ding-a-Dong",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "442",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Merci chérie»?",
+  "answer": "Udo Jürgens",
+  "options": [
+   "Udo Jürgens",
+   "Séverine",
+   "Vicky Leandros",
+   "Anne-Marie David"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Merci chérie",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "443",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Poupée de cire, poupée de son»?",
+  "answer": "France Gall",
+  "options": [
+   "France Gall",
+   "Marie Myriam",
+   "Itzar Cohen og Alphabeta",
+   "Gali Atari & Milk and Honey"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Poupée de cire, poupée de son",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "444",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Net als toen»?",
+  "answer": "Corry Brokken",
+  "options": [
+   "Corry Brokken",
+   "Teddy Scholten",
+   "Jacqueline Boyer",
+   "Jean Claude Pascal"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Net als toen",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "445",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Dors mon amour»?",
+  "answer": "André Claveau",
+  "options": [
+   "André Claveau",
+   "Isabelle Aubret",
+   "Grethe og Jørgen Ingmann",
+   "Gigliola Cinquetti"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Dors mon amour",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "446",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Een Beetje»?",
+  "answer": "Teddy Scholten",
+  "options": [
+   "Teddy Scholten",
+   "Massiel",
+   "Dana",
+   "Séverine"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Een Beetje",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "447",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Tom Pillibi»?",
+  "answer": "Jacqueline Boyer",
+  "options": [
+   "Jacqueline Boyer",
+   "Vicky Leandros",
+   "Anne-Marie David",
+   "Marie Myriam"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Tom Pillibi",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "448",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Nous les amoureux»?",
+  "answer": "Jean Claude Pascal",
+  "options": [
+   "Jean Claude Pascal",
+   "Itzar Cohen og Alphabeta",
+   "Gali Atari & Milk and Honey",
+   "Lys Assia"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Nous les amoureux",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "449",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Un premier amour»?",
+  "answer": "Isabelle Aubret",
+  "options": [
+   "Isabelle Aubret",
+   "Teach-In",
+   "Udo Jürgens",
+   "France Gall"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Un premier amour",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "450",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Dansevise»?",
+  "answer": "Grethe og Jørgen Ingmann",
+  "options": [
+   "Grethe og Jørgen Ingmann",
+   "Sandie Shaw",
+   "Brotherhood of Man",
+   "ABBA"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Dansevise",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "451",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Non ho l'eta»?",
+  "answer": "Gigliola Cinquetti",
+  "options": [
+   "Gigliola Cinquetti",
+   "Teddy Scholten",
+   "Jacqueline Boyer",
+   "Jean Claude Pascal"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Non ho l'eta",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "452",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «La, la, la»?",
+  "answer": "Massiel",
+  "options": [
+   "Massiel",
+   "Isabelle Aubret",
+   "Grethe og Jørgen Ingmann",
+   "Gigliola Cinquetti"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – La, la, la",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "453",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «All Kinds of Everything»?",
+  "answer": "Dana",
+  "options": [
+   "Dana",
+   "Massiel",
+   "Séverine",
+   "Vicky Leandros"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – All Kinds of Everything",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "454",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Un banc, un arbre, une rue»?",
+  "answer": "Séverine",
+  "options": [
+   "Séverine",
+   "Anne-Marie David",
+   "Marie Myriam",
+   "Itzar Cohen og Alphabeta"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Un banc, un arbre, une rue",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "455",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Après toi»?",
+  "answer": "Vicky Leandros",
+  "options": [
+   "Vicky Leandros",
+   "Gali Atari & Milk and Honey",
+   "Lys Assia",
+   "Teach-In"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Après toi",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "456",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Tu te reconnaîtras»?",
+  "answer": "Anne-Marie David",
+  "options": [
+   "Anne-Marie David",
+   "Udo Jürgens",
+   "France Gall",
+   "Sandie Shaw"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Tu te reconnaîtras",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "457",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «L'oiseau et l'enfant»?",
+  "answer": "Marie Myriam",
+  "options": [
+   "Marie Myriam",
+   "Corry Brokken",
+   "André Claveau",
+   "Teddy Scholten"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – L'oiseau et l'enfant",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "458",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «A-Ba-Ni-Bi»?",
+  "answer": "Itzar Cohen og Alphabeta",
+  "options": [
+   "Itzar Cohen og Alphabeta",
+   "Jacqueline Boyer",
+   "Jean Claude Pascal",
+   "Isabelle Aubret"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – A-Ba-Ni-Bi",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "459",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Hallelujah»?",
+  "answer": "Gali Atari & Milk and Honey",
+  "options": [
+   "Gali Atari & Milk and Honey",
+   "Grethe og Jørgen Ingmann",
+   "Gigliola Cinquetti",
+   "Massiel"
+  ],
+  "source": "euro",
+  "locator": "Vinnere – Hallelujah",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "460",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Ulveham»?",
+  "answer": "Gåte",
+  "options": [
+   "Gåte",
+   "Alessandra",
+   "Subwoolfer",
+   "Secret Garden"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Ulveham",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "461",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Queen of Kings»?",
+  "answer": "Alessandra",
+  "options": [
+   "Alessandra",
+   "Tix",
+   "Ulrikke Brandstorp",
+   "KEiiNO"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Queen of Kings",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "462",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Give That Wolf A Banana»?",
+  "answer": "Subwoolfer",
+  "options": [
+   "Subwoolfer",
+   "Alexander Rybak",
+   "Wig Wam",
+   "JOWST"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Give That Wolf A Banana",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "463",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Nocturne»?",
+  "answer": "Secret Garden",
+  "options": [
+   "Secret Garden",
+   "Agnete",
+   "Mørland & Debrah Scarlett",
+   "Guri Schanke"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Nocturne",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "464",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Fallen Angel»?",
+  "answer": "Tix",
+  "options": [
+   "Tix",
+   "Christine Guldbrandsen",
+   "Elisabeth Andreassen",
+   "Knut Anders Sørum"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Fallen Angel",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "465",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Attention»?",
+  "answer": "Ulrikke Brandstorp",
+  "options": [
+   "Ulrikke Brandstorp",
+   "Jostein Hasselgård",
+   "Haldor Lægreid",
+   "Charmed"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Attention",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "466",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Spirit in the Sky»?",
+  "answer": "KEiiNO",
+  "options": [
+   "KEiiNO",
+   "Van Eijk",
+   "Lars Fredriksen",
+   "Tor Endresen"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Spirit in the Sky",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "467",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem vant norsk Melodi Grand Prix med «That's How You Write A Song»?",
+  "answer": "Alexander Rybak",
+  "options": [
+   "Alexander Rybak",
+   "KEiiNO",
+   "Wig Wam",
+   "Gåte"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – That's How You Write A Song",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "468",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem vant norsk Melodi Grand Prix med «In My Dreams»?",
+  "answer": "Wig Wam",
+  "options": [
+   "Wig Wam",
+   "Alessandra",
+   "Subwoolfer",
+   "Secret Garden"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – In My Dreams",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "469",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Grab The Moment»?",
+  "answer": "JOWST",
+  "options": [
+   "JOWST",
+   "Alexander Rybak",
+   "Wig Wam",
+   "Knut Anders Sørum"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Grab The Moment",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "470",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Icebreaker»?",
+  "answer": "Agnete",
+  "options": [
+   "Agnete",
+   "Jostein Hasselgård",
+   "Haldor Lægreid",
+   "Charmed"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Icebreaker",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "471",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem vant norsk Melodi Grand Prix med «A Monster Like Me»?",
+  "answer": "Mørland & Debrah Scarlett",
+  "options": [
+   "Mørland & Debrah Scarlett",
+   "Van Eijk",
+   "Lars Fredriksen",
+   "Tor Endresen"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – A Monster Like Me",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "472",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Ven a bailar conmigo»?",
+  "answer": "Guri Schanke",
+  "options": [
+   "Guri Schanke",
+   "Gåte",
+   "Alessandra",
+   "Subwoolfer"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Ven a bailar conmigo",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "473",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Alvedansen»?",
+  "answer": "Christine Guldbrandsen",
+  "options": [
+   "Christine Guldbrandsen",
+   "Agnete",
+   "Mørland & Debrah Scarlett",
+   "Guri Schanke"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Alvedansen",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "474",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem vant norsk Melodi Grand Prix med «I evighet»?",
+  "answer": "Elisabeth Andreassen",
+  "options": [
+   "Elisabeth Andreassen",
+   "Christine Guldbrandsen",
+   "Tix",
+   "Ulrikke Brandstorp"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – I evighet",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "475",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem vant norsk Melodi Grand Prix med «High»?",
+  "answer": "Knut Anders Sørum",
+  "options": [
+   "Knut Anders Sørum",
+   "Agnete",
+   "Mørland & Debrah Scarlett",
+   "Guri Schanke"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – High",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "476",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem vant norsk Melodi Grand Prix med «I'm Not Afraid to Move On»?",
+  "answer": "Jostein Hasselgård",
+  "options": [
+   "Jostein Hasselgård",
+   "Christine Guldbrandsen",
+   "Elisabeth Andreassen",
+   "Tix"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – I'm Not Afraid to Move On",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "477",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem vant norsk Melodi Grand Prix med «On My Own»?",
+  "answer": "Haldor Lægreid",
+  "options": [
+   "Haldor Lægreid",
+   "Ulrikke Brandstorp",
+   "KEiiNO",
+   "Alexander Rybak"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – On My Own",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "478",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem vant norsk Melodi Grand Prix med «My Heart Goes Boom»?",
+  "answer": "Charmed",
+  "options": [
+   "Charmed",
+   "Wig Wam",
+   "Gåte",
+   "Alessandra"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – My Heart Goes Boom",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "479",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Living My Life Without You»?",
+  "answer": "Van Eijk",
+  "options": [
+   "Van Eijk",
+   "Knut Anders Sørum",
+   "Jostein Hasselgård",
+   "Haldor Lægreid"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Living My Life Without You",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "480",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem vant norsk Melodi Grand Prix med «Alltid sommer»?",
+  "answer": "Lars Fredriksen",
+  "options": [
+   "Lars Fredriksen",
+   "Charmed",
+   "Van Eijk",
+   "Tor Endresen"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – Alltid sommer",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "481",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem vant norsk Melodi Grand Prix med «San Francisco»?",
+  "answer": "Tor Endresen",
+  "options": [
+   "Tor Endresen",
+   "JOWST",
+   "Agnete",
+   "Mørland & Debrah Scarlett"
+  ],
+  "source": "mgp",
+  "locator": "Vinnerliste – San Francisco",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "482",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken by ble sommer-OL arrangert i 2024?",
+  "answer": "Paris",
+  "options": [
+   "Paris",
+   "London",
+   "Beijing",
+   "Sydney"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 2024",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "483",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken by ble sommer-OL arrangert i 2012?",
+  "answer": "London",
+  "options": [
+   "London",
+   "Rio de Janeiro",
+   "Tokyo",
+   "Athen"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 2012",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "484",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken by ble sommer-OL arrangert i 2008?",
+  "answer": "Beijing",
+  "options": [
+   "Beijing",
+   "Atlanta",
+   "Barcelona",
+   "Seoul"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 2008",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "485",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken by ble sommer-OL arrangert i 2000?",
+  "answer": "Sydney",
+  "options": [
+   "Sydney",
+   "Los Angeles",
+   "Moskva",
+   "Montréal"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 2000",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "486",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by ble sommer-OL arrangert i 2016?",
+  "answer": "Rio de Janeiro",
+  "options": [
+   "Rio de Janeiro",
+   "München",
+   "Mexico by",
+   "Roma"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 2016",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "487",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by ble sommer-OL arrangert i 2021?",
+  "answer": "Tokyo",
+  "options": [
+   "Tokyo",
+   "Helsingfors",
+   "Berlin",
+   "Amsterdam"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 2021",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "488",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by ble sommer-OL arrangert i 2004?",
+  "answer": "Athen",
+  "options": [
+   "Athen",
+   "Antwerpen",
+   "Stockholm",
+   "St. Louis"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 2004",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "489",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by ble sommer-OL arrangert i 1996?",
+  "answer": "Atlanta",
+  "options": [
+   "Atlanta",
+   "Athen",
+   "Barcelona",
+   "Seoul"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1996",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "490",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by ble sommer-OL arrangert i 1992?",
+  "answer": "Barcelona",
+  "options": [
+   "Barcelona",
+   "Los Angeles",
+   "Paris",
+   "London"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1992",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "491",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by ble sommer-OL arrangert i 1988?",
+  "answer": "Seoul",
+  "options": [
+   "Seoul",
+   "Beijing",
+   "Sydney",
+   "Moskva"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1988",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "492",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by ble sommer-OL arrangert i 1984?",
+  "answer": "Los Angeles",
+  "options": [
+   "Los Angeles",
+   "Montréal",
+   "München",
+   "Mexico by"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1984",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "493",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble sommer-OL arrangert i 1980?",
+  "answer": "Moskva",
+  "options": [
+   "Moskva",
+   "Amsterdam",
+   "Paris",
+   "Antwerpen"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1980",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "494",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble sommer-OL arrangert i 1976?",
+  "answer": "Montréal",
+  "options": [
+   "Montréal",
+   "Stockholm",
+   "St. Louis",
+   "Beijing"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1976",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "495",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble sommer-OL arrangert i 1972?",
+  "answer": "München",
+  "options": [
+   "München",
+   "Montréal",
+   "Mexico by",
+   "Tokyo"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1972",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "496",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble sommer-OL arrangert i 1968?",
+  "answer": "Mexico by",
+  "options": [
+   "Mexico by",
+   "Roma",
+   "Helsingfors",
+   "London"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1968",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "497",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble sommer-OL arrangert i 1964?",
+  "answer": "Tokyo",
+  "options": [
+   "Tokyo",
+   "Berlin",
+   "Rio de Janeiro",
+   "Athen"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1964",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "498",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble sommer-OL arrangert i 1960?",
+  "answer": "Roma",
+  "options": [
+   "Roma",
+   "Atlanta",
+   "Barcelona",
+   "Seoul"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1960",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "499",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble sommer-OL arrangert i 1952?",
+  "answer": "Helsingfors",
+  "options": [
+   "Helsingfors",
+   "Los Angeles",
+   "Amsterdam",
+   "Paris"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1952",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "500",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble sommer-OL arrangert i 1948?",
+  "answer": "London",
+  "options": [
+   "London",
+   "Antwerpen",
+   "Stockholm",
+   "St. Louis"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1948",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "501",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble sommer-OL arrangert i 1936?",
+  "answer": "Berlin",
+  "options": [
+   "Berlin",
+   "Moskva",
+   "Montréal",
+   "München"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1936",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "502",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble sommer-OL arrangert i 1932?",
+  "answer": "Los Angeles",
+  "options": [
+   "Los Angeles",
+   "Stockholm",
+   "London",
+   "St. Louis"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1932",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "503",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble sommer-OL arrangert i 1928?",
+  "answer": "Amsterdam",
+  "options": [
+   "Amsterdam",
+   "Athen",
+   "Moskva",
+   "Montréal"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1928",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "504",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble sommer-OL arrangert i 1924?",
+  "answer": "Paris",
+  "options": [
+   "Paris",
+   "München",
+   "Mexico by",
+   "Tokyo"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1924",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "505",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble sommer-OL arrangert i 1920?",
+  "answer": "Antwerpen",
+  "options": [
+   "Antwerpen",
+   "Roma",
+   "Helsingfors",
+   "Berlin"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1920",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "506",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble sommer-OL arrangert i 1912?",
+  "answer": "Stockholm",
+  "options": [
+   "Stockholm",
+   "Rio de Janeiro",
+   "Atlanta",
+   "Barcelona"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1912",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "507",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble sommer-OL arrangert i 1908?",
+  "answer": "London",
+  "options": [
+   "London",
+   "Seoul",
+   "Beijing",
+   "Sydney"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1908",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "508",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble sommer-OL arrangert i 1904?",
+  "answer": "St. Louis",
+  "options": [
+   "St. Louis",
+   "Paris",
+   "Antwerpen",
+   "Stockholm"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1904",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "509",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble sommer-OL arrangert i 1900?",
+  "answer": "Paris",
+  "options": [
+   "Paris",
+   "St. Louis",
+   "Athen",
+   "Moskva"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1900",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "510",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble sommer-OL arrangert i 1896?",
+  "answer": "Athen",
+  "options": [
+   "Athen",
+   "Montréal",
+   "München",
+   "Mexico by"
+  ],
+  "source": "summer",
+  "locator": "List of Olympic Host Cities – 1896",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "511",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1994?",
+  "answer": "Lillehammer",
+  "options": [
+   "Lillehammer",
+   "Oslo",
+   "Beijing",
+   "Pyeongchang"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1994",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "512",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1952?",
+  "answer": "Oslo",
+  "options": [
+   "Oslo",
+   "Sotsji",
+   "Vancouver",
+   "Torino"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1952",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "513",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2022?",
+  "answer": "Beijing",
+  "options": [
+   "Beijing",
+   "Lillehammer",
+   "Oslo",
+   "Albertville"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 2022",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "514",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2018?",
+  "answer": "Pyeongchang",
+  "options": [
+   "Pyeongchang",
+   "Calgary",
+   "Sarajevo",
+   "Lake Placid"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 2018",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "515",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2014?",
+  "answer": "Sotsji",
+  "options": [
+   "Sotsji",
+   "Innsbruck",
+   "Sapporo",
+   "Grenoble"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 2014",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "516",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2010?",
+  "answer": "Vancouver",
+  "options": [
+   "Vancouver",
+   "Squaw Valley",
+   "Cortina d'Ampezzo",
+   "St. Moritz"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 2010",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "517",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2006?",
+  "answer": "Torino",
+  "options": [
+   "Torino",
+   "Beijing",
+   "Pyeongchang",
+   "Sotsji"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 2006",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "518",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2002?",
+  "answer": "Salt Lake City",
+  "options": [
+   "Salt Lake City",
+   "Vancouver",
+   "Torino",
+   "Nagano"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 2002",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "519",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1998?",
+  "answer": "Nagano",
+  "options": [
+   "Nagano",
+   "Lillehammer",
+   "Oslo",
+   "Albertville"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1998",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "520",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1992?",
+  "answer": "Albertville",
+  "options": [
+   "Albertville",
+   "Vancouver",
+   "Torino",
+   "Salt Lake City"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1992",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "521",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1988?",
+  "answer": "Calgary",
+  "options": [
+   "Calgary",
+   "Nagano",
+   "Squaw Valley",
+   "Cortina d'Ampezzo"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1988",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "522",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1984?",
+  "answer": "Sarajevo",
+  "options": [
+   "Sarajevo",
+   "St. Moritz",
+   "Garmisch-Partenkirchen",
+   "Chamonix"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1984",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "523",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1980?",
+  "answer": "Lake Placid",
+  "options": [
+   "Lake Placid",
+   "Albertville",
+   "Calgary",
+   "Sarajevo"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1980",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "524",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1976?",
+  "answer": "Innsbruck",
+  "options": [
+   "Innsbruck",
+   "Lake Placid",
+   "Sapporo",
+   "Grenoble"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1976",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "525",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1972?",
+  "answer": "Sapporo",
+  "options": [
+   "Sapporo",
+   "Beijing",
+   "Pyeongchang",
+   "Sotsji"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1972",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "526",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1968?",
+  "answer": "Grenoble",
+  "options": [
+   "Grenoble",
+   "Vancouver",
+   "Torino",
+   "Salt Lake City"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1968",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "527",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1964?",
+  "answer": "Innsbruck",
+  "options": [
+   "Innsbruck",
+   "Pyeongchang",
+   "Sotsji",
+   "Vancouver"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1964",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "528",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1960?",
+  "answer": "Squaw Valley",
+  "options": [
+   "Squaw Valley",
+   "Torino",
+   "Salt Lake City",
+   "Nagano"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1960",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "529",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1956?",
+  "answer": "Cortina d'Ampezzo",
+  "options": [
+   "Cortina d'Ampezzo",
+   "Innsbruck",
+   "Squaw Valley",
+   "St. Moritz"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1956",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "530",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1948?",
+  "answer": "St. Moritz",
+  "options": [
+   "St. Moritz",
+   "Garmisch-Partenkirchen",
+   "Lake Placid",
+   "Chamonix"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1948",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "531",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1936?",
+  "answer": "Garmisch-Partenkirchen",
+  "options": [
+   "Garmisch-Partenkirchen",
+   "Albertville",
+   "Calgary",
+   "Sarajevo"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1936",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "532",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1932?",
+  "answer": "Lake Placid",
+  "options": [
+   "Lake Placid",
+   "Sapporo",
+   "Grenoble",
+   "Beijing"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1932",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "533",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1928?",
+  "answer": "St. Moritz",
+  "options": [
+   "St. Moritz",
+   "Pyeongchang",
+   "Sotsji",
+   "Vancouver"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1928",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "534",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1924?",
+  "answer": "Chamonix",
+  "options": [
+   "Chamonix",
+   "Torino",
+   "Salt Lake City",
+   "Nagano"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities – 1924",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "535",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket land arrangerte vinter-OL i 1994?",
+  "answer": "Norge",
+  "options": [
+   "Norge",
+   "Sverige",
+   "Finland",
+   "Island"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities, 1994",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "536",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Fra hvilket år ble vinter-OL og sommer-OL normalt holdt med to års mellomrom?",
+  "answer": "1994",
+  "options": [
+   "1994",
+   "1988",
+   "1980",
+   "2002"
+  ],
+  "source": "winter",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "537",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilke to planlagte vinter-OL på 1940-tallet ble avlyst?",
+  "answer": "1940 og 1944",
+  "options": [
+   "1940 og 1944",
+   "1944 og 1948",
+   "1940 og 1948",
+   "1948 og 1952"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities, 1940 og 1944",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "538",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilken dato åpnet det første vinter-OL i 1924?",
+  "answer": "25. januar",
+  "options": [
+   "25. januar",
+   "1. januar",
+   "12. februar",
+   "5. februar"
+  ],
+  "source": "winter",
+  "locator": "List of Winter Olympic Games Host Cities, 1924",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "539",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken planet er størst i solsystemet?",
+  "answer": "Jupiter",
+  "options": [
+   "Jupiter",
+   "Saturn",
+   "Neptun",
+   "Uranus"
+  ],
+  "source": "planet",
+  "locator": "Jupiter",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "540",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken planet kalles den røde planeten?",
+  "answer": "Mars",
+  "options": [
+   "Mars",
+   "Venus",
+   "Merkur",
+   "Jupiter"
+  ],
+  "source": "planet",
+  "locator": "Mars",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "541",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken planet ligger nærmest solen?",
+  "answer": "Merkur",
+  "options": [
+   "Merkur",
+   "Venus",
+   "Mars",
+   "Jorden"
+  ],
+  "source": "planet",
+  "locator": "Mercury",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "542",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken av de åtte planetene ligger lengst fra solen?",
+  "answer": "Neptun",
+  "options": [
+   "Neptun",
+   "Uranus",
+   "Saturn",
+   "Jupiter"
+  ],
+  "source": "planet",
+  "locator": "Neptune",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "543",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvor mange planeter har solsystemet?",
+  "answer": "Åtte",
+  "options": [
+   "Åtte",
+   "Sju",
+   "Ni",
+   "Ti"
+  ],
+  "source": "planet",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "544",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken planet er nummer tre fra solen?",
+  "answer": "Jorden",
+  "options": [
+   "Jorden",
+   "Venus",
+   "Mars",
+   "Merkur"
+  ],
+  "source": "planet",
+  "locator": "Earth",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "545",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken planet er nest størst i diameter?",
+  "answer": "Saturn",
+  "options": [
+   "Saturn",
+   "Jupiter",
+   "Uranus",
+   "Neptun"
+  ],
+  "source": "planet",
+  "locator": "Saturn",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "546",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken planet har omtrent samme diameter som jorden og omtales som jordens tvilling?",
+  "answer": "Venus",
+  "options": [
+   "Venus",
+   "Mars",
+   "Merkur",
+   "Neptun"
+  ],
+  "source": "planet",
+  "locator": "Venus",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "547",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken planet er tredje størst målt i ekvatordiameter?",
+  "answer": "Uranus",
+  "options": [
+   "Uranus",
+   "Neptun",
+   "Saturn",
+   "Jorden"
+  ],
+  "source": "planet",
+  "locator": "Uranus",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "548",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken dvergplanet har ifølge NASA størst diameter?",
+  "answer": "Pluto",
+  "options": [
+   "Pluto",
+   "Eris",
+   "Ceres",
+   "Makemake"
+  ],
+  "source": "planet",
+  "locator": "Pluto",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "549",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Omtrent hvor stor er diameteren til Mars ved ekvator?",
+  "answer": "6 792 km",
+  "options": [
+   "6 792 km",
+   "4 880 km",
+   "12 756 km",
+   "51 118 km"
+  ],
+  "source": "planet",
+  "locator": "Mars",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "550",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Omtrent hvor stor er Jupiters diameter ved ekvator ifølge NASA?",
+  "answer": "142 984 km",
+  "options": [
+   "142 984 km",
+   "120 536 km",
+   "49 528 km",
+   "51 118 km"
+  ],
+  "source": "planet",
+  "locator": "Jupiter",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "551",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Omtrent hvor langt fra solen går Neptun i bane i gjennomsnitt?",
+  "answer": "4,5 milliarder km",
+  "options": [
+   "4,5 milliarder km",
+   "2,9 milliarder km",
+   "1,4 milliarder km",
+   "778 millioner km"
+  ],
+  "source": "planet",
+  "locator": "Neptune",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "552",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Omtrent hvor stor er Eris' ekvatordiameter?",
+  "answer": "2 326 km",
+  "options": [
+   "2 326 km",
+   "4 880 km",
+   "6 792 km",
+   "12 104 km"
+  ],
+  "source": "planet",
+  "locator": "Eris",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "553",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for hydrogen?",
+  "answer": "H",
+  "options": [
+   "H",
+   "He",
+   "Li",
+   "Be"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 1",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "554",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for helium?",
+  "answer": "He",
+  "options": [
+   "He",
+   "H",
+   "Li",
+   "Be"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 2",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "555",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for litium?",
+  "answer": "Li",
+  "options": [
+   "Li",
+   "H",
+   "He",
+   "Be"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 3",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "556",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for beryllium?",
+  "answer": "Be",
+  "options": [
+   "Be",
+   "H",
+   "He",
+   "Li"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 4",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "557",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for bor?",
+  "answer": "B",
+  "options": [
+   "B",
+   "H",
+   "He",
+   "Li"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 5",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "558",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for karbon?",
+  "answer": "C",
+  "options": [
+   "C",
+   "H",
+   "He",
+   "Li"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 6",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "559",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for nitrogen?",
+  "answer": "N",
+  "options": [
+   "N",
+   "H",
+   "He",
+   "Li"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 7",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "560",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for oksygen?",
+  "answer": "O",
+  "options": [
+   "O",
+   "H",
+   "He",
+   "Li"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 8",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "561",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for fluor?",
+  "answer": "F",
+  "options": [
+   "F",
+   "H",
+   "He",
+   "Li"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 9",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "562",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for neon?",
+  "answer": "Ne",
+  "options": [
+   "Ne",
+   "H",
+   "He",
+   "Li"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 10",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "563",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for natrium?",
+  "answer": "Na",
+  "options": [
+   "Na",
+   "H",
+   "He",
+   "Li"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 11",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "564",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for magnesium?",
+  "answer": "Mg",
+  "options": [
+   "Mg",
+   "He",
+   "Li",
+   "Be"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 12",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "565",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for aluminium?",
+  "answer": "Al",
+  "options": [
+   "Al",
+   "Li",
+   "Be",
+   "B"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 13",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "566",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for silisium?",
+  "answer": "Si",
+  "options": [
+   "Si",
+   "Be",
+   "B",
+   "C"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 14",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "567",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for fosfor?",
+  "answer": "P",
+  "options": [
+   "P",
+   "B",
+   "C",
+   "N"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 15",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "568",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for svovel?",
+  "answer": "S",
+  "options": [
+   "S",
+   "C",
+   "N",
+   "O"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 16",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "569",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for klor?",
+  "answer": "Cl",
+  "options": [
+   "Cl",
+   "N",
+   "O",
+   "F"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 17",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "570",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for argon?",
+  "answer": "Ar",
+  "options": [
+   "Ar",
+   "O",
+   "F",
+   "Ne"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 18",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "571",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for kalium?",
+  "answer": "K",
+  "options": [
+   "K",
+   "F",
+   "Ne",
+   "Na"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 19",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "572",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for kalsium?",
+  "answer": "Ca",
+  "options": [
+   "Ca",
+   "Ne",
+   "Na",
+   "Mg"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 20",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "573",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for scandium?",
+  "answer": "Sc",
+  "options": [
+   "Sc",
+   "Na",
+   "Mg",
+   "Al"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 21",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "574",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for titan?",
+  "answer": "Ti",
+  "options": [
+   "Ti",
+   "Mg",
+   "Al",
+   "Si"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 22",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "575",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for vanadium?",
+  "answer": "V",
+  "options": [
+   "V",
+   "Al",
+   "Si",
+   "P"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 23",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "576",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for krom?",
+  "answer": "Cr",
+  "options": [
+   "Cr",
+   "Si",
+   "P",
+   "S"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 24",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "577",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for mangan?",
+  "answer": "Mn",
+  "options": [
+   "Mn",
+   "P",
+   "S",
+   "Cl"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 25",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "578",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for jern?",
+  "answer": "Fe",
+  "options": [
+   "Fe",
+   "S",
+   "Cl",
+   "Ar"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 26",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "579",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for kobolt?",
+  "answer": "Co",
+  "options": [
+   "Co",
+   "Cl",
+   "Ar",
+   "K"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 27",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "580",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for nikkel?",
+  "answer": "Ni",
+  "options": [
+   "Ni",
+   "Ar",
+   "K",
+   "Ca"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 28",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "581",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for kobber?",
+  "answer": "Cu",
+  "options": [
+   "Cu",
+   "K",
+   "Ca",
+   "Sc"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 29",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "582",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for sink?",
+  "answer": "Zn",
+  "options": [
+   "Zn",
+   "Ca",
+   "Sc",
+   "Ti"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 30",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "583",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for gallium?",
+  "answer": "Ga",
+  "options": [
+   "Ga",
+   "Sc",
+   "Ti",
+   "V"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 31",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "584",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for germanium?",
+  "answer": "Ge",
+  "options": [
+   "Ge",
+   "Ti",
+   "V",
+   "Cr"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 32",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "585",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for arsen?",
+  "answer": "As",
+  "options": [
+   "As",
+   "V",
+   "Cr",
+   "Mn"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 33",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "586",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for selen?",
+  "answer": "Se",
+  "options": [
+   "Se",
+   "Cr",
+   "Mn",
+   "Fe"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 34",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "587",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for brom?",
+  "answer": "Br",
+  "options": [
+   "Br",
+   "Mn",
+   "Fe",
+   "Co"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 35",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "588",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for krypton?",
+  "answer": "Kr",
+  "options": [
+   "Kr",
+   "Fe",
+   "Co",
+   "Ni"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 36",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "589",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rb?",
+  "answer": "37",
+  "options": [
+   "37",
+   "35",
+   "38",
+   "40"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 37",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "590",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sr?",
+  "answer": "38",
+  "options": [
+   "38",
+   "36",
+   "39",
+   "41"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 38",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "591",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Y?",
+  "answer": "39",
+  "options": [
+   "39",
+   "37",
+   "40",
+   "42"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 39",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "592",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Zr?",
+  "answer": "40",
+  "options": [
+   "40",
+   "38",
+   "41",
+   "43"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 40",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "593",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Nb?",
+  "answer": "41",
+  "options": [
+   "41",
+   "39",
+   "42",
+   "44"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 41",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "594",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Mo?",
+  "answer": "42",
+  "options": [
+   "42",
+   "40",
+   "43",
+   "45"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 42",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "595",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Tc?",
+  "answer": "43",
+  "options": [
+   "43",
+   "41",
+   "44",
+   "46"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 43",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "596",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ru?",
+  "answer": "44",
+  "options": [
+   "44",
+   "42",
+   "45",
+   "47"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 44",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "597",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rh?",
+  "answer": "45",
+  "options": [
+   "45",
+   "43",
+   "46",
+   "48"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 45",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "598",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pd?",
+  "answer": "46",
+  "options": [
+   "46",
+   "44",
+   "47",
+   "49"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 46",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "599",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for sølv?",
+  "answer": "Ag",
+  "options": [
+   "Ag",
+   "Rb",
+   "Sr",
+   "Y"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 47",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "600",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cd?",
+  "answer": "48",
+  "options": [
+   "48",
+   "46",
+   "49",
+   "51"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 48",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "601",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet In?",
+  "answer": "49",
+  "options": [
+   "49",
+   "47",
+   "50",
+   "52"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 49",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "602",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sn?",
+  "answer": "50",
+  "options": [
+   "50",
+   "48",
+   "51",
+   "53"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 50",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "603",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sb?",
+  "answer": "51",
+  "options": [
+   "51",
+   "49",
+   "52",
+   "54"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 51",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "604",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Te?",
+  "answer": "52",
+  "options": [
+   "52",
+   "50",
+   "53",
+   "55"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 52",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "605",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for jod?",
+  "answer": "I",
+  "options": [
+   "I",
+   "Tc",
+   "Ru",
+   "Rh"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 53",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "606",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for xenon?",
+  "answer": "Xe",
+  "options": [
+   "Xe",
+   "Ru",
+   "Rh",
+   "Pd"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 54",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "607",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cs?",
+  "answer": "55",
+  "options": [
+   "55",
+   "53",
+   "56",
+   "58"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 55",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "608",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for barium?",
+  "answer": "Ba",
+  "options": [
+   "Ba",
+   "Pd",
+   "Ag",
+   "Cd"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 56",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "609",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet La?",
+  "answer": "57",
+  "options": [
+   "57",
+   "55",
+   "58",
+   "60"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 57",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "610",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ce?",
+  "answer": "58",
+  "options": [
+   "58",
+   "56",
+   "59",
+   "61"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 58",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "611",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pr?",
+  "answer": "59",
+  "options": [
+   "59",
+   "57",
+   "60",
+   "62"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 59",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "612",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Nd?",
+  "answer": "60",
+  "options": [
+   "60",
+   "58",
+   "61",
+   "63"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 60",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "613",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pm?",
+  "answer": "61",
+  "options": [
+   "61",
+   "59",
+   "62",
+   "64"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 61",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "614",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sm?",
+  "answer": "62",
+  "options": [
+   "62",
+   "60",
+   "63",
+   "65"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 62",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "615",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Eu?",
+  "answer": "63",
+  "options": [
+   "63",
+   "61",
+   "64",
+   "66"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 63",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "616",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Gd?",
+  "answer": "64",
+  "options": [
+   "64",
+   "62",
+   "65",
+   "67"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 64",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "617",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Tb?",
+  "answer": "65",
+  "options": [
+   "65",
+   "63",
+   "66",
+   "68"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 65",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "618",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Dy?",
+  "answer": "66",
+  "options": [
+   "66",
+   "64",
+   "67",
+   "69"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 66",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "619",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ho?",
+  "answer": "67",
+  "options": [
+   "67",
+   "65",
+   "68",
+   "70"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 67",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "620",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Er?",
+  "answer": "68",
+  "options": [
+   "68",
+   "66",
+   "69",
+   "71"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 68",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "621",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Tm?",
+  "answer": "69",
+  "options": [
+   "69",
+   "67",
+   "70",
+   "72"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 69",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "622",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Yb?",
+  "answer": "70",
+  "options": [
+   "70",
+   "68",
+   "71",
+   "73"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 70",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "623",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Lu?",
+  "answer": "71",
+  "options": [
+   "71",
+   "69",
+   "72",
+   "74"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 71",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "624",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Hf?",
+  "answer": "72",
+  "options": [
+   "72",
+   "70",
+   "73",
+   "75"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 72",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "625",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ta?",
+  "answer": "73",
+  "options": [
+   "73",
+   "71",
+   "74",
+   "76"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 73",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "626",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet W?",
+  "answer": "74",
+  "options": [
+   "74",
+   "72",
+   "75",
+   "77"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 74",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "627",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Re?",
+  "answer": "75",
+  "options": [
+   "75",
+   "73",
+   "76",
+   "78"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 75",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "628",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Os?",
+  "answer": "76",
+  "options": [
+   "76",
+   "74",
+   "77",
+   "79"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 76",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "629",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ir?",
+  "answer": "77",
+  "options": [
+   "77",
+   "75",
+   "78",
+   "80"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 77",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "630",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for platina?",
+  "answer": "Pt",
+  "options": [
+   "Pt",
+   "Er",
+   "Tm",
+   "Yb"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 78",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "631",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for gull?",
+  "answer": "Au",
+  "options": [
+   "Au",
+   "Tm",
+   "Yb",
+   "Lu"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 79",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "632",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for kvikksølv?",
+  "answer": "Hg",
+  "options": [
+   "Hg",
+   "Yb",
+   "Lu",
+   "Hf"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 80",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "633",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Tl?",
+  "answer": "81",
+  "options": [
+   "81",
+   "79",
+   "82",
+   "84"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 81",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "634",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er det kjemiske symbolet for bly?",
+  "answer": "Pb",
+  "options": [
+   "Pb",
+   "Hf",
+   "Ta",
+   "W"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 82",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "635",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Bi?",
+  "answer": "83",
+  "options": [
+   "83",
+   "81",
+   "84",
+   "86"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 83",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "636",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Po?",
+  "answer": "84",
+  "options": [
+   "84",
+   "82",
+   "85",
+   "87"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 84",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "637",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet At?",
+  "answer": "85",
+  "options": [
+   "85",
+   "83",
+   "86",
+   "88"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 85",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "638",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rn?",
+  "answer": "86",
+  "options": [
+   "86",
+   "84",
+   "87",
+   "89"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 86",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "639",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Fr?",
+  "answer": "87",
+  "options": [
+   "87",
+   "85",
+   "88",
+   "90"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 87",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "640",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ra?",
+  "answer": "88",
+  "options": [
+   "88",
+   "86",
+   "89",
+   "91"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 88",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "641",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ac?",
+  "answer": "89",
+  "options": [
+   "89",
+   "87",
+   "90",
+   "92"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 89",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "642",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Th?",
+  "answer": "90",
+  "options": [
+   "90",
+   "88",
+   "91",
+   "93"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 90",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "643",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pa?",
+  "answer": "91",
+  "options": [
+   "91",
+   "89",
+   "92",
+   "94"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 91",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "644",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det kjemiske symbolet for uran?",
+  "answer": "U",
+  "options": [
+   "U",
+   "Pb",
+   "Bi",
+   "Po"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 92",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "645",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Np?",
+  "answer": "93",
+  "options": [
+   "93",
+   "91",
+   "94",
+   "96"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 93",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "646",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Pu?",
+  "answer": "94",
+  "options": [
+   "94",
+   "92",
+   "95",
+   "97"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 94",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "647",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Am?",
+  "answer": "95",
+  "options": [
+   "95",
+   "93",
+   "96",
+   "98"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 95",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "648",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cm?",
+  "answer": "96",
+  "options": [
+   "96",
+   "94",
+   "97",
+   "99"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 96",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "649",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Bk?",
+  "answer": "97",
+  "options": [
+   "97",
+   "95",
+   "98",
+   "100"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 97",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "650",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cf?",
+  "answer": "98",
+  "options": [
+   "98",
+   "96",
+   "99",
+   "101"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 98",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "651",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Es?",
+  "answer": "99",
+  "options": [
+   "99",
+   "97",
+   "100",
+   "102"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 99",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "652",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Fm?",
+  "answer": "100",
+  "options": [
+   "100",
+   "98",
+   "101",
+   "103"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 100",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "653",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Md?",
+  "answer": "101",
+  "options": [
+   "101",
+   "99",
+   "102",
+   "104"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 101",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "654",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet No?",
+  "answer": "102",
+  "options": [
+   "102",
+   "100",
+   "103",
+   "105"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 102",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "655",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Lr?",
+  "answer": "103",
+  "options": [
+   "103",
+   "101",
+   "104",
+   "106"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 103",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "656",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rf?",
+  "answer": "104",
+  "options": [
+   "104",
+   "102",
+   "105",
+   "107"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 104",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "657",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Db?",
+  "answer": "105",
+  "options": [
+   "105",
+   "103",
+   "106",
+   "108"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 105",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "658",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Sg?",
+  "answer": "106",
+  "options": [
+   "106",
+   "104",
+   "107",
+   "109"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 106",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "659",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Bh?",
+  "answer": "107",
+  "options": [
+   "107",
+   "105",
+   "108",
+   "110"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 107",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "660",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Hs?",
+  "answer": "108",
+  "options": [
+   "108",
+   "106",
+   "109",
+   "111"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 108",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "661",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Mt?",
+  "answer": "109",
+  "options": [
+   "109",
+   "107",
+   "110",
+   "112"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 109",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "662",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ds?",
+  "answer": "110",
+  "options": [
+   "110",
+   "108",
+   "111",
+   "113"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 110",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "663",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Rg?",
+  "answer": "111",
+  "options": [
+   "111",
+   "109",
+   "112",
+   "114"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 111",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "664",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Cn?",
+  "answer": "112",
+  "options": [
+   "112",
+   "110",
+   "113",
+   "115"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 112",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "665",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Nh?",
+  "answer": "113",
+  "options": [
+   "113",
+   "111",
+   "114",
+   "116"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 113",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "666",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Fl?",
+  "answer": "114",
+  "options": [
+   "114",
+   "112",
+   "115",
+   "117"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 114",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "667",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Mc?",
+  "answer": "115",
+  "options": [
+   "115",
+   "113",
+   "116",
+   "118"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 115",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "668",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Lv?",
+  "answer": "116",
+  "options": [
+   "116",
+   "114",
+   "117",
+   "119"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 116",
+  "reviewed": "2026-12-15"
+ },
+ {
+  "id": "669",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilket atomnummer har grunnstoffet med symbolet Ts?",
+  "answer": "117",
+  "options": [
+   "117",
+   "115",
+   "118",
+   "120"
+  ],
+  "source": "chem",
+  "locator": "Tabell, Z = 117",
+  "reviewed": "2026-12-15"
+ }
+];

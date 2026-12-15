@@ -1,5 +1,5 @@
 export const categories = ["Jul og tradisjoner","Geografi","Historie og kultur","Musikk og film","Sport og spill","Natur og allmennkunnskap"];
-export const questions = [
+export const legacyQuestions = [
   {
     "id": "0",
     "category": 0,
@@ -1729,3 +1729,8 @@ export const questions = [
     ]
   }
 ];
+
+import {verifiedQuestions} from './verified-questions.js';
+export {verifiedQuestions};
+export const questions=[...legacyQuestions,...verifiedQuestions];
+export const difficultyNames=["Enkel","Middels","Hard","Sinnsykt hard"];
