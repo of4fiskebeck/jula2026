@@ -2075,5 +2075,40 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Gjeldende artikkel kontrollert, arkivversjon ikke kontrollert."
+  },
+  "vadso23": {
+    "apa": "Thorsnæs, G., Askheim, S., & Lauritzen, P. R. (2026, 30. oktober). Vadsø. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Vads%C3%B8",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "samiDay23": {
+    "apa": "Berg-Nordlie, M. (2025, 13. desember). Samenes nasjonaldag. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/samenes_nasjonaldag",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "delillos23": {
+    "apa": "Bergan, J. V. (2026, 29. juni). deLillos. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/deLillos",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "dipper23": {
+    "apa": "Stokke, B. G. (2026, 4. november). Fossekall. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/fossekall",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "stoat23": {
+    "apa": "Rueness, E. K. (2026, 7. november). Røyskatt. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/r%C3%B8yskatt",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
   }
 };

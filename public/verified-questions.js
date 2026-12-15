@@ -33582,5 +33582,311 @@ export const verifiedQuestions = [
   "locator": "Regionale tradisjonar",
   "reviewed": "2026-12-15",
   "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2148",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Vadsø?",
+  "answer": "Finnmark",
+  "options": [
+   "Finnmark",
+   "Troms",
+   "Nordland",
+   "Trøndelag"
+  ],
+  "source": "vadso23",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2149",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Ved hvilken fjord ligger Vadsø?",
+  "answer": "Varangerfjorden",
+  "options": [
+   "Varangerfjorden",
+   "Tanafjorden",
+   "Porsangerfjorden",
+   "Altafjorden"
+  ],
+  "source": "vadso23",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2150",
+  "category": 1,
+  "difficulty": 1,
+  "question": "På hvilken halvøy ligger Vadsø kommune?",
+  "answer": "Varangerhalvøya",
+  "options": [
+   "Varangerhalvøya",
+   "Nordkinnhalvøya",
+   "Sværholthalvøya",
+   "Porsangerhalvøya"
+  ],
+  "source": "vadso23",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2151",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket dyr er avbildet som et hode i Vadsøs kommunevåpen?",
+  "answer": "Rein",
+  "options": [
+   "Rein",
+   "Elg",
+   "Hjort",
+   "Moskus"
+  ],
+  "source": "vadso23",
+  "locator": "Innledning og historikk",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2152",
+  "category": 2,
+  "difficulty": 0,
+  "question": "På hvilken dato feires samenes nasjonaldag?",
+  "answer": "6. februar",
+  "options": [
+   "6. februar",
+   "17. mai",
+   "1. mai",
+   "7. juni"
+  ],
+  "source": "samiDay23",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2153",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken norsk by fant det første samiske landsmøtet sted i 1917?",
+  "answer": "Trondheim",
+  "options": [
+   "Trondheim",
+   "Tromsø",
+   "Alta",
+   "Bodø"
+  ],
+  "source": "samiDay23",
+  "locator": "Symbolikk",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2154",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken samisk foregangskvinne tok initiativ til landsmøtet i Trondheim i 1917?",
+  "answer": "Elsa Laula Renberg",
+  "options": [
+   "Elsa Laula Renberg",
+   "Mari Boine",
+   "Ella Marie Hætta Isaksen",
+   "Kirsten Svineng"
+  ],
+  "source": "samiDay23",
+  "locator": "Symbolikk",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2155",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket norsk band står bak sangen Neste sommer?",
+  "answer": "deLillos",
+  "options": [
+   "deLillos",
+   "DumDum Boys",
+   "Raga Rockers",
+   "Postgirobygget"
+  ],
+  "source": "delillos23",
+  "locator": "Karriere",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2156",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter gitaristen og vokalisten Lars som var med på å starte deLillos i 1984?",
+  "answer": "Lars Lillo-Stenberg",
+  "options": [
+   "Lars Lillo-Stenberg",
+   "Lars Bremnes",
+   "Lars Vaular",
+   "Lars Winnerbäck"
+  ],
+  "source": "delillos23",
+  "locator": "Oppstart",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2157",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter debutalbumet til deLillos fra 1986?",
+  "answer": "Suser avgårde",
+  "options": [
+   "Suser avgårde",
+   "Hjernen er alene",
+   "Neste sommer",
+   "Svett smil"
+  ],
+  "source": "delillos23",
+  "locator": "Karriere",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2158",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilken norsk by ble deLillos dannet?",
+  "answer": "Oslo",
+  "options": [
+   "Oslo",
+   "Bergen",
+   "Trondheim",
+   "Stavanger"
+  ],
+  "source": "delillos23",
+  "locator": "Oppstart",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2159",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva heter Norges nasjonalfugl?",
+  "answer": "Fossekall",
+  "options": [
+   "Fossekall",
+   "Kjøttmeis",
+   "Skjære",
+   "Havørn"
+  ],
+  "source": "dipper23",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2160",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken farge har fossekallen i strupeområdet?",
+  "answer": "Hvit",
+  "options": [
+   "Hvit",
+   "Rød",
+   "Gul",
+   "Blå"
+  ],
+  "source": "dipper23",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2161",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken kroppsdel bruker fossekallen til å svømme under vann?",
+  "answer": "Vingene",
+  "options": [
+   "Vingene",
+   "Halen",
+   "Nebbet",
+   "Føttene"
+  ],
+  "source": "dipper23",
+  "locator": "Næring",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2162",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken farge har røyskattens vinterpels i Nord-Norge, bortsett fra halespissen?",
+  "answer": "Hvit",
+  "options": [
+   "Hvit",
+   "Brun",
+   "Grå",
+   "Rød"
+  ],
+  "source": "stoat23",
+  "locator": "Beskrivelse – Pels",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2163",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles den hvite vinterpelsen til røyskatten?",
+  "answer": "Hermelin",
+  "options": [
+   "Hermelin",
+   "Sobelskinn",
+   "Minkpels",
+   "Bisampels"
+  ],
+  "source": "stoat23",
+  "locator": "Beskrivelse – Pels",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2164",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken dyrefamilie tilhører røyskatten?",
+  "answer": "Mårfamilien",
+  "options": [
+   "Mårfamilien",
+   "Kattefamilien",
+   "Hundefamilien",
+   "Ekornfamilien"
+  ],
+  "source": "stoat23",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2165",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva slags smådyr jakter røyskatten særlig på?",
+  "answer": "Smågnagere",
+  "options": [
+   "Smågnagere",
+   "Fisk",
+   "Frosker",
+   "Snegler"
+  ],
+  "source": "stoat23",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
  }
 ];
