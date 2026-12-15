@@ -23,7 +23,12 @@ try{
    const id=answerSeat(r);
    const fake={...next,scores:{...next.scores,[id]:{...next.scores[id],pos:20}}};
    await assertFails(setDoc(ref(reader),{...fake,markedAt:serverTimestamp()}));
+   if(!legacy){
+     const badCategory={...next,scores:{...next.scores,[id]:{...next.scores[id],categoryRight:[99,0,0,0,0,0]}}};
+     await assertFails(setDoc(ref(reader),{...badCategory,markedAt:serverTimestamp()}));
+   }
    await assertSucceeds(markAs(reader,'reader1',ok));
+   await assertFails(setDoc(ref(reader),{...next,markedAt:serverTimestamp()}));
    const stored=(await getDoc(ref(reader))).data();
    assert.equal(stored.phase,'feedback');assert.equal(stored.scores[id].pos,ok?3:1);
    assert.equal(stored.scores[id].right,Number(ok));assert.equal(stored.scores[id].wrong,Number(!ok));

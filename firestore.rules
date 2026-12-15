@@ -156,10 +156,17 @@ service cloud.firestore {
         && request.resource.data.winner == null && request.resource.data.finishedAt == null && request.resource.data.used == []
         && request.resource.data.get('paused',false) == false && request.resource.data.createdAt is int && request.resource.data.get('markedAt',null) == null
         && request.resource.data.get('history',[]).toSet() == ownHistory();
+      // Dispatch on the existing room phase before evaluating phase-specific fields.
+      function phaseUpdate(old,d) {
+        return old.phase == 'lobby' ? (joinValid(old,d) || (member(old) && !old.get('paused',false) && hostAction(old,d))) :
+          (member(old) && (pauseValid(old,d) || (!old.get('paused',false) &&
+            (old.phase == 'move' ? moveValid(old,d) :
+              old.phase == 'choose' ? chooseValid(old,d) :
+              old.phase == 'question' ? scoreValid(old,d) :
+              old.phase == 'feedback' ? (undoValid(old,d) || nextValid(old,d)) : false))));
+      }
       allow update: if signed() && basic(request.resource.data) && request.resource.data.round == resource.data.round + 1
-        && (joinValid(resource.data,request.resource.data) || (member(resource.data) &&
-          (pauseValid(resource.data,request.resource.data) || (!resource.data.get('paused',false) && (hostAction(resource.data,request.resource.data) || moveValid(resource.data,request.resource.data) || chooseValid(resource.data,request.resource.data)
-          || (resource.data.phase == 'question' && scoreValid(resource.data,request.resource.data)) || undoValid(resource.data,request.resource.data) || nextValid(resource.data,request.resource.data))))));
+        && phaseUpdate(resource.data,request.resource.data);
     }
     match /quizUsers/{uid} {
       allow get: if owns(uid);

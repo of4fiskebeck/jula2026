@@ -30,3 +30,8 @@
 
 ## Feilsøking: avvist svarregistrering
 Produksjonsfeilen kan skyldes ulike versjoner av hosting og Firestore-regler. Eldre scoreValid avviser categoryRight/categoryWrong. Aktiv regelversjon og romdata i produksjon er ikke tilgjengelig gjennom GitHub. Ingen sikkerhetsregler er svekket. Ny norsk feilmelding og separat emulatortest for svarregistrering, med og uten kategoristatistikk, 2–4 spillere, rett/galt, autorisasjon, angre og videreføring. Testfilen er syntakskontrollert, men emulatoren er ikke kjørt i utviklingsmiljøet. Kjør lokalt: npm install --no-save --package-lock=false firebase@10.14.1 @firebase/rules-unit-testing@3; npx firebase-tools@latest emulators:exec --only firestore --project demo-jula2026 "node scripts/firestore-check.mjs". Bruk demo-prosjektet, ikke produksjonsprosjektet, til testen.
+
+## Vedvarende permission-denied ved svarregistrering
+- Produksjonens aktive regler er ikke verifisert. Nyere klient sender kategoristatistikk og serverTimestamp ved registrering.
+- Regelvurderingen er avgrenset til eksisterende spillfase før faseavhengige vilkår evalueres. Samme innlogging, medlemskap, leserrolle, stats, bonussteg og tidskrav beholdes. Ingen generell skrivetillatelse lagt til.
+- Emulatorregresjoner utvidet med avvisning av duplikatregistrering og manipulert kategoristatistikk. CI kjører Node-tester og Firestore-emulator på et demo-prosjekt, uten produksjonsnøkler. Resultat må kontrolleres i Actions; lokal emulator ikke tilgjengelig.
