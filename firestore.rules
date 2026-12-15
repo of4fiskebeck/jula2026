@@ -4,20 +4,38 @@ service cloud.firestore {
     function owns(uid) { return request.auth != null && request.auth.uid == uid; }
     function validName(n) { return n is string && n.size() >= 2 && n.size() <= 60; }
     function letter(l) { return l in ['J','E','P','I']; }
+    function validPlayer(p, isWinner) {
+      return p is map && p.keys().hasOnly(['position','categories'])
+        && p.position is int && p.position >= 0 && p.position <= 24
+        && p.categories is int && p.categories >= 0 && p.categories <= 6
+        && (isWinner ? (p.position == 24 && p.categories == 6) : p.position < 24);
+    }
+    function validMatch(d) {
+      return d.keys().hasOnly(['type','name','winner','players','finishedAt'])
+        && d.type == 'match' && validName(d.name) && letter(d.winner)
+        && d.finishedAt is int && d.finishedAt > 0
+        && d.players is map && d.players.keys().hasOnly(['J','E','P','I'])
+        && d.players.size() >= 2 && d.players.size() <= 4
+        && d.winner in d.players
+        && (!('J' in d.players) || validPlayer(d.players.J, d.winner == 'J'))
+        && (!('E' in d.players) || validPlayer(d.players.E, d.winner == 'E'))
+        && (!('P' in d.players) || validPlayer(d.players.P, d.winner == 'P'))
+        && (!('I' in d.players) || validPlayer(d.players.I, d.winner == 'I'));
+    }
     match /quizUsers/{uid} {
       allow get: if owns(uid);
       allow create, update: if owns(uid) && request.resource.data.keys().hasOnly(['name']) && validName(request.resource.data.name);
       match /results/{gameId} {
         allow get, list: if owns(uid);
         allow create, update: if owns(uid) && exists(/databases/$(database)/documents/quizUsers/$(uid))
-          && request.resource.data.keys().hasOnly(['name','letter','position','categories','won','winner','finishedAt'])
+          && (validMatch(request.resource.data) || (request.resource.data.keys().hasOnly(['name','letter','position','categories','won','winner','finishedAt'])
           && validName(request.resource.data.name)
           && letter(request.resource.data.letter) && letter(request.resource.data.winner)
           && request.resource.data.position is int && request.resource.data.position >= 0 && request.resource.data.position <= 24
           && request.resource.data.categories is int && request.resource.data.categories >= 0 && request.resource.data.categories <= 6
           && request.resource.data.won is bool && request.resource.data.won == (request.resource.data.letter == request.resource.data.winner)
           && (request.resource.data.won ? (request.resource.data.position == 24 && request.resource.data.categories == 6) : request.resource.data.position < 24)
-          && request.resource.data.finishedAt is int && request.resource.data.finishedAt > 0;
+          && request.resource.data.finishedAt is int && request.resource.data.finishedAt > 0));
       }
     }
   }
