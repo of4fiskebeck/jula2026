@@ -22125,5 +22125,1637 @@ export const verifiedQuestions = [
   "locator": "Bygning, munndeler",
   "reviewed": "2026-12-15",
   "reviewBatch": 10
+ },
+ {
+  "id": "1475",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken farge forbindes tradisjonelt med den norske nisseluen?",
+  "answer": "Rød",
+  "options": [
+   "Rød",
+   "Lilla",
+   "Oransje",
+   "Turkis"
+  ],
+  "source": "nisseHat",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1476",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva skulle skje med den som tok på seg nisseluen med vrangen ut, ifølge enkelte gamle fortellinger?",
+  "answer": "Man ble usynlig",
+  "options": [
+   "Man ble usynlig",
+   "Man fikk gullhår",
+   "Man kunne fly",
+   "Man ble til en fugl"
+  ],
+  "source": "nisseHat",
+  "locator": "Nissens hodeplagg",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1477",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket år forbød okkupasjonsmakten bruk av røde toppluer i Norge?",
+  "answer": "1942",
+  "options": [
+   "1942",
+   "1940",
+   "1944",
+   "1945"
+  ],
+  "source": "nisseHat",
+  "locator": "Historie – forbudet mot røde toppluer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1478",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva het fabrikken i Stor-Elvdal som fra 1798 produserte røde toppluer?",
+  "answer": "Enigheten",
+  "options": [
+   "Enigheten",
+   "Solberg Spinderi",
+   "Nydalens Compagnie",
+   "Dale Fabrikker"
+  ],
+  "source": "nisseHat",
+  "locator": "Tidlig industriell produksjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1479",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken dato er tjuende dag jul?",
+  "answer": "13. januar",
+  "options": [
+   "13. januar",
+   "6. januar",
+   "20. januar",
+   "2. februar"
+  ],
+  "source": "twentiethDay",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1480",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket annet navn på tjuendedagen viser til at julegjestene skulle dra hjem?",
+  "answer": "Avfaredagen",
+  "options": [
+   "Avfaredagen",
+   "Vaskedagen",
+   "Bryggedagen",
+   "Slåttedagen"
+  ],
+  "source": "twentiethDay",
+  "locator": "Tradisjoner og symboler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1481",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva spiste man til dugurd på tjuendedagen i Østerdalen, ifølge den gamle skikken?",
+  "answer": "Rømmegrøt",
+  "options": [
+   "Rømmegrøt",
+   "Lutefisk",
+   "Fårikål",
+   "Ertesuppe"
+  ],
+  "source": "twentiethDay",
+  "locator": "Tradisjoner og symboler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1482",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvor mange snørier før sommerdagen varslet snø på tjuendedagen ifølge en gammel værtradisjon i Romsdal?",
+  "answer": "20",
+  "options": [
+   "20",
+   "7",
+   "12",
+   "30"
+  ],
+  "source": "twentiethDay",
+  "locator": "Tradisjoner og symboler – siste avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1483",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva bruker man tradisjonelt til å steke krumkaker?",
+  "answer": "Et mønstret kakejern",
+  "options": [
+   "Et mønstret kakejern",
+   "En brødform",
+   "En muffinsform",
+   "En gryte"
+  ],
+  "source": "krumkake",
+  "locator": "Krumkakejern",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1484",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken krem av bær og fløte kan serveres i krumkaker formet som små skåler?",
+  "answer": "Moltekrem",
+  "options": [
+   "Moltekrem",
+   "Sjokoladekrem",
+   "Karamellkrem",
+   "Sitronfromasj"
+  ],
+  "source": "krumkake",
+  "locator": "Bildebeskrivelse, krumkake med moltekrem",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1485",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Fra hvilket land kom de første kakejernene til Norge på 1600-tallet, ifølge leksikonet?",
+  "answer": "Nederland",
+  "options": [
+   "Nederland",
+   "Portugal",
+   "Hellas",
+   "Irland"
+  ],
+  "source": "krumkake",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1486",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilket år ble den gregorianske kalenderen innført i Norge, en endring som bidro til å knytte krumkaker til jul?",
+  "answer": "1700",
+  "options": [
+   "1700",
+   "1582",
+   "1800",
+   "1900"
+  ],
+  "source": "krumkake",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1487",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva kalles potteplanten ridderstjerne ofte i blomsterbutikkene ved juletider?",
+  "answer": "Amaryllis",
+  "options": [
+   "Amaryllis",
+   "Begonia",
+   "Fuksia",
+   "Geranium"
+  ],
+  "source": "hippeastrum",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1488",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Fra hvilken verdensdel kommer ridderstjerneslekten naturlig?",
+  "answer": "Sør-Amerika",
+  "options": [
+   "Sør-Amerika",
+   "Europa",
+   "Australia",
+   "Antarktis"
+  ],
+  "source": "hippeastrum",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1489",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken plantefamilie hører juleplanten ridderstjerne til?",
+  "answer": "Påskeliljefamilien",
+  "options": [
+   "Påskeliljefamilien",
+   "Rosefamilien",
+   "Furufamilien",
+   "Gressfamilien"
+  ],
+  "source": "hippeastrum",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1490",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige slektsnavnet til ridderstjerne?",
+  "answer": "Hippeastrum",
+  "options": [
+   "Hippeastrum",
+   "Amaryllis",
+   "Narcissus",
+   "Tulipa"
+  ],
+  "source": "hippeastrum",
+  "locator": "Faktaboks, vitenskapelig navn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1491",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken stor fjellkjede strekker seg i en bue fra Rivieraen til Wien?",
+  "answer": "Alpene",
+  "options": [
+   "Alpene",
+   "Pyreneene",
+   "Karpatene",
+   "Ural"
+  ],
+  "source": "alps",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1492",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken av disse innsjøene ligger i det sørlige randområdet av Alpene?",
+  "answer": "Gardasjøen",
+  "options": [
+   "Gardasjøen",
+   "Mjøsa",
+   "Vänern",
+   "Loch Ness"
+  ],
+  "source": "alps",
+  "locator": "Elver og innsjøer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1493",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken av disse elvene har sitt utspring i Alpene?",
+  "answer": "Rhône",
+  "options": [
+   "Rhône",
+   "Themsen",
+   "Volga",
+   "Ebro"
+  ],
+  "source": "alps",
+  "locator": "Elver og innsjøer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1494",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilke to jordplater kolliderte under dannelsen av Alpene?",
+  "answer": "Den afrikanske og den eurasiske",
+  "options": [
+   "Den afrikanske og den eurasiske",
+   "Den nordamerikanske og den eurasiske",
+   "Den antarktiske og den australske",
+   "Den indiske og den arabiske"
+  ],
+  "source": "alps",
+  "locator": "Geologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1495",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken stor slette i Nord-Italia avgrenser Alpene i sør?",
+  "answer": "Posletta",
+  "options": [
+   "Posletta",
+   "Den ungarske sletten",
+   "Den nordtyske sletten",
+   "Meseta"
+  ],
+  "source": "alps",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1496",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilket fjellpass inngår i den vanlige avgrensningen mellom Vest-Alpene og Øst-Alpene?",
+  "answer": "Splügenpasset",
+  "options": [
+   "Splügenpasset",
+   "Brennerpasset",
+   "Stelviopasset",
+   "Simplonpasset"
+  ],
+  "source": "alps",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1497",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken italiensk øy har størst areal i Middelhavet?",
+  "answer": "Sicilia",
+  "options": [
+   "Sicilia",
+   "Sardinia",
+   "Elba",
+   "Capri"
+  ],
+  "source": "mediterranean",
+  "locator": "Avgrensning og inndeling – Øyer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1498",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken kanal knytter Middelhavet til Rødehavet?",
+  "answer": "Suezkanalen",
+  "options": [
+   "Suezkanalen",
+   "Panamakanalen",
+   "Kielkanalen",
+   "Göta kanal"
+  ],
+  "source": "mediterranean",
+  "locator": "Avgrensning og inndeling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1499",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket av disse havområdene tilhører det østlige bassenget i Middelhavet?",
+  "answer": "Adriaterhavet",
+  "options": [
+   "Adriaterhavet",
+   "Det tyrrenske hav",
+   "Alboransjøen",
+   "Det liguriske hav"
+  ],
+  "source": "mediterranean",
+  "locator": "Avgrensning og inndeling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1500",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken av disse fire øyene har størst areal?",
+  "answer": "Kypros",
+  "options": [
+   "Kypros",
+   "Korsika",
+   "Kreta",
+   "Mallorca"
+  ],
+  "source": "mediterranean",
+  "locator": "Øyer, arealtabellen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1501",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter Middelhavets dypeste område?",
+  "answer": "Calypsodypet",
+  "options": [
+   "Calypsodypet",
+   "Marianergropen",
+   "Diamantinadyptet",
+   "Puerto Ricogropen"
+  ],
+  "source": "mediterranean",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1502",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilket sund regnes som Middelhavets nordøstlige grense mot Marmarahavet ifølge IHO?",
+  "answer": "Dardanellene",
+  "options": [
+   "Dardanellene",
+   "Bosporus",
+   "Beringstredet",
+   "Øresund"
+  ],
+  "source": "mediterranean",
+  "locator": "Avgrensning og inndeling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1503",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket verdenshav ligger øystaten Madagaskar?",
+  "answer": "Indiahavet",
+  "options": [
+   "Indiahavet",
+   "Atlanterhavet",
+   "Stillehavet",
+   "Sørishavet"
+  ],
+  "source": "madagascar",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1504",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket europeisk språk er offisielt språk på Madagaskar ved siden av madagassisk?",
+  "answer": "Fransk",
+  "options": [
+   "Fransk",
+   "Portugisisk",
+   "Spansk",
+   "Tysk"
+  ],
+  "source": "madagascar",
+  "locator": "Faktaboks, språk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1505",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter valutaen på Madagaskar?",
+  "answer": "Ariary",
+  "options": [
+   "Ariary",
+   "Rand",
+   "Rupie",
+   "Kwacha"
+  ],
+  "source": "madagascar",
+  "locator": "Faktaboks, valuta",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1506",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilket dyr viser det gamle lokale øynavnet Nossi dambo til?",
+  "answer": "Villsvin",
+  "options": [
+   "Villsvin",
+   "Krokodille",
+   "Flodhest",
+   "Sjiraff"
+  ],
+  "source": "madagascar",
+  "locator": "Innledningen, navnets opphav",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1507",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken fransk konge var gift med Marie Antoinette?",
+  "answer": "Ludvig 16.",
+  "options": [
+   "Ludvig 16.",
+   "Ludvig 14.",
+   "Henrik 4.",
+   "Karl 10."
+  ],
+  "source": "antoinette",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1508",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken europeisk hovedstad ble Marie Antoinette født?",
+  "answer": "Wien",
+  "options": [
+   "Wien",
+   "Paris",
+   "Madrid",
+   "Roma"
+  ],
+  "source": "antoinette",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1509",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva het Marie Antoinettes mor, som styrte habsburgerriket?",
+  "answer": "Maria Theresia",
+  "options": [
+   "Maria Theresia",
+   "Katarina den store",
+   "Anne av Østerrike",
+   "Isabella av Castilla"
+  ],
+  "source": "antoinette",
+  "locator": "Barndom og ungdom",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1510",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvor gammel var Marie Antoinette da ekteskapet med den franske tronarvingen ble inngått i 1770?",
+  "answer": "14 år",
+  "options": [
+   "14 år",
+   "18 år",
+   "21 år",
+   "25 år"
+  ],
+  "source": "antoinette",
+  "locator": "Barndom og ungdom",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1511",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken tysk boktrykker forbindes med oppfinnelsen av boktrykkerkunsten i Europa?",
+  "answer": "Johann Gutenberg",
+  "options": [
+   "Johann Gutenberg",
+   "Martin Luther",
+   "Johannes Kepler",
+   "Albrecht Dürer"
+  ],
+  "source": "gutenberg",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1512",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken tysk by ble Johann Gutenberg født?",
+  "answer": "Mainz",
+  "options": [
+   "Mainz",
+   "Berlin",
+   "Hamburg",
+   "München"
+  ],
+  "source": "gutenberg",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1513",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvor mange tekstlinjer per spalte ga navn til Gutenbergs berømte bibelutgave fra rundt 1455?",
+  "answer": "42",
+  "options": [
+   "42",
+   "24",
+   "52",
+   "66"
+  ],
+  "source": "gutenberg",
+  "locator": "Gutenbergs senere liv",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1514",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken gotisk skriftvariant brukte Gutenberg til et avlatsbrev fra 1454–1455?",
+  "answer": "Bastarda",
+  "options": [
+   "Bastarda",
+   "Fraktur",
+   "Antikva",
+   "Uncial"
+  ],
+  "source": "gutenberg",
+  "locator": "Gutenbergs skrifttyper",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1515",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem skrev bokserien om Lillebror og Knerten?",
+  "answer": "Anne-Cath. Vestly",
+  "options": [
+   "Anne-Cath. Vestly",
+   "Astrid Lindgren",
+   "Maria Gripe",
+   "Tove Jansson"
+  ],
+  "source": "vestly",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1516",
+  "category": 2,
+  "difficulty": 1,
+  "question": "På hvilket sted i Innlandet ble Anne-Cath. Vestly født?",
+  "answer": "Rena",
+  "options": [
+   "Rena",
+   "Lillehammer",
+   "Hamar",
+   "Elverum"
+  ],
+  "source": "vestly",
+  "locator": "Faktaboks, fødested",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1517",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva het Anne-Cath. Vestlys første radiofortelling, sendt i 1952?",
+  "answer": "Ole Aleksander Filibom-bom-bom",
+  "options": [
+   "Ole Aleksander Filibom-bom-bom",
+   "Guro",
+   "Aurora i blokk Z",
+   "Kaos og Bjørnar"
+  ],
+  "source": "vestly",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1518",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken rolle spilte Alf Prøysen i fjernsynsserien sammen med Anne-Cath. Vestlys Kanutten?",
+  "answer": "Romeo Clive",
+  "options": [
+   "Romeo Clive",
+   "Titten Tei",
+   "Bamsen Teodor",
+   "Onkel Lauritz"
+  ],
+  "source": "vestly",
+  "locator": "Innledningen, radio og fjernsyn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1519",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket land kom kunstneren Frida Kahlo fra?",
+  "answer": "Mexico",
+  "options": [
+   "Mexico",
+   "Argentina",
+   "Spania",
+   "Brasil"
+  ],
+  "source": "kahlo",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1520",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken type motiv er Frida Kahlo særlig kjent for i maleriene sine?",
+  "answer": "Selvportretter",
+  "options": [
+   "Selvportretter",
+   "Sjøslag",
+   "Arkitekturtegninger",
+   "Stilleben av antikke vaser"
+  ],
+  "source": "kahlo",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1521",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilket yrke hadde Frida Kahlos far Guillermo?",
+  "answer": "Fotograf",
+  "options": [
+   "Fotograf",
+   "Lege",
+   "Arkitekt",
+   "Komponist"
+  ],
+  "source": "kahlo",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1522",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilket år malte Frida Kahlo Den ødelagte søylen?",
+  "answer": "1944",
+  "options": [
+   "1944",
+   "1924",
+   "1934",
+   "1954"
+  ],
+  "source": "kahlo",
+  "locator": "Utvalgte verk, tabellrad Den ødelagte søylen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1523",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken amerikansk by har gitt navn til en tidlig og viktig jazzstil?",
+  "answer": "New Orleans",
+  "options": [
+   "New Orleans",
+   "Seattle",
+   "Boston",
+   "Dallas"
+  ],
+  "source": "jazzHistory",
+  "locator": "Historie – New Orleans-jazz",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1524",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket blåseinstrument er Louis Armstrong særlig kjent for å spille?",
+  "answer": "Trompet",
+  "options": [
+   "Trompet",
+   "Fagott",
+   "Tverrfløyte",
+   "Obo"
+  ],
+  "source": "jazzHistory",
+  "locator": "Bildebeskrivelse, Louis Armstrong",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1525",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken bluessanger fikk stor betydning for jazzen i 1920-årene?",
+  "answer": "Bessie Smith",
+  "options": [
+   "Bessie Smith",
+   "Dolly Parton",
+   "Patsy Cline",
+   "Joan Baez"
+  ],
+  "source": "jazzHistory",
+  "locator": "Frå New Orleans til Chicago og New York",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1526",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket instrument spiller den norske jazzmusikeren Jan Garbarek?",
+  "answer": "Saksofon",
+  "options": [
+   "Saksofon",
+   "Fiolin",
+   "Trombone",
+   "Harpe"
+  ],
+  "source": "jazzHistory",
+  "locator": "Jazz i Noreg",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1527",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilket instrument spilte jazzpioneren Earl Hines?",
+  "answer": "Piano",
+  "options": [
+   "Piano",
+   "Klarinett",
+   "Kontrabass",
+   "Tuba"
+  ],
+  "source": "jazzHistory",
+  "locator": "Frå New Orleans til Chicago og New York",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1528",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilket instrument hadde normalt melodistemmen blant blåserne i tidlig New Orleans-jazz?",
+  "answer": "Kornett",
+  "options": [
+   "Kornett",
+   "Trombone",
+   "Klarinett",
+   "Tuba"
+  ],
+  "source": "jazzHistory",
+  "locator": "New Orleans-jazz",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1529",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilket ensemble var Django Reinhardt kjent som medlem av fra 1934 til 1948?",
+  "answer": "Quintette du Hot Club de France",
+  "options": [
+   "Quintette du Hot Club de France",
+   "The Modern Jazz Quartet",
+   "The Jazz Messengers",
+   "The Original Dixieland Jazz Band"
+  ],
+  "source": "jazzHistory",
+  "locator": "Jazzen breier om seg",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1530",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvor mange strenger har en vanlig fiolin?",
+  "answer": "Fire",
+  "options": [
+   "Fire",
+   "Tre",
+   "Fem",
+   "Seks"
+  ],
+  "source": "violin",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1531",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva er tittelen til orkesterets ledende fiolinist?",
+  "answer": "Konsertmester",
+  "options": [
+   "Konsertmester",
+   "Kapellmester",
+   "Kormester",
+   "Intendant"
+  ],
+  "source": "violin",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1532",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hva kalles spilleteknikken der fiolinisten knipser strengene i stedet for å bruke buen?",
+  "answer": "Pizzicato",
+  "options": [
+   "Pizzicato",
+   "Legato",
+   "Glissando",
+   "Tremolo"
+  ],
+  "source": "violin",
+  "locator": "Spilleteknikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1533",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken italiensk by er særlig knyttet til fiolinbyggerfamiliene Amati og Guarneri?",
+  "answer": "Cremona",
+  "options": [
+   "Cremona",
+   "Firenze",
+   "Roma",
+   "Palermo"
+  ],
+  "source": "violin",
+  "locator": "Historikken",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1534",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hva het den kjente fiolinbyggeren fra Tyrol som bygde en modell med høyere hvelving?",
+  "answer": "Jacob Stainer",
+  "options": [
+   "Jacob Stainer",
+   "Antonio Stradivari",
+   "Andrea Amati",
+   "Gasparo da Salò"
+  ],
+  "source": "violin",
+  "locator": "Historikken",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1535",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva kalles den skriftlige planen for filmens fortelling og dialog?",
+  "answer": "Manus",
+  "options": [
+   "Manus",
+   "Rolleliste",
+   "Kinoprogram",
+   "Filmplakat"
+  ],
+  "source": "filmArt",
+  "locator": "Teknikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1536",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem regisserte den samiskspråklige filmen Veiviseren fra 1987?",
+  "answer": "Nils Gaup",
+  "options": [
+   "Nils Gaup",
+   "Bent Hamer",
+   "Erik Poppe",
+   "Ivo Caprino"
+  ],
+  "source": "filmArt",
+  "locator": "Bildebeskrivelse, Veiviseren",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1537",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilke franske brødre forbindes med den første kinoframvisningen?",
+  "answer": "Louis og Auguste Lumière",
+  "options": [
+   "Louis og Auguste Lumière",
+   "Joseph og Étienne Montgolfier",
+   "Wilbur og Orville Wright",
+   "Jacob og Wilhelm Grimm"
+  ],
+  "source": "filmArt",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1538",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvor mange kortfilmer ble vist av brødrene Lumière ved den historiske framvisningen 28. desember 1895?",
+  "answer": "Ti",
+  "options": [
+   "Ti",
+   "Tre",
+   "Fem",
+   "Tjue"
+  ],
+  "source": "filmArt",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1539",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles et slag i baseball som gir friløp rundt basene?",
+  "answer": "Home run",
+  "options": [
+   "Home run",
+   "Touchdown",
+   "Hat trick",
+   "Ace"
+  ],
+  "source": "baseball",
+  "locator": "Spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1540",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange omganger består en ordinær baseballkamp av?",
+  "answer": "Ni",
+  "options": [
+   "Ni",
+   "Fem",
+   "Sju",
+   "Tolv"
+  ],
+  "source": "baseball",
+  "locator": "Spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1541",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange poeng gir en grand slam i baseball?",
+  "answer": "Fire",
+  "options": [
+   "Fire",
+   "To",
+   "Tre",
+   "Fem"
+  ],
+  "source": "baseball",
+  "locator": "Spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1542",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken amerikansk by ble den første profesjonelle baseballklubben stiftet i 1869?",
+  "answer": "Cincinnati",
+  "options": [
+   "Cincinnati",
+   "Chicago",
+   "Boston",
+   "Detroit"
+  ],
+  "source": "baseball",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1543",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken form har ballen som brukes i rugby?",
+  "answer": "Oval",
+  "options": [
+   "Oval",
+   "Kuleformet",
+   "Terningformet",
+   "Pyramideformet"
+  ],
+  "source": "rugby",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1544",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange spillere har et lag i den tradisjonelle 15-mannsvarianten rugby union?",
+  "answer": "15",
+  "options": [
+   "15",
+   "11",
+   "13",
+   "18"
+  ],
+  "source": "rugby",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1545",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange poeng gir et try i rugby union før eventuelt ekstraspark?",
+  "answer": "Fem",
+  "options": [
+   "Fem",
+   "To",
+   "Tre",
+   "Sju"
+  ],
+  "source": "rugby",
+  "locator": "Scoringer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1546",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble det første verdensmesterskapet i rugby union for kvinner arrangert?",
+  "answer": "1991",
+  "options": [
+   "1991",
+   "1981",
+   "1995",
+   "2001"
+  ],
+  "source": "rugby",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1547",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilket spill kaster man små piler mot en rund poengskive?",
+  "answer": "Dart",
+  "options": [
+   "Dart",
+   "Bowling",
+   "Krokket",
+   "Boccia"
+  ],
+  "source": "darts",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1548",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange poeng gir treff i den innerste sirkelen i standard dart?",
+  "answer": "50",
+  "options": [
+   "50",
+   "25",
+   "20",
+   "60"
+  ],
+  "source": "darts",
+  "locator": "Poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1549",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange poeng gir en pil i det tredoble 19-feltet i dart?",
+  "answer": "57",
+  "options": [
+   "57",
+   "38",
+   "19",
+   "60"
+  ],
+  "source": "darts",
+  "locator": "Poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1550",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilket tall står øverst på en standard konkurranseskive i dart?",
+  "answer": "20",
+  "options": [
+   "20",
+   "1",
+   "18",
+   "19"
+  ],
+  "source": "darts",
+  "locator": "Utstyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1551",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles stokken man bruker til å støte kulene i biljard?",
+  "answer": "Kø",
+  "options": [
+   "Kø",
+   "Kølle",
+   "Racket",
+   "Stav"
+  ],
+  "source": "billiards",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1552",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken biljardgren spilles på et bord uten hull?",
+  "answer": "Carambole",
+  "options": [
+   "Carambole",
+   "Snooker",
+   "Pool",
+   "Eight-ball"
+  ],
+  "source": "billiards",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1553",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange røde kuler ligger på bordet ved starten av et vanlig parti snooker?",
+  "answer": "15",
+  "options": [
+   "15",
+   "10",
+   "12",
+   "16"
+  ],
+  "source": "billiards",
+  "locator": "Konkurransegrener",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1554",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket land oppstod snooker blant britiske offiserer mot slutten av 1800-tallet?",
+  "answer": "India",
+  "options": [
+   "India",
+   "Canada",
+   "Australia",
+   "Egypt"
+  ],
+  "source": "billiards",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1555",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Tilhører sopp planteriket, dyreriket eller sitt eget biologiske rike?",
+  "answer": "Sitt eget rike",
+  "options": [
+   "Sitt eget rike",
+   "Planteriket",
+   "Dyreriket",
+   "Bakterieriket"
+  ],
+  "source": "fungi",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1556",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles samlivet mellom sopper og planterøtter?",
+  "answer": "Mykorrhiza",
+  "options": [
+   "Mykorrhiza",
+   "Fotosyntese",
+   "Fermentering",
+   "Pollinering"
+  ],
+  "source": "fungi",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1557",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles nettverket av trådformede celler som mange sopper består av?",
+  "answer": "Mycel",
+  "options": [
+   "Mycel",
+   "Kloroplast",
+   "Pollen",
+   "Rotskjegg"
+  ],
+  "source": "fungi",
+  "locator": "Bygning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1558",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvem opprettet formelt soppriket som eget biologisk rike i 1959 ifølge leksikonet?",
+  "answer": "Robert Whittaker",
+  "options": [
+   "Robert Whittaker",
+   "Carl von Linné",
+   "Charles Darwin",
+   "Gregor Mendel"
+  ],
+  "source": "fungi",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1559",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken verdensdel har ingen naturlig forekomst av maur ifølge leksikonet?",
+  "answer": "Antarktis",
+  "options": [
+   "Antarktis",
+   "Asia",
+   "Afrika",
+   "Europa"
+  ],
+  "source": "ants",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1560",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilke små insekter holdes og voktes av enkelte maurarter for å få tilgang til sukkerholdig næring?",
+  "answer": "Bladlus",
+  "options": [
+   "Bladlus",
+   "Sommerfugler",
+   "Mygg",
+   "Libeller"
+  ],
+  "source": "ants",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1561",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken insektorden hører maur til?",
+  "answer": "Årevinger",
+  "options": [
+   "Årevinger",
+   "Tovinger",
+   "Biller",
+   "Rettvinger"
+  ],
+  "source": "ants",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1562",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige familienavnet på maur?",
+  "answer": "Formicidae",
+  "options": [
+   "Formicidae",
+   "Apidae",
+   "Vespidae",
+   "Culicidae"
+  ],
+  "source": "ants",
+  "locator": "Faktaboks, vitenskapelig navn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1563",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken fysisk prosess skaper et lyn?",
+  "answer": "Elektrisk utladning",
+  "options": [
+   "Elektrisk utladning",
+   "Kjernefysisk fusjon",
+   "Magnetisk reversering",
+   "Vannets frysing"
+  ],
+  "source": "lightning",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1564",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken amerikansk vitenskapsmann er kjent for å ha undersøkt lynets elektriske natur på 1700-tallet?",
+  "answer": "Benjamin Franklin",
+  "options": [
+   "Benjamin Franklin",
+   "Thomas Edison",
+   "Robert Millikan",
+   "Alexander Graham Bell"
+  ],
+  "source": "lightning",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1565",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter skytypen som vanligvis er forbundet med tordenvær og lyn?",
+  "answer": "Cumulonimbus",
+  "options": [
+   "Cumulonimbus",
+   "Cirrus",
+   "Stratus",
+   "Cirrostratus"
+  ],
+  "source": "lightning",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1566",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva kalles lynfenomenet som ser ut som lysende kuler på rekke?",
+  "answer": "Perlesnorlyn",
+  "options": [
+   "Perlesnorlyn",
+   "Kulelyn",
+   "Flatelyn",
+   "Linjelyn"
+  ],
+  "source": "lightning",
+  "locator": "Typar",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1567",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva slags mat lever ville elefanter hovedsakelig av?",
+  "answer": "Planter",
+  "options": [
+   "Planter",
+   "Fisk",
+   "Insekter",
+   "Kjøtt"
+  ],
+  "source": "elephants",
+  "locator": "Levevis",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1568",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvor mange nålevende elefantarter finnes i Afrika?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Én",
+   "Tre",
+   "Fire"
+  ],
+  "source": "elephants",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1569",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken type tenner er elefantens støttenner ifølge leksikonet?",
+  "answer": "Forstørrede hjørnetenner",
+  "options": [
+   "Forstørrede hjørnetenner",
+   "Jeksler",
+   "Melketenner",
+   "Visdomstenner"
+  ],
+  "source": "elephants",
+  "locator": "Tenner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
+ },
+ {
+  "id": "1570",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige familienavnet på elefanter?",
+  "answer": "Elephantidae",
+  "options": [
+   "Elephantidae",
+   "Rhinocerotidae",
+   "Bovidae",
+   "Hippopotamidae"
+  ],
+  "source": "elephants",
+  "locator": "Faktaboks, vitenskapelig navn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 11
  }
 ];

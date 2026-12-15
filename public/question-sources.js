@@ -898,5 +898,137 @@ export const sources = {
     "url": "https://snl.no/bier",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "nisseHat": {
+    "apa": "Klepp, I. G. (2026, 4. februar). Nisselue. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/nisselue",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "twentiethDay": {
+    "apa": "Dybdahl, A. (2024, 26. november). Tjuendedagen. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/tjuendedagen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "krumkake": {
+    "apa": "Høberg, E. N. (2021, 5. januar). Krumkake. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/krumkake",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "hippeastrum": {
+    "apa": "Bjorå, C. S. (2024, 26. november). Ridderstjerne. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/ridderstjerne",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "alps": {
+    "apa": "Askheim, S. (2026, 18. mai). Alpene. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Alpene",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "mediterranean": {
+    "apa": "Sælen, O. H., & Barthel, K. (2026, 24. april). Middelhavet. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Middelhavet",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "madagascar": {
+    "apa": "Thuesen, N. P., Lundbo, S., & Bätcke, C. (2026, 9. april). Madagaskar. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Madagaskar",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "antoinette": {
+    "apa": "Østberg, K. P. (2025, 11. september). Marie Antoinette. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Marie_Antoinette",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "gutenberg": {
+    "apa": "Rannem, Ø. (2025, 3. juli). Johann Gutenberg. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Johann_Gutenberg",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "vestly": {
+    "apa": "Helgesen, A. (2025, 28. desember). Anne-Cath. Vestly. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Anne-Cath._Vestly",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "kahlo": {
+    "apa": "Fjellstad, L. H. (2026, 24. juni). Frida Kahlo. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Frida_Kahlo",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "jazzHistory": {
+    "apa": "Johansen, G. G., Bergh, J., & Monsen, C. (2026, 22. april). Jazz. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/jazz",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "violin": {
+    "apa": "Aksdal, B. (2025, 24. februar). Fiolin. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/fiolin",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "filmArt": {
+    "apa": "Høgetveit, Å. Ø. (2026, 4. februar). Film. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/film",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "baseball": {
+    "apa": "Bryhn, R. (2026, 12. februar). Baseball. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/baseball",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "rugby": {
+    "apa": "Bryhn, R. (2025, 22. februar). Rugby. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/rugby",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "darts": {
+    "apa": "Bryhn, R. (2024, 26. november). Dart. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/dart",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "billiards": {
+    "apa": "Bryhn, R. (2025, 24. februar). Biljard. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/biljard",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "fungi": {
+    "apa": "Gulden, G., Eckblad, F.-E., Høiland, K., & Tønjum, T. (2026, 15. januar). Sopp. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/sopp",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "ants": {
+    "apa": "Maur. (2026, 4. august). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/maur",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "lightning": {
+    "apa": "Holtebekk, T., & Sidselrud, L. F. (2024, 21. november). Lyn. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/lyn",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "elephants": {
+    "apa": "Rueness, E. K. (2025, 24. februar). Elefanter. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/elefanter",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };

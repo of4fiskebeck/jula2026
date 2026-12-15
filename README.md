@@ -70,3 +70,5 @@ Se `docs/technical-review.md` for utførte kontroller og gjenværende produksjon
 Revisjon 9: 72 nye aktive spørsmål, 3 per kategori og nivå. 1272 aktive (53 per kategori/nivå), 408 gjenstår. 15 nye kildeoppføringer kontrollert mot artikkeltekst og metadata, med lesedato og spesifikk kildeplassering. Ikke uavhengig fagrevisjon av hele banken.
 
 Revisjon 10: 48 nye aktive spørsmål, 2 per kategori/nivå. Totalt 1320 aktive, 55 per kategori/nivå; 360 gjenstår. 9 nye kildeoppføringer. Ingen endringer i spillmotor eller Firebase-regler.
+
+Revisjon 11: 96 nye spørsmål fra 22 nye kildeoppføringer. Nytt mål etter bestilling: 1800 aktive, 75 per nivå og kategori. 1416 aktive nå; 384 gjenstår. Referansedata kontrollert mot artikkelsidene; versjonslenker ikke bekreftet. Ingen endring i spillmotoren.
