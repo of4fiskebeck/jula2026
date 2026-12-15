@@ -188,37 +188,7 @@ service cloud.firestore {
       match /activeRooms/{code} {
         function roomPath() { return /databases/$(database)/documents/quizRooms/$(code); }
         allow get, list: if owns(uid);
-        allow create, update: if owns(uid) && code.matches('^[A-F0-9]{16}
-        function validAppend(old) {
-          let d = request.resource.data;
-          let path = /databases/$(database)/documents/quizRooms/$(d.room);
-          let before = get(path).data;
-          let after = getAfter(path).data;
-          return request.auth != null && d.keys().hasOnly(['seen','room']) && d.room is string && d.room.matches('^[A-F0-9]{16}$')
-            && d.seen is list && d.seen.size() <= 1944 && d.seen.toSet() == old.toSet().union([after.question].toSet())
-            && before.phase == 'choose' && after.phase == 'question' && after.round == before.round + 1
-            && before.members[before.order[before.turn]] == request.auth.uid && uid in after.members.values();
-        }
-        allow get: if owns(uid);
-        allow create: if validAppend([]);
-        allow update: if validAppend(resource.data.seen);
-      }
-      match /results/{gameId} {
-        allow get, list: if owns(uid);
-        allow create, update: if owns(uid) && exists(/databases/$(database)/documents/quizUsers/$(uid))
-          && (validMatch(request.resource.data) || (request.resource.data.keys().hasOnly(['name','letter','position','categories','won','winner','finishedAt'])
-          && validName(request.resource.data.name)
-          && letter(request.resource.data.letter) && letter(request.resource.data.winner)
-          && request.resource.data.position is int && request.resource.data.position >= 0 && request.resource.data.position <= 24
-          && request.resource.data.categories is int && request.resource.data.categories >= 0 && request.resource.data.categories <= 6
-          && request.resource.data.won is bool && request.resource.data.won == (request.resource.data.letter == request.resource.data.winner)
-          && (request.resource.data.won ? (request.resource.data.position == 24 && request.resource.data.categories == 6) : request.resource.data.position < 24)
-          && request.resource.data.finishedAt is int && request.resource.data.finishedAt > 0));
-      }
-    }
-  }
-}
-)
+        allow create, update: if owns(uid) && code.matches('^[A-F0-9]{16}$')
           && request.resource.data.keys().hasOnly(['code'])
           && request.resource.data.code == code
           && existsAfter(roomPath())
