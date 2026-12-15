@@ -395,15 +395,16 @@ export const verifiedQuestions = [
    "25",
    "31"
   ],
-  "source": "xmas",
-  "locator": "Julekalender",
-  "reviewed": "2026-12-15"
+  "source": "calendar",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "169",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken nøtt brukes i marsipan?",
+  "question": "Hvilken type frø er hovedingrediensen i marsipan?",
   "answer": "Mandel",
   "options": [
    "Mandel",
@@ -411,9 +412,10 @@ export const verifiedQuestions = [
    "Valnøtt",
    "Pistasj"
   ],
-  "source": "xmas",
-  "locator": "Marsipan",
-  "reviewed": "2026-12-15"
+  "source": "marzipan",
+  "locator": "Fremstilling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "170",
@@ -427,15 +429,16 @@ export const verifiedQuestions = [
    "Storfe",
    "Hjort"
   ],
-  "source": "xmas",
-  "locator": "Pinnekjøtt",
-  "reviewed": "2026-12-15"
+  "source": "pinne",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "171",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilket krydder gir lussekatter gul farge?",
+  "question": "Hvilket krydder gir tradisjonelle lussekatter gul farge?",
   "answer": "Safran",
   "options": [
    "Safran",
@@ -443,9 +446,10 @@ export const verifiedQuestions = [
    "Nellik",
    "Pepper"
   ],
-  "source": "xmas",
-  "locator": "Lussekatter",
-  "reviewed": "2026-12-15"
+  "source": "lussekatter",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "172",
@@ -459,9 +463,10 @@ export const verifiedQuestions = [
    "Johannes",
    "Apostlenes gjerninger"
   ],
-  "source": "xmas",
-  "locator": "Juleevangeliet",
-  "reviewed": "2026-12-15"
+  "source": "gospel",
+  "locator": "Innledning: Lukas 2,1–20",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "173",
@@ -475,9 +480,10 @@ export const verifiedQuestions = [
    "Fem",
    "Tolv"
   ],
-  "source": "xmas",
-  "locator": "Julekaker",
-  "reviewed": "2026-12-15"
+  "source": "cakes",
+  "locator": "De sju slagene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "174",
@@ -491,9 +497,10 @@ export const verifiedQuestions = [
    "1983",
    "1993"
   ],
-  "source": "xmas",
-  "locator": "Tre nøtter til Askepott",
-  "reviewed": "2026-12-15"
+  "source": "askepott",
+  "locator": "Faktaboks: Premiere",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "175",
@@ -507,9 +514,10 @@ export const verifiedQuestions = [
    "Alf Prøysen",
    "Thorbjørn Egner"
   ],
-  "source": "xmas",
-  "locator": "Reisen til julestjernen",
-  "reviewed": "2026-12-15"
+  "source": "julestjerne",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "176",
@@ -523,9 +531,10 @@ export const verifiedQuestions = [
    "Knut Nystedt",
    "Arne Nordheim"
   ],
-  "source": "xmas",
-  "locator": "Sølvguttene",
-  "reviewed": "2026-12-15"
+  "source": "solvgutt",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "177",
@@ -539,9 +548,10 @@ export const verifiedQuestions = [
    "1950",
    "1960"
   ],
-  "source": "xmas",
-  "locator": "Tante Pose",
-  "reviewed": "2026-12-15"
+  "source": "pose",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "178",
@@ -555,15 +565,16 @@ export const verifiedQuestions = [
    "Knuste mandler",
    "Kandisert ingefær"
   ],
-  "source": "xmas",
-  "locator": "Sukat",
-  "reviewed": "2026-12-15"
+  "source": "sukat",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "179",
   "category": 0,
   "difficulty": 3,
-  "question": "Fra hvilket år stammer originalstykket Reisen til julestjernen?",
+  "question": "I hvilket år hadde teaterstykket Reisen til julestjernen urpremiere?",
   "answer": "1924",
   "options": [
    "1924",
@@ -571,9 +582,10 @@ export const verifiedQuestions = [
    "1934",
    "1944"
   ],
-  "source": "xmas",
-  "locator": "Reisen til julestjernen",
-  "reviewed": "2026-12-15"
+  "source": "julestjerne",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "180",
@@ -587,9 +599,10 @@ export const verifiedQuestions = [
    "Charles Perrault",
    "H.C. Andersen"
   ],
-  "source": "xmas",
-  "locator": "Nøtteknekkeren",
-  "reviewed": "2026-12-15"
+  "source": "nutcracker",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "181",
@@ -603,9 +616,10 @@ export const verifiedQuestions = [
    "Katt",
    "Rev"
   ],
-  "source": "xmas",
-  "locator": "Nøtteknekkeren",
-  "reviewed": "2026-12-15"
+  "source": "nutcracker",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  },
  {
   "id": "182",
@@ -8414,5 +8428,1994 @@ export const verifiedQuestions = [
   "source": "chem",
   "locator": "Tabell, Z = 117",
   "reviewed": "2026-12-15"
+ },
+ {
+  "id": "670",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva heter ventetiden før jul i kristen tradisjon?",
+  "answer": "Advent",
+  "options": [
+   "Advent",
+   "Pinse",
+   "Fastelavn",
+   "Romjul"
+  ],
+  "source": "advent",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "671",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvor mange armer har en tradisjonell adventsstake?",
+  "answer": "Fire",
+  "options": [
+   "Fire",
+   "Tre",
+   "Sju",
+   "Fem"
+  ],
+  "source": "advent",
+  "locator": "Innledning og symboler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "672",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket kirkelig år begynner på første søndag i advent i Den norske kirkes tradisjon?",
+  "answer": "Kirkeåret",
+  "options": [
+   "Kirkeåret",
+   "Kalenderåret",
+   "Skoleåret",
+   "Regnskapsåret"
+  ],
+  "source": "advent",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "673",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Fra hvilket språk kommer uttrykket adventus Domini?",
+  "answer": "Latin",
+  "options": [
+   "Latin",
+   "Gresk",
+   "Hebraisk",
+   "Fransk"
+  ],
+  "source": "advent",
+  "locator": "Faktaboks: Etymologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "674",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva er tidligste mulige dato for første søndag i advent?",
+  "answer": "27. november",
+  "options": [
+   "27. november",
+   "20. november",
+   "1. desember",
+   "4. desember"
+  ],
+  "source": "advent",
+  "locator": "Tidfesting",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "675",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvor lenge varer adventstiden i den ortodokse kirken ifølge leksikonet?",
+  "answer": "40 dager",
+  "options": [
+   "40 dager",
+   "24 dager",
+   "30 dager",
+   "50 dager"
+  ],
+  "source": "advent",
+  "locator": "Tidfesting",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "676",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken biskop i Tours etablerte en fasteordning knyttet til førjulstiden på 400-tallet?",
+  "answer": "Perpetuus",
+  "options": [
+   "Perpetuus",
+   "Augustin",
+   "Ambrosius",
+   "Gregor"
+  ],
+  "source": "advent",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "677",
+  "category": 0,
+  "difficulty": 3,
+  "question": "I hvilket år omtales adventstiden i skriftlige kilder fra Tours?",
+  "answer": "567",
+  "options": [
+   "567",
+   "467",
+   "667",
+   "767"
+  ],
+  "source": "advent",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "678",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva pleier mange å gjøre med pepperkakehuset i romjulen?",
+  "answer": "Knuse og spise det",
+  "options": [
+   "Knuse og spise det",
+   "Fryse det til påske",
+   "Henge det på juletreet",
+   "Male det rødt"
+  ],
+  "source": "romjul",
+  "locator": "Moderne skikker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "679",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket annet navn har andre juledag i kirkelig tradisjon?",
+  "answer": "Stefanusdagen",
+  "options": [
+   "Stefanusdagen",
+   "Luciadagen",
+   "Mikkelsmesse",
+   "Olsok"
+  ],
+  "source": "romjul",
+  "locator": "Eldre festdager og helligdager",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "680",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilket dyr red deltakerne på under det gamle stefanrittet?",
+  "answer": "Hest",
+  "options": [
+   "Hest",
+   "Rein",
+   "Okse",
+   "Esel"
+  ],
+  "source": "romjul",
+  "locator": "Eldre skikker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "681",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken dato ble Barnedagen tradisjonelt markert?",
+  "answer": "28. desember",
+  "options": [
+   "28. desember",
+   "29. desember",
+   "27. desember",
+   "30. desember"
+  ],
+  "source": "romjul",
+  "locator": "Eldre festdager og helligdager",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "682",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilket dyr ga ofte julebukkens leder sitt karakteristiske hode?",
+  "answer": "Geit",
+  "options": [
+   "Geit",
+   "Gris",
+   "Sau",
+   "Hjort"
+  ],
+  "source": "bukk",
+  "locator": "Julebukker i tidligere tider",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "683",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva kunne en spillemann i julebukkfølget spille på?",
+  "answer": "Fele",
+  "options": [
+   "Fele",
+   "Orgel",
+   "Harpe",
+   "Trompet"
+  ],
+  "source": "bukk",
+  "locator": "Julebukker i tidligere tider",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "684",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket land finnes skikken Mari Lwyd?",
+  "answer": "Wales",
+  "options": [
+   "Wales",
+   "Italia",
+   "Portugal",
+   "Belgia"
+  ],
+  "source": "bukk",
+  "locator": "Julebukktradisjoner utenfor Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "685",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Fra hvilket år finnes en kilde fra Sunnfjord om en person kalt rågeit?",
+  "answer": "1546",
+  "options": [
+   "1546",
+   "1446",
+   "1646",
+   "1746"
+  ],
+  "source": "bukk",
+  "locator": "Julebukker i tidligere tider",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "686",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken av disse julekakene stekes tradisjonelt i et firkantet jern?",
+  "answer": "Goro",
+  "options": [
+   "Goro",
+   "Smultring",
+   "Sandkake",
+   "Peppernøtt"
+  ],
+  "source": "cakes",
+  "locator": "Jernstekte kaker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "687",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken av disse julekakene stekes tradisjonelt i varmt fett?",
+  "answer": "Fattigmann",
+  "options": [
+   "Fattigmann",
+   "Krumkake",
+   "Berlinerkrans",
+   "Sirupssnipp"
+  ],
+  "source": "cakes",
+  "locator": "Smultstekte kaker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "688",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket dyr forbindes vanligvis med det tradisjonelle matfettet smult?",
+  "answer": "Gris",
+  "options": [
+   "Gris",
+   "Høne",
+   "Sau",
+   "Geit"
+  ],
+  "source": "cakes",
+  "locator": "Smultstekte kaker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "689",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken kornsort ble opprinnelig brukt i det hevede julebrødet med tørket frukt?",
+  "answer": "Rug",
+  "options": [
+   "Rug",
+   "Havre",
+   "Ris",
+   "Mais"
+  ],
+  "source": "cakes",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "690",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvem utga i 1846 en kokebok med småkaker beregnet som tilbehør til syltetøy?",
+  "answer": "Hanna Winsnes",
+  "options": [
+   "Hanna Winsnes",
+   "Henriette Schønberg Erken",
+   "Ingrid Espelid Hovig",
+   "Margit Dale"
+  ],
+  "source": "cakes",
+  "locator": "Ovnsbakte kaker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "691",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva heter den nederlandske figuren som ble forløper til Santa Claus?",
+  "answer": "Sinterklaas",
+  "options": [
+   "Sinterklaas",
+   "Krampus",
+   "Jack Frost",
+   "Father Time"
+  ],
+  "source": "santa",
+  "locator": "Sinterklaas",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "692",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket selskap brukte Haddon Sundbloms julenisseillustrasjoner i en kampanje fra 1931?",
+  "answer": "Coca-Cola",
+  "options": [
+   "Coca-Cola",
+   "Pepsi",
+   "Nestlé",
+   "Heinz"
+  ],
+  "source": "santa",
+  "locator": "Santa Claus",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "693",
+  "category": 0,
+  "difficulty": 1,
+  "question": "På hvilken dato feires Sinterklaas ifølge artikkelen?",
+  "answer": "6. desember",
+  "options": [
+   "6. desember",
+   "13. desember",
+   "24. desember",
+   "31. desember"
+  ],
+  "source": "santa",
+  "locator": "Sinterklaas",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "694",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva satte tyske barn opprinnelig i vinduet før Nikolaus-gavene kom?",
+  "answer": "Et lite skip",
+  "options": [
+   "Et lite skip",
+   "En lykt",
+   "En kurv med epler",
+   "Et lite juletre"
+  ],
+  "source": "santa",
+  "locator": "Nikolaus-tradisjonen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "695",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva het reklametegneren som utformet den kjente Coca-Cola-nissen i 1931?",
+  "answer": "Haddon Sundblom",
+  "options": [
+   "Haddon Sundblom",
+   "Norman Rockwell",
+   "Thomas Nast",
+   "John Tenniel"
+  ],
+  "source": "santa",
+  "locator": "Santa Claus",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "696",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Fra hvilket land stammer julekalenderen opprinnelig?",
+  "answer": "Tyskland",
+  "options": [
+   "Tyskland",
+   "Norge",
+   "Spania",
+   "Storbritannia"
+  ],
+  "source": "calendar",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "697",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Etter hvilken historisk hendelse ble julekalendere vanlige i Norge?",
+  "answer": "Andre verdenskrig",
+  "options": [
+   "Andre verdenskrig",
+   "Unionsoppløsningen i 1905",
+   "Første verdenskrig",
+   "OL i Oslo 1952"
+  ],
+  "source": "calendar",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "698",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket år startet norske julekalendere på TV?",
+  "answer": "1979",
+  "options": [
+   "1979",
+   "1969",
+   "1989",
+   "1999"
+  ],
+  "source": "calendar",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "699",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva brukes vanligvis til å lage hvit dekor på pepperkaker?",
+  "answer": "Melisglasur",
+  "options": [
+   "Melisglasur",
+   "Ketchup",
+   "Rømme",
+   "Smør"
+  ],
+  "source": "pepper",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "700",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken av disse smakstilsetningene er et typisk krydder i pepperkaker?",
+  "answer": "Nellik",
+  "options": [
+   "Nellik",
+   "Dill",
+   "Basilikum",
+   "Estragon"
+  ],
+  "source": "pepper",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "701",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken tørket frukt serveres ofte sammen med gløgg?",
+  "answer": "Rosiner",
+  "options": [
+   "Rosiner",
+   "Tørkede bananer",
+   "Svisker",
+   "Tørkede fiken"
+  ],
+  "source": "glogg",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "702",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Fra hvilket språk stammer ordet gløgg?",
+  "answer": "Svensk",
+  "options": [
+   "Svensk",
+   "Tysk",
+   "Fransk",
+   "Latin"
+  ],
+  "source": "glogg",
+  "locator": "Faktaboks: Etymologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "703",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken gresk lege ga navn til middelalderens krydrede vindrikk Hipocras?",
+  "answer": "Hippokrates",
+  "options": [
+   "Hippokrates",
+   "Galen",
+   "Aristoteles",
+   "Pythagoras"
+  ],
+  "source": "glogg",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "704",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken grønnsak brukes i den tradisjonelle stappen til pinnekjøtt?",
+  "answer": "Kålrot",
+  "options": [
+   "Kålrot",
+   "Agurk",
+   "Tomat",
+   "Brokkoli"
+  ],
+  "source": "pinne",
+  "locator": "Tilbehør",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "705",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket annet navn brukes om pinnekjøtt?",
+  "answer": "Saueribbe",
+  "options": [
+   "Saueribbe",
+   "Svinekam",
+   "Kalvestek",
+   "Lammelår"
+  ],
+  "source": "pinne",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "706",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken tørket frukt brukes ofte som pynt på lussekatter?",
+  "answer": "Rosiner",
+  "options": [
+   "Rosiner",
+   "Dadler",
+   "Aprikos",
+   "Fiken"
+  ],
+  "source": "lussekatter",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "707",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket rimeligere krydder brukes av noen i stedet for safran for å gi lussekattene gul farge?",
+  "answer": "Gurkemeie",
+  "options": [
+   "Gurkemeie",
+   "Kardemomme",
+   "Nellik",
+   "Koriander"
+  ],
+  "source": "lussekatter",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "708",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilket av disse navnene brukes om en tradisjonell variant av lussekattens form?",
+  "answer": "Prestens hår",
+  "options": [
+   "Prestens hår",
+   "Biskopens stav",
+   "Kongens krone",
+   "Engelens vinge"
+  ],
+  "source": "lussekatter",
+  "locator": "Form og variasjoner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "709",
+  "category": 0,
+  "difficulty": 0,
+  "question": "I hvilken by blir Jesus født ifølge juleevangeliet?",
+  "answer": "Betlehem",
+  "options": [
+   "Betlehem",
+   "Nasaret",
+   "Jerusalem",
+   "Roma"
+  ],
+  "source": "gospel",
+  "locator": "Lukas 2,1–20",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "710",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken by reiste Josef fra ifølge juleevangeliet?",
+  "answer": "Nasaret",
+  "options": [
+   "Nasaret",
+   "Betlehem",
+   "Jeriko",
+   "Damaskus"
+  ],
+  "source": "gospel",
+  "locator": "Lukas 2,1–20",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "711",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken romersk keiser nevnes i begynnelsen av juleevangeliet?",
+  "answer": "Augustus",
+  "options": [
+   "Augustus",
+   "Nero",
+   "Trajan",
+   "Hadrian"
+  ],
+  "source": "gospel",
+  "locator": "Lukas 2,1–20",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "712",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvem var landshøvding i Syria ifølge innledningen til juleevangeliet?",
+  "answer": "Kvirinius",
+  "options": [
+   "Kvirinius",
+   "Pilatus",
+   "Felix",
+   "Festus"
+  ],
+  "source": "gospel",
+  "locator": "Lukas 2,1–20",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "713",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem har alle stemmene i den klassiske norske dubbingen av Tre nøtter til Askepott?",
+  "answer": "Knut Risan",
+  "options": [
+   "Knut Risan",
+   "Arve Opsahl",
+   "Harald Heide-Steen jr.",
+   "Rolv Wesenlund"
+  ],
+  "source": "askepott",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "714",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken norsk artist spilte Askepott i nyinnspillingen fra 2021?",
+  "answer": "Astrid S",
+  "options": [
+   "Astrid S",
+   "Sigrid",
+   "AURORA",
+   "Maria Mena"
+  ],
+  "source": "askepott",
+  "locator": "Filmmusikken",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "715",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem regisserte den klassiske filmen Tre nøtter til Askepott?",
+  "answer": "Václav Vorlíček",
+  "options": [
+   "Václav Vorlíček",
+   "Miloš Forman",
+   "Jiří Menzel",
+   "Jan Svěrák"
+  ],
+  "source": "askepott",
+  "locator": "Faktaboks: Regissør",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "716",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem skrev eventyret som den klassiske Tre nøtter til Askepott bygger på?",
+  "answer": "Božena Němcová",
+  "options": [
+   "Božena Němcová",
+   "Astrid Lindgren",
+   "Selma Lagerlöf",
+   "Karen Blixen"
+  ],
+  "source": "askepott",
+  "locator": "Faktaboks: Basert på",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "717",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem spilte Sonja i filmatiseringen av Reisen til julestjernen fra 1976?",
+  "answer": "Hanne Krogh",
+  "options": [
+   "Hanne Krogh",
+   "Wenche Myhre",
+   "Anita Skorgan",
+   "Sissel Kyrkjebø"
+  ],
+  "source": "julestjerne",
+  "locator": "Bildebeskrivelse, filmatisering 1976",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "718",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem regisserte filmversjonen av Reisen til julestjernen fra 2012?",
+  "answer": "Nils Gaup",
+  "options": [
+   "Nils Gaup",
+   "Erik Skjoldbjærg",
+   "Joachim Trier",
+   "Bent Hamer"
+  ],
+  "source": "julestjerne",
+  "locator": "Filmatiseringer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "719",
+  "category": 3,
+  "difficulty": 2,
+  "question": "I hvilket år kom den første filmatiseringen av Reisen til julestjernen?",
+  "answer": "1976",
+  "options": [
+   "1976",
+   "1966",
+   "1986",
+   "1996"
+  ],
+  "source": "julestjerne",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "720",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem skrev fortellingen som filmen Tante Pose bygger på?",
+  "answer": "Gabriel Scott",
+  "options": [
+   "Gabriel Scott",
+   "Johan Falkberget",
+   "Alexander Kielland",
+   "Sigrid Undset"
+  ],
+  "source": "pose",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "721",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem spilte tittelrollen i filmen Tante Pose?",
+  "answer": "Henny Skjønberg",
+  "options": [
+   "Henny Skjønberg",
+   "Wenche Foss",
+   "Aud Schønemann",
+   "Liv Ullmann"
+  ],
+  "source": "pose",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "722",
+  "category": 3,
+  "difficulty": 3,
+  "question": "I hvilket år hadde Tante Pose sin fjernsynspremiere på NRK?",
+  "answer": "1970",
+  "options": [
+   "1970",
+   "1960",
+   "1980",
+   "1990"
+  ],
+  "source": "pose",
+  "locator": "Om filmen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "723",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva ga guttekoret Sølvguttene navnet sitt?",
+  "answer": "Sølvfargede drakter",
+  "options": [
+   "Sølvfargede drakter",
+   "Sølvpokaler",
+   "En sølvsmed som sponset koret",
+   "Sølvgruven på Kongsberg"
+  ],
+  "source": "solvgutt",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "724",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Fra hvilket år har Sølvguttene sunget julen inn på NRK-TV ifølge leksikonet?",
+  "answer": "1966",
+  "options": [
+   "1966",
+   "1956",
+   "1976",
+   "1986"
+  ],
+  "source": "solvgutt",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "725",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem komponerte musikken til balletten Nøtteknekkeren?",
+  "answer": "Pjotr Tsjajkovskij",
+  "options": [
+   "Pjotr Tsjajkovskij",
+   "Ludwig van Beethoven",
+   "Edvard Grieg",
+   "Wolfgang Amadeus Mozart"
+  ],
+  "source": "nutcracker",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "726",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem skrev librettoen til den opprinnelige balletten Nøtteknekkeren?",
+  "answer": "Alexandre Dumas",
+  "options": [
+   "Alexandre Dumas",
+   "Victor Hugo",
+   "Jules Verne",
+   "Émile Zola"
+  ],
+  "source": "nutcracker",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "727",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk komponist skrev I Dovregubbens hall?",
+  "answer": "Edvard Grieg",
+  "options": [
+   "Edvard Grieg",
+   "Ole Bull",
+   "Johan Svendsen",
+   "Harald Sæverud"
+  ],
+  "source": "grieg",
+  "locator": "Utvalgte verk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "728",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter hjemmet til Edvard og Nina Grieg i Bergen?",
+  "answer": "Troldhaugen",
+  "options": [
+   "Troldhaugen",
+   "Aulestad",
+   "Bjerkebæk",
+   "Polhøgda"
+  ],
+  "source": "grieg",
+  "locator": "Innledning og biografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "729",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilken tysk by studerte Edvard Grieg fra 1858?",
+  "answer": "Leipzig",
+  "options": [
+   "Leipzig",
+   "Berlin",
+   "München",
+   "Hamburg"
+  ],
+  "source": "grieg",
+  "locator": "Biografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "730",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilket opusnummer har Griegs klaverkonsert i a-moll?",
+  "answer": "16",
+  "options": [
+   "16",
+   "23",
+   "40",
+   "55"
+  ],
+  "source": "grieg",
+  "locator": "Orkesterverker og konserter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "731",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilket opusnummer har Griegs Fire Salmer?",
+  "answer": "74",
+  "options": [
+   "74",
+   "54",
+   "34",
+   "14"
+  ],
+  "source": "grieg",
+  "locator": "Kor",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "732",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket land var Norge i union med frem til 1905?",
+  "answer": "Sverige",
+  "options": [
+   "Sverige",
+   "Danmark",
+   "Island",
+   "Finland"
+  ],
+  "source": "norhistory",
+  "locator": "1905",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "733",
+  "category": 2,
+  "difficulty": 0,
+  "question": "På hvilket sted ble den norske Grunnloven vedtatt i 1814?",
+  "answer": "Eidsvoll",
+  "options": [
+   "Eidsvoll",
+   "Bergen",
+   "Trondheim",
+   "Stavanger"
+  ],
+  "source": "norhistory",
+  "locator": "1814",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "734",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket år fikk norske kvinner alminnelig stemmerett?",
+  "answer": "1913",
+  "options": [
+   "1913",
+   "1905",
+   "1920",
+   "1930"
+  ],
+  "source": "norhistory",
+  "locator": "1913",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "735",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket internasjonalt forsvarssamarbeid sluttet Norge seg til i 1949?",
+  "answer": "NATO",
+  "options": [
+   "NATO",
+   "Warszawapakten",
+   "EU",
+   "Nordisk råd"
+  ],
+  "source": "norhistory",
+  "locator": "1949",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "736",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva sa flertallet i den norske folkeavstemningen om EF-medlemskap i 1972?",
+  "answer": "Nei",
+  "options": [
+   "Nei",
+   "Ja",
+   "Avstemningen endte uavgjort",
+   "Avstemningen ble avlyst"
+  ],
+  "source": "norhistory",
+  "locator": "1972",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "737",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken politisk styreform regnes som innført i Norge i 1884?",
+  "answer": "Parlamentarismen",
+  "options": [
+   "Parlamentarismen",
+   "Eneveldet",
+   "Republikken",
+   "Føderalismen"
+  ],
+  "source": "norhistory",
+  "locator": "1884",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "738",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva heter unionen mellom Norge, Sverige og Danmark som ble etablert i 1397?",
+  "answer": "Kalmarunionen",
+  "options": [
+   "Kalmarunionen",
+   "Kielunionen",
+   "Hanseforbundet",
+   "Nordunionen"
+  ],
+  "source": "norhistory",
+  "locator": "1397",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "739",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken norsk institusjon ble opprettet i 1816?",
+  "answer": "Norges Bank",
+  "options": [
+   "Norges Bank",
+   "Norges Røde Kors",
+   "Norges idrettsforbund",
+   "Statistisk sentralbyrå"
+  ],
+  "source": "norhistory",
+  "locator": "1816",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "740",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva heter freden der Danmark-Norge måtte avstå Jämtland og Herjedalen?",
+  "answer": "Brömsebrofreden",
+  "options": [
+   "Brömsebrofreden",
+   "Roskilde-freden",
+   "Kielfreden",
+   "Westfalerfreden"
+  ],
+  "source": "norhistory",
+  "locator": "1645",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "741",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken konge innførte eneveldet i Danmark-Norge i 1660?",
+  "answer": "Frederik III",
+  "options": [
+   "Frederik III",
+   "Christian IV",
+   "Frederik V",
+   "Christian V"
+  ],
+  "source": "norhistory",
+  "locator": "1660",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "742",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva het faren til Magnus som arbeidet for å få sønnen kronet?",
+  "answer": "Erling Skakke",
+  "options": [
+   "Erling Skakke",
+   "Sverre Sigurdsson",
+   "Håkon Håkonsson",
+   "Sigurd Jorsalfare"
+  ],
+  "source": "norhistory",
+  "locator": "1163",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "743",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvor ble Norges første erkebispesete opprettet?",
+  "answer": "Nidaros",
+  "options": [
+   "Nidaros",
+   "Bergen",
+   "Oslo",
+   "Stavanger"
+  ],
+  "source": "norhistory",
+  "locator": "1152/1153",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "744",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange minutter varer ordinær spilletid i en seniorfotballkamp uten tilleggstid?",
+  "answer": "90",
+  "options": [
+   "90",
+   "60",
+   "80",
+   "120"
+  ],
+  "source": "football",
+  "locator": "Spilletid",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "745",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles det når en spiller setter ballen i eget mål?",
+  "answer": "Selvmål",
+  "options": [
+   "Selvmål",
+   "Offside",
+   "Hjørnespark",
+   "Innkast"
+  ],
+  "source": "football",
+  "locator": "Mål",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "746",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mye av ballen må passere mållinjen for at et mål skal godkjennes?",
+  "answer": "Hele ballen",
+  "options": [
+   "Hele ballen",
+   "Halve ballen",
+   "En fjerdedel",
+   "Bare en liten del"
+  ],
+  "source": "football",
+  "locator": "Mål",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "747",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilket land vokste moderne fotball frem?",
+  "answer": "England",
+  "options": [
+   "England",
+   "Brasil",
+   "Italia",
+   "Argentina"
+  ],
+  "source": "football",
+  "locator": "Moderne fotball",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "748",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles en uavgjort avslutning i sjakk?",
+  "answer": "Remis",
+  "options": [
+   "Remis",
+   "Rokade",
+   "Sjakk matt",
+   "Gambit"
+  ],
+  "source": "chess",
+  "locator": "Resultat",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "749",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilke to brikker flyttes ved rokade?",
+  "answer": "Konge og tårn",
+  "options": [
+   "Konge og tårn",
+   "Konge og løper",
+   "Dronning og springer",
+   "Tårn og bonde"
+  ],
+  "source": "chess",
+  "locator": "Brikkenes gang",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "750",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange poeng får hver spiller ved remis i en vanlig sjakkturnering?",
+  "answer": "Et halvt",
+  "options": [
+   "Et halvt",
+   "Ett",
+   "To",
+   "Null"
+  ],
+  "source": "chess",
+  "locator": "Resultat",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "751",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva kalles stillingen der spilleren ikke står i sjakk, men ikke kan gjøre et lovlig trekk?",
+  "answer": "Patt",
+  "options": [
+   "Patt",
+   "Rokade",
+   "Gambit",
+   "En passant"
+  ],
+  "source": "chess",
+  "locator": "Resultat",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "752",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva kalles spesialtrekket der en bonde slår en annen bonde som nettopp har gått to felt?",
+  "answer": "En passant",
+  "options": [
+   "En passant",
+   "Rokade",
+   "Patt",
+   "Sjakkskakk"
+  ],
+  "source": "chess",
+  "locator": "Brikkenes gang",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "753",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Etter hvor mange trekk fra hver spiller uten bondetrekk eller slag kan remis kreves etter femtirekksregelen?",
+  "answer": "50",
+  "options": [
+   "50",
+   "30",
+   "40",
+   "60"
+  ],
+  "source": "chess",
+  "locator": "Resultat",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "754",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange minutter varer én ordinær omgang i seniorhåndball?",
+  "answer": "30",
+  "options": [
+   "30",
+   "20",
+   "40",
+   "45"
+  ],
+  "source": "handball",
+  "locator": "Spilletid",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "755",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange meter fra mål ligger målfeltlinjen midt foran målet i håndball?",
+  "answer": "6",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "9"
+  ],
+  "source": "handball",
+  "locator": "Banen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "756",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor lang er en ordinær innendørs håndballbane?",
+  "answer": "40 meter",
+  "options": [
+   "40 meter",
+   "30 meter",
+   "50 meter",
+   "60 meter"
+  ],
+  "source": "handball",
+  "locator": "Banen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "757",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor bred er en ordinær innendørs håndballbane?",
+  "answer": "20 meter",
+  "options": [
+   "20 meter",
+   "15 meter",
+   "25 meter",
+   "30 meter"
+  ],
+  "source": "handball",
+  "locator": "Banen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "758",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor bredt er et ordinært håndballmål?",
+  "answer": "3 meter",
+  "options": [
+   "3 meter",
+   "2 meter",
+   "4 meter",
+   "5 meter"
+  ],
+  "source": "handball",
+  "locator": "Banen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "759",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange dommere leder normalt en håndballkamp ute på banen?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Én",
+   "Tre",
+   "Fire"
+  ],
+  "source": "handball",
+  "locator": "Dommere",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "760",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hva er omkretsen for håndballen som brukes av mannlige seniorspillere ifølge leksikonet?",
+  "answer": "58–60 cm",
+  "options": [
+   "58–60 cm",
+   "54–56 cm",
+   "62–64 cm",
+   "48–50 cm"
+  ],
+  "source": "handball",
+  "locator": "Ball og bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "761",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange spillere har hvert basketballag på banen samtidig i organisert spill?",
+  "answer": "Fem",
+  "options": [
+   "Fem",
+   "Fire",
+   "Seks",
+   "Sju"
+  ],
+  "source": "basketball",
+  "locator": "Lag",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "762",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange poeng gir et vellykket straffekast i basketball?",
+  "answer": "Ett",
+  "options": [
+   "Ett",
+   "To",
+   "Tre",
+   "Fire"
+  ],
+  "source": "basketball",
+  "locator": "Scoringer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "763",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor lenge varer en ordinær periode i basketball etter FIBA-reglene?",
+  "answer": "10 minutter",
+  "options": [
+   "10 minutter",
+   "12 minutter",
+   "15 minutter",
+   "20 minutter"
+  ],
+  "source": "basketball",
+  "locator": "Tid",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "764",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor lang tid har et angripende lag normalt på å avfyre et skudd etter at skuddklokken starter?",
+  "answer": "24 sekunder",
+  "options": [
+   "24 sekunder",
+   "10 sekunder",
+   "30 sekunder",
+   "45 sekunder"
+  ],
+  "source": "basketball",
+  "locator": "Tid",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "765",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor langt fra kurven ligger den ordinære trepoengslinjen etter FIBA-reglene utenom hjørnene?",
+  "answer": "6,75 meter",
+  "options": [
+   "6,75 meter",
+   "7,24 meter",
+   "5,50 meter",
+   "8,00 meter"
+  ],
+  "source": "basketball",
+  "locator": "Banen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "766",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hva er den innvendige diameteren på en basketballkurv ifølge leksikonet?",
+  "answer": "45 cm",
+  "options": [
+   "45 cm",
+   "35 cm",
+   "55 cm",
+   "65 cm"
+  ],
+  "source": "basketball",
+  "locator": "Banen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "767",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter Norges høyeste fjell?",
+  "answer": "Galdhøpiggen",
+  "options": [
+   "Galdhøpiggen",
+   "Glittertind",
+   "Snøhetta",
+   "Gaustatoppen"
+  ],
+  "source": "norgegeo",
+  "locator": "Vann- og landformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "768",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter Norges største innsjø målt i areal?",
+  "answer": "Mjøsa",
+  "options": [
+   "Mjøsa",
+   "Røssvatnet",
+   "Femunden",
+   "Tyrifjorden"
+  ],
+  "source": "norgegeo",
+  "locator": "Vann- og landformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "769",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter Norges lengste elv?",
+  "answer": "Glomma",
+  "options": [
+   "Glomma",
+   "Numedalslågen",
+   "Drammenselva",
+   "Tanaelva"
+  ],
+  "source": "norgegeo",
+  "locator": "Vann- og landformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "770",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter den største øya langs fastlands-Norges kyst?",
+  "answer": "Hinnøya",
+  "options": [
+   "Hinnøya",
+   "Senja",
+   "Kvaløya",
+   "Andøya"
+  ],
+  "source": "norgegeo",
+  "locator": "Vann- og landformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "771",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter den største isbreen på det norske hovedlandet?",
+  "answer": "Jostedalsbreen",
+  "options": [
+   "Jostedalsbreen",
+   "Svartisen",
+   "Folgefonna",
+   "Hardangerjøkulen"
+  ],
+  "source": "norgegeo",
+  "locator": "Vann- og landformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "772",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter Norges lengste fjord?",
+  "answer": "Sognefjorden",
+  "options": [
+   "Sognefjorden",
+   "Hardangerfjorden",
+   "Oslofjorden",
+   "Trondheimsfjorden"
+  ],
+  "source": "norgegeo",
+  "locator": "Vann- og landformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "773",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter Norges dypeste innsjø?",
+  "answer": "Hornindalsvatnet",
+  "options": [
+   "Hornindalsvatnet",
+   "Mjøsa",
+   "Tinnsjå",
+   "Salsvatnet"
+  ],
+  "source": "norgegeo",
+  "locator": "Vann- og landformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "774",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvor høyt over havet ligger toppen av Galdhøpiggen?",
+  "answer": "2469 meter",
+  "options": [
+   "2469 meter",
+   "2405 meter",
+   "2286 meter",
+   "2612 meter"
+  ],
+  "source": "norgegeo",
+  "locator": "Vann- og landformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "775",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvor dyp er Sognefjorden ifølge leksikonets oversikt?",
+  "answer": "1303 meter",
+  "options": [
+   "1303 meter",
+   "903 meter",
+   "1603 meter",
+   "2103 meter"
+  ],
+  "source": "norgegeo",
+  "locator": "Vann- og landformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "776",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket verdenshav har størst areal?",
+  "answer": "Stillehavet",
+  "options": [
+   "Stillehavet",
+   "Atlanterhavet",
+   "Indiahavet",
+   "Polhavet"
+  ],
+  "source": "ocean",
+  "locator": "De fem verdenshavene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "777",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket verdenshav er nest størst i areal?",
+  "answer": "Atlanterhavet",
+  "options": [
+   "Atlanterhavet",
+   "Indiahavet",
+   "Sørishavet",
+   "Polhavet"
+  ],
+  "source": "ocean",
+  "locator": "De fem verdenshavene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "778",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket verdenshav er minst av de fem etter vanlig geografisk inndeling?",
+  "answer": "Polhavet",
+  "options": [
+   "Polhavet",
+   "Sørishavet",
+   "Indiahavet",
+   "Atlanterhavet"
+  ],
+  "source": "ocean",
+  "locator": "De fem verdenshavene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "779",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken breddegrad brukes vanligvis som nordgrense for Sørishavet?",
+  "answer": "60° sør",
+  "options": [
+   "60° sør",
+   "50° sør",
+   "70° sør",
+   "80° sør"
+  ],
+  "source": "ocean",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "780",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket underlag tilbringer isbjørnen mye av livet på?",
+  "answer": "Havisen",
+  "options": [
+   "Havisen",
+   "Sanddyner",
+   "Regnskogbunnen",
+   "Tundraens elvebredder"
+  ],
+  "source": "polar",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "781",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken farge har isbjørnens snute?",
+  "answer": "Svart",
+  "options": [
+   "Svart",
+   "Rosa",
+   "Hvit",
+   "Rød"
+  ],
+  "source": "polar",
+  "locator": "Hode og tenner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "782",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Omtrent hvor gamle er isbjørnungene når de slutter å følge moren, ifølge leksikonets bildebeskrivelse?",
+  "answer": "2,5 år",
+  "options": [
+   "2,5 år",
+   "6 måneder",
+   "5 år",
+   "8 år"
+  ],
+  "source": "polar",
+  "locator": "Forplantning og livsløp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "783",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige navnet på isbjørn?",
+  "answer": "Ursus maritimus",
+  "options": [
+   "Ursus maritimus",
+   "Ursus arctos",
+   "Ursus americanus",
+   "Ailuropoda melanoleuca"
+  ],
+  "source": "polar",
+  "locator": "Faktaboks: Vitenskapelig navn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "784",
+  "category": 5,
+  "difficulty": 1,
+  "question": "I hvilken del av jordens atmosfære oppstår nordlyset?",
+  "answer": "Den øvre polare atmosfæren",
+  "options": [
+   "Den øvre polare atmosfæren",
+   "Ved havoverflaten",
+   "I den nedre troposfæren",
+   "I jordens indre"
+  ],
+  "source": "aurora",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "785",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Omtrent hvor lavt kan nordlys opptre ifølge leksikonets innledning?",
+  "answer": "80 kilometer over bakken",
+  "options": [
+   "80 kilometer over bakken",
+   "8 kilometer over bakken",
+   "800 kilometer over bakken",
+   "8000 kilometer over bakken"
+  ],
+  "source": "aurora",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
+ },
+ {
+  "id": "786",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilken norsk forsker foretok de første systematiske undersøkelsene av nordlysspekteret?",
+  "answer": "Lars Vegard",
+  "options": [
+   "Lars Vegard",
+   "Kristian Birkeland",
+   "Carl Størmer",
+   "Vilhelm Bjerknes"
+  ],
+  "source": "aurora",
+  "locator": "Farge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 2
  }
 ];

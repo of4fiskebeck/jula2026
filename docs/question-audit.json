@@ -1,49 +1,56 @@
 {
   "target": 1800,
-  "verified": 526,
+  "verified": 643,
   "legacyPending": 144,
   "byCategory": [
     [
-      11,
-      8,
-      9,
-      10
-    ],
-    [
-      18,
+      23,
       22,
-      26,
-      50
+      19,
+      17
     ],
     [
-      6,
-      14,
-      21,
-      52
+      22,
+      27,
+      29,
+      51
     ],
     [
       8,
-      18,
-      30,
-      35
-    ],
-    [
-      7,
-      15,
       17,
-      18
+      24,
+      56
     ],
     [
-      31,
+      12,
+      24,
+      35,
+      39
+    ],
+    [
+      14,
+      23,
       22,
-      26,
-      52
+      21
+    ],
+    [
+      32,
+      24,
+      28,
+      54
     ]
   ],
-  "sourceCount": 14,
+  "sourceCount": 41,
   "reviewDate": "2026-12-15",
-  "note": "Kildekontroll mot viste oppslagsartikler og tabellrader. Vanskelighetsgrader er skjønnsmessige. Ingen uavhengig fagfellekontroll. Utvalget er ikke ferdig og tabellbaserte emner er overrepresentert.",
-  "remaining": 1274,
-  "activeBank": 526,
-  "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert."
+  "note": "First batch 526, second batch adds source-backed questions and replaces generic Christmas references. No independent reviewer; difficulty estimates and near-duplicate review remain.",
+  "remaining": 1157,
+  "activeBank": 643,
+  "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
+  "lastBatch": {
+    "added": 117,
+    "correctedReferences": 14,
+    "metadataCheckedSources": 28,
+    "reviewDate": "2026-12-15",
+    "scope": "New questions and 14 previously generic Christmas citations. Older source metadata and answers not individually rechecked in this batch."
+  }
 }

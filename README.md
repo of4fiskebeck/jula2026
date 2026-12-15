@@ -37,3 +37,6 @@ Forsiden `/` og `/multi.html` viser samme flerspillermeny. Den tidligere én-mob
 
 ## QR-invitasjon
 Spillrommet viser en lokal QR-kode som peker til den offentlige Firebase-adressen med romkoden. Den har en hvit stille sone, og ingen tredjepart mottar invitasjonskoden. Mobilens kamera åpner lenken; eksisterende innlogging eller profilregistrering etterfølges av automatisk innmelding. Del-knappen bruker mobilens delingsmeny når tilgjengelig, ellers kopieres lenken. QR-matrisen er sammenlignet med en uavhengig referansematrise. Test skanning og innmelding på faktiske mobiler etter publisering.
+
+## Spørsmålsbank – revisjon 2
+117 nye spørsmål med direkte kilder, totalt 643 aktive. 14 generelle julereferanser er erstattet av konkrete artikler. Nye referanser viser full nettadresse og kursiv på oppslagsverket eller nettsidetittelen. Kildenes forfattere og oppdateringsdatoer er kontrollert for nye oppslag. Tidligere kildeoppføringer er ikke alle kontrollert på nytt; kildevisningen skiller disse. Spørsmåls-ID-er er bevart for historikken. Ingen fiktive sidetall. Se docs/question-audit.json for omfang.
