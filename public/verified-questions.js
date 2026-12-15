@@ -13561,7 +13561,7 @@ export const verifiedQuestions = [
   "id": "971",
   "category": 3,
   "difficulty": 0,
-  "question": "Hvilken Disney-film fra 1942 handler om et rådyr?",
+  "question": "I hvilken Disney-film fra 1942 møter vi kaninen Trampe (Thumper)?",
   "answer": "Bambi",
   "options": [
    "Bambi",
@@ -13569,8 +13569,8 @@ export const verifiedQuestions = [
    "Pinocchio",
    "Fantasia"
   ],
-  "source": "disney",
-  "locator": "Langfilmer med animasjon fra Disney-selskapet",
+  "source": "bambiOfficial",
+  "locator": "Handlingsreferat og Release Date",
   "reviewed": "2026-12-15",
   "reviewBatch": 4
  },
@@ -13586,8 +13586,8 @@ export const verifiedQuestions = [
    "Peter Pan",
    "Tornerose"
   ],
-  "source": "disney",
-  "locator": "Langfilmer med animasjon fra Disney-selskapet",
+  "source": "dumboOfficial",
+  "locator": "Handlingsreferat og Release Date",
   "reviewed": "2026-12-15",
   "reviewBatch": 4
  },
@@ -13731,7 +13731,7 @@ export const verifiedQuestions = [
   "id": "981",
   "category": 4,
   "difficulty": 0,
-  "question": "Hva kalles et mislykket andre serveforsøk i tennis?",
+  "question": "Hva kalles det når begge serveforsøkene i tennis mislykkes?",
   "answer": "Dobbeltfeil",
   "options": [
    "Dobbeltfeil",

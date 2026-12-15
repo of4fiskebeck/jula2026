@@ -40,7 +40,7 @@
       50
     ]
   ],
-  "sourceCount": 70,
+  "sourceCount": 72,
   "reviewDate": "2026-12-15",
   "note": "Target 200 per category, 50 per level. Excess highest-level questions retained as reserve with stable IDs. Difficulty judgement not calibrated. Prior batches not independently reverified.",
   "remaining": 333,
@@ -49,7 +49,7 @@
   "lastBatch": {
     "added": 109,
     "reserved": 0,
-    "metadataCheckedSources": 14,
+    "metadataCheckedSources": 16,
     "reviewDate": "2026-12-15",
     "scope": "Batch 4: new questions based on inspected article excerpts and author/date metadata; previous questions not individually re-audited."
   },

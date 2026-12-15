@@ -392,5 +392,17 @@ export const sources = {
     "url": "https://sml.snl.no/hjertet",
     "italic": "Store medisinske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "bambiOfficial": {
+    "apa": "Disney. (u.å.). Bambi. Disney Movies.",
+    "url": "https://movies.disney.com/Bambi",
+    "italic": "Bambi",
+    "metadataChecked": "2026-12-15"
+  },
+  "dumboOfficial": {
+    "apa": "Disney. (u.å.). Dumbo. Disney Movies.",
+    "url": "https://movies.disney.com/dumbo",
+    "italic": "Dumbo",
+    "metadataChecked": "2026-12-15"
   }
 };

@@ -45,4 +45,4 @@ Spillrommet viser en lokal QR-kode som peker til den offentlige Firebase-adresse
 Nytt mål: 1200 aktive spørsmål (200 per kategori, 50 per nivå). 126 nye spørsmål basert på åpnet kildetekst og forfatter-/datokontroll. 11 tidligere spørsmål utover nivåkvoten beholdes som reserve med samme ID, men trekkes ikke i nye spill. 758 aktive spørsmål nå. Tidligere kilder er ikke individuelt revidert på nytt. Se docs/question-audit.json.
 
 ## Spørsmålsbank – revisjon 4
-109 nye spørsmål, 867 aktive av målet 1200. 14 nye kildeoppføringer med forfatter, dato, artikkeltittel, oppslagsverk og URL. Kildeplassering angis med avsnitt/tabell, ikke oppdiktede sidetall. Kontrollert mot åpnet kildetekst. Tidligere spørsmål ikke revidert individuelt. Vanskelighetsgrader er skjønnsmessige.
+109 nye spørsmål, 867 aktive av målet 1200. 16 nye kildeoppføringer med forfatter, dato, artikkeltittel, oppslagsverk og URL. Kildeplassering angis med avsnitt/tabell, ikke oppdiktede sidetall. Kontrollert mot åpnet kildetekst. Tidligere spørsmål ikke revidert individuelt. Vanskelighetsgrader er skjønnsmessige.
