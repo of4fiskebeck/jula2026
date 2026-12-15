@@ -29061,5 +29061,821 @@ export const verifiedQuestions = [
   "locator": "Opphav",
   "reviewed": "2026-12-15",
   "reviewBatch": 18
+ },
+ {
+  "id": "1883",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva slags stueplante er julekaktus?",
+  "answer": "En kaktus",
+  "options": [
+   "En kaktus",
+   "En bregne",
+   "En palme",
+   "En orkidé"
+  ],
+  "source": "cactus19",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1884",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket land har julekaktus sitt naturlige opphav i?",
+  "answer": "Brasil",
+  "options": [
+   "Brasil",
+   "Mexico",
+   "India",
+   "Kenya"
+  ],
+  "source": "cactus19",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1885",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvordan er julekaktusens stengler utformet?",
+  "answer": "Flate og leddelte",
+  "options": [
+   "Flate og leddelte",
+   "Runde og hule",
+   "Tynne og trådformede",
+   "Korte og kuleformede"
+  ],
+  "source": "cactus19",
+  "locator": "Innledning, beskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1886",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige artsnavnet på julekaktus i leksikonartikkelen?",
+  "answer": "Schlumbergera truncata",
+  "options": [
+   "Schlumbergera truncata",
+   "Helleborus niger",
+   "Euphorbia pulcherrima",
+   "Cyclamen persicum"
+  ],
+  "source": "cactus19",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1887",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken farge har den vanlige julerosens blomster?",
+  "answer": "Hvit",
+  "options": [
+   "Hvit",
+   "Blå",
+   "Oransje",
+   "Rød"
+  ],
+  "source": "rose19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1888",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Når blomstrer julerosen ofte utendørs i Norge?",
+  "answer": "Februar til april",
+  "options": [
+   "Februar til april",
+   "Juni til august",
+   "September til oktober",
+   "November til desember"
+  ],
+  "source": "rose19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1889",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken plantefamilie tilhører julerosen?",
+  "answer": "Soleiefamilien",
+  "options": [
+   "Soleiefamilien",
+   "Rosefamilien",
+   "Nellikfamilien",
+   "Liljefamilien"
+  ],
+  "source": "rose19",
+  "locator": "Systematikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1890",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilket vitenskapelig navn har julerosen?",
+  "answer": "Helleborus niger",
+  "options": [
+   "Helleborus niger",
+   "Rosa canina",
+   "Narcissus poeticus",
+   "Anemone nemorosa"
+  ],
+  "source": "rose19",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1891",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket kongerike er Færøyene en selvstyrt del av?",
+  "answer": "Danmark",
+  "options": [
+   "Danmark",
+   "Norge",
+   "Sverige",
+   "Storbritannia"
+  ],
+  "source": "faroe19",
+  "locator": "Faktaboks, statsform",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1892",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Mellom hvilke to landområder ligger Færøyene på en undersjøisk fjellrygg?",
+  "answer": "Skottland og Island",
+  "options": [
+   "Skottland og Island",
+   "Norge og Svalbard",
+   "Danmark og Sverige",
+   "Irland og Wales"
+  ],
+  "source": "faroe19",
+  "locator": "Natur og klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1893",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Omtrent hvor langt er det fra nord til sør på Færøyene?",
+  "answer": "130 kilometer",
+  "options": [
+   "130 kilometer",
+   "30 kilometer",
+   "330 kilometer",
+   "530 kilometer"
+  ],
+  "source": "faroe19",
+  "locator": "Natur og klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1894",
+  "category": 1,
+  "difficulty": 3,
+  "question": "På hvilken færøysk øy ligger det høyeste fjellet, Slættaratindur?",
+  "answer": "Eysturoy",
+  "options": [
+   "Eysturoy",
+   "Vágar",
+   "Sandoy",
+   "Suðuroy"
+  ],
+  "source": "faroe19",
+  "locator": "Natur og klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1895",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket land tilhører øya Gotland?",
+  "answer": "Sverige",
+  "options": [
+   "Sverige",
+   "Finland",
+   "Danmark",
+   "Estland"
+  ],
+  "source": "gotland19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1896",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter administrasjonssenteret på Gotland?",
+  "answer": "Visby",
+  "options": [
+   "Visby",
+   "Kalmar",
+   "Ystad",
+   "Norrköping"
+  ],
+  "source": "gotland19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1897",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva kalles de karakteristiske kalksteinssøylene langs Gotlands kyst?",
+  "answer": "Rauker",
+  "options": [
+   "Rauker",
+   "Morener",
+   "Eskere",
+   "Drumlins"
+  ],
+  "source": "gotland19",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1898",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Fra hvilken geologisk periode stammer mye av Gotlands berggrunn?",
+  "answer": "Silur",
+  "options": [
+   "Silur",
+   "Jura",
+   "Kritt",
+   "Trias"
+  ],
+  "source": "gotland19",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1899",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket transportmiddel forbindes med Rosa Parks' protest i 1955?",
+  "answer": "Buss",
+  "options": [
+   "Buss",
+   "Tog",
+   "Fly",
+   "Trikk"
+  ],
+  "source": "parks19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1900",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken amerikansk delstat fant bussboikotten i Montgomery sted?",
+  "answer": "Alabama",
+  "options": [
+   "Alabama",
+   "Georgia",
+   "Texas",
+   "Louisiana"
+  ],
+  "source": "parks19",
+  "locator": "Bussboikotten i Montgomery",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1901",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvor mange dager varte bussboikotten i Montgomery ifølge leksikonartikkelen?",
+  "answer": "382",
+  "options": [
+   "382",
+   "82",
+   "182",
+   "582"
+  ],
+  "source": "parks19",
+  "locator": "Bussboikotten i Montgomery",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1902",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken kongresspolitiker arbeidet Rosa Parks som sekretær for fra 1965?",
+  "answer": "John Conyers",
+  "options": [
+   "John Conyers",
+   "John Lewis",
+   "Walter Mondale",
+   "Hubert Humphrey"
+  ],
+  "source": "parks19",
+  "locator": "Politikk og aktivisme",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1903",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken norsk helgen forbindes med gravstedet under Nidarosdomens høyalter?",
+  "answer": "Olav den hellige",
+  "options": [
+   "Olav den hellige",
+   "Sankt Sunniva",
+   "Sankt Hallvard",
+   "Sankt Magnus"
+  ],
+  "source": "nidaros19",
+  "locator": "Opprinnelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1904",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken konge begynte å bygge en steinkirke på stedet omkring 1070?",
+  "answer": "Olav Kyrre",
+  "options": [
+   "Olav Kyrre",
+   "Harald Hårfagre",
+   "Magnus Lagabøte",
+   "Håkon Håkonsson"
+  ],
+  "source": "nidaros19",
+  "locator": "Opprinnelse, Kristkirken",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1905",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvor mange altere hadde Nidarosdomen i middelalderen?",
+  "answer": "28",
+  "options": [
+   "28",
+   "8",
+   "18",
+   "48"
+  ],
+  "source": "nidaros19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1906",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken helgen var Johanneskapellet viet til sammen med døperen Johannes og Sankt Vincent?",
+  "answer": "Sankt Silvester",
+  "options": [
+   "Sankt Silvester",
+   "Sankt Georg",
+   "Sankt Nikolaus",
+   "Sankt Laurentius"
+  ],
+  "source": "nidaros19",
+  "locator": "Interiør, Kapellet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1907",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem spilte tittelrollen i Dirty Harry fra 1971?",
+  "answer": "Clint Eastwood",
+  "options": [
+   "Clint Eastwood",
+   "Robert Redford",
+   "Paul Newman",
+   "Steve McQueen"
+  ],
+  "source": "eastwood19",
+  "locator": "Filmografi, avsnitt om Dirty Harry",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1908",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken skuespiller spilte mot Clint Eastwood i Broene i Madison County?",
+  "answer": "Meryl Streep",
+  "options": [
+   "Meryl Streep",
+   "Susan Sarandon",
+   "Diane Keaton",
+   "Jessica Lange"
+  ],
+  "source": "eastwood19",
+  "locator": "Filmografi, Broene i Madison County",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1909",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film fra 1971 var Clint Eastwoods regidebut?",
+  "answer": "Play Misty for Me",
+  "options": [
+   "Play Misty for Me",
+   "The Outlaw Josey Wales",
+   "Bird",
+   "High Plains Drifter"
+  ],
+  "source": "eastwood19",
+  "locator": "Filmografi, regidebut",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1910",
+  "category": 3,
+  "difficulty": 3,
+  "question": "I hvilken californisk by var Clint Eastwood ordfører fra 1986 til 1988?",
+  "answer": "Carmel",
+  "options": [
+   "Carmel",
+   "Santa Barbara",
+   "Monterey",
+   "Pasadena"
+  ],
+  "source": "eastwood19",
+  "locator": "Siste biografiske avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1911",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken instrumentgruppe tilhører trompeten?",
+  "answer": "Messingblåsere",
+  "options": [
+   "Messingblåsere",
+   "Treblåsere",
+   "Strykere",
+   "Slagverk"
+  ],
+  "source": "trumpet19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1912",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvor mange ventiler har den vanligste moderne trompettypen?",
+  "answer": "Tre",
+  "options": [
+   "Tre",
+   "To",
+   "Fire",
+   "Fem"
+  ],
+  "source": "trumpet19",
+  "locator": "Den moderne trompeten",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1913",
+  "category": 3,
+  "difficulty": 2,
+  "question": "I hvilken faraos grav ble det funnet to trompeter av henholdsvis sølv og bronse?",
+  "answer": "Tutankhamuns",
+  "options": [
+   "Tutankhamuns",
+   "Ramses IIs",
+   "Akhenatons",
+   "Keops'"
+  ],
+  "source": "trumpet19",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1914",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hva ble den lange og smale trompettypen som araberne innførte omkring år 1000, kalt?",
+  "answer": "Busina",
+  "options": [
+   "Busina",
+   "Shofar",
+   "Dulcian",
+   "Cornamuse"
+  ],
+  "source": "trumpet19",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1915",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket underlag foretrekkes på en utendørs landhockeybane?",
+  "answer": "Kunstgress",
+  "options": [
+   "Kunstgress",
+   "Is",
+   "Sand",
+   "Parkett"
+  ],
+  "source": "fieldhockey19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1916",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange utespillere har et landhockeylag med elleve spillere inkludert målvakten?",
+  "answer": "Ti",
+  "options": [
+   "Ti",
+   "Ni",
+   "Åtte",
+   "Elleve"
+  ],
+  "source": "fieldhockey19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1917",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor lang er en ordinær landhockeybane, oppgitt i meter?",
+  "answer": "91,4",
+  "options": [
+   "91,4",
+   "100",
+   "75",
+   "110"
+  ],
+  "source": "fieldhockey19",
+  "locator": "Utstyr og bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1918",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble landhockey en olympisk idrett for kvinner?",
+  "answer": "1980",
+  "options": [
+   "1980",
+   "1960",
+   "1972",
+   "1992"
+  ],
+  "source": "fieldhockey19",
+  "locator": "Organisering og konkurranser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1919",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilket land regnes cricket som nasjonalsport?",
+  "answer": "India",
+  "options": [
+   "India",
+   "Italia",
+   "Norge",
+   "Finland"
+  ],
+  "source": "cricket19",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1920",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange kastserier per lag er det i spilleformen Twenty20?",
+  "answer": "20",
+  "options": [
+   "20",
+   "10",
+   "30",
+   "50"
+  ],
+  "source": "cricket19",
+  "locator": "Spilleformer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1921",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva kalles de to løse overliggerne på toppen av et cricketgjerde på engelsk?",
+  "answer": "Bails",
+  "options": [
+   "Bails",
+   "Stumps",
+   "Overs",
+   "Runs"
+  ],
+  "source": "cricket19",
+  "locator": "Bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1922",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble Marylebone Cricket Club stiftet?",
+  "answer": "1787",
+  "options": [
+   "1787",
+   "1687",
+   "1887",
+   "1987"
+  ],
+  "source": "cricket19",
+  "locator": "Organisering og konkurranser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1923",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken farge har buken hos vanlige norske ekorn?",
+  "answer": "Hvit",
+  "options": [
+   "Hvit",
+   "Svart",
+   "Rød",
+   "Blågrå"
+  ],
+  "source": "squirrel19",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1924",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvor mange måneder gamle er ekornungene vanligvis når de avvennes fra melk?",
+  "answer": "To til tre",
+  "options": [
+   "To til tre",
+   "Fem til seks",
+   "Åtte til ni",
+   "Elleve til tolv"
+  ],
+  "source": "squirrel19",
+  "locator": "Formering",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1925",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles pelsverket av ekornets grå vinterpels?",
+  "answer": "Gråverk",
+  "options": [
+   "Gråverk",
+   "Hermelin",
+   "Mårskinn",
+   "Sobelpels"
+  ],
+  "source": "squirrel19",
+  "locator": "Gråverk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1926",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva heter ekornet som løper opp og ned Yggdrasil i norrøn mytologi?",
+  "answer": "Ratatoskr",
+  "options": [
+   "Ratatoskr",
+   "Hugin",
+   "Garm",
+   "Nidhogg"
+  ],
+  "source": "squirrel19",
+  "locator": "Folketro",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1927",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken dyrerekke tilhører glassmaneter?",
+  "answer": "Nesledyr",
+  "options": [
+   "Nesledyr",
+   "Pigghuder",
+   "Leddyr",
+   "Bløtdyr"
+  ],
+  "source": "jelly19",
+  "locator": "Nesledyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1928",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles det fastsittende stadiet i livssyklusen hos maneter med generasjonsveksling?",
+  "answer": "Polypp",
+  "options": [
+   "Polypp",
+   "Meduse",
+   "Puppe",
+   "Spore"
+  ],
+  "source": "jelly19",
+  "locator": "Nesledyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1929",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken av disse dyregruppene mangler nesleceller?",
+  "answer": "Ribbemaneter",
+  "options": [
+   "Ribbemaneter",
+   "Stormaneter",
+   "Småmaneter",
+   "Sjøanemoner"
+  ],
+  "source": "jelly19",
+  "locator": "Systematikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
+ },
+ {
+  "id": "1930",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva heter det gelatinholdige laget mellom de ytre og indre cellelagene hos maneter?",
+  "answer": "Mesogløa",
+  "options": [
+   "Mesogløa",
+   "Mesoderm",
+   "Kutikula",
+   "Mantel"
+  ],
+  "source": "jelly19",
+  "locator": "Systematikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 19
  }
 ];

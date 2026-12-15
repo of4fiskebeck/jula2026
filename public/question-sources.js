@@ -1582,5 +1582,89 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "cactus19": {
+    "apa": "Julekaktus. (2024, 25. november). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/julekaktus",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "rose19": {
+    "apa": "Vik, U. (2026, 5. mai). Julerose. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/julerose",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "faroe19": {
+    "apa": "Thuesen, N. P., & Pihl, R. (2026, 25. juni). Færøyene. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/F%C3%A6r%C3%B8yene",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "gotland19": {
+    "apa": "Mæhlum, L. (2025, 22. september). Gotland. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Gotland",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "parks19": {
+    "apa": "Notaker, H. (2025, 16. oktober). Rosa Parks. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Rosa_Parks",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "nidaros19": {
+    "apa": "Brochmann, O., Tschudi-Madsen, S., Storsletten, O., Ekroll, Ø., Rise, H., & Ebert, B. (2025, 6. august). Nidarosdomen. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Nidarosdomen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "eastwood19": {
+    "apa": "Svendsen, T. O. (2025, 24. februar). Clint Eastwood. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Clint_Eastwood",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "trumpet19": {
+    "apa": "Aksdal, B., & Carlsen, E. M. K. (2025, 21. februar). Trompet. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/trompet",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "fieldhockey19": {
+    "apa": "Bryhn, R. (2026, 12. februar). Landhockey. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/landhockey",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "cricket19": {
+    "apa": "Bryhn, R., & Fuglum, A. (2026, 12. februar). Cricket. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/cricket",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "squirrel19": {
+    "apa": "Frafjord, K. (2026, 2. august). Ekorn. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/ekorn",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
+  },
+  "jelly19": {
+    "apa": "Hovde, K.-O., & Sømme, L. S. (2020, 17. juni). Maneter. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/maneter",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivlenke ikke bekreftet; datert nettartikkel kontrollert."
   }
 };

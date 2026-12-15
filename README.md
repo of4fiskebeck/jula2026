@@ -88,3 +88,5 @@ Revisjon 16: 24 nye spørsmål. 1632 aktive, 68 per kategori/nivå, 4368 gjenst�
 Langsiktig mål 6000 beholdes. Revisjon 17: 48 nye, 1680 aktive, 260 gjenstår til delmålet. Historikkgrensen gjelder også gamle ID-er; 1940 aktive er ikke i seg selv garanti for at ingen historikk kan overskride 1944. Ingen endring i sikkerhetsregler. Nye referanser kontrollert mot åpnet tekst; arkivlenker ikke bekreftet.
 
 Revisjon 18: 48 nye spørsmål. 1728 aktive, 72 per kategori/nivå, 212 gjenstår til midlertidig mål 1940. Nye referanser og fasiter kontrollert mot åpne artikkelpassasjer; arkivversjoner ikke bekreftet. Ingen endringer i spillmotor eller sikkerhetsregler.
+
+Revisjon 19: 48 nye spørsmål. 1776 aktive, 74 per kategori/nivå, 164 gjenstår til midlertidig mål 1940. Nye referanser kontrollert mot åpne artikkelpassasjer; arkivversjoner ikke bekreftet. Ny regresjonstest for delmålets maksimale antall. Ingen endringer i spillmotor eller sikkerhetsregler.
