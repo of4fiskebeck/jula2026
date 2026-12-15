@@ -1,64 +1,64 @@
 {
   "target": 1800,
-  "verified": 1427,
+  "verified": 1475,
   "legacyPending": 144,
   "byCategory": [
     [
-      59,
-      59,
-      59,
-      59
+      61,
+      61,
+      61,
+      61
     ],
     [
-      59,
-      59,
-      59,
-      59
+      61,
+      61,
+      61,
+      61
     ],
     [
-      59,
-      59,
-      59,
-      59
+      61,
+      61,
+      61,
+      61
     ],
     [
-      59,
-      59,
-      59,
-      59
+      61,
+      61,
+      61,
+      61
     ],
     [
-      59,
-      59,
-      59,
-      59
+      61,
+      61,
+      61,
+      61
     ],
     [
-      59,
-      59,
-      59,
-      59
+      61,
+      61,
+      61,
+      61
     ]
   ],
-  "sourceCount": 172,
+  "sourceCount": 190,
   "reviewDate": "2026-12-15",
-  "note": "New request: add 480 from baseline 1320 to 1800, 20 per category/level. Batch 11 adds 96. Existing reserve IDs kept. Difficulty is judgment-based.",
-  "remaining": 384,
-  "activeBank": 1416,
+  "note": "New request: 480 from baseline 1320 to target 1800; batches 11–12 add 144 (6 per category/level). Reserve IDs retained. Difficulty estimated.",
+  "remaining": 336,
+  "activeBank": 1464,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
-    "added": 96,
+    "added": 48,
     "reviewDate": "2026-12-15",
-    "metadataCheckedSources": 22,
-    "scope": "New questions based on inspected source passages; author and update date checked against article metadata. Kildekompasset APA 7 reference format; live URLs with retrieval date because archived versions not verified. No independent expert review."
+    "metadataCheckedSources": 18,
+    "scope": "Source passages and available author/date information reviewed; one elephant answer corrected using Smithsonian. Website sources with no identifiable date use u.å. No archived SNL versions verified."
   },
   "perCategory": 300,
   "perDifficulty": 75,
   "reserve": 11,
   "structuralReview": {
     "date": "2026-12-15",
-    "questions": 1427,
-    "sources": 172,
+    "questions": 1475,
+    "sources": 190,
     "issues": [],
     "note": "Structural checks only for older items."
   },

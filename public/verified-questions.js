@@ -23728,16 +23728,16 @@ export const verifiedQuestions = [
   "id": "1569",
   "category": 5,
   "difficulty": 2,
-  "question": "Hvilken type tenner er elefantens støttenner ifølge leksikonet?",
-  "answer": "Forstørrede hjørnetenner",
+  "question": "Hvilke tenner er elefantens støttenner en forstørret utgave av?",
+  "answer": "Fortennene i overkjeven",
   "options": [
-   "Forstørrede hjørnetenner",
-   "Jeksler",
-   "Melketenner",
-   "Visdomstenner"
+   "Fortennene i overkjeven",
+   "Hjørnetennene",
+   "Jekslene",
+   "Visdomstennene"
   ],
-  "source": "elephants",
-  "locator": "Tenner",
+  "source": "smithElephant",
+  "locator": "Physical description – tusks",
   "reviewed": "2026-12-15",
   "reviewBatch": 11
  },
@@ -23757,5 +23757,821 @@ export const verifiedQuestions = [
   "locator": "Faktaboks, vitenskapelig navn",
   "reviewed": "2026-12-15",
   "reviewBatch": 11
+ },
+ {
+  "id": "1571",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvor mange islandske julesveiner er det i den tradisjonelle fortellingen?",
+  "answer": "13",
+  "options": [
+   "13",
+   "7",
+   "9",
+   "12"
+  ],
+  "source": "icelandYule",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1572",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva kan islandske barn ifølge tradisjonen få i skoen dersom de har oppført seg dårlig?",
+  "answer": "En potet",
+  "options": [
+   "En potet",
+   "En gulrot",
+   "En løk",
+   "Et eple"
+  ],
+  "source": "icelandYule",
+  "locator": "How to get a gift from the Yule-Lads",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1573",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva heter moren til de islandske julesveinene?",
+  "answer": "Grýla",
+  "options": [
+   "Grýla",
+   "Hekla",
+   "Freydís",
+   "Sigrún"
+  ],
+  "source": "icelandYule",
+  "locator": "The 13 Yule Lads and their tricks and treats",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1574",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva heter den siste julesveinen som kommer på julaften på islandsk?",
+  "answer": "Kertasníkir",
+  "options": [
+   "Kertasníkir",
+   "Stekkjastaur",
+   "Stúfur",
+   "Skyrgámur"
+  ],
+  "source": "icelandYule",
+  "locator": "The Yule Lads, in order of appearance",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1575",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken badetradisjon er særlig forbundet med finsk julefeiring?",
+  "answer": "Badstue",
+  "options": [
+   "Badstue",
+   "Dampbad i tyrkisk stil",
+   "Utendørs gjørmebad",
+   "Bad i mineralvann"
+  ],
+  "source": "finnSauna",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1576",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilken finsk by erklæres julefreden ved middagstid på julaften?",
+  "answer": "Turku",
+  "options": [
+   "Turku",
+   "Oulu",
+   "Lahti",
+   "Kuopio"
+  ],
+  "source": "finnSauna",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1577",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken finsk by har sendt et juletre til Brussel hvert år siden 1954 ifølge artikkelen?",
+  "answer": "Helsinki",
+  "options": [
+   "Helsinki",
+   "Tampere",
+   "Rovaniemi",
+   "Porvoo"
+  ],
+  "source": "finnTrad",
+  "locator": "Don't forget the tree",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1578",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvor mange juletrær satte baron Klinckowström opp i sine mottakelsesrom i 1829?",
+  "answer": "Åtte",
+  "options": [
+   "Åtte",
+   "To",
+   "Fire",
+   "Tolv"
+  ],
+  "source": "finnTrad",
+  "locator": "Don't forget the tree",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1579",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken verdensdel ligger Andesfjellene i?",
+  "answer": "Sør-Amerika",
+  "options": [
+   "Sør-Amerika",
+   "Afrika",
+   "Asia",
+   "Europa"
+  ],
+  "source": "andes",
+  "locator": "Inndeling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1580",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken av disse toppene i Andesfjellene er høyest ifølge leksikonets tabell?",
+  "answer": "Huascarán",
+  "options": [
+   "Huascarán",
+   "Illimani",
+   "Cotopaxi",
+   "Chimborazo"
+  ],
+  "source": "andes",
+  "locator": "Et utvalg høye topper",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1581",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket afrikansk land ligger oasen Béchar i?",
+  "answer": "Algerie",
+  "options": [
+   "Algerie",
+   "Kenya",
+   "Ghana",
+   "Namibia"
+  ],
+  "source": "sahara",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1582",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva kalles store sandørkener med sanddyner i Sahara?",
+  "answer": "Erg",
+  "options": [
+   "Erg",
+   "Wadi",
+   "Hammada",
+   "Reg"
+  ],
+  "source": "sahara",
+  "locator": "Natur",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1583",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter den nest største øya i Svalbardgruppen?",
+  "answer": "Nordaustlandet",
+  "options": [
+   "Nordaustlandet",
+   "Edgeøya",
+   "Barentsøya",
+   "Bjørnøya"
+  ],
+  "source": "svalbardGeo",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1584",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva betyr leddet bard i navnet Svalbard?",
+  "answer": "Kant eller rand",
+  "options": [
+   "Kant eller rand",
+   "Fjell eller tind",
+   "Is eller snø",
+   "Hav eller fjord"
+  ],
+  "source": "svalbardGeo",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1585",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken av disse hovedstedene ligger ved Donau?",
+  "answer": "Bratislava",
+  "options": [
+   "Bratislava",
+   "Praha",
+   "Warszawa",
+   "Ljubljana"
+  ],
+  "source": "danube",
+  "locator": "Innledningen, nedbørfelt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1586",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilket land ligger helt innenfor Donaus nedbørfelt ifølge leksikonets tabell?",
+  "answer": "Ungarn",
+  "options": [
+   "Ungarn",
+   "Tyskland",
+   "Sveits",
+   "Italia"
+  ],
+  "source": "danube",
+  "locator": "Donau-land, tabellen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1587",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken sørafrikansk leder mottok Nobels fredspris i 1993 for demokratiseringsarbeid?",
+  "answer": "Nelson Mandela",
+  "options": [
+   "Nelson Mandela",
+   "Desmond Tutu",
+   "Thabo Mbeki",
+   "Cyril Ramaphosa"
+  ],
+  "source": "mandela",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1588",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket yrke utdannet Nelson Mandela seg til?",
+  "answer": "Jurist",
+  "options": [
+   "Jurist",
+   "Lege",
+   "Arkitekt",
+   "Ingeniør"
+  ],
+  "source": "mandela",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1589",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilket språk var Nelson Mandelas morsmål?",
+  "answer": "Xhosa",
+  "options": [
+   "Xhosa",
+   "Afrikaans",
+   "Swahili",
+   "Portugisisk"
+  ],
+  "source": "mandela",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1590",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem grunnla Nelson Mandela et advokatfirma sammen med i Johannesburg i 1953?",
+  "answer": "Oliver Tambo",
+  "options": [
+   "Oliver Tambo",
+   "Walter Sisulu",
+   "Albert Luthuli",
+   "Steve Biko"
+  ],
+  "source": "mandela",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1591",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken kvinnelig flypioner fløy som den første kvinnen alene over Atlanterhavet?",
+  "answer": "Amelia Earhart",
+  "options": [
+   "Amelia Earhart",
+   "Bessie Coleman",
+   "Amy Johnson",
+   "Jacqueline Cochran"
+  ],
+  "source": "earhart",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1592",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år gjennomførte Amelia Earhart sin første soloflyging over Atlanterhavet?",
+  "answer": "1932",
+  "options": [
+   "1932",
+   "1922",
+   "1935",
+   "1942"
+  ],
+  "source": "earhart",
+  "locator": "Karriere",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1593",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvor landet Amelia Earhart etter sin soloflyging fra Newfoundland i 1932?",
+  "answer": "Londonderry i Nord-Irland",
+  "options": [
+   "Londonderry i Nord-Irland",
+   "Reykjavík på Island",
+   "Brest i Frankrike",
+   "Cork i Irland"
+  ],
+  "source": "earhart",
+  "locator": "Karriere",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1594",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva het faren og onkelen til Marco Polo som reiste østover fra 1261?",
+  "answer": "Niccolò og Maffeo",
+  "options": [
+   "Niccolò og Maffeo",
+   "Giovanni og Pietro",
+   "Lorenzo og Matteo",
+   "Antonio og Carlo"
+  ],
+  "source": "marcopolo",
+  "locator": "Faren og onkelens reise (1261–1269/1270)",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1595",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken karibisk øy forbindes særlig med opprinnelsen til reggae?",
+  "answer": "Jamaica",
+  "options": [
+   "Jamaica",
+   "Cuba",
+   "Barbados",
+   "Martinique"
+  ],
+  "source": "reggae",
+  "locator": "Stil og innhold",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1596",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket musikkinstrument har ofte en særlig fremtredende melodisk rolle i reggae?",
+  "answer": "Bass",
+  "options": [
+   "Bass",
+   "Harpe",
+   "Obo",
+   "Tuba"
+  ],
+  "source": "reggae",
+  "locator": "Stil og innhold",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1597",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hva het sjangeren som utviklet seg fra ska før reggae oppstod?",
+  "answer": "Rocksteady",
+  "options": [
+   "Rocksteady",
+   "Bebop",
+   "Bossa nova",
+   "Bluegrass"
+  ],
+  "source": "reggae",
+  "locator": "Stil og innhold",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1598",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken av disse reggaeartistene kom fra Sør-Afrika?",
+  "answer": "Lucky Dube",
+  "options": [
+   "Lucky Dube",
+   "Gentleman",
+   "Alborosie",
+   "Admiral P"
+  ],
+  "source": "reggae",
+  "locator": "Artister og utbredning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1599",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem regisserte filmen Psycho fra 1960?",
+  "answer": "Alfred Hitchcock",
+  "options": [
+   "Alfred Hitchcock",
+   "Stanley Kubrick",
+   "Billy Wilder",
+   "Orson Welles"
+  ],
+  "source": "hitchcock",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1600",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken Hitchcock-film fra 1963 har den norske tittelen Fuglene?",
+  "answer": "The Birds",
+  "options": [
+   "The Birds",
+   "Marnie",
+   "Vertigo",
+   "Family Plot"
+  ],
+  "source": "hitchcock",
+  "locator": "Hitchcock i farger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1601",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken Hitchcock-film fra 1954 handler om en mann som observerer naboene gjennom vinduet?",
+  "answer": "Rear Window",
+  "options": [
+   "Rear Window",
+   "North by Northwest",
+   "The Man Who Knew Too Much",
+   "Rebecca"
+  ],
+  "source": "hitchcock",
+  "locator": "Hitchcock i farger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1602",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hva het filmen Alfred Hitchcock regidebuterte med i 1925?",
+  "answer": "The Pleasure Garden",
+  "options": [
+   "The Pleasure Garden",
+   "The Mountain Eagle",
+   "The Lodger",
+   "Blackmail"
+  ],
+  "source": "hitchcock",
+  "locator": "Den britiske perioden",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1603",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange spillere deltar i et vanlig parti backgammon?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Tre",
+   "Fire",
+   "Seks"
+  ],
+  "source": "backgammon",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1604",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange brikker har hver spiller i backgammon?",
+  "answer": "15",
+  "options": [
+   "15",
+   "12",
+   "16",
+   "20"
+  ],
+  "source": "backgammon",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1605",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva kalles en seier i backgammon der motstanderen ikke har tatt ut noen brikker, men heller ikke står i vinnerens hjemland eller på baren?",
+  "answer": "Gammon",
+  "options": [
+   "Gammon",
+   "Remis",
+   "Full house",
+   "Checkmate"
+  ],
+  "source": "backgammon",
+  "locator": "Poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1606",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble Norges Backgammonforbund stiftet?",
+  "answer": "1994",
+  "options": [
+   "1994",
+   "1984",
+   "2004",
+   "2014"
+  ],
+  "source": "backgammon",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1607",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles det når alle kjeglene i bowling veltes med første kast i en omgang?",
+  "answer": "Strike",
+  "options": [
+   "Strike",
+   "Spare",
+   "Miss",
+   "Split"
+  ],
+  "source": "bowling",
+  "locator": "Spill og poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1608",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva er høyest mulig poengsum i en vanlig serie med tikjeglers bowling?",
+  "answer": "300",
+  "options": [
+   "300",
+   "200",
+   "250",
+   "400"
+  ],
+  "source": "bowling",
+  "locator": "Spill og poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1609",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange påfølgende kast teller som bonus etter en strike i bowling?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Ett",
+   "Tre",
+   "Fire"
+  ],
+  "source": "bowling",
+  "locator": "Spill og poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1610",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilken spillestil i bowling innebærer at spillerne bytter mellom to nabobaner for hver omgang?",
+  "answer": "Amerikansk",
+  "options": [
+   "Amerikansk",
+   "Europeisk",
+   "Australsk",
+   "Skandinavisk"
+  ],
+  "source": "bowling",
+  "locator": "Spill og poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1611",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter den aktive vulkanen på Jan Mayen?",
+  "answer": "Beerenberg",
+  "options": [
+   "Beerenberg",
+   "Hekla",
+   "Katla",
+   "Etna"
+  ],
+  "source": "volcano",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1612",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken type vulkan er Beerenberg?",
+  "answer": "Stratovulkan",
+  "options": [
+   "Stratovulkan",
+   "Skjoldvulkan",
+   "Slamvulkan",
+   "Undervannsgayser"
+  ],
+  "source": "volcano",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1613",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles den nederste delen av bladstilken som forbinder bladet med stengelen?",
+  "answer": "Bladfot",
+  "options": [
+   "Bladfot",
+   "Bladplate",
+   "Bladrand",
+   "Bladspiss"
+  ],
+  "source": "leaf",
+  "locator": "Anatomi – Bladstilk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1614",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva heter plantevevet som transporterer vann og mineralnæring inn i bladet?",
+  "answer": "Xylem",
+  "options": [
+   "Xylem",
+   "Floem",
+   "Epidermis",
+   "Kambium"
+  ],
+  "source": "leaf",
+  "locator": "Anatomi – Bladplate",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1615",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva kalles bladtypen der over- og undersiden har ulik anatomisk oppbygning?",
+  "answer": "Dorsiventralt blad",
+  "options": [
+   "Dorsiventralt blad",
+   "Isolateralt blad",
+   "Sittende blad",
+   "Flyteblad"
+  ],
+  "source": "leaf",
+  "locator": "Anatomi – Bladplate",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1616",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Utenfor hvilket land ligger Great Barrier Reef?",
+  "answer": "Australia",
+  "options": [
+   "Australia",
+   "Brasil",
+   "Japan",
+   "Sør-Afrika"
+  ],
+  "source": "coral",
+  "locator": "Tropiske korallrev",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1617",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er de to hovedtypene korallrev etter vanntemperatur?",
+  "answer": "Tropiske rev og kaldtvannsrev",
+  "options": [
+   "Tropiske rev og kaldtvannsrev",
+   "Ferskvannsrev og saltvannsrev",
+   "Tidevannsrev og elverev",
+   "Sandrev og grusrev"
+  ],
+  "source": "coral",
+  "locator": "Ulike typer korallrev",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
+ },
+ {
+  "id": "1618",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken organismegruppe lever inne i cellene til mange tropiske revbyggende koraller og driver fotosyntese?",
+  "answer": "Encellede alger",
+  "options": [
+   "Encellede alger",
+   "Muslinger",
+   "Rundormer",
+   "Krepsdyr"
+  ],
+  "source": "coral",
+  "locator": "Tropiske korallrev",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 12
  }
 ];

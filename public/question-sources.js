@@ -1030,5 +1030,113 @@ export const sources = {
     "url": "https://snl.no/elefanter",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "icelandYule": {
+    "apa": "Visit Iceland (u.å.). Meet the Icelandic yule troll family.",
+    "url": "https://www.visiticeland.com/article/meet-the-icelandic-yule-troll-family/",
+    "italic": "Meet the Icelandic yule troll family",
+    "metadataChecked": "2026-12-15"
+  },
+  "finnTrad": {
+    "apa": "Salokorpi, S. (u.å.). Even the modern Christmas season is a time of tradition in Finland. thisisFINLAND.",
+    "url": "https://finland.fi/christmas/a-time-of-tradition/",
+    "italic": "Even the modern Christmas season is a time of tradition in Finland",
+    "metadataChecked": "2026-12-15"
+  },
+  "finnSauna": {
+    "apa": "Stewen, C. (2024, desember). Calm and harmony: A relaxing sauna continues to be a Finnish Christmas tradition. thisisFINLAND.",
+    "url": "https://finland.fi/christmas/calm-and-harmony-a-relaxing-sauna-continues-to-be-a-finnish-christmas-tradition/",
+    "italic": "Calm and harmony: A relaxing sauna continues to be a Finnish Christmas tradition",
+    "metadataChecked": "2026-12-15"
+  },
+  "smithElephant": {
+    "apa": "Smithsonian’s National Zoo and Conservation Biology Institute (u.å.). Asian elephant.",
+    "url": "https://nationalzoo.si.edu/animals/asian-elephant",
+    "italic": "Asian elephant",
+    "metadataChecked": "2026-12-15"
+  },
+  "andes": {
+    "apa": "Stensrud, A. B. (2025, 24. februar). Andesfjellene. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Andesfjellene",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "sahara": {
+    "apa": "Heintz, N., Benjaminsen, T. A., & Askheim, S. (2026, 31. mai). Sahara. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Sahara",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "svalbardGeo": {
+    "apa": "Barr, S., & Thuesen, N. P. (2026, 8. juni). Svalbard. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Svalbard",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "danube": {
+    "apa": "Askheim, S., & Halleraker, J. H. (2026, 25. juni). Donau. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Donau",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "mandela": {
+    "apa": "Leraand, D., Millstein, M., & Kjølås, H. (2025, 22. februar). Nelson Mandela. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Nelson_Mandela",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "earhart": {
+    "apa": "Tandberg, E., & Jarslett, Y. (2025, 24. februar). Amelia Earhart. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Amelia_Earhart",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "marcopolo": {
+    "apa": "Feddersen, C. F. (2026, 17. juni). Marco Polo. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Marco_Polo",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "reggae": {
+    "apa": "Holen, Ø. (2025, 22. februar). Reggae. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/reggae",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "hitchcock": {
+    "apa": "Svendsen, T. O., & Emilsen, A.-S. S. (2025, 20. august). Alfred Hitchcock. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Alfred_Hitchcock",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "backgammon": {
+    "apa": "Bryhn, R. (2025, 24. februar). Backgammon. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/backgammon",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "bowling": {
+    "apa": "Bryhn, R. (2026, 18. mai). Bowling. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/bowling",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "coral": {
+    "apa": "Viberg, K., Støp-Bowitz, C., & Karlsen, R. (2025, 27. oktober). Korallrev. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/korallrev",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "volcano": {
+    "apa": "Spjeldnæs, N., Bryhni, I., & Fossen, H. (2025, 24. mars). Vulkan. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/vulkan",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "leaf": {
+    "apa": "Berner, E., jr., & Sunding, P. (2026, 25. juni). Blad. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/blad",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };

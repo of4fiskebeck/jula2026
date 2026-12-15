@@ -72,3 +72,5 @@ Revisjon 9: 72 nye aktive spørsmål, 3 per kategori og nivå. 1272 aktive (53 p
 Revisjon 10: 48 nye aktive spørsmål, 2 per kategori/nivå. Totalt 1320 aktive, 55 per kategori/nivå; 360 gjenstår. 9 nye kildeoppføringer. Ingen endringer i spillmotor eller Firebase-regler.
 
 Revisjon 11: 96 nye spørsmål fra 22 nye kildeoppføringer. Nytt mål etter bestilling: 1800 aktive, 75 per nivå og kategori. 1416 aktive nå; 384 gjenstår. Referansedata kontrollert mot artikkelsidene; versjonslenker ikke bekreftet. Ingen endring i spillmotoren.
+
+Revisjon 12: 48 nye spørsmål, 1464 aktive, 61 per kategori/nivå. 336 gjenstår av ny bestilling. 18 nye kildeoppføringer, inkludert museums-/reiselivskilder og fagartikler. Elefantens støttenner korrigert til fortenner med Smithsonian som kilde.
