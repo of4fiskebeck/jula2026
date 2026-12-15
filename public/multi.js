@@ -198,7 +198,7 @@ document.addEventListener('click',async e=>{
  if(b.dataset.move){const [i,d]=b.dataset.move.split(':').map(Number);return update(r=>reorder(r,user.uid,i,d))}
  if(a==='start')return update(r=>startRoom(r,user.uid));
  if(a==='right'||a==='wrong'){if(!showAnswer||revealing)return;const round=room.round;return update(r=>{if(r.round!==round)throw Error('Spørsmålet er allerede avsluttet.');return mark(r,user.uid,a==='right',Date.now(),optionsUsed)})}
- if(a==='next'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return nextTurn(r,user.uid,serverNow())})}
+ if(a==='next'){if(busy||!room)return;const round=room.round,c=code,e=epoch,uid=user.uid;await update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return nextTurn(r,uid,serverNow())});if(e!==epoch||c!==code||user?.uid!==uid||room?.round!==round+1||room.phase!=='choose'||room.paused||role(room,uid)!=='answer')return;if(multiSurpriseEligible()&&multiSurpriseStage()!=='done'){if(!multiSurpriseStage())multiSurpriseAction('draw');return}return update(r=>{if(r.round!==round+1||r.phase!=='choose')return r;return drawCategory(r,uid,playableQuestions)})}
  if(a==='options'){if(!room||room.optionsRequested||showAnswer||busy)return;if(!confirm('Spør spilleren: Vil du bruke svaralternativer? Ved riktig svar får du da bare flytte én dato frem.'))return;const round=room.round;return update(r=>{if(r.round!==round)throw Error('Spørsmålet er allerede endret.');return requestOptions(r,user.uid)})}if(a==='answer'){showAnswer=!showAnswer;render();return}
  if(a==='save')return saveMatch();
  if(a==='leave'){if(confirm('Vil du gå til hovedmenyen? Spillet beholdes i Firebase.'))forget();return}
