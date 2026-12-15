@@ -96,3 +96,6 @@ Revisjon 20: 48 nye spørsmål, 1824 aktive, 76 per kategori/nivå. 116 gjenstå
 Revisjon 21: 48 nye spørsmål, 1872 aktive, 78 per kategori/nivå. 68 gjenstår. 13 nye kildeoppføringer. Ingen regelendring.
 
 Revisjon 22: 68 nye spørsmål. Delmålet på 1940 aktive spørsmål er nådd. 485 på hvert nivå, 323–324 per kategori. 18 nye kildeoppføringer. Videre utvidelse krever vurdering av Firestore-historikkgrensen; ingen regelendring.
+
+## Digital desemberfremdrift
+Begge spillmoduser viser hver spillers lagrede posisjon som desemberdato. Start er før 1. desember. Turstart og bonus viser nøyaktig måldato, og bonusflytting avventes i angrefristen. Ved 23. desember vises de manglende kategoriene og bare disse kan trekkes; siste kategori åpner 24. desember. Ingen endring i datamodell, forflytningslogikk, spørsmålsbank eller Firestore-regler.
