@@ -8,7 +8,7 @@ export function scoreStats(p){if(!['right','wrong','streak','best'].every(k=>Num
 export function standings(r){const rows=r.order.map(id=>({id,name:r.names[id],pos:r.scores[id].pos,categories:r.scores[id].earned.length,stats:scoreStats(r.scores[id])}));rows.sort((a,b)=>Number(b.id===r.winner)-Number(a.id===r.winner)||b.pos-a.pos||b.categories-a.categories||(b.stats?.right??-1)-(a.stats?.right??-1));let rank=0;return rows.map((p,i)=>{const prev=rows[i-1];if(!prev||prev.id===r.winner||p.pos!==prev.pos||p.categories!==prev.categories||(p.stats?.right??-1)!==(prev.stats?.right??-1))rank=i+1;return {...p,rank}})}
 export const mergeSeen=(...lists)=>[...new Set(lists.flat().filter(x=>typeof x==='string'))];
 export const millis=v=>typeof v==='number'?v:v?.toMillis?.()??0;
-export const undoRemaining=(r,now=Date.now())=>r.phase==='feedback'&&r.feedback?.before&&r.markedAt?Math.max(0,millis(r.markedAt)+7000-now):0;
+export const undoRemaining=(r,now=Date.now())=>r.phase==='feedback'&&r.feedback?.before&&r.markedAt?Math.max(0,millis(r.markedAt)+3000-now):0;
 export function newRoom(uid,name,count,now=Date.now(),seen=[],difficulty='mixed'){
  if(![2,3,4].includes(count)||!validName(name)||!validMode(difficulty))throw Error('Velg antall spillere og navn.');
  const id=ids.includes(name.trim()[0].toUpperCase())?name.trim()[0].toUpperCase():ids[0];
@@ -34,9 +34,9 @@ export function moveOne(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet e
  const id=answerSeat(r),old=r.scores[id],pos=Math.min(old.earned.length===6?24:23,old.pos+1);
  return {...r,round:r.round+1,scores:{...r.scores,[id]:{...old,pos}},phase:pos===24?'finished':'choose',winner:pos===24?id:null,finishedAt:pos===24?now:null};
 }
-export function canChoose(r,c){const p=r.scores[answerSeat(r)];return Number.isInteger(c)&&c>=0&&c<6&&!(p.pos===23&&p.earned.length<6&&p.earned.includes(c))}
-export function eligibleQuestions(r,bank){
- const allowed=levelPool(bank,r.difficulty||'mixed').filter(q=>canChoose(r,q.category));
+export function canChoose(r,c){return Number.isInteger(c)&&c>=0&&c<6}
+export function eligibleQuestions(r,bank,c=null){
+ const allowed=levelPool(bank,r.difficulty||'mixed').filter(q=>canChoose(r,q.category)&&(c===null||q.category===c));
  const seen=new Set([...(r.history||[]),...r.used]);
  const fresh=allowed.filter(q=>!seen.has(q.id));
  if(fresh.length)return {pool:fresh,repeating:false};
@@ -45,14 +45,14 @@ export function eligibleQuestions(r,bank){
 }
 export function chooseQuestion(r,uid,c,bank,random=Math.random){if(r.paused)throw Error('Spillet er på pause.');
  if(r.phase!=='choose'||role(r,uid)!=='answer'||!canChoose(r,c))throw Error('Det er ikke din tur til å velge.');
- const {pool,repeating}=eligibleQuestions(r,bank);
+ const {pool}=eligibleQuestions(r,bank,c);
  const candidates=pool.filter(q=>q.category===c);if(!candidates.length)throw Error('Ingen ubrukte spørsmål i kategorien.');
  const q=pickBalanced(candidates,random);if(!q)throw Error('Ingen spørsmål.');
  return {...r,phase:'question',question:q.id,category:c,used:mergeSeen(r.used,[q.id]),history:mergeSeen(r.history||[],[q.id]),feedback:null,round:r.round+1};
 }
 export function drawCategory(r,uid,bank,random=Math.random){if(r.paused)throw Error('Spillet er på pause.');
  if(r.phase!=='choose'||role(r,uid)!=='answer')throw Error('Det er ikke din tur.');
- const pool=[...new Set(eligibleQuestions(r,bank).pool.map(q=>q.category))];
+ const pool=[...new Set(levelPool(bank,r.difficulty||'mixed').filter(q=>canChoose(r,q.category)).map(q=>q.category))];
  if(!pool.length)throw Error('Ingen tilgjengelige kategorier.');
  return chooseQuestion(r,uid,pool[Math.floor(random()*pool.length)],bank,random);
 }
