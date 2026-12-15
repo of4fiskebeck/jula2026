@@ -36,3 +36,6 @@ test('batch 20 includes two per category and level and references',()=>{const a=
 test('batch 21 includes two per category and level and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===21);assert.equal(a.length,48);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(a.filter(q=>q.category===c&&q.difficulty===d).length,2);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
 test('batch 22 completes interim bank with balanced levels and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===22);assert.equal(a.length,68);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(a.filter(q=>q.category===c&&q.difficulty===d).length,(c>=2&&d===c-2)?2:3);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}for(let d=0;d<4;d++)assert.equal(playableQuestions.filter(q=>q.difficulty===d).length,485)});
+
+// The stem must stand on its own: do not refer to unspoken choices or unnamed sources.
+test('active questions avoid references to unspoken alternatives and unnamed articles',()=>{for(const q of playableQuestions)assert.ok(!/av (?:disse|følgende|alternativene)|\\b(?:ifølge|i) (?:artikkelen|leksikonet|tabellen|oversikten|listen|teksten)\\b/i.test(q.question),q.id+': '+q.question)});

@@ -8522,7 +8522,7 @@ export const verifiedQuestions = [
   "id": "675",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvor lenge varer adventstiden i den ortodokse kirken ifølge leksikonet?",
+  "question": "Hvor lenge varer adventstiden i den ortodokse kirken ifølge Store norske leksikon?",
   "answer": "40 dager",
   "options": [
    "40 dager",
@@ -8713,7 +8713,7 @@ export const verifiedQuestions = [
   "id": "686",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken av disse julekakene stekes tradisjonelt i et firkantet jern?",
+  "question": "Hvilken tynn julekake kjevles før den stekes i et firkantet kakejern?",
   "answer": "Goro",
   "options": [
    "Goro",
@@ -8730,7 +8730,7 @@ export const verifiedQuestions = [
   "id": "687",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken av disse julekakene stekes tradisjonelt i varmt fett?",
+  "question": "Hvilken smultstekt julekake får sin karakteristiske form ved at ett hjørne av deigen trekkes gjennom et snitt i midten?",
   "answer": "Fattigmann",
   "options": [
    "Fattigmann",
@@ -8832,7 +8832,7 @@ export const verifiedQuestions = [
   "id": "693",
   "category": 0,
   "difficulty": 1,
-  "question": "På hvilken dato feires Sinterklaas ifølge artikkelen?",
+  "question": "På hvilken dato er den tradisjonelle festdagen til Sinterklaas?",
   "answer": "6. desember",
   "options": [
    "6. desember",
@@ -8951,13 +8951,13 @@ export const verifiedQuestions = [
   "id": "700",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvilken av disse smakstilsetningene er et typisk krydder i pepperkaker?",
-  "answer": "Nellik",
+  "question": "Hvilken julekake smaksettes gjerne med nellik, kanel, ingefær og pepper?",
+  "answer": "Pepperkake",
   "options": [
-   "Nellik",
-   "Dill",
-   "Basilikum",
-   "Estragon"
+   "Pepperkake",
+   "Sandkake",
+   "Krumkake",
+   "Berlinerkrans"
   ],
   "source": "pepper",
   "locator": "Innledning",
@@ -9087,13 +9087,13 @@ export const verifiedQuestions = [
   "id": "708",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilket av disse navnene brukes om en tradisjonell variant av lussekattens form?",
-  "answer": "Prestens hår",
+  "question": "Hvilket julebakverk kan formes i en variant kalt Prestens hår?",
+  "answer": "Lussekatter",
   "options": [
-   "Prestens hår",
-   "Biskopens stav",
-   "Kongens krone",
-   "Engelens vinge"
+   "Lussekatter",
+   "Pepperkaker",
+   "Fattigmann",
+   "Berlinerkranser"
   ],
   "source": "lussekatter",
   "locator": "Form og variasjoner",
@@ -9359,7 +9359,7 @@ export const verifiedQuestions = [
   "id": "724",
   "category": 3,
   "difficulty": 2,
-  "question": "Fra hvilket år har Sølvguttene sunget julen inn på NRK-TV ifølge leksikonet?",
+  "question": "Fra hvilket år har Sølvguttene sunget julen inn på NRK-TV ifølge Store norske leksikon?",
   "answer": "1966",
   "options": [
    "1966",
@@ -9721,7 +9721,7 @@ export const verifiedQuestions = [
   "id": "745",
   "category": 4,
   "difficulty": 0,
-  "question": "Hva kalles det når en spiller setter ballen i eget mål?",
+  "question": "Hva kalles det når en fotballspiller setter ballen i eget mål?",
   "answer": "Selvmål",
   "options": [
    "Selvmål",
@@ -9738,7 +9738,7 @@ export const verifiedQuestions = [
   "id": "746",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvor mye av ballen må passere mållinjen for at et mål skal godkjennes?",
+  "question": "Hvor mye av fotballen må passere mållinjen for at et mål skal godkjennes?",
   "answer": "Hele ballen",
   "options": [
    "Hele ballen",
@@ -9789,7 +9789,7 @@ export const verifiedQuestions = [
   "id": "749",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvilke to brikker flyttes ved rokade?",
+  "question": "Hvilke to brikker flyttes ved rokade i sjakk?",
   "answer": "Konge og tårn",
   "options": [
    "Konge og tårn",
@@ -9823,7 +9823,7 @@ export const verifiedQuestions = [
   "id": "751",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva kalles stillingen der spilleren ikke står i sjakk, men ikke kan gjøre et lovlig trekk?",
+  "question": "Hva kalles stillingen i sjakk der spilleren ikke står i sjakk, men ikke kan gjøre et lovlig trekk?",
   "answer": "Patt",
   "options": [
    "Patt",
@@ -9840,7 +9840,7 @@ export const verifiedQuestions = [
   "id": "752",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva kalles spesialtrekket der en bonde slår en annen bonde som nettopp har gått to felt?",
+  "question": "Hva kalles spesialtrekket i sjakk der en bonde slår en annen bonde som nettopp har gått to felt?",
   "answer": "En passant",
   "options": [
    "En passant",
@@ -9857,7 +9857,7 @@ export const verifiedQuestions = [
   "id": "753",
   "category": 4,
   "difficulty": 3,
-  "question": "Etter hvor mange trekk fra hver spiller uten bondetrekk eller slag kan remis kreves etter femtirekksregelen?",
+  "question": "Etter hvor mange trekk fra hver spiller uten bondetrekk eller slag kan remis kreves etter femtirekksregelen i sjakk?",
   "answer": "50",
   "options": [
    "50",
@@ -9976,7 +9976,7 @@ export const verifiedQuestions = [
   "id": "760",
   "category": 4,
   "difficulty": 3,
-  "question": "Hva er omkretsen for håndballen som brukes av mannlige seniorspillere ifølge leksikonet?",
+  "question": "Hva er omkretsen for håndballen som brukes av mannlige seniorspillere ifølge Store norske leksikon?",
   "answer": "58–60 cm",
   "options": [
    "58–60 cm",
@@ -10044,7 +10044,7 @@ export const verifiedQuestions = [
   "id": "764",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvor lang tid har et angripende lag normalt på å avfyre et skudd etter at skuddklokken starter?",
+  "question": "Hvor lang tid har et angripende basketballag normalt på å avfyre et skudd etter at skuddklokken starter?",
   "answer": "24 sekunder",
   "options": [
    "24 sekunder",
@@ -10061,7 +10061,7 @@ export const verifiedQuestions = [
   "id": "765",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvor langt fra kurven ligger den ordinære trepoengslinjen etter FIBA-reglene utenom hjørnene?",
+  "question": "Hvor langt fra kurven ligger trepoengslinjen i basketball etter FIBA-reglene, utenom hjørnene?",
   "answer": "6,75 meter",
   "options": [
    "6,75 meter",
@@ -10078,7 +10078,7 @@ export const verifiedQuestions = [
   "id": "766",
   "category": 4,
   "difficulty": 3,
-  "question": "Hva er den innvendige diameteren på en basketballkurv ifølge leksikonet?",
+  "question": "Hva er den innvendige diameteren på en basketballkurv ifølge Store norske leksikon?",
   "answer": "45 cm",
   "options": [
    "45 cm",
@@ -10351,7 +10351,7 @@ export const verifiedQuestions = [
   "id": "782",
   "category": 5,
   "difficulty": 2,
-  "question": "Omtrent hvor gamle er isbjørnungene når de slutter å følge moren, ifølge leksikonets bildebeskrivelse?",
+  "question": "Omtrent hvor gamle er isbjørnungene når de slutter å følge moren, ifølge Store norske leksikon?",
   "answer": "2,5 år",
   "options": [
    "2,5 år",
@@ -10403,7 +10403,7 @@ export const verifiedQuestions = [
   "id": "785",
   "category": 5,
   "difficulty": 2,
-  "question": "Omtrent hvor lavt kan nordlys opptre ifølge leksikonets innledning?",
+  "question": "Omtrent hvor lavt kan nordlys opptre ifølge Store norske leksikon?",
   "answer": "80 kilometer over bakken",
   "options": [
    "80 kilometer over bakken",
@@ -10455,7 +10455,7 @@ export const verifiedQuestions = [
   "id": "788",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken av disse gavene forbindes med de vise menn?",
+  "question": "Hvilken gave tok de vise menn med til Jesusbarnet i tillegg til gull og røkelse?",
   "answer": "Myrra",
   "options": [
    "Myrra",
@@ -10897,7 +10897,7 @@ export const verifiedQuestions = [
   "id": "814",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvilket av disse ordene er et annet navn på julenek?",
+  "question": "Hva er et annet navn på et julenek, altså en bunt med kornstrå?",
   "answer": "Kornbånd",
   "options": [
    "Kornbånd",
@@ -10999,7 +10999,7 @@ export const verifiedQuestions = [
   "id": "820",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken type mat var tillatt under den katolske førjulsfasten i Norge ifølge leksikonet?",
+  "question": "Hvilken type mat var tillatt under den katolske førjulsfasten i Norge ifølge Store norske leksikon?",
   "answer": "Fisk",
   "options": [
    "Fisk",
@@ -11050,7 +11050,7 @@ export const verifiedQuestions = [
   "id": "823",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvilken dato begynte førjulsfasten etter den eldre katolske ordningen omtalt i artikkelen?",
+  "question": "På hvilken dato begynte førjulsfasten etter den eldre katolske ordningen i Norge?",
   "answer": "1. desember",
   "options": [
    "1. desember",
@@ -11103,7 +11103,7 @@ export const verifiedQuestions = [
   "id": "826",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilken av disse nynorske tegneseriene begynte i 1938?",
+  "question": "Hva heter den nynorske tegneserien som startet i 1938?",
   "answer": "Smørbukk",
   "options": [
    "Smørbukk",
@@ -11820,13 +11820,13 @@ export const verifiedQuestions = [
   "id": "868",
   "category": 3,
   "difficulty": 0,
-  "question": "Hvilken av disse barnemusikalene er skrevet av Thorbjørn Egner?",
-  "answer": "Folk og røvere i Kardemomme by",
+  "question": "Hvem skrev barnemusikalen Folk og røvere i Kardemomme by?",
+  "answer": "Thorbjørn Egner",
   "options": [
-   "Folk og røvere i Kardemomme by",
-   "Fyrtøyet",
-   "Which Witch",
-   "Bør Børson jr."
+   "Thorbjørn Egner",
+   "Alf Prøysen",
+   "Anne-Cath. Vestly",
+   "Astrid Lindgren"
   ],
   "source": "musical",
   "locator": "I Norge",
@@ -12058,7 +12058,7 @@ export const verifiedQuestions = [
   "id": "882",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvilket land møtte Brasil i finalen i 2002?",
+  "question": "Hvilket land møtte Brasil i finalen i fotball-VM for menn i 2002?",
   "answer": "Tyskland",
   "options": [
    "Tyskland",
@@ -12347,7 +12347,7 @@ export const verifiedQuestions = [
   "id": "899",
   "category": 4,
   "difficulty": 2,
-  "question": "I hvilken canadisk by ble kvinnefinalen i 2015 spilt?",
+  "question": "I hvilken canadisk by ble finalen i fotball-VM for kvinner i 2015 spilt?",
   "answer": "Vancouver",
   "options": [
    "Vancouver",
@@ -12364,7 +12364,7 @@ export const verifiedQuestions = [
   "id": "900",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvem scoret Spanias vinnermål i kvinnefinalen i 2023?",
+  "question": "Hvem scoret Spanias vinnermål i finalen i fotball-VM for kvinner i 2023?",
   "answer": "Olga Carmona",
   "options": [
    "Olga Carmona",
@@ -12381,7 +12381,7 @@ export const verifiedQuestions = [
   "id": "901",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvilken amerikansk spiller scoret tre mål i kvinnefinalen i 2015?",
+  "question": "Hvilken amerikansk fotballspiller scoret tre mål i VM-finalen for kvinner i 2015?",
   "answer": "Carli Lloyd",
   "options": [
    "Carli Lloyd",
@@ -12415,7 +12415,7 @@ export const verifiedQuestions = [
   "id": "903",
   "category": 5,
   "difficulty": 0,
-  "question": "Hvor i kroppen produseres røde og hvite blodceller ifølge artikkelen?",
+  "question": "Hvor i menneskekroppen produseres røde og hvite blodceller?",
   "answer": "Beinmargen",
   "options": [
    "Beinmargen",
@@ -12704,7 +12704,7 @@ export const verifiedQuestions = [
   "id": "920",
   "category": 0,
   "difficulty": 3,
-  "question": "Frem til hvilket år fortsatte England ifølge artikkelen å regne nyttår fra mars?",
+  "question": "Frem til hvilket år fortsatte England ifølge Store norske leksikon å regne nyttår fra mars?",
   "answer": "1751",
   "options": [
    "1751",
@@ -13197,7 +13197,7 @@ export const verifiedQuestions = [
   "id": "949",
   "category": 2,
   "difficulty": 2,
-  "question": "Hvor langt er Gokstadskipet ifølge artikkelen?",
+  "question": "Hvor langt er Gokstadskipet ifølge Store norske leksikon?",
   "answer": "24 meter",
   "options": [
    "24 meter",
@@ -13724,7 +13724,7 @@ export const verifiedQuestions = [
   "id": "980",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvor mange ordinære Oscar-priser og ærespriser vant Walt Disney til sammen ifølge leksikonet?",
+  "question": "Hvor mange ordinære Oscar-priser og ærespriser vant Walt Disney til sammen ifølge Store norske leksikon?",
   "answer": "26",
   "options": [
    "26",
@@ -13928,7 +13928,7 @@ export const verifiedQuestions = [
   "id": "992",
   "category": 4,
   "difficulty": 1,
-  "question": "I hvilket asiatisk land ble forløperen poona spilt av britiske offiserer?",
+  "question": "I hvilket asiatisk land ble poona, forløperen til badminton, spilt av britiske offiserer?",
   "answer": "India",
   "options": [
    "India",
@@ -13979,7 +13979,7 @@ export const verifiedQuestions = [
   "id": "995",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvilken form hadde badmintonbanen frem til 1901 ifølge artikkelen?",
+  "question": "Hvilken form hadde badmintonbanen frem til 1901 ifølge Store norske leksikon?",
   "answer": "Timeglassform",
   "options": [
    "Timeglassform",
@@ -14047,7 +14047,7 @@ export const verifiedQuestions = [
   "id": "999",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvor mange poeng spilles de fire første settene normalt til?",
+  "question": "Hvor mange poeng spilles de fire første settene i innendørs volleyball normalt til?",
   "answer": "25",
   "options": [
    "25",
@@ -14081,7 +14081,7 @@ export const verifiedQuestions = [
   "id": "1001",
   "category": 4,
   "difficulty": 1,
-  "question": "Hva kalles den spesialiserte forsvarsspilleren som kan erstatte en bakspiller?",
+  "question": "Hva kalles den spesialiserte forsvarsspilleren i volleyball som kan erstatte en bakspiller?",
   "answer": "Libero",
   "options": [
    "Libero",
@@ -14115,7 +14115,7 @@ export const verifiedQuestions = [
   "id": "1003",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvor mange poeng spilles et avgjørende femte sett normalt til?",
+  "question": "Hvor mange poeng spilles et avgjørende femte sett i innendørs volleyball normalt til?",
   "answer": "15",
   "options": [
    "15",
@@ -14506,7 +14506,7 @@ export const verifiedQuestions = [
   "id": "1026",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvilken av disse kakene formes ofte som et kremmerhus?",
+  "question": "Hva heter den tynne, tradisjonelle julekaken som ofte rulles til et kremmerhus etter steking?",
   "answer": "Krumkake",
   "options": [
    "Krumkake",
@@ -15203,7 +15203,7 @@ export const verifiedQuestions = [
   "id": "1067",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvilken skiløper ble den siste verdensmesteren på treski i 1974?",
+  "question": "Hvilken langrennsløper ble den siste verdensmesteren på treski i 1974?",
   "answer": "Magne Myrmo",
   "options": [
    "Magne Myrmo",
@@ -15254,7 +15254,7 @@ export const verifiedQuestions = [
   "id": "1070",
   "category": 4,
   "difficulty": 0,
-  "question": "Hvilken av disse er en gren i alpint?",
+  "question": "Hvilken alpin teknikkøvelse har større avstand mellom portene enn vanlig slalåm?",
   "answer": "Storslalåm",
   "options": [
    "Storslalåm",
@@ -15424,7 +15424,7 @@ export const verifiedQuestions = [
   "id": "1080",
   "category": 5,
   "difficulty": 2,
-  "question": "Omtrent hvor mange alveoler inneholder lungene ifølge artikkelen?",
+  "question": "Omtrent hvor mange alveoler inneholder lungene ifølge Store norske leksikon?",
   "answer": "300 millioner",
   "options": [
    "300 millioner",
@@ -15441,7 +15441,7 @@ export const verifiedQuestions = [
   "id": "1081",
   "category": 5,
   "difficulty": 2,
-  "question": "Omtrent hvor stort samlet areal har alveolene ifølge artikkelen?",
+  "question": "Omtrent hvor stort samlet areal har alveolene ifølge Store norske leksikon?",
   "answer": "80 kvadratmeter",
   "options": [
    "80 kvadratmeter",
@@ -15577,7 +15577,7 @@ export const verifiedQuestions = [
   "id": "1089",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvem badet først ved det tradisjonelle julebadet, slik artikkelen beskriver skikken?",
+  "question": "Hvem badet tradisjonelt først i husholdningen ved det gamle norske julebadet?",
   "answer": "Far i huset",
   "options": [
    "Mor i huset",
@@ -15662,7 +15662,7 @@ export const verifiedQuestions = [
   "id": "1094",
   "category": 0,
   "difficulty": 2,
-  "question": "Hva består den tradisjonelle juleretten mølje av, slik den beskrives i artikkelen?",
+  "question": "Hva består den tradisjonelle juleretten mølje av?",
   "answer": "Flatbrød oppbløtt i kraft",
   "options": [
    "Poteter bakt med ost",
@@ -16053,7 +16053,7 @@ export const verifiedQuestions = [
   "id": "1117",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvor høyt blir et kristtorntre vanligvis ifølge leksikonet?",
+  "question": "Hvor høyt blir et kristtorntre vanligvis ifølge Store norske leksikon?",
   "answer": "2–5 meter",
   "options": [
    "2–5 meter",
@@ -16121,13 +16121,13 @@ export const verifiedQuestions = [
   "id": "1121",
   "category": 1,
   "difficulty": 0,
-  "question": "Hvilken av disse elvene ligger i Asia?",
-  "answer": "Mekong",
+  "question": "I hvilken verdensdel renner elven Mekong?",
+  "answer": "Asia",
   "options": [
-   "Mekong",
-   "Rhinen",
-   "Donau",
-   "Mississippi"
+   "Asia",
+   "Europa",
+   "Afrika",
+   "Sør-Amerika"
   ],
   "source": "asia",
   "locator": "Geografi",
@@ -16155,13 +16155,13 @@ export const verifiedQuestions = [
   "id": "1123",
   "category": 1,
   "difficulty": 1,
-  "question": "Hvilken av disse sibirske elvene renner nordover?",
-  "answer": "Lena",
+  "question": "I hvilken hovedretning renner den sibirske elven Lena?",
+  "answer": "Nordover",
   "options": [
-   "Lena",
-   "Ganges",
-   "Mekong",
-   "Indus"
+   "Nordover",
+   "Sørover",
+   "Østover",
+   "Vestover"
   ],
   "source": "asia",
   "locator": "Geografi",
@@ -16172,13 +16172,13 @@ export const verifiedQuestions = [
   "id": "1124",
   "category": 1,
   "difficulty": 1,
-  "question": "Hvilken av disse elvene renner mot sør fra de asiatiske fjellområdene?",
-  "answer": "Ganges",
+  "question": "I hvilken hovedretning renner Ganges fra de asiatiske fjellområdene, i motsetning til elven Lena som renner nordover?",
+  "answer": "Sørover",
   "options": [
-   "Ganges",
-   "Lena",
-   "Jenisej",
-   "Ob"
+   "Sørover",
+   "Nordover",
+   "Vestover",
+   "Østover"
   ],
   "source": "asia",
   "locator": "Geografi",
@@ -16325,7 +16325,7 @@ export const verifiedQuestions = [
   "id": "1133",
   "category": 1,
   "difficulty": 2,
-  "question": "Hva heter det store kunstige vannreservoaret i Brasil som omtales som Sør-Amerikas største i artikkelen?",
+  "question": "Hva heter det store kunstige vannreservoaret i Brasil som Store norske leksikon omtaler som Sør-Amerikas største?",
   "answer": "Sobradinho-reservoaret",
   "options": [
    "Sobradinho-reservoaret",
@@ -16376,7 +16376,7 @@ export const verifiedQuestions = [
   "id": "1136",
   "category": 2,
   "difficulty": 1,
-  "question": "I hvilket tiår malte Munch den versjonen av Madonna som artikkelen daterer til 1893–1894?",
+  "question": "I hvilket tiår malte Edvard Munch den tidlige maleriversjonen av Madonna?",
   "answer": "1890-årene",
   "options": [
    "1890-årene",
@@ -16716,7 +16716,7 @@ export const verifiedQuestions = [
   "id": "1156",
   "category": 2,
   "difficulty": 0,
-  "question": "Hvilken vitenskapelig disiplin oppgis som Marie Curies yrke i faktaboksen?",
+  "question": "Hvilken vitenskapelig disiplin oppgir Store norske leksikon i faktaboksen om Marie Curie?",
   "answer": "Kjemi",
   "options": [
    "Kjemi",
@@ -17464,7 +17464,7 @@ export const verifiedQuestions = [
   "id": "1200",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvor langt skal det totale spilleområdet minst være ved store internasjonale bordtenniskonkurranser ifølge leksikonet?",
+  "question": "Hvor langt skal det totale spilleområdet minst være ved store internasjonale bordtenniskonkurranser ifølge Store norske leksikon?",
   "answer": "14 meter",
   "options": [
    "14 meter",
@@ -17481,7 +17481,7 @@ export const verifiedQuestions = [
   "id": "1201",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvor mange korrekte returer må mottakeren klare for å vinne poenget etter tellemetoden?",
+  "question": "Hvor mange korrekte returer må mottakeren klare for å vinne poenget etter tellemetoden i bordtennis?",
   "answer": "13",
   "options": [
    "13",
@@ -17532,7 +17532,7 @@ export const verifiedQuestions = [
   "id": "1204",
   "category": 4,
   "difficulty": 0,
-  "question": "Hva kalles det når ballen går i hullet på første slag?",
+  "question": "Hva kalles det i golf når ballen går i hullet på første slag?",
   "answer": "Hole-in-one",
   "options": [
    "Hole-in-one",
@@ -17634,7 +17634,7 @@ export const verifiedQuestions = [
   "id": "1210",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva kalles tre slag under par på ett hull?",
+  "question": "Hva kalles tre slag under par på ett golfhull?",
   "answer": "Albatross",
   "options": [
    "Albatross",
@@ -17668,7 +17668,7 @@ export const verifiedQuestions = [
   "id": "1212",
   "category": 4,
   "difficulty": 3,
-  "question": "Hva er høyeste tillatte vekt på en golfball ifølge leksikonet?",
+  "question": "Hva er høyeste tillatte vekt på en golfball ifølge Store norske leksikon?",
   "answer": "45,93 gram",
   "options": [
    "45,93 gram",
@@ -17787,13 +17787,13 @@ export const verifiedQuestions = [
   "id": "1219",
   "category": 5,
   "difficulty": 2,
-  "question": "Hvilket av disse stoffene er et monosakkarid?",
-  "answer": "Glukose",
+  "question": "Hvilken type karbohydrat er glukose?",
+  "answer": "Monosakkarid",
   "options": [
-   "Glukose",
-   "Stivelse",
-   "Glykogen",
-   "Laktose"
+   "Monosakkarid",
+   "Disakkarid",
+   "Polysakkarid",
+   "Sukkeralkohol"
   ],
   "source": "digestion",
   "locator": "Karbohydratfordøyelsen",
@@ -17821,7 +17821,7 @@ export const verifiedQuestions = [
   "id": "1221",
   "category": 5,
   "difficulty": 0,
-  "question": "Omtrent hvor mange ganger puster et voksent menneske i hvile per minutt ifølge leksikonet?",
+  "question": "Omtrent hvor mange ganger puster et voksent menneske i hvile per minutt ifølge Store norske leksikon?",
   "answer": "12–16",
   "options": [
    "12–16",
@@ -18008,7 +18008,7 @@ export const verifiedQuestions = [
   "id": "1232",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvilken av disse julemiddagene har kortere tradisjon enn både pinnekjøtt og lutefisk i Norge?",
+  "question": "Hvilken tradisjonell norsk julemiddag har ifølge Store norske leksikon kortere tradisjon enn både pinnekjøtt og lutefisk?",
   "answer": "Ribbe",
   "options": [
    "Ribbe",
@@ -18144,7 +18144,7 @@ export const verifiedQuestions = [
   "id": "1240",
   "category": 0,
   "difficulty": 3,
-  "question": "Hva er det latinske navnet på første juledag oppgitt i leksikonet?",
+  "question": "Hva er det latinske navnet på første juledag ifølge Store norske leksikon?",
   "answer": "Nativitas domini",
   "options": [
    "Nativitas domini",
@@ -18161,7 +18161,7 @@ export const verifiedQuestions = [
   "id": "1241",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilket av disse trærne er vanlig som norsk juletre?",
+  "question": "Hvilken type bartre har blitt et stadig vanligere alternativ til vanlig gran som norsk juletre?",
   "answer": "Edelgran",
   "options": [
    "Edelgran",
@@ -18195,7 +18195,7 @@ export const verifiedQuestions = [
   "id": "1243",
   "category": 0,
   "difficulty": 2,
-  "question": "Omtrent hvor mange juletrær ble solgt i Norge i 2024, ifølge leksikonet?",
+  "question": "Omtrent hvor mange juletrær ble solgt i Norge i 2024 ifølge Store norske leksikon?",
   "answer": "800 000",
   "options": [
    "800 000",
@@ -18246,13 +18246,13 @@ export const verifiedQuestions = [
   "id": "1246",
   "category": 1,
   "difficulty": 0,
-  "question": "Hvilket av disse landene ligger i Nord-Amerika?",
-  "answer": "Canada",
+  "question": "I hvilken verdensdel ligger Canada?",
+  "answer": "Nord-Amerika",
   "options": [
-   "Canada",
-   "Peru",
-   "Chile",
-   "Uruguay"
+   "Nord-Amerika",
+   "Sør-Amerika",
+   "Europa",
+   "Asia"
   ],
   "source": "namerica",
   "locator": "Innledningen",
@@ -18416,7 +18416,7 @@ export const verifiedQuestions = [
   "id": "1256",
   "category": 1,
   "difficulty": 0,
-  "question": "Hvilken av disse øystatene ligger i Oseania?",
+  "question": "Hvilken øystat i Oseania har Suva som hovedstad?",
   "answer": "Fiji",
   "options": [
    "Fiji",
@@ -18425,7 +18425,7 @@ export const verifiedQuestions = [
    "Island"
   ],
   "source": "oceania",
-  "locator": "Stater og områder",
+  "locator": "Politisk inndeling, tabellraden Fiji",
   "reviewed": "2026-12-15",
   "reviewBatch": 8
  },
@@ -18688,7 +18688,7 @@ export const verifiedQuestions = [
   "id": "1272",
   "category": 2,
   "difficulty": 0,
-  "question": "Hvilken av disse er en komedie av William Shakespeare?",
+  "question": "Hva er den norske tittelen på William Shakespeares komedie As You Like It?",
   "answer": "Som dere vil ha det",
   "options": [
    "Som dere vil ha det",
@@ -18697,7 +18697,7 @@ export const verifiedQuestions = [
    "Faust"
   ],
   "source": "shakespeare",
-  "locator": "Karakterer",
+  "locator": "Skuespill, As You Like It",
   "reviewed": "2026-12-15",
   "reviewBatch": 8
  },
@@ -18807,13 +18807,13 @@ export const verifiedQuestions = [
   "id": "1279",
   "category": 2,
   "difficulty": 0,
-  "question": "Hvilket av disse er et folkeeventyr samlet av Asbjørnsen og Moe?",
-  "answer": "De tre bukkene Bruse",
+  "question": "Hvilke norske folkeminnesamlere samlet eventyret De tre bukkene Bruse?",
+  "answer": "Asbjørnsen og Moe",
   "options": [
-   "De tre bukkene Bruse",
-   "Peter Pan",
-   "Alice i Eventyrland",
-   "Pinocchio"
+   "Asbjørnsen og Moe",
+   "Jacob og Wilhelm Grimm",
+   "H.C. Andersen og Charles Perrault",
+   "Peter Christen Asbjørnsen og Henrik Ibsen"
   ],
   "source": "fairytales",
   "locator": "Innledningen, bilde av bokomslag",
@@ -19351,7 +19351,7 @@ export const verifiedQuestions = [
   "id": "1311",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva kalles steiner som ligger foran målområdet og beskytter andre steiner?",
+  "question": "Hva kalles curlingsteiner som ligger foran målområdet og beskytter andre steiner?",
   "answer": "Guard-steiner",
   "options": [
    "Guard-steiner",
@@ -19368,7 +19368,7 @@ export const verifiedQuestions = [
   "id": "1312",
   "category": 4,
   "difficulty": 3,
-  "question": "Hva er diameteren på huset i curling, ifølge leksikonet?",
+  "question": "Hva er diameteren på huset i curling ifølge Store norske leksikon?",
   "answer": "3,66 meter",
   "options": [
    "3,66 meter",
@@ -19419,13 +19419,13 @@ export const verifiedQuestions = [
   "id": "1315",
   "category": 4,
   "difficulty": 0,
-  "question": "Hvilken av disse øvelsene er et turnapparat?",
-  "answer": "Bøylehest",
+  "question": "I hvilken idrett brukes konkurranseapparatet bøylehest?",
+  "answer": "Turn",
   "options": [
-   "Bøylehest",
-   "Kulespill",
-   "Høydehopp",
-   "Spydkast"
+   "Turn",
+   "Friidrett",
+   "Hestesport",
+   "Vektløfting"
   ],
   "source": "gymnastics",
   "locator": "Konkurransegrener",
@@ -19606,7 +19606,7 @@ export const verifiedQuestions = [
   "id": "1326",
   "category": 4,
   "difficulty": 0,
-  "question": "Hvor mange roere har en åtter?",
+  "question": "Hvor mange roere er det i en åtterbåt i konkurranseroing?",
   "answer": "Åtte",
   "options": [
    "Åtte",
@@ -19674,7 +19674,7 @@ export const verifiedQuestions = [
   "id": "1330",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva er minstevekten på en singlesculler ifølge leksikonets båttabell?",
+  "question": "Hva er minstevekten på en singlesculler ifølge Store norske leksikon?",
   "answer": "14 kilo",
   "options": [
    "14 kilo",
@@ -19691,7 +19691,7 @@ export const verifiedQuestions = [
   "id": "1331",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva kalles roeren som vanligvis bestemmer takten for resten av laget?",
+  "question": "Hva kalles roeren som vanligvis bestemmer takten for resten av laget i konkurranseroing?",
   "answer": "Stroke",
   "options": [
    "Stroke",
@@ -19997,13 +19997,13 @@ export const verifiedQuestions = [
   "id": "1349",
   "category": 5,
   "difficulty": 1,
-  "question": "Hvilket av disse stoffene har høyest tetthet: flytende vann eller vanlig is?",
+  "question": "Hva har høyest tetthet, flytende vann eller vanlig is?",
   "answer": "Flytende vann",
   "options": [
    "Flytende vann",
    "Vanlig is",
-   "De har alltid lik tetthet",
-   "Ingen av dem har tetthet"
+   "Begge har samme tetthet",
+   "Tettheten kan ikke sammenlignes"
   ],
   "source": "water",
   "locator": "Strukturen til flytande vatn",
@@ -20354,7 +20354,7 @@ export const verifiedQuestions = [
   "id": "1370",
   "category": 1,
   "difficulty": 3,
-  "question": "Hva heter morenene sør for det finske innsjøplatået som artikkelen omtaler?",
+  "question": "Hva heter moreneryggene sør for det finske innsjøplatået?",
   "answer": "Salpausselkä",
   "options": [
    "Salpausselkä",
@@ -20490,7 +20490,7 @@ export const verifiedQuestions = [
   "id": "1378",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvilken nasjonalpark ble opprettet i 2009 med 340 kvadratkilometer havareal ifølge tabellen?",
+  "question": "Hvilken norsk nasjonalpark ble opprettet i 2009 og har ifølge Store norske leksikon 340 kvadratkilometer havareal?",
   "answer": "Ytre Hvaler",
   "options": [
    "Ytre Hvaler",
@@ -20524,13 +20524,13 @@ export const verifiedQuestions = [
   "id": "1380",
   "category": 2,
   "difficulty": 0,
-  "question": "Hvilket av disse transportmidlene ble utviklet under den industrielle revolusjonen?",
-  "answer": "Jernbanen",
+  "question": "Under hvilken historisk omveltning ble jernbanen utviklet som transportmiddel?",
+  "answer": "Den industrielle revolusjonen",
   "options": [
-   "Jernbanen",
-   "Romfergen",
-   "Jetflyet",
-   "Den elektriske sparkesykkelen"
+   "Den industrielle revolusjonen",
+   "Renessansen",
+   "Reformasjonen",
+   "Den neolittiske revolusjonen"
   ],
   "source": "industrialRev",
   "locator": "Innledningen, moderne samferdselsmidler",
@@ -20592,7 +20592,7 @@ export const verifiedQuestions = [
   "id": "1384",
   "category": 2,
   "difficulty": 3,
-  "question": "I hvilket år gjennomførte Robert Fultons første brukbare dampskip sin prøvetur ifølge artikkelen?",
+  "question": "I hvilket år gjennomførte Robert Fultons første brukbare dampskip sin prøvetur ifølge Store norske leksikon?",
   "answer": "1807",
   "options": [
    "1807",
@@ -21068,7 +21068,7 @@ export const verifiedQuestions = [
   "id": "1412",
   "category": 4,
   "difficulty": 2,
-  "question": "Omtrent hvor langt er det tradisjonelle Elfstedentocht-løpet?",
+  "question": "Omtrent hvor langt er det tradisjonelle nederlandske skøyteløpet Elfstedentocht?",
   "answer": "200 kilometer",
   "options": [
    "200 kilometer",
@@ -21102,7 +21102,7 @@ export const verifiedQuestions = [
   "id": "1414",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilket land er det eldste skøytefunnet ifølge leksikonet gjort?",
+  "question": "I hvilket land er det eldste skøytefunnet ifølge Store norske leksikon gjort?",
   "answer": "Sveits",
   "options": [
    "Sveits",
@@ -21306,7 +21306,7 @@ export const verifiedQuestions = [
   "id": "1426",
   "category": 5,
   "difficulty": 3,
-  "question": "Hvor mange fingre har tannhvalene ifølge artikkelen?",
+  "question": "Hvor mange fingre har tannhvalene ifølge Store norske leksikon?",
   "answer": "Fem",
   "options": [
    "Fem",
@@ -21409,13 +21409,13 @@ export const verifiedQuestions = [
   "id": "1432",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvilket av disse juleheftene er opprinnelig en norsk tegneserie?",
-  "answer": "Vangsgutane",
+  "question": "Fra hvilket land stammer tegneserien Vangsgutane?",
+  "answer": "Norge",
   "options": [
-   "Vangsgutane",
-   "Donald Duck",
-   "Pusur",
-   "Knoll og Tott"
+   "Norge",
+   "Sverige",
+   "Danmark",
+   "USA"
   ],
   "source": "christmasComicsJune",
   "locator": "Juleheftene ankommer Norge",
@@ -22313,7 +22313,7 @@ export const verifiedQuestions = [
   "id": "1485",
   "category": 0,
   "difficulty": 2,
-  "question": "Fra hvilket land kom de første kakejernene til Norge på 1600-tallet, ifølge leksikonet?",
+  "question": "Fra hvilket land kom de første kakejernene til Norge på 1600-tallet ifølge Store norske leksikon?",
   "answer": "Nederland",
   "options": [
    "Nederland",
@@ -22432,13 +22432,13 @@ export const verifiedQuestions = [
   "id": "1492",
   "category": 1,
   "difficulty": 0,
-  "question": "Hvilken av disse innsjøene ligger i det sørlige randområdet av Alpene?",
-  "answer": "Gardasjøen",
+  "question": "I det sørlige randområdet av hvilken fjellkjede ligger Gardasjøen?",
+  "answer": "Alpene",
   "options": [
-   "Gardasjøen",
-   "Mjøsa",
-   "Vänern",
-   "Loch Ness"
+   "Alpene",
+   "Pyreneene",
+   "Karpatene",
+   "Apenninene"
   ],
   "source": "alps",
   "locator": "Elver og innsjøer",
@@ -22449,13 +22449,13 @@ export const verifiedQuestions = [
   "id": "1493",
   "category": 1,
   "difficulty": 1,
-  "question": "Hvilken av disse elvene har sitt utspring i Alpene?",
-  "answer": "Rhône",
+  "question": "I hvilken fjellkjede har elven Rhône sitt utspring?",
+  "answer": "Alpene",
   "options": [
-   "Rhône",
-   "Themsen",
-   "Volga",
-   "Ebro"
+   "Alpene",
+   "Pyreneene",
+   "Karpatene",
+   "Uralfjellene"
   ],
   "source": "alps",
   "locator": "Elver og innsjøer",
@@ -22551,13 +22551,13 @@ export const verifiedQuestions = [
   "id": "1499",
   "category": 1,
   "difficulty": 1,
-  "question": "Hvilket av disse havområdene tilhører det østlige bassenget i Middelhavet?",
-  "answer": "Adriaterhavet",
+  "question": "Hvilket større hav er Adriaterhavet en del av?",
+  "answer": "Middelhavet",
   "options": [
-   "Adriaterhavet",
-   "Det tyrrenske hav",
-   "Alboransjøen",
-   "Det liguriske hav"
+   "Middelhavet",
+   "Svartehavet",
+   "Nordsjøen",
+   "Østersjøen"
   ],
   "source": "mediterranean",
   "locator": "Avgrensning og inndeling",
@@ -22568,7 +22568,7 @@ export const verifiedQuestions = [
   "id": "1500",
   "category": 1,
   "difficulty": 2,
-  "question": "Hvilken av disse fire øyene har størst areal?",
+  "question": "Hva heter den tredje største øya i Middelhavet, målt etter areal?",
   "answer": "Kypros",
   "options": [
    "Kypros",
@@ -23554,7 +23554,7 @@ export const verifiedQuestions = [
   "id": "1558",
   "category": 5,
   "difficulty": 3,
-  "question": "Hvem opprettet formelt soppriket som eget biologisk rike i 1959 ifølge leksikonet?",
+  "question": "Hvem opprettet formelt soppriket som eget biologisk rike i 1959 ifølge Store norske leksikon?",
   "answer": "Robert Whittaker",
   "options": [
    "Robert Whittaker",
@@ -23571,7 +23571,7 @@ export const verifiedQuestions = [
   "id": "1559",
   "category": 5,
   "difficulty": 0,
-  "question": "Hvilken verdensdel har ingen naturlig forekomst av maur ifølge leksikonet?",
+  "question": "Hvilken verdensdel har ingen naturlig forekomst av maur ifølge Store norske leksikon?",
   "answer": "Antarktis",
   "options": [
    "Antarktis",
@@ -23877,7 +23877,7 @@ export const verifiedQuestions = [
   "id": "1577",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilken finsk by har sendt et juletre til Brussel hvert år siden 1954 ifølge artikkelen?",
+  "question": "Hvilken finsk by har sendt et juletre til Brussel hvert år siden 1954 ifølge Store norske leksikon?",
   "answer": "Helsinki",
   "options": [
    "Helsinki",
@@ -23928,7 +23928,7 @@ export const verifiedQuestions = [
   "id": "1580",
   "category": 1,
   "difficulty": 2,
-  "question": "Hvilken av disse toppene i Andesfjellene er høyest ifølge leksikonets tabell?",
+  "question": "Hva heter fjelltoppen i Andesfjellene med en høyde på 6768 meter over havet?",
   "answer": "Huascarán",
   "options": [
    "Huascarán",
@@ -23937,7 +23937,7 @@ export const verifiedQuestions = [
    "Chimborazo"
   ],
   "source": "andes",
-  "locator": "Et utvalg høye topper",
+  "locator": "Et utvalg høye topper, Huascarán",
   "reviewed": "2026-12-15",
   "reviewBatch": 12
  },
@@ -24013,7 +24013,7 @@ export const verifiedQuestions = [
   "id": "1585",
   "category": 1,
   "difficulty": 1,
-  "question": "Hvilken av disse hovedstedene ligger ved Donau?",
+  "question": "Hva heter Slovakias hovedstad, som ligger ved Donau?",
   "answer": "Bratislava",
   "options": [
    "Bratislava",
@@ -24022,7 +24022,7 @@ export const verifiedQuestions = [
    "Ljubljana"
   ],
   "source": "danube",
-  "locator": "Innledningen, nedbørfelt",
+  "locator": "Bildebeskrivelse, Bratislava",
   "reviewed": "2026-12-15",
   "reviewBatch": 12
  },
@@ -24030,7 +24030,7 @@ export const verifiedQuestions = [
   "id": "1586",
   "category": 1,
   "difficulty": 2,
-  "question": "Hvilket land ligger helt innenfor Donaus nedbørfelt ifølge leksikonets tabell?",
+  "question": "Hvilket land ligger helt innenfor Donaus nedbørfelt ifølge Store norske leksikon?",
   "answer": "Ungarn",
   "options": [
    "Ungarn",
@@ -24234,13 +24234,13 @@ export const verifiedQuestions = [
   "id": "1598",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken av disse reggaeartistene kom fra Sør-Afrika?",
-  "answer": "Lucky Dube",
+  "question": "Fra hvilket land kom reggaeartisten Lucky Dube?",
+  "answer": "Sør-Afrika",
   "options": [
-   "Lucky Dube",
-   "Gentleman",
-   "Alborosie",
-   "Admiral P"
+   "Sør-Afrika",
+   "Jamaica",
+   "Nigeria",
+   "Ghana"
   ],
   "source": "reggae",
   "locator": "Artister og utbredning",
@@ -24642,7 +24642,7 @@ export const verifiedQuestions = [
   "id": "1622",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken av disse tradisjonelle julerettene er et kaldt kjøttpålegg?",
+  "question": "Hva kalles den kalde juleretten laget av blant annet hodekjøtt eller buklist av svin, ofte brukt som pålegg?",
   "answer": "Sylte",
   "options": [
    "Sylte",
@@ -24931,7 +24931,7 @@ export const verifiedQuestions = [
   "id": "1639",
   "category": 2,
   "difficulty": 0,
-  "question": "Hvilken italiensk by ble Marco Polo født i ifølge leksikonets faktaboks?",
+  "question": "Hvilken italiensk by ble Marco Polo født i ifølge Store norske leksikon?",
   "answer": "Venezia",
   "options": [
    "Venezia",
@@ -25645,7 +25645,7 @@ export const verifiedQuestions = [
   "id": "1681",
   "category": 1,
   "difficulty": 2,
-  "question": "Hvilken bergart dominerer helt på toppen av Mount Everest ifølge leksikonet?",
+  "question": "Hvilken bergart dominerer helt på toppen av Mount Everest ifølge Store norske leksikon?",
   "answer": "Metamorf kalkstein",
   "options": [
    "Metamorf kalkstein",
@@ -25662,7 +25662,7 @@ export const verifiedQuestions = [
   "id": "1682",
   "category": 1,
   "difficulty": 3,
-  "question": "Omtrent hvor høyt ligger snøgrensen ved Mount Everest ifølge leksikonet?",
+  "question": "Omtrent hvor høyt ligger snøgrensen ved Mount Everest ifølge Store norske leksikon?",
   "answer": "5800 moh.",
   "options": [
    "5800 moh.",
@@ -25713,7 +25713,7 @@ export const verifiedQuestions = [
   "id": "1685",
   "category": 2,
   "difficulty": 2,
-  "question": "I hvilket år ble Pompeii gjenoppdaget ifølge leksikonet?",
+  "question": "I hvilket år ble Pompeii gjenoppdaget ifølge Store norske leksikon?",
   "answer": "1748",
   "options": [
    "1748",
@@ -25917,16 +25917,16 @@ export const verifiedQuestions = [
   "id": "1697",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken av disse filmene fra 1986 har musikk komponert av Ennio Morricone?",
-  "answer": "The Mission",
+  "question": "I hvilket år kom filmen The Mission, med musikk av Ennio Morricone?",
+  "answer": "1986",
   "options": [
-   "The Mission",
-   "Amadeus",
-   "Platoon",
-   "The Last Emperor"
+   "1986",
+   "1976",
+   "1996",
+   "2006"
   ],
   "source": "morricone",
-  "locator": "Innledningen",
+  "locator": "Avsnitt om filmmusikk fra 1970- og 1980-tallet",
   "reviewed": "2026-12-15",
   "reviewBatch": 14
  },
@@ -25934,16 +25934,16 @@ export const verifiedQuestions = [
   "id": "1698",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken av disse filmene fra 1978 skrev Morricone musikken til?",
-  "answer": "La Cage aux Folles",
+  "question": "I hvilket år kom filmen La Cage aux Folles, med musikk av Ennio Morricone?",
+  "answer": "1978",
   "options": [
-   "La Cage aux Folles",
-   "Grease",
-   "Superman",
-   "Midnight Express"
+   "1978",
+   "1968",
+   "1988",
+   "1998"
   ],
   "source": "morricone",
-  "locator": "Innledningen",
+  "locator": "Avsnitt om filmmusikk fra 1970- og 1980-tallet",
   "reviewed": "2026-12-15",
   "reviewBatch": 14
  },
@@ -25951,7 +25951,7 @@ export const verifiedQuestions = [
   "id": "1699",
   "category": 4,
   "difficulty": 0,
-  "question": "Hvilken av disse idrettene er en del av vanlig triatlon?",
+  "question": "Hvilken gren i triatlon foregår i vann?",
   "answer": "Svømming",
   "options": [
    "Svømming",
@@ -26325,7 +26325,7 @@ export const verifiedQuestions = [
   "id": "1721",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilket av disse minoritetsspråkene står Deilig er jorden på i Norsk salmebok 2013?",
+  "question": "Hvilket språk står salmen Deilig er jorden på i Norsk salmebok 2013, i tillegg til bokmål, nordsamisk og sørsamisk?",
   "answer": "Kvensk",
   "options": [
    "Kvensk",
@@ -26546,7 +26546,7 @@ export const verifiedQuestions = [
   "id": "1734",
   "category": 2,
   "difficulty": 3,
-  "question": "Hvem ledet Bauhaus-skolens veveriavdeling før Anni Albers, ifølge artikkelen?",
+  "question": "Hvem ledet Bauhaus-skolens veveriavdeling før Anni Albers ifølge Store norske leksikon?",
   "answer": "Gunta Stölzl",
   "options": [
    "Gunta Stölzl",
@@ -26801,7 +26801,7 @@ export const verifiedQuestions = [
   "id": "1749",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvor lang er en standard squashbane ifølge den åpnete artikkelversjonen?",
+  "question": "Hvor lang er en standard squashbane?",
   "answer": "9,75 meter",
   "options": [
    "9,75 meter",
@@ -27158,7 +27158,7 @@ export const verifiedQuestions = [
   "id": "1770",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvilken biskop er ifølge artikkelen den første som beskrev Galápagosøyene i 1535?",
+  "question": "Hvilken biskop er ifølge Store norske leksikon den første som beskrev Galápagosøyene i 1535?",
   "answer": "Tomás de Berlanga",
   "options": [
    "Tomás de Berlanga",
@@ -27345,7 +27345,7 @@ export const verifiedQuestions = [
   "id": "1781",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvilket særforbund organiserer frisbeegolf i Norge ifølge artikkelen?",
+  "question": "Hvilket særforbund organiserer frisbeegolf i Norge ifølge Store norske leksikon?",
   "answer": "Norges Amerikanske Idretters Forbund",
   "options": [
    "Norges Amerikanske Idretters Forbund",
@@ -27549,7 +27549,7 @@ export const verifiedQuestions = [
   "id": "1793",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilket hevemiddel brukes i den tradisjonelle smultringdeigen som beskrives i leksikonet?",
+  "question": "Hvilket hevemiddel brukes tradisjonelt i smultringdeigen?",
   "answer": "Hjortetakksalt",
   "options": [
    "Hjortetakksalt",
@@ -27566,7 +27566,7 @@ export const verifiedQuestions = [
   "id": "1794",
   "category": 0,
   "difficulty": 3,
-  "question": "I hvilket tiår kom smultringmaskinen for flytende røre på markedet ifølge artikkelen?",
+  "question": "I hvilket tiår kom smultringmaskinen for flytende røre på markedet ifølge Store norske leksikon?",
   "answer": "1950-årene",
   "options": [
    "1950-årene",
@@ -28110,7 +28110,7 @@ export const verifiedQuestions = [
   "id": "1826",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvor mange bonuspoeng gir en vunnet storeslem i faresonen?",
+  "question": "Hvor mange bonuspoeng gir en meldt og vunnet storeslem i faresonen i bridge?",
   "answer": "1500",
   "options": [
    "1500",
@@ -28314,7 +28314,7 @@ export const verifiedQuestions = [
   "id": "1838",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvilken av disse organisasjonene arrangerte offentlige juletrefester som hjelpetiltak på 1800-tallet?",
+  "question": "Hvilken organisasjon nevner Store norske leksikon, ved siden av Frimurerlogen, som arrangør av offentlige juletrefester for fattige barn på 1800-tallet?",
   "answer": "Frelsesarmeen",
   "options": [
    "Frelsesarmeen",
@@ -28790,7 +28790,7 @@ export const verifiedQuestions = [
   "id": "1866",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvor mange klaffer har klaffesystemet på saksofonen ifølge leksikonets beskrivelse?",
+  "question": "Hvor mange klaffer har klaffesystemet på saksofonen ifølge Store norske leksikon?",
   "answer": "24",
   "options": [
    "24",
@@ -28824,7 +28824,7 @@ export const verifiedQuestions = [
   "id": "1868",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvor mange kuler inneholder det vanlige krokketsettet som beskrives i leksikonet?",
+  "question": "Hvor mange kuler inneholder et vanlig krokketsett?",
   "answer": "Seks",
   "options": [
    "Seks",
@@ -28977,7 +28977,7 @@ export const verifiedQuestions = [
   "id": "1877",
   "category": 5,
   "difficulty": 2,
-  "question": "Hvilken av disse store innsjøene har naturlig forekomst av sel?",
+  "question": "Hvilken stor innsjø i Sibir har naturlig forekomst av sel?",
   "answer": "Bajkalsjøen",
   "options": [
    "Bajkalsjøen",
@@ -29708,7 +29708,7 @@ export const verifiedQuestions = [
   "id": "1920",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvor mange kastserier per lag er det i spilleformen Twenty20?",
+  "question": "Hvor mange kastserier per lag er det i cricketvarianten Twenty20?",
   "answer": "20",
   "options": [
    "20",
@@ -29861,7 +29861,7 @@ export const verifiedQuestions = [
   "id": "1929",
   "category": 5,
   "difficulty": 2,
-  "question": "Hvilken av disse dyregruppene mangler nesleceller?",
+  "question": "Hva heter den manetlignende dyregruppen som mangler nesleceller?",
   "answer": "Ribbemaneter",
   "options": [
    "Ribbemaneter",
@@ -30085,7 +30085,7 @@ export const verifiedQuestions = [
   "id": "1942",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvilken stor elv på Borneo er ifølge leksikonet seilbar i 354 kilometer?",
+  "question": "Hvilken stor elv på Borneo er ifølge Store norske leksikon seilbar i 354 kilometer?",
   "answer": "Barito",
   "options": [
    "Barito",
@@ -30289,7 +30289,7 @@ export const verifiedQuestions = [
   "id": "1954",
   "category": 2,
   "difficulty": 3,
-  "question": "Hvor mange dikt omfatter Petrarcas Canzoniere ifølge leksikonet?",
+  "question": "Hvor mange dikt omfatter Petrarcas Canzoniere ifølge Store norske leksikon?",
   "answer": "366",
   "options": [
    "366",
@@ -30578,7 +30578,7 @@ export const verifiedQuestions = [
   "id": "1971",
   "category": 5,
   "difficulty": 0,
-  "question": "Hvilken av disse dyregruppene er vanlig bytte for ugler?",
+  "question": "Hvilken gruppe små pattedyr, som blant annet omfatter mus og lemen, er vanlig bytte for ugler?",
   "answer": "Smågnagere",
   "options": [
    "Smågnagere",
@@ -31173,7 +31173,7 @@ export const verifiedQuestions = [
   "id": "2006",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvor mange korte koralforspill består Bachs Orgelbüchlein av ifølge verkslisten?",
+  "question": "Hvor mange korte koralforspill består Johann Sebastian Bachs Orgelbüchlein av?",
   "answer": "46",
   "options": [
    "46",
@@ -31326,7 +31326,7 @@ export const verifiedQuestions = [
   "id": "2015",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvilken maksimal lengde oppgis for en K-4-kajakk i leksikonets tabell?",
+  "question": "Hva er den maksimalt tillatte lengden på en K-4-kajakk i konkurransepadling?",
   "answer": "11 meter",
   "options": [
    "11 meter",
@@ -31360,7 +31360,7 @@ export const verifiedQuestions = [
   "id": "2017",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvilken minstevekt oppgir leksikonets tabell for en K-2-kajakk?",
+  "question": "Hva er minstevekten på en K-2-kajakk i konkurransepadling?",
   "answer": "18 kg",
   "options": [
    "18 kg",
@@ -31377,7 +31377,7 @@ export const verifiedQuestions = [
   "id": "2018",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvilken lengde oppgir leksikonets tabell for en C-4-konkurransekano?",
+  "question": "Hva er lengden på en C-4-kano i konkurransepadling ifølge Store norske leksikon?",
   "answer": "9 meter",
   "options": [
    "9 meter",
@@ -31615,7 +31615,7 @@ export const verifiedQuestions = [
   "id": "2032",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvilket land utga verdens første julemerke i 1904 ifølge artikkelens bildebeskrivelse?",
+  "question": "Hvilket land utga verdens første julemerke i 1904?",
   "answer": "Danmark",
   "options": [
    "Danmark",
@@ -31785,13 +31785,13 @@ export const verifiedQuestions = [
   "id": "2042",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvilket av disse departementene er en del av regionen Bretagne?",
-  "answer": "Finistère",
+  "question": "Hvilken fransk region ligger departementet Finistère i?",
+  "answer": "Bretagne",
   "options": [
-   "Finistère",
-   "Calvados",
-   "Dordogne",
-   "Gironde"
+   "Bretagne",
+   "Normandie",
+   "Occitanie",
+   "Grand Est"
   ],
   "source": "brittany22",
   "locator": "Innledningen, departementene",
@@ -31921,7 +31921,7 @@ export const verifiedQuestions = [
   "id": "2050",
   "category": 1,
   "difficulty": 3,
-  "question": "Hva heter den viktigste sideelva til Loire fra høyre side ifølge SNL?",
+  "question": "Hva heter den viktigste sideelva til Loire fra høyre side ifølge Store norske leksikon?",
   "answer": "Maine",
   "options": [
    "Maine",
@@ -32295,7 +32295,7 @@ export const verifiedQuestions = [
   "id": "2072",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvem konstruerte et tidlig trekkspill i Berlin i 1822 ifølge SNL?",
+  "question": "Hvem konstruerte et tidlig trekkspill i Berlin i 1822 ifølge Store norske leksikon?",
   "answer": "Christian Friedrich Ludwig Buschmann",
   "options": [
    "Christian Friedrich Ludwig Buschmann",
@@ -32414,7 +32414,7 @@ export const verifiedQuestions = [
   "id": "2079",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvor mange dommere brukes til å bedømme synkronstup i OL ifølge SNL?",
+  "question": "Hvor mange dommere brukes til å bedømme synkronstup i OL ifølge Store norske leksikon?",
   "answer": "Ni",
   "options": [
    "Ni",
@@ -32448,7 +32448,7 @@ export const verifiedQuestions = [
   "id": "2081",
   "category": 4,
   "difficulty": 1,
-  "question": "Hva heter konkurranseformen der distansen deles i fire svømmestiler?",
+  "question": "Hva heter konkurranseformen i svømming der distansen deles i fire svømmestiler?",
   "answer": "Medley",
   "options": [
    "Medley",
@@ -32516,7 +32516,7 @@ export const verifiedQuestions = [
   "id": "2085",
   "category": 5,
   "difficulty": 1,
-  "question": "Hva er et annet norsk navn på flaggermus ifølge SNL?",
+  "question": "Hva er et annet norsk navn på flaggermus ifølge Store norske leksikon?",
   "answer": "Skinnvenge",
   "options": [
    "Skinnvenge",
