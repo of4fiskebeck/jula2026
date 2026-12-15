@@ -34245,5 +34245,209 @@ export const verifiedQuestions = [
   "locator": "Innledning",
   "reviewed": "2026-12-15",
   "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2187",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvor ofte holdes ordinært stortingsvalg i Norge?",
+  "answer": "Hvert fjerde år",
+  "options": [
+   "Hvert fjerde år",
+   "Hvert andre år",
+   "Hvert tredje år",
+   "Hvert femte år"
+  ],
+  "source": "val25",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2188",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvor gammel må en norsk statsborger minst fylle i valgåret for å kunne stemme ved stortingsvalg?",
+  "answer": "18 år",
+  "options": [
+   "18 år",
+   "16 år",
+   "20 år",
+   "21 år"
+  ],
+  "source": "val25",
+  "locator": "Hvem kan stemme?",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2189",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvor mange representanter velges til Stortinget ved et ordinært stortingsvalg?",
+  "answer": "169",
+  "options": [
+   "169",
+   "150",
+   "179",
+   "199"
+  ],
+  "source": "val25",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2190",
+  "category": 2,
+  "difficulty": 0,
+  "question": "I hvilken måned holdes ordinært stortingsvalg i Norge?",
+  "answer": "September",
+  "options": [
+   "September",
+   "Mai",
+   "Juni",
+   "November"
+  ],
+  "source": "val25",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2191",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva kalles det når man avgir stemmen sin før selve valgdagen?",
+  "answer": "Forhåndsstemming",
+  "options": [
+   "Forhåndsstemming",
+   "Omvalg",
+   "Prøvevalg",
+   "Nominasjon"
+  ],
+  "source": "val25",
+  "locator": "Hvordan stemmer man?",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2192",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvor høy oppslutning må et parti ha på landsbasis for å kunne få utjevningsmandater ved stortingsvalg?",
+  "answer": "4 prosent",
+  "options": [
+   "4 prosent",
+   "2 prosent",
+   "5 prosent",
+   "10 prosent"
+  ],
+  "source": "val25",
+  "locator": "Valgordningen, avsnitt om utjevningsmandater",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2193",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Er norske politiske valg hemmelige eller åpne når det gjelder hva den enkelte stemmer?",
+  "answer": "Hemmelige",
+  "options": [
+   "Hemmelige",
+   "Åpne",
+   "Bare hemmelige ved lokalvalg",
+   "Bare hemmelige ved stortingsvalg"
+  ],
+  "source": "valEdu25",
+  "locator": "Hvordan stemmer jeg?",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2194",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvor mange år etter et ordinært stortingsvalg holdes ordinært kommunestyre- og fylkestingsvalg?",
+  "answer": "To år",
+  "options": [
+   "To år",
+   "Ett år",
+   "Tre år",
+   "Fire år"
+  ],
+  "source": "valEdu25",
+  "locator": "Lokalvalg",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2195",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken norsk institusjon vedtar landets lover?",
+  "answer": "Stortinget",
+  "options": [
+   "Stortinget",
+   "Høyesterett",
+   "Politiet",
+   "Riksrevisjonen"
+  ],
+  "source": "sal25",
+  "locator": "Stortingets viktigste oppgaver – Vedtar lover",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2196",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva heter den årlige oversikten over statens inntekter og utgifter?",
+  "answer": "Statsbudsjettet",
+  "options": [
+   "Statsbudsjettet",
+   "Nasjonalregnskapet",
+   "Kommuneplanen",
+   "Skattemeldingen"
+  ],
+  "source": "sal25",
+  "locator": "Stortingets viktigste oppgaver – Vedtar statsbudsjettet",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2197",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva kalles den som leder møtene i stortingssalen?",
+  "answer": "Stortingspresidenten",
+  "options": [
+   "Stortingspresidenten",
+   "Statsministeren",
+   "Justitiarius",
+   "Riksrevisoren"
+  ],
+  "source": "sal25",
+  "locator": "Stortingspresidenten",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2198",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket offentlig forvaltningsnivå har hovedansvaret for videregående skoler i Norge?",
+  "answer": "Fylkeskommunen",
+  "options": [
+   "Fylkeskommunen",
+   "Kommunen",
+   "Statsforvalteren",
+   "Tingretten"
+  ],
+  "source": "valEdu25",
+  "locator": "Lokalvalg",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
  }
 ];

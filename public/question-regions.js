@@ -2041,5 +2041,17 @@ export const questionRegions = {
  "2183": "norway",
  "2184": "norway",
  "2185": "norway",
- "2186": "norway"
+ "2186": "norway",
+ "2187": "norway",
+ "2188": "norway",
+ "2189": "norway",
+ "2190": "norway",
+ "2191": "norway",
+ "2192": "norway",
+ "2193": "norway",
+ "2194": "norway",
+ "2195": "norway",
+ "2196": "norway",
+ "2197": "norway",
+ "2198": "norway"
 };

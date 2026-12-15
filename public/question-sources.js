@@ -2152,5 +2152,26 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Artikkeltekst og vist metadata kontrollert; arkivversjon ikke kontrollert."
+  },
+  "val25": {
+    "apa": "Stortinget. (u.å.). Stortingsvalg.",
+    "url": "https://www.stortinget.no/stortinget-og-demokratiet/valg-og-konstituering/stortingsvalg",
+    "italic": "Stortingsvalg",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende nettsidetekst kontrollert 15. desember 2026; arkivversjon ikke kontrollert."
+  },
+  "valEdu25": {
+    "apa": "Stortinget. (2026, 30. september). Hva er valg?",
+    "url": "https://undervisning.stortinget.no/valg/hva-er-valg/",
+    "italic": "Hva er valg?",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende nettsidetekst kontrollert 15. desember 2026; arkivversjon ikke kontrollert."
+  },
+  "sal25": {
+    "apa": "Stortinget. (u.å.). Stortingssalen og stortingsmøtene.",
+    "url": "https://undervisning.stortinget.no/hva-gjor-stortinget/stortingssalen-og-stortingsmotene/",
+    "italic": "Stortingssalen og stortingsmøtene",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende nettsidetekst kontrollert 15. desember 2026; arkivversjon ikke kontrollert."
   }
 };

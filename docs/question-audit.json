@@ -1,6 +1,6 @@
 {
   "target": 6000,
-  "verified": 2043,
+  "verified": 2055,
   "legacyPending": 144,
   "byCategory": [
     [
@@ -16,8 +16,8 @@
       96
     ],
     [
-      42,
-      66,
+      47,
+      73,
       102,
       124
     ],
@@ -40,11 +40,11 @@
       135
     ]
   ],
-  "sourceCount": 338,
+  "sourceCount": 341,
   "reviewDate": "2026-12-15",
   "note": "Long-term target 6000; interim 1940 reached. Batches 20–22 add 164. Older IDs may consume history capacity. No rules changed.",
-  "remaining": 3968,
-  "activeBank": 2032,
+  "remaining": 3956,
+  "activeBank": 2044,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
     "added": 68,
@@ -5852,12 +5852,12 @@
       ],
       [
         [
-          25,
+          30,
           3,
           14
         ],
         [
-          31,
+          38,
           0,
           35
         ],
@@ -6018,43 +6018,43 @@
       "2183",
       "2184",
       "2185",
-      "2186"
+      "2186",
+      "2187",
+      "2188",
+      "2189",
+      "2190",
+      "2191",
+      "2192",
+      "2193",
+      "2194",
+      "2195",
+      "2196",
+      "2197",
+      "2198"
     ],
     "scope": "First source-checked Norwegian batch. Source text and author/date inspected. Not a complete 600-item expansion.",
     "latestBatch": {
       "date": "2026-12-15",
       "ids": [
-        "2166",
-        "2167",
-        "2168",
-        "2169",
-        "2170",
-        "2171",
-        "2172",
-        "2173",
-        "2174",
-        "2175",
-        "2176",
-        "2177",
-        "2178",
-        "2179",
-        "2180",
-        "2181",
-        "2182",
-        "2183",
-        "2184",
-        "2185",
-        "2186"
+        "2187",
+        "2188",
+        "2189",
+        "2190",
+        "2191",
+        "2192",
+        "2193",
+        "2194",
+        "2195",
+        "2196",
+        "2197",
+        "2198"
       ],
       "sourceKeys": [
-        "nisse24",
-        "olsen24",
-        "postgiro24",
-        "waitz24",
-        "henie24",
-        "tvjul24"
+        "val25",
+        "valEdu25",
+        "sal25"
       ],
-      "scope": "Inspected relevant article passages and displayed author/update metadata; archive versions not checked."
+      "scope": "Current original Stortinget pages opened and relevant sections checked; undated pages use u.å.; archives not checked."
     }
   }
 }
