@@ -21309,5 +21309,821 @@ export const verifiedQuestions = [
   "locator": "Bygning, forlemmer",
   "reviewed": "2026-12-15",
   "reviewBatch": 9
+ },
+ {
+  "id": "1427",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvem skrev fortellingen Snekker Andersen og julenissen?",
+  "answer": "Alf Prøysen",
+  "options": [
+   "Alf Prøysen",
+   "Thorbjørn Egner",
+   "Anne-Cath. Vestly",
+   "Kjell Aukrust"
+  ],
+  "source": "proysen",
+  "locator": "Bibliografi, Alle tiders gullhøne",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1428",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva heter juleboken om Teskjekjerringa som kom ut i 1970?",
+  "answer": "Teskjekjerringa på julehandel",
+  "options": [
+   "Teskjekjerringa på julehandel",
+   "Teskjekjerringa og julegrøten",
+   "Teskjekjerringa på skitur",
+   "Teskjekjerringa og juletreet"
+  ],
+  "source": "proysen",
+  "locator": "Bibliografi, Teskjekjerringa på julehandel",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1429",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket år ble Alf Prøysens plate O jul med din glede utgitt?",
+  "answer": "1959",
+  "options": [
+   "1959",
+   "1949",
+   "1969",
+   "1979"
+  ],
+  "source": "proysen",
+  "locator": "Diskografi, O jul med din glede",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1430",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken samling av Alf Prøysen fra 1959 inneholder fortellingen Den vesle gutten og julenissetoget?",
+  "answer": "Alle tiders gullhøne",
+  "options": [
+   "Alle tiders gullhøne",
+   "Trost i taklampa",
+   "Rim og regler",
+   "Jinter je har møtt"
+  ],
+  "source": "proysen",
+  "locator": "Bibliografi, Alle tiders gullhøne",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1431",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken tegneserie av Frode Øverli har fått egne julehefter?",
+  "answer": "Pondus",
+  "options": [
+   "Pondus",
+   "Nemi",
+   "Varg Veum",
+   "Smørbukk"
+  ],
+  "source": "christmasComicsJune",
+  "locator": "Norske julehefter, Pondus",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1432",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket av disse juleheftene er opprinnelig en norsk tegneserie?",
+  "answer": "Vangsgutane",
+  "options": [
+   "Vangsgutane",
+   "Donald Duck",
+   "Pusur",
+   "Knoll og Tott"
+  ],
+  "source": "christmasComicsJune",
+  "locator": "Norske julehefter, Vangsgutane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1433",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket år kom det første juleheftet med Nils og Blåmann?",
+  "answer": "1927",
+  "options": [
+   "1927",
+   "1917",
+   "1937",
+   "1947"
+  ],
+  "source": "christmasComicsJune",
+  "locator": "Norske julehefter, Nils og Blåmann",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1434",
+  "category": 0,
+  "difficulty": 3,
+  "question": "I hvilket år kom det første juleheftet Tuss og Troll?",
+  "answer": "1944",
+  "options": [
+   "1944",
+   "1934",
+   "1954",
+   "1964"
+  ],
+  "source": "christmasComicsJune",
+  "locator": "Norske julehefter, Tuss og Troll",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1435",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket land omtales ofte som Soloppgangens land?",
+  "answer": "Japan",
+  "options": [
+   "Japan",
+   "Thailand",
+   "Vietnam",
+   "Nepal"
+  ],
+  "source": "japanGeo",
+  "locator": "Innledningen, landets navn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1436",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket hav ligger mellom Japan og Koreahalvøya?",
+  "answer": "Japanhavet",
+  "options": [
+   "Japanhavet",
+   "Arabiahavet",
+   "Beringhavet",
+   "Okhotskhavet"
+  ],
+  "source": "japanGeo",
+  "locator": "Geografi, havområder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1437",
+  "category": 1,
+  "difficulty": 2,
+  "question": "På hvilken av Japans hovedøyer ligger fjellet Fuji?",
+  "answer": "Honshu",
+  "options": [
+   "Honshu",
+   "Hokkaido",
+   "Kyushu",
+   "Shikoku"
+  ],
+  "source": "japanGeo",
+  "locator": "Geografi, landskap",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1438",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilken japansk hovedøy forbindes særlig med urfolket ainu?",
+  "answer": "Hokkaido",
+  "options": [
+   "Hokkaido",
+   "Shikoku",
+   "Kyushu",
+   "Honshu"
+  ],
+  "source": "japanGeo",
+  "locator": "Befolkning, ainuer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1439",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilke to språk er offisielle på føderalt nivå i Canada?",
+  "answer": "Engelsk og fransk",
+  "options": [
+   "Engelsk og fransk",
+   "Engelsk og spansk",
+   "Fransk og tysk",
+   "Engelsk og nederlandsk"
+  ],
+  "source": "canadaGeo",
+  "locator": "Faktaboks, offisielle språk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1440",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken canadisk provins har særlig stor fransktalende befolkning?",
+  "answer": "Québec",
+  "options": [
+   "Québec",
+   "Alberta",
+   "Manitoba",
+   "Saskatchewan"
+  ],
+  "source": "canadaGeo",
+  "locator": "Befolkning, språk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1441",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilket verdenshav ligger Newfoundland i?",
+  "answer": "Atlanterhavet",
+  "options": [
+   "Atlanterhavet",
+   "Stillehavet",
+   "Indiahavet",
+   "Sørishavet"
+  ],
+  "source": "canadaGeo",
+  "locator": "Geografi, øyer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1442",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hvilken breddegrad følger store deler av den vestlige grensen mellom Canada og USA?",
+  "answer": "49 grader nord",
+  "options": [
+   "49 grader nord",
+   "45 grader nord",
+   "52 grader nord",
+   "55 grader nord"
+  ],
+  "source": "canadaGeo",
+  "locator": "Geografi, grenser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1443",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem skrev kriminalromanen Mord på Orientekspressen?",
+  "answer": "Agatha Christie",
+  "options": [
+   "Agatha Christie",
+   "P. D. James",
+   "Dorothy L. Sayers",
+   "Patricia Highsmith"
+  ],
+  "source": "christie",
+  "locator": "Forfatterskap, Mord på Orientekspressen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1444",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva heter den belgiske detektiven Agatha Christie skapte?",
+  "answer": "Hercule Poirot",
+  "options": [
+   "Hercule Poirot",
+   "Sherlock Holmes",
+   "Philip Marlowe",
+   "Adam Dalgliesh"
+  ],
+  "source": "christie",
+  "locator": "Forfatterskap, Hercule Poirot",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1445",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva heter den kvinnelige amatørdetektiven Christie introduserte i romanen Mordet i prestegården?",
+  "answer": "Jane Marple",
+  "options": [
+   "Jane Marple",
+   "Harriet Vane",
+   "Nancy Drew",
+   "Cordelia Gray"
+  ],
+  "source": "christie",
+  "locator": "Forfatterskap, Miss Marple",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1446",
+  "category": 2,
+  "difficulty": 1,
+  "question": "På hvilken type arbeidsplass arbeidet Christie som assistent fra 1917?",
+  "answer": "Apotek",
+  "options": [
+   "Apotek",
+   "Bibliotek",
+   "Forlag",
+   "Teater"
+  ],
+  "source": "christie",
+  "locator": "Biografi, første verdenskrig",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1447",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva het Christies første utgitte detektivroman på norsk?",
+  "answer": "Styles-mysteriet",
+  "options": [
+   "Styles-mysteriet",
+   "Mord på Nilen",
+   "Ti små negerbarn",
+   "Mordet i prestegården"
+  ],
+  "source": "christie",
+  "locator": "Forfatterskap, debuten",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1448",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva heter romanen der Hercule Poirot løser sin siste sak, på norsk?",
+  "answer": "Teppet faller",
+  "options": [
+   "Teppet faller",
+   "Det stumme vitnet",
+   "Den åpne graven",
+   "Den blå ekspressen"
+  ],
+  "source": "christie",
+  "locator": "Forfatterskap, Poirots siste sak",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1449",
+  "category": 2,
+  "difficulty": 3,
+  "question": "I hvilket år kom romanen Mordet i prestegården ut første gang?",
+  "answer": "1930",
+  "options": [
+   "1930",
+   "1920",
+   "1940",
+   "1950"
+  ],
+  "source": "christie",
+  "locator": "Forfatterskap, Miss Marple",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1450",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hva het Christies tidlige romanprosjekt som ble refusert?",
+  "answer": "Snow Upon the Desert",
+  "options": [
+   "Snow Upon the Desert",
+   "The Pale Horse",
+   "The Moving Finger",
+   "The Secret Adversary"
+  ],
+  "source": "christie",
+  "locator": "Biografi, tidlig forfatterskap",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1451",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem skapte Star Wars-universet?",
+  "answer": "George Lucas",
+  "options": [
+   "George Lucas",
+   "Steven Spielberg",
+   "Ridley Scott",
+   "James Cameron"
+  ],
+  "source": "starwars",
+  "locator": "Innledningen, filmskaper",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1452",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken skuespiller spilte Han Solo i den opprinnelige Star Wars-trilogien?",
+  "answer": "Harrison Ford",
+  "options": [
+   "Harrison Ford",
+   "Mark Hamill",
+   "Alec Guinness",
+   "Peter Cushing"
+  ],
+  "source": "starwars",
+  "locator": "Den opprinnelige trilogien, rollebesetning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1453",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem spilte prinsesse Leia i de opprinnelige Star Wars-filmene?",
+  "answer": "Carrie Fisher",
+  "options": [
+   "Carrie Fisher",
+   "Natalie Portman",
+   "Daisy Ridley",
+   "Keira Knightley"
+  ],
+  "source": "starwars",
+  "locator": "Den opprinnelige trilogien, rollebesetning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1454",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilket år hadde den første Star Wars-filmen premiere?",
+  "answer": "1977",
+  "options": [
+   "1977",
+   "1973",
+   "1981",
+   "1985"
+  ],
+  "source": "starwars",
+  "locator": "Den opprinnelige trilogien, første film",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1455",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem spiller Rey i den tredje Star Wars-trilogien?",
+  "answer": "Daisy Ridley",
+  "options": [
+   "Daisy Ridley",
+   "Felicity Jones",
+   "Carrie Fisher",
+   "Emilia Clarke"
+  ],
+  "source": "starwars",
+  "locator": "Den tredje trilogien, rollebesetning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1456",
+  "category": 3,
+  "difficulty": 2,
+  "question": "I hvilket år kom The Empire Strikes Back ut?",
+  "answer": "1980",
+  "options": [
+   "1980",
+   "1978",
+   "1982",
+   "1984"
+  ],
+  "source": "starwars",
+  "locator": "Den opprinnelige trilogien, The Empire Strikes Back",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1457",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem regisserte The Empire Strikes Back?",
+  "answer": "Irvin Kershner",
+  "options": [
+   "Irvin Kershner",
+   "George Lucas",
+   "Richard Marquand",
+   "J. J. Abrams"
+  ],
+  "source": "starwars",
+  "locator": "Den opprinnelige trilogien, The Empire Strikes Back",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1458",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem regisserte Star Wars: The Last Jedi?",
+  "answer": "Rian Johnson",
+  "options": [
+   "Rian Johnson",
+   "Ron Howard",
+   "Gareth Edwards",
+   "J. J. Abrams"
+  ],
+  "source": "starwars",
+  "locator": "Den tredje trilogien, The Last Jedi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1459",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles en konkurranse mellom seilbåter?",
+  "answer": "Regatta",
+  "options": [
+   "Regatta",
+   "Gala",
+   "Grand slam",
+   "Stafett"
+  ],
+  "source": "sailing",
+  "locator": "Innledningen, konkurranse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1460",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken idrett konkurrerer man i ulike båtklasser ved hjelp av vindkraft?",
+  "answer": "Seiling",
+  "options": [
+   "Seiling",
+   "Roing",
+   "Padling",
+   "Vannski"
+  ],
+  "source": "sailing",
+  "locator": "Innledningen, olympiske leker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1461",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilken by ble seiling arrangert som OL-idrett i 1900?",
+  "answer": "Paris",
+  "options": [
+   "Paris",
+   "London",
+   "Stockholm",
+   "Athen"
+  ],
+  "source": "sailing",
+  "locator": "Historikk, olympiske leker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1462",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor lang er standardbanen for hurtigløp på skøyter?",
+  "answer": "400 meter",
+  "options": [
+   "400 meter",
+   "200 meter",
+   "500 meter",
+   "800 meter"
+  ],
+  "source": "skating",
+  "locator": "Hurtigløp, banen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1463",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilken retning går skøyteløperne rundt banen i hurtigløp, sett ovenfra?",
+  "answer": "Mot klokken",
+  "options": [
+   "Mot klokken",
+   "Med klokken",
+   "Retningen skifter etter hver runde",
+   "Retningen bestemmes av løperen"
+  ],
+  "source": "skating",
+  "locator": "Hurtigløp, konkurranse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1464",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor lang er en ordinær runde i kortbaneløp på skøyter?",
+  "answer": "111,12 meter",
+  "options": [
+   "111,12 meter",
+   "100 meter",
+   "125 meter",
+   "150 meter"
+  ],
+  "source": "skating",
+  "locator": "Kortbaneløp, banen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1465",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble Norges Skøyteforbund stiftet?",
+  "answer": "1893",
+  "options": [
+   "1893",
+   "1883",
+   "1903",
+   "1913"
+  ],
+  "source": "skating",
+  "locator": "Organisering, Norges Skøyteforbund",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1466",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble Norges Orienteringsforbund stiftet?",
+  "answer": "1945",
+  "options": [
+   "1945",
+   "1935",
+   "1955",
+   "1965"
+  ],
+  "source": "orienteering",
+  "locator": "Historikk, norsk organisering",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1467",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva lager honningbier av nektar?",
+  "answer": "Honning",
+  "options": [
+   "Honning",
+   "Silke",
+   "Melk",
+   "Stivelse"
+  ],
+  "source": "bees",
+  "locator": "Honningbier, næring",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1468",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvordan formidler honningbier informasjon om retning og avstand til en matkilde?",
+  "answer": "Ved dansebevegelser",
+  "options": [
+   "Ved dansebevegelser",
+   "Ved å legge egg",
+   "Ved å skifte farge",
+   "Ved å fly baklengs"
+  ],
+  "source": "bees",
+  "locator": "Honningbier, kommunikasjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1469",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles blandingen av pollen og nektar som brukes som næring for bielarver?",
+  "answer": "Bibrød",
+  "options": [
+   "Bibrød",
+   "Bivoks",
+   "Propolis",
+   "Dronninggelé"
+  ],
+  "source": "bees",
+  "locator": "Næring, pollen og nektar",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1470",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige navnet på overfamilien som omfatter bier?",
+  "answer": "Apoidea",
+  "options": [
+   "Apoidea",
+   "Vespoidea",
+   "Formicoidea",
+   "Ichneumonoidea"
+  ],
+  "source": "bees",
+  "locator": "Faktaboks, systematikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1471",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kan mange blekkspruter skille ut når de føler seg truet?",
+  "answer": "Blekk",
+  "options": [
+   "Blekk",
+   "Voks",
+   "Slimtråder av silke",
+   "Sand"
+  ],
+  "source": "octopus",
+  "locator": "Beskrivelse, blekk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1472",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken dyrerekke tilhører blekkspruter?",
+  "answer": "Bløtdyr",
+  "options": [
+   "Bløtdyr",
+   "Leddyr",
+   "Pigghuder",
+   "Nesledyr"
+  ],
+  "source": "octopus",
+  "locator": "Faktaboks, systematikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1473",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvor mange gjeller har blekkspruter i underklassen Nautiloidea?",
+  "answer": "Fire",
+  "options": [
+   "Fire",
+   "To",
+   "Seks",
+   "Åtte"
+  ],
+  "source": "octopus",
+  "locator": "Systematikk, Nautiloidea",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
+ },
+ {
+  "id": "1474",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva heter raspetungen hos blekkspruter?",
+  "answer": "Radula",
+  "options": [
+   "Radula",
+   "Mantel",
+   "Sifon",
+   "Rostrum"
+  ],
+  "source": "octopus",
+  "locator": "Bygning, munndeler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 10
  }
 ];

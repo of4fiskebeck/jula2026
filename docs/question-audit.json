@@ -1,64 +1,64 @@
 {
   "target": 1680,
-  "verified": 1283,
+  "verified": 1331,
   "legacyPending": 144,
   "byCategory": [
     [
-      53,
-      53,
-      53,
-      53
+      55,
+      55,
+      55,
+      55
     ],
     [
-      53,
-      53,
-      53,
-      53
+      55,
+      55,
+      55,
+      55
     ],
     [
-      53,
-      53,
-      53,
-      53
+      55,
+      55,
+      55,
+      55
     ],
     [
-      53,
-      53,
-      53,
-      53
+      55,
+      55,
+      55,
+      55
     ],
     [
-      53,
-      53,
-      53,
-      53
+      55,
+      55,
+      55,
+      55
     ],
     [
-      53,
-      53,
-      53,
-      53
+      55,
+      55,
+      55,
+      55
     ]
   ],
-  "sourceCount": 141,
+  "sourceCount": 150,
   "reviewDate": "2026-12-15",
-  "note": "Target 280 per category, 70 per level. Batch 9 adds three per category/level. Reserve IDs retained. Difficulty judgement not calibrated. Prior batches not independently reverified.",
-  "remaining": 408,
-  "activeBank": 1272,
+  "note": "Target 280 per category, 70 per level. Batches 9–10 add five per category/level. Reserve IDs retained. Difficulty judgement not calibrated. Prior batches not independently reverified.",
+  "remaining": 360,
+  "activeBank": 1320,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
-    "added": 72,
+    "added": 48,
     "reviewDate": "2026-12-15",
-    "metadataCheckedSources": 15,
-    "scope": "Direct article passages and author/date metadata inspected for each new item; APA 7 formatting checked against Kildekompasset. No independent expert review."
+    "metadataCheckedSources": 9,
+    "scope": "New questions compared with retrieved source passages and reference metadata; no independent expert review."
   },
   "perCategory": 280,
   "perDifficulty": 70,
   "reserve": 11,
   "structuralReview": {
     "date": "2026-12-15",
-    "questions": 1283,
-    "sources": 141,
+    "questions": 1331,
+    "sources": 150,
     "issues": [],
     "note": "Structural review, not a full factual re-audit."
   },

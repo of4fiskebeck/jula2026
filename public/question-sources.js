@@ -844,5 +844,59 @@ export const sources = {
     "url": "https://snl.no/hvaler",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "proysen": {
+    "apa": "Larsen, S. E. L., & Hagen, E. B. (2026, 6. juni). Alf Prøysen. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Alf_Pr%C3%B8ysen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "christmasComicsJune": {
+    "apa": "Holen, Ø. (2026, 19. juni). Julehefter. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/julehefter",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "japanGeo": {
+    "apa": "Thuesen, N. P. (2026, 26. juli). Japan. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Japan",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "canadaGeo": {
+    "apa": "Thuesen, N. P. (2026, 21. juli). Canada. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Canada",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "christie": {
+    "apa": "Skei, H. H. (2025, 4. desember). Agatha Christie. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Agatha_Christie",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "starwars": {
+    "apa": "Andresen, C. B. (2025, 9. desember). Star Wars. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Star_Wars",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "sailing": {
+    "apa": "Petersen, J. (2026, 27. april). Seiling. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/seiling",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "octopus": {
+    "apa": "Sømme, L. S., Wienerroither, R., & Støp-Bowitz, C. (2026, 30. april). Blekkspruter. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/blekkspruter",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "bees": {
+    "apa": "Ottesen, P. S. (2026, 2. august). Bier. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/bier",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };
