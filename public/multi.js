@@ -4,6 +4,7 @@ import {dateLabel,moveInstruction,nextInstruction,dateStatusMarkup,settleCalenda
 import {difficultySelect,validMode,modeLabels} from './difficulty.js';
 import {profileStatsMarkup,championshipMarkup} from './statistics-ui.js';
 import {invitationUrl,qrSvg} from './room-qr.js';
+import {createRoomScanner} from './room-scanner.js';
 import {categories,questions,playableQuestions} from './questions.js';
 import {levelLabel,sourceMarkup} from './question-source-ui.js';
 import {validName} from './results.js';
@@ -18,6 +19,11 @@ const normalize=x=>x.toUpperCase().replace(/[^A-F0-9]/g,'');
 joinDraft=normalize(params.get('room')||'');
 const codeKey=()=> 'jula2026-room:'+user.uid;
 const roomRef=c=>fs.doc(db,'quizRooms',c);
+const scanner=createRoomScanner({onCode:async c=>{
+ if(menuView!=='join'||!user||!profile||room||busy)return;
+ joinDraft=c;busy=true;error='';render();
+ try{await join(c)}catch(err){setError(err)}finally{busy=false;render()}
+}});
 let activeRooms=null,activeError='',activeRequest=0;
 const activeKey=()=> 'jula2026-active-rooms:'+user.uid;
 function rememberedRooms(){try{const stored=JSON.parse(localStorage.getItem(activeKey())||'[]');return [...new Set([localStorage.getItem(codeKey()),...(Array.isArray(stored)?stored:[])].filter(c=>typeof c==='string'&&validCode(c)))];}catch{return resumeCode&&validCode(resumeCode)?[resumeCode]:[]}}
@@ -43,7 +49,7 @@ function tickUndo(){const ms=remaining(),pending=ms>0;for(const el of root.query
 setInterval(tickUndo,200);
 const profileRef=()=>fs.doc(db,'quizUsers',user.uid);
 function setError(e){error=e?.message||String(e);render()}
-function stop(){multiIntro.close();epoch++;clockOffset=0;clockReady=false;if(revealTimer)clearTimeout(revealTimer);revealTimer=null;revealing=false;revealRound=-1;if(unsub)unsub();unsub=null;if(pollTimer)clearInterval(pollTimer);pollTimer=null;lastLive=0;pollBusy=false;room=null;code='';busy=false;saving=false;saved=false;saveError='';listenerError='';showOptions=false;showAnswer=false;viewRound=-1}
+function stop(){scanner.close();multiIntro.close();epoch++;clockOffset=0;clockReady=false;if(revealTimer)clearTimeout(revealTimer);revealTimer=null;revealing=false;revealRound=-1;if(unsub)unsub();unsub=null;if(pollTimer)clearInterval(pollTimer);pollTimer=null;lastLive=0;pollBusy=false;room=null;code='';busy=false;saving=false;saved=false;saveError='';listenerError='';showOptions=false;showAnswer=false;viewRound=-1}
 function forget(){joinDraft=code||joinDraft;resumeCode=code||resumeCode;const url=new URL(location.href);url.searchParams.delete('room');window.history.replaceState(null,'',url);if(user)try{if(room?.phase==='finished'){localStorage.removeItem(codeKey());resumeCode=''}else if(code)localStorage.setItem(codeKey(),code)}catch{};stop();menuView='home';error='';render()}
 function name(id){return esc(room?.names[id]||id)}
 function wall(id){const p=room.scores[id];return '<section class="panel"><div class="room-meta"><h2>'+name(id)+'</h2><span class="token">'+esc(id)+'</span></div><p class="scoreline">'+dateStatusMarkup(p,room.phase==='feedback'&&id===answerSeat(room)&&remaining()>0?room.feedback.before:null)+' · '+p.earned.length+'/6 kategorier</p><div class="category-wall">'+categories.map((c,i)=>'<div class="cat-tile '+(p.earned.includes(i)?'collected':'')+'"><span class="symbol">'+icons[i]+'</span><b>'+c+'</b><small>'+(p.earned.includes(i)?'✓ Samlet':'Mangler')+'</small></div>').join('')+'</div></section>'}
@@ -62,7 +68,7 @@ function menuPage(){
  const back='<nav class="page-nav" aria-label="Navigasjon"><button class="menu-back" data-a="menu-home">‹ Hovedmeny</button><span>JULA 2026</span></nav>';
  if(menuView==='active')return back+activeMarkup();
  if(menuView==='create')return back+'<section class="panel"><h2>Opprett nytt spill</h2><p>Hvor mange skal spille?</p><div class="count-choice">'+[2,3,4].map(n=>'<button class="'+(n===count?'primary':'')+'" data-count="'+n+'">'+n+' spillere</button>').join('')+'</div>'+difficultySelect(difficulty,'data-difficulty')+'<button class="primary wide" data-a="create" '+(busy?'disabled':'')+'>Opprett spillrom</button></section>';
- if(menuView==='join')return back+'<section class="panel"><h2>Bli med i spill</h2><label>Spillkode<input id="join-code" autocapitalize="characters" autocomplete="off" maxlength="20" value="'+esc(joinDraft)+'" placeholder="Skriv spillkoden"></label><button class="primary wide" data-a="join" '+(busy?'disabled':'')+'>Bli med</button></section>';
+ if(menuView==='join')return back+'<section class="panel"><h2>Bli med i spill</h2><button class="primary wide qr-open" data-a="scan-room" '+(busy?'disabled':'')+'><span aria-hidden="true">▣</span> Skann QR-kode</button><p class="qr-divider">eller skriv inn spillkoden</p><label>Spillkode<input id="join-code" autocapitalize="characters" autocomplete="off" maxlength="20" value="'+esc(joinDraft)+'" placeholder="Skriv spillkoden"></label><button class="primary wide" data-a="join" '+(busy?'disabled':'')+'>Bli med</button></section>';
  if(menuView==='rules')return back+howTo()+'<section class="panel rule-extras"><p class="eyebrow">Greit å vite</p><article><span class="step-mark">10 s</span><div><h3>Angrefrist</h3><p>Leseren kan angre et svar i ti sekunder. Vent med fysisk flytting til fristen er ute.</p></div></article><article><span class="step-mark">↻</span><div><h3>Spørsmålshistorikk</h3><p>Nye spørsmål prioriteres for hele gruppen. Gjenbruk først når tilgjengelige spørsmål er brukt.</p></div></article></section>';
  if(menuView==='settings')return back+'<section class="panel settings-panel"><p class="eyebrow">Tilpass spillet</p><h2>Innstillinger</h2><div class="settings-group"><h3>Lyd og effekter</h3>'+soundControl()+'<p class="muted settings-note">Trykk på bryteren for å slå lyd og vibrasjon av eller på. Valget huskes på denne mobilen.</p></div><div class="settings-install"><h3>Appvisning</h3><p class="muted">Legg Jula 2026 på hjemskjermen fra nettleserens meny.</p></div></section>';
  if(menuView==='championship')return back+'<section class="panel"><p class="eyebrow">Familiens mesterskap</p><h2>Julemesterskapet 2026</h2>'+(menuHistoryError?'<p class="room-error">'+esc(menuHistoryError)+'</p>':menuHistory===null?'<p>Henter resultater …</p>':championshipMarkup(menuHistory))+'</section>';
@@ -77,6 +83,7 @@ function multiSurpriseAction(action){if(!multiSurpriseEligible())return false;co
 const multiIntro=createIntro(()=>localStorage);
 const multiIntroScope=()=>user?'account:'+user.uid:null;
 function render(){
+ if(menuView!=='join'||!user||!profile||room||busy)scanner.close();
  account.innerHTML=user?'<div class="account"><span class="account-name">'+esc(profile?.name||'Google-innlogget')+'</span><div class="account-actions">'+soundControl(true)+'<button class="logout-button" data-a="logout">Logg ut</button></div></div>':'';
  const intro=multiIntro.sync(multiIntroScope(),!!(user&&profile&&room&&(room.phase==='lobby'||(room.phase==='move'&&room.order.every(id=>room.scores[id].pos===0)))));
  if(intro&&user&&profile&&!loading){paintIntro(root,intro,'multi');return}clearIntroPaint(root);
@@ -161,6 +168,7 @@ document.addEventListener('click',async e=>{
  if(a==='surprise-reveal'||a==='surprise-finish'){multiSurpriseAction(a==='surprise-reveal'?'reveal':'finish');return}
  if(a==='draw'&&multiSurpriseEligible()&&multiSurpriseStage()!=='done'){if(!multiSurpriseStage())multiSurpriseAction('draw');return}
  if(a==='sound'){toggleSound();render();return}
+ if(a==='scan-room'){if(!busy&&user&&profile&&menuView==='join'&&!room)scanner.open();return}
  if(a==='menu-home'){menuView='home';error='';render();return}
  if(a?.startsWith('menu-')){menuView=a.slice(5);error='';if(menuView==='active')return loadActiveRooms();if(['profile','championship'].includes(menuView))return loadMenuHistory();render();return}
  if(a==='pause'){const round=room.round,value=!room.paused;return update(r=>{if(r.round!==round)throw Error('Spillet er allerede endret.');return pauseRoom(r,user.uid,value)})}
