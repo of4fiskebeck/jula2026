@@ -66,5 +66,23 @@ try{
    assert.equal((await getDoc(ref(host))).data().phase,ok?'choose':'move');
    checks++;
  }
+
+ // Gate alternation: mark increments only at 23, undo restores the prior counter.
+ const gate=room(2),gid=answerSeat(gate),greader=as('reader1'),ghost=as('host');
+ gate.scores[gid].pos=23;gate.scores[gid].earned=[0,1,2,3,4];gate.category=0;
+ await seed(gate);await assertSucceeds(markAs(greader,'reader1',true));
+ const gateMarked=(await getDoc(ref(greader))).data();assert.equal(gateMarked.scores[gid].gateDraws,1);
+ const gateFresh={...gateMarked,markedAt:Timestamp.now()};await seed(gateFresh);
+ await assertSucceeds(setDoc(ref(greader),undoMark(gateFresh,'reader1',Date.now())));
+ assert.equal((await getDoc(ref(greader))).data().scores[gid].gateDraws,undefined);
+ const gateExpired={...gateMarked,markedAt:Timestamp.fromMillis(Date.now()-20000)};await seed(gateExpired);
+ await assertSucceeds(setDoc(ref(ghost),nextTurn(gateExpired,'host',Date.now())));
+ const choose=(await getDoc(ref(ghost))).data();
+ // Direct room write must not bypass the missing-category restriction.
+ const forbidden={...choose,phase:'question',question:'1352',category:0,round:choose.round+1};
+ await assertFails(setDoc(ref(ghost),forbidden));
+ const valid={...forbidden,category:5};
+ await assertSucceeds(setDoc(ref(ghost),valid));
+ console.log('Bestått: vekslende kategoritrekk på 23. desember og angre.');
  console.log('Bestått: '+checks+' scenarier for svarregistrering, autorisasjon, angre og videre spill.');
 }finally{await env.cleanup()}
