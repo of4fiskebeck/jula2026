@@ -17875,5 +17875,2215 @@ export const verifiedQuestions = [
   "locator": "Lungehinnen",
   "reviewed": "2026-12-15",
   "reviewBatch": 7
+ },
+ {
+  "id": "1225",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken tradisjonell julerett lages av tørket fisk som bløtlegges og lutes?",
+  "answer": "Lutefisk",
+  "options": [
+   "Lutefisk",
+   "Rakfisk",
+   "Røkelaks",
+   "Fiskeboller"
+  ],
+  "source": "lutefisk",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1226",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilket kjøttprodukt serveres ofte som tilbehør til lutefisk?",
+  "answer": "Bacon",
+  "options": [
+   "Bacon",
+   "Spekeskinke",
+   "Salami",
+   "Kyllingfilet"
+  ],
+  "source": "lutefisk",
+  "locator": "Tilbehør",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1227",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket fiskeslag brukes vanligvis til tørrfisken som blir til lutefisk?",
+  "answer": "Torsk",
+  "options": [
+   "Torsk",
+   "Laks",
+   "Makrell",
+   "Sild"
+  ],
+  "source": "lutefisk",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1228",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva laget man opprinnelig lut til lutefisk av?",
+  "answer": "Bjørkeaske",
+  "options": [
+   "Bjørkeaske",
+   "Havsalt",
+   "Eddik",
+   "Sukker"
+  ],
+  "source": "lutefisk",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1229",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilket tradisjonelt fett fra sau var tidligere utbredt tilbehør til lutefisk?",
+  "answer": "Ribbefett",
+  "options": [
+   "Ribbefett",
+   "Kokosfett",
+   "Tran",
+   "Margarin"
+  ],
+  "source": "lutefisk",
+  "locator": "Tilbehør",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1230",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilket dyr kommer vanlig norsk juleribbe fra?",
+  "answer": "Gris",
+  "options": [
+   "Gris",
+   "Sau",
+   "Storfe",
+   "Rein"
+  ],
+  "source": "ribbe",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1231",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva serveres ofte sammen med juleribbe?",
+  "answer": "Medisterkaker",
+  "options": [
+   "Medisterkaker",
+   "Fiskekaker",
+   "Falafel",
+   "Kjøttboller av kylling"
+  ],
+  "source": "ribbe",
+  "locator": "Tilbehør",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1232",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken av disse julemiddagene har kortere tradisjon enn både pinnekjøtt og lutefisk i Norge?",
+  "answer": "Ribbe",
+  "options": [
+   "Ribbe",
+   "Lutefisk",
+   "Pinnekjøtt",
+   "Begge fiskerettene"
+  ],
+  "source": "ribbe",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1233",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Er kjøttet til tradisjonell juleribbe i utgangspunktet ferskt eller konservert?",
+  "answer": "Ferskt",
+  "options": [
+   "Ferskt",
+   "Tørket",
+   "Røkt",
+   "Saltet og tørket"
+  ],
+  "source": "ribbe",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1234",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva kalles dagen etter julaften også?",
+  "answer": "Juledag",
+  "options": [
+   "Juledag",
+   "Luciadagen",
+   "Tre kongers dag",
+   "Nyttårsdagen"
+  ],
+  "source": "christmasDay",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1235",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva er vanlig å spise på første juledag i mange norske hjem?",
+  "answer": "Rester fra julemiddagen",
+  "options": [
+   "Rester fra julemiddagen",
+   "Fastelavnsboller",
+   "Påskeegg",
+   "17. mai-grøt"
+  ],
+  "source": "christmasDay",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1236",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva er et eldre navn på første juledag?",
+  "answer": "Kristmesse",
+  "options": [
+   "Kristmesse",
+   "Mikkelsmesse",
+   "Olsok",
+   "Sankthans"
+  ],
+  "source": "christmasDay",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1237",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilket norsk område ble skikken med før-frokost på senga juledag praktisert til omkring 1840?",
+  "answer": "Telemark",
+  "options": [
+   "Telemark",
+   "Lofoten",
+   "Jæren",
+   "Sunnmøre"
+  ],
+  "source": "christmasDay",
+  "locator": "Første juledag i det gamle bondesamfunnet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1238",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva fikk husdyrene ekstra tidlig om morgenen første juledag i gammel tradisjon?",
+  "answer": "Julesmaken",
+  "options": [
+   "Julesmaken",
+   "Påskelammet",
+   "Mikkelsmaten",
+   "Nyttårsgaven"
+  ],
+  "source": "christmasDay",
+  "locator": "Første juledag i det gamle bondesamfunnet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1239",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva kunne drikkehornet på en primstav symbolisere første juledag?",
+  "answer": "Gamle drikkeskikker",
+  "options": [
+   "Gamle drikkeskikker",
+   "Jaktsesongens start",
+   "Havfiske",
+   "Vårpløying"
+  ],
+  "source": "christmasDay",
+  "locator": "Faktaboks og innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1240",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva er det latinske navnet på første juledag oppgitt i leksikonet?",
+  "answer": "Nativitas domini",
+  "options": [
+   "Nativitas domini",
+   "Dies cinerum",
+   "Dies solis",
+   "Dominica palmarum"
+  ],
+  "source": "christmasDay",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1241",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilket av disse trærne er vanlig som norsk juletre?",
+  "answer": "Edelgran",
+  "options": [
+   "Edelgran",
+   "Bøk",
+   "Bjørk",
+   "Osp"
+  ],
+  "source": "tree",
+  "locator": "Produksjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1242",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken plantefamilie tilhører norske dyrkede juletrær?",
+  "answer": "Furufamilien",
+  "options": [
+   "Furufamilien",
+   "Rosefamilien",
+   "Orkidéfamilien",
+   "Erteblomstfamilien"
+  ],
+  "source": "tree",
+  "locator": "Produksjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1243",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Omtrent hvor mange juletrær ble solgt i Norge i 2024, ifølge leksikonet?",
+  "answer": "800 000",
+  "options": [
+   "800 000",
+   "80 000",
+   "8 millioner",
+   "200 000"
+  ],
+  "source": "tree",
+  "locator": "Produksjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1244",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket hav ligger vest for Nord-Amerika?",
+  "answer": "Stillehavet",
+  "options": [
+   "Stillehavet",
+   "Indiahavet",
+   "Atlanterhavet",
+   "Sørishavet"
+  ],
+  "source": "namerica",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1245",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket hav ligger øst for Nord-Amerika?",
+  "answer": "Atlanterhavet",
+  "options": [
+   "Atlanterhavet",
+   "Stillehavet",
+   "Indiahavet",
+   "Sørishavet"
+  ],
+  "source": "namerica",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1246",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket av disse landene ligger i Nord-Amerika?",
+  "answer": "Canada",
+  "options": [
+   "Canada",
+   "Peru",
+   "Chile",
+   "Uruguay"
+  ],
+  "source": "namerica",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1247",
+  "category": 1,
+  "difficulty": 0,
+  "question": "På hvilken verdensdel ligger Mexico?",
+  "answer": "Nord-Amerika",
+  "options": [
+   "Nord-Amerika",
+   "Afrika",
+   "Asia",
+   "Europa"
+  ],
+  "source": "namerica",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1248",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket land ligger Death Valley?",
+  "answer": "USA",
+  "options": [
+   "USA",
+   "Canada",
+   "Australia",
+   "India"
+  ],
+  "source": "namerica",
+  "locator": "Geografi, bilde av Death Valley",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1249",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket land er Grønland en del av?",
+  "answer": "Danmark",
+  "options": [
+   "Danmark",
+   "Norge",
+   "Island",
+   "Finland"
+  ],
+  "source": "namerica",
+  "locator": "Stater og områder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1250",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket sund skiller Nord-Amerika og Asia?",
+  "answer": "Beringstredet",
+  "options": [
+   "Beringstredet",
+   "Gibraltarstredet",
+   "Øresund",
+   "Messinastredet"
+  ],
+  "source": "namerica",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1251",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter fjellområdet i det østlige USA?",
+  "answer": "Appalachene",
+  "options": [
+   "Appalachene",
+   "Andesfjellene",
+   "Alpene",
+   "Atlasfjellene"
+  ],
+  "source": "namerica",
+  "locator": "Geografi, Appalachene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1252",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken stor elv drenerer mye av det indre lavlandet i det nordlige Canada?",
+  "answer": "Mackenzie",
+  "options": [
+   "Mackenzie",
+   "Mississippi",
+   "Colorado",
+   "Rio Grande"
+  ],
+  "source": "namerica",
+  "locator": "Geografi, Det indre lavlandet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1253",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket er det største selvstendige landet i Oseania?",
+  "answer": "Australia",
+  "options": [
+   "Australia",
+   "Fiji",
+   "Samoa",
+   "Tonga"
+  ],
+  "source": "oceania",
+  "locator": "Stater og områder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1254",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket hav ligger Hawaiiøyene?",
+  "answer": "Stillehavet",
+  "options": [
+   "Stillehavet",
+   "Atlanterhavet",
+   "Indiahavet",
+   "Polhavet"
+  ],
+  "source": "oceania",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1255",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Utenfor hvilket lands kyst ligger Great Barrier Reef?",
+  "answer": "Australia",
+  "options": [
+   "Australia",
+   "Mexico",
+   "Japan",
+   "Sør-Afrika"
+  ],
+  "source": "oceania",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1256",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken av disse øystatene ligger i Oseania?",
+  "answer": "Fiji",
+  "options": [
+   "Fiji",
+   "Malta",
+   "Kypros",
+   "Island"
+  ],
+  "source": "oceania",
+  "locator": "Stater og områder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1257",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket land er maoriene urbefolkning?",
+  "answer": "New Zealand",
+  "options": [
+   "New Zealand",
+   "Canada",
+   "Japan",
+   "Argentina"
+  ],
+  "source": "oceania",
+  "locator": "Befolkning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1258",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken av de tre øyregionene i Oseania omfatter Samoa og Tonga?",
+  "answer": "Polynesia",
+  "options": [
+   "Polynesia",
+   "Mikronesia",
+   "Melanesia",
+   "Karibia"
+  ],
+  "source": "oceania",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1259",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken øyregion i Oseania omfatter Fiji og Vanuatu?",
+  "answer": "Melanesia",
+  "options": [
+   "Melanesia",
+   "Polynesia",
+   "Mikronesia",
+   "Karibia"
+  ],
+  "source": "oceania",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1260",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken geograf skapte betegnelsen Oseania rundt 1812?",
+  "answer": "Conrad Malte-Brun",
+  "options": [
+   "Conrad Malte-Brun",
+   "Alexander von Humboldt",
+   "James Cook",
+   "Gerardus Mercator"
+  ],
+  "source": "oceania",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1261",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter jordens kaldeste kontinent?",
+  "answer": "Antarktis",
+  "options": [
+   "Antarktis",
+   "Europa",
+   "Afrika",
+   "Asia"
+  ],
+  "source": "antarctica",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1262",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket hav omgir Antarktis?",
+  "answer": "Sørishavet",
+  "options": [
+   "Sørishavet",
+   "Middelhavet",
+   "Karibiske hav",
+   "Østersjøen"
+  ],
+  "source": "antarctica",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1263",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilken form kommer nesten all nedbør i Antarktis?",
+  "answer": "Snø",
+  "options": [
+   "Snø",
+   "Regn",
+   "Hagl",
+   "Sludd"
+  ],
+  "source": "antarctica",
+  "locator": "Klima og miljø",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1264",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter forskningsstasjonen der den laveste målte lufttemperaturen på jorden ble registrert i 1983?",
+  "answer": "Vostok",
+  "options": [
+   "Vostok",
+   "Troll",
+   "McMurdo",
+   "Halley"
+  ],
+  "source": "antarctica",
+  "locator": "Klima og miljø",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1265",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilket gammelt superkontinent var Antarktis en del av?",
+  "answer": "Gondwanaland",
+  "options": [
+   "Gondwanaland",
+   "Laurasia",
+   "Baltica",
+   "Laurentia"
+  ],
+  "source": "antarctica",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1266",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken norsk oppdager ledet Kon-Tiki-ekspedisjonen?",
+  "answer": "Thor Heyerdahl",
+  "options": [
+   "Thor Heyerdahl",
+   "Roald Amundsen",
+   "Fridtjof Nansen",
+   "Otto Sverdrup"
+  ],
+  "source": "heyerdahl",
+  "locator": "Kon-Tiki",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1267",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva slags fartøy brukte Kon-Tiki-ekspedisjonen?",
+  "answer": "Flåte",
+  "options": [
+   "Flåte",
+   "Ubåt",
+   "Dampskip",
+   "Kano"
+  ],
+  "source": "heyerdahl",
+  "locator": "Kon-Tiki",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1268",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva het sivbåten som Thor Heyerdahl krysset Atlanterhavet med i 1970?",
+  "answer": "Ra II",
+  "options": [
+   "Ra II",
+   "Fram",
+   "Gjøa",
+   "Maud"
+  ],
+  "source": "heyerdahl",
+  "locator": "Ra",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1269",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Fra hvilket land startet Kon-Tiki-ferden i 1947?",
+  "answer": "Peru",
+  "options": [
+   "Peru",
+   "Chile",
+   "Mexico",
+   "Ecuador"
+  ],
+  "source": "heyerdahl",
+  "locator": "Kon-Tiki",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1270",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem skrev skuespillet Hamlet?",
+  "answer": "William Shakespeare",
+  "options": [
+   "William Shakespeare",
+   "Charles Dickens",
+   "Jane Austen",
+   "Mark Twain"
+  ],
+  "source": "shakespeare",
+  "locator": "Innledningen og Shakespeares dramatikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1271",
+  "category": 2,
+  "difficulty": 0,
+  "question": "I hvilket Shakespeare-stykke finner vi Lady Macbeth?",
+  "answer": "Macbeth",
+  "options": [
+   "Macbeth",
+   "Hamlet",
+   "Kong Lear",
+   "Othello"
+  ],
+  "source": "shakespeare",
+  "locator": "Karakterer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1272",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken av disse er en komedie av William Shakespeare?",
+  "answer": "Som dere vil ha det",
+  "options": [
+   "Som dere vil ha det",
+   "Et dukkehjem",
+   "Den innbilt syke",
+   "Faust"
+  ],
+  "source": "shakespeare",
+  "locator": "Karakterer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1273",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år ble den første samlede folioutgaven av Shakespeares skuespill utgitt?",
+  "answer": "1623",
+  "options": [
+   "1623",
+   "1523",
+   "1723",
+   "1823"
+  ],
+  "source": "shakespeare",
+  "locator": "Shakespeares dramatikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1274",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem skrev Pippi Langstrømpe?",
+  "answer": "Astrid Lindgren",
+  "options": [
+   "Astrid Lindgren",
+   "Tove Jansson",
+   "Anne-Cath. Vestly",
+   "Maria Gripe"
+  ],
+  "source": "lindgren",
+  "locator": "Romaner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1275",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken barnebok handler om en jente som blir født inn i en røverfamilie?",
+  "answer": "Ronja Røverdatter",
+  "options": [
+   "Ronja Røverdatter",
+   "Pippi Langstrømpe",
+   "Mio, min Mio",
+   "Mummitrollet"
+  ],
+  "source": "lindgren",
+  "locator": "Romaner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1276",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket land kom Astrid Lindgren fra?",
+  "answer": "Sverige",
+  "options": [
+   "Sverige",
+   "Danmark",
+   "Finland",
+   "Norge"
+  ],
+  "source": "lindgren",
+  "locator": "Biografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1277",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år kom den første Pippi Langstrømpe-boken?",
+  "answer": "1945",
+  "options": [
+   "1945",
+   "1935",
+   "1955",
+   "1965"
+  ],
+  "source": "lindgren",
+  "locator": "Romaner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1278",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket forfatterpar samlet mange av de mest kjente norske folkeeventyrene?",
+  "answer": "Asbjørnsen og Moe",
+  "options": [
+   "Asbjørnsen og Moe",
+   "Ibsen og Bjørnson",
+   "Kielland og Lie",
+   "Hamsun og Undset"
+  ],
+  "source": "fairytales",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1279",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket av disse er et folkeeventyr samlet av Asbjørnsen og Moe?",
+  "answer": "De tre bukkene Bruse",
+  "options": [
+   "De tre bukkene Bruse",
+   "Peter Pan",
+   "Alice i Eventyrland",
+   "Pinocchio"
+  ],
+  "source": "fairytales",
+  "locator": "Innledningen, bilde av bokomslag",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1280",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva var fornavnet til folkeminnesamleren Moe?",
+  "answer": "Jørgen",
+  "options": [
+   "Jørgen",
+   "Henrik",
+   "Johan",
+   "Peder"
+  ],
+  "source": "fairytales",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1281",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken by var utgangspunktet for Romerriket?",
+  "answer": "Roma",
+  "options": [
+   "Roma",
+   "Athen",
+   "Paris",
+   "Madrid"
+  ],
+  "source": "rome",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1282",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk gruppe er kjent for sangen Take On Me?",
+  "answer": "a-ha",
+  "options": [
+   "a-ha",
+   "Roxette",
+   "ABBA",
+   "DumDum Boys"
+  ],
+  "source": "aha",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1283",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem er vokalisten i a-ha?",
+  "answer": "Morten Harket",
+  "options": [
+   "Morten Harket",
+   "Bjørn Eidsvåg",
+   "Jan Eggum",
+   "Kurt Nilsen"
+  ],
+  "source": "aha",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1284",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket instrument spiller Magne Furuholmen først og fremst i a-ha?",
+  "answer": "Keyboard",
+  "options": [
+   "Keyboard",
+   "Trommer",
+   "Saksofon",
+   "Tuba"
+  ],
+  "source": "aha",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1285",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilket år ble a-ha dannet?",
+  "answer": "1982",
+  "options": [
+   "1982",
+   "1972",
+   "1992",
+   "2002"
+  ],
+  "source": "aha",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1286",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken gruppe hadde Freddie Mercury som vokalist?",
+  "answer": "Queen",
+  "options": [
+   "Queen",
+   "Genesis",
+   "U2",
+   "Dire Straits"
+  ],
+  "source": "queen",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1287",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket band står bak Bohemian Rhapsody?",
+  "answer": "Queen",
+  "options": [
+   "Queen",
+   "The Police",
+   "Eagles",
+   "Pink Floyd"
+  ],
+  "source": "queen",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1288",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva heter gitaristen i Queen?",
+  "answer": "Brian May",
+  "options": [
+   "Brian May",
+   "Eric Clapton",
+   "Mark Knopfler",
+   "Slash"
+  ],
+  "source": "queen",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1289",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken Queen-sang er mye brukt ved feiring på idrettsarenaer?",
+  "answer": "We Are the Champions",
+  "options": [
+   "We Are the Champions",
+   "Yesterday",
+   "Hotel California",
+   "Imagine"
+  ],
+  "source": "queen",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1290",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilken by ble Queen dannet?",
+  "answer": "London",
+  "options": [
+   "London",
+   "Manchester",
+   "Liverpool",
+   "Dublin"
+  ],
+  "source": "queen",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1291",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter Queen-albumet fra 1975 som ga gruppen internasjonalt gjennombrudd?",
+  "answer": "A Night at the Opera",
+  "options": [
+   "A Night at the Opera",
+   "The Works",
+   "Innuendo",
+   "The Miracle"
+  ],
+  "source": "queen",
+  "locator": "Albumdiskografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1292",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken artist ga ut albumet Bad?",
+  "answer": "Michael Jackson",
+  "options": [
+   "Michael Jackson",
+   "Prince",
+   "David Bowie",
+   "George Michael"
+  ],
+  "source": "jackson",
+  "locator": "1980-tallet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1293",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken dans er spesielt kjent som Michael Jacksons signaturdans?",
+  "answer": "Moonwalk",
+  "options": [
+   "Moonwalk",
+   "Vals",
+   "Tango",
+   "Polka"
+  ],
+  "source": "jackson",
+  "locator": "På scenen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1294",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem sang duett med Michael Jackson på Scream?",
+  "answer": "Janet Jackson",
+  "options": [
+   "Janet Jackson",
+   "Madonna",
+   "Cher",
+   "Tina Turner"
+  ],
+  "source": "jackson",
+  "locator": "1990-tallet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1295",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem produserte Michael Jacksons album Bad sammen med Jackson?",
+  "answer": "Quincy Jones",
+  "options": [
+   "Quincy Jones",
+   "Phil Spector",
+   "Brian Eno",
+   "Rick Rubin"
+  ],
+  "source": "jackson",
+  "locator": "1980-tallet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1296",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem hadde en hit med I'm Still Standing?",
+  "answer": "Elton John",
+  "options": [
+   "Elton John",
+   "Billy Joel",
+   "Rod Stewart",
+   "David Bowie"
+  ],
+  "source": "elton",
+  "locator": "Musikk, singelliste",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1297",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket instrument spilte Elton John i bandet Bluesology?",
+  "answer": "Piano",
+  "options": [
+   "Piano",
+   "Fiolin",
+   "Trompet",
+   "Trommer"
+  ],
+  "source": "elton",
+  "locator": "Musikk, singelliste",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1298",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken artist er kjent for sangen Crocodile Rock?",
+  "answer": "Elton John",
+  "options": [
+   "Elton John",
+   "Paul Simon",
+   "Eric Clapton",
+   "Bruce Springsteen"
+  ],
+  "source": "elton",
+  "locator": "Musikk, singelliste",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1299",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter Elton Johns mangeårige tekstforfatter som han møtte i 1967?",
+  "answer": "Bernie Taupin",
+  "options": [
+   "Bernie Taupin",
+   "Tim Rice",
+   "Andrew Lloyd Webber",
+   "George Martin"
+  ],
+  "source": "elton",
+  "locator": "Musikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1300",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem regisserte Flåklypa Grand Prix fra 1975?",
+  "answer": "Ivo Caprino",
+  "options": [
+   "Ivo Caprino",
+   "Nils Gaup",
+   "Erik Poppe",
+   "Bent Hamer"
+  ],
+  "source": "flaaklypa",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1301",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk tegner og forfatter skapte universet bak Flåklypa Grand Prix?",
+  "answer": "Kjell Aukrust",
+  "options": [
+   "Kjell Aukrust",
+   "Thorbjørn Egner",
+   "Alf Prøysen",
+   "Kjell Askildsen"
+  ],
+  "source": "flaaklypa",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1302",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hva het radioprogrammet på NRK som populariserte Flåklypa-universet før spillefilmen?",
+  "answer": "Flåklypa Radio",
+  "options": [
+   "Flåklypa Radio",
+   "Nitimen",
+   "Reiseradioen",
+   "Barnetimen"
+  ],
+  "source": "flaaklypa",
+  "locator": "Utvikling av filmprosjektet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1303",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken idrett skyver deltakerne steiner over en isbane mot en målskive?",
+  "answer": "Curling",
+  "options": [
+   "Curling",
+   "Ishockey",
+   "Bandy",
+   "Skøyter"
+  ],
+  "source": "curling",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1304",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva bruker curlinglagene for å børste isen foran steinen?",
+  "answer": "Koster",
+  "options": [
+   "Koster",
+   "Spader",
+   "Hockeykøller",
+   "Skraper"
+  ],
+  "source": "curling",
+  "locator": "Utstyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1305",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles det runde målområdet i curling?",
+  "answer": "Huset",
+  "options": [
+   "Huset",
+   "Buret",
+   "Kjelen",
+   "Ringen"
+  ],
+  "source": "curling",
+  "locator": "Bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1306",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange spillere har et vanlig curlinglag på isen, utenom mixed double?",
+  "answer": "Fire",
+  "options": [
+   "Fire",
+   "To",
+   "Fem",
+   "Seks"
+  ],
+  "source": "curling",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1307",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket lag får poeng når en curlingomgang avsluttes?",
+  "answer": "Laget med steinen nærmest midten",
+  "options": [
+   "Laget med steinen nærmest midten",
+   "Laget med flest steiner totalt",
+   "Laget som startet omgangen",
+   "Laget med tyngste stein"
+  ],
+  "source": "curling",
+  "locator": "Poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1308",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken bergart er curlingsteiner laget av?",
+  "answer": "Granitt",
+  "options": [
+   "Granitt",
+   "Sandstein",
+   "Skifer",
+   "Kalkstein"
+  ],
+  "source": "curling",
+  "locator": "Utstyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1309",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva kalles lagkapteinen i curling?",
+  "answer": "Skip",
+  "options": [
+   "Skip",
+   "Libero",
+   "Point guard",
+   "Quarterback"
+  ],
+  "source": "curling",
+  "locator": "Spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1310",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange steiner setter hvert lag i én vanlig curlingomgang?",
+  "answer": "Åtte",
+  "options": [
+   "Åtte",
+   "Fire",
+   "Seks",
+   "Ti"
+  ],
+  "source": "curling",
+  "locator": "Spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1311",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva kalles steiner som ligger foran målområdet og beskytter andre steiner?",
+  "answer": "Guard-steiner",
+  "options": [
+   "Guard-steiner",
+   "Målsteiner",
+   "Finalesteiner",
+   "Startsteiner"
+  ],
+  "source": "curling",
+  "locator": "Spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1312",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hva er diameteren på huset i curling, ifølge leksikonet?",
+  "answer": "3,66 meter",
+  "options": [
+   "3,66 meter",
+   "2,44 meter",
+   "4,88 meter",
+   "6,40 meter"
+  ],
+  "source": "curling",
+  "locator": "Bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1313",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble det internasjonale curlingforbundet stiftet?",
+  "answer": "1966",
+  "options": [
+   "1966",
+   "1946",
+   "1986",
+   "1996"
+  ],
+  "source": "curling",
+  "locator": "Organisering og konkurranser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1314",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble det første VM i mixed double i curling arrangert?",
+  "answer": "2008",
+  "options": [
+   "2008",
+   "1998",
+   "2014",
+   "2022"
+  ],
+  "source": "curling",
+  "locator": "Organisering og konkurranser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1315",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken av disse øvelsene er et turnapparat?",
+  "answer": "Bøylehest",
+  "options": [
+   "Bøylehest",
+   "Kulespill",
+   "Høydehopp",
+   "Spydkast"
+  ],
+  "source": "gymnastics",
+  "locator": "Konkurransegrener",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1316",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva henger turneren i når øvelsen ringer utføres?",
+  "answer": "To fritthengende ringer",
+  "options": [
+   "To fritthengende ringer",
+   "En bom",
+   "En stige",
+   "En bøyle"
+  ],
+  "source": "gymnastics",
+  "locator": "Apparater, turn menn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1317",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken idrett konkurrerer kvinner på bom?",
+  "answer": "Turn",
+  "options": [
+   "Turn",
+   "Roing",
+   "Curling",
+   "Sykling"
+  ],
+  "source": "gymnastics",
+  "locator": "Konkurransegrener",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1318",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket apparat har to parallelle stenger i samme høyde i herreturn?",
+  "answer": "Skranke",
+  "options": [
+   "Skranke",
+   "Svingstang",
+   "Bøylehest",
+   "Bom"
+  ],
+  "source": "gymnastics",
+  "locator": "Apparater, turn menn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1319",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles turnkonkurransen der resultatene fra alle apparatene legges sammen?",
+  "answer": "Mangekamp",
+  "options": [
+   "Mangekamp",
+   "Stafett",
+   "Slalåm",
+   "Utslagskamp"
+  ],
+  "source": "gymnastics",
+  "locator": "Konkurransegrener",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1320",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange apparater inngår i vanlig individuell mangekamp for menn i turn?",
+  "answer": "Seks",
+  "options": [
+   "Seks",
+   "Fire",
+   "Åtte",
+   "Ti"
+  ],
+  "source": "gymnastics",
+  "locator": "Konkurransegrener",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1321",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva skiller kvinners skranke fra menns skranke i høyden på stengene?",
+  "answer": "Stengene har ulik høyde",
+  "options": [
+   "Stengene har ulik høyde",
+   "Stengene ligger på bakken",
+   "Begge stengene er vertikale",
+   "Stengene har samme høyde"
+  ],
+  "source": "gymnastics",
+  "locator": "Apparater, turn kvinner",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1322",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor stort er gulvet til frittstående turn?",
+  "answer": "12 × 12 meter",
+  "options": [
+   "12 × 12 meter",
+   "6 × 6 meter",
+   "18 × 18 meter",
+   "20 × 20 meter"
+  ],
+  "source": "gymnastics",
+  "locator": "Apparater",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1323",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble det internasjonale turnforbundet FIG stiftet?",
+  "answer": "1881",
+  "options": [
+   "1881",
+   "1896",
+   "1903",
+   "1928"
+  ],
+  "source": "gymnastics",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1324",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilken tysker regnes som skaperen av moderne turn?",
+  "answer": "Friedrich Ludwig Jahn",
+  "options": [
+   "Friedrich Ludwig Jahn",
+   "Carl Diem",
+   "Pierre de Coubertin",
+   "Jesse Owens"
+  ],
+  "source": "gymnastics",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1325",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles en konkurransebåt i roing med én roer?",
+  "answer": "Singlesculler",
+  "options": [
+   "Singlesculler",
+   "Åtter",
+   "Dobbeltfirer",
+   "Toer"
+  ],
+  "source": "rowing",
+  "locator": "Båttyper, tabell",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1326",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange roere har en åtter?",
+  "answer": "Åtte",
+  "options": [
+   "Åtte",
+   "Fire",
+   "Seks",
+   "Ti"
+  ],
+  "source": "rowing",
+  "locator": "Båttyper, tabell",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1327",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva er hovedoppgaven til en styrmann i en robåt?",
+  "answer": "Å styre båten",
+  "options": [
+   "Å styre båten",
+   "Å reparere årene",
+   "Å dømme løpet",
+   "Å holde målflagget"
+  ],
+  "source": "rowing",
+  "locator": "Rotakt og ror",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1328",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett konkurreres det i med scullerbåter på vann?",
+  "answer": "Roing",
+  "options": [
+   "Roing",
+   "Svømming",
+   "Seiling",
+   "Surfing"
+  ],
+  "source": "rowing",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1329",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva er standarddistansen i ordinær konkurranserowing?",
+  "answer": "2000 meter",
+  "options": [
+   "2000 meter",
+   "100 meter",
+   "500 meter",
+   "10 000 meter"
+  ],
+  "source": "rowing",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1330",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva er minstevekten på en singlesculler ifølge leksikonets båttabell?",
+  "answer": "14 kilo",
+  "options": [
+   "14 kilo",
+   "27 kilo",
+   "52 kilo",
+   "96 kilo"
+  ],
+  "source": "rowing",
+  "locator": "Båttyper, tabell",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1331",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hva kalles roeren som vanligvis bestemmer takten for resten av laget?",
+  "answer": "Stroke",
+  "options": [
+   "Stroke",
+   "Skip",
+   "Libero",
+   "Cox"
+  ],
+  "source": "rowing",
+  "locator": "Båttyper, rotakt og ror",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1332",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble roing olympisk konkurranseidrett for kvinner?",
+  "answer": "1976",
+  "options": [
+   "1976",
+   "1900",
+   "1936",
+   "1988"
+  ],
+  "source": "rowing",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1333",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilken by ble Norges første roklubb stiftet i 1877?",
+  "answer": "Fredrikstad",
+  "options": [
+   "Fredrikstad",
+   "Bergen",
+   "Tromsø",
+   "Trondheim"
+  ],
+  "source": "rowing",
+  "locator": "Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1334",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket materiale gir øremuslingen sin bøyelige form?",
+  "answer": "Brusk",
+  "options": [
+   "Brusk",
+   "Emalje",
+   "Keratin",
+   "Fett"
+  ],
+  "source": "ears",
+  "locator": "Det ytre øret",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1335",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter hinnen som vibrerer når lyd kommer inn i øregangen?",
+  "answer": "Trommehinnen",
+  "options": [
+   "Trommehinnen",
+   "Netthinnen",
+   "Bukhulen",
+   "Hjerteposen"
+  ],
+  "source": "ears",
+  "locator": "Mellomøret",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1336",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvor mange små øreknokler finnes i hvert mellomøre?",
+  "answer": "Tre",
+  "options": [
+   "Tre",
+   "To",
+   "Fire",
+   "Fem"
+  ],
+  "source": "ears",
+  "locator": "Mellomøret",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1337",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva heter de tre øreknoklene på norsk?",
+  "answer": "Hammeren, ambolten og stigbøylen",
+  "options": [
+   "Hammeren, ambolten og stigbøylen",
+   "Radius, ulna og humerus",
+   "Korsbein, halebein og ribbein",
+   "Skulderblad, kragebein og brystbein"
+  ],
+  "source": "ears",
+  "locator": "Mellomøret",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1338",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kan åpne øretrompeten og bidra til å utjevne trykk i mellomøret?",
+  "answer": "Svelging",
+  "options": [
+   "Svelging",
+   "Blinking",
+   "Hikke",
+   "Knytting av hendene"
+  ],
+  "source": "ears",
+  "locator": "Mellomøret",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1339",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilket bein i hodeskallen inneholder mesteparten av øret?",
+  "answer": "Tinningbeinet",
+  "options": [
+   "Tinningbeinet",
+   "Nesebeinet",
+   "Underkjeven",
+   "Kinnbeinet"
+  ],
+  "source": "ears",
+  "locator": "Det ytre øret",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1340",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilket sanseorgan hjelper oss med å registrere hodets stilling og bevegelser?",
+  "answer": "Likevektsorganet i øret",
+  "options": [
+   "Likevektsorganet i øret",
+   "Netthinnen",
+   "Tungen",
+   "Lukteslimhinnen"
+  ],
+  "source": "ears",
+  "locator": "Forgården",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1341",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvor mange plan ligger ørets bueganger i?",
+  "answer": "Tre",
+  "options": [
+   "Tre",
+   "Ett",
+   "To",
+   "Fem"
+  ],
+  "source": "ears",
+  "locator": "Forgården",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1342",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva er det latinske navnet på stigbøylen?",
+  "answer": "Stapes",
+  "options": [
+   "Stapes",
+   "Incus",
+   "Malleus",
+   "Femur"
+  ],
+  "source": "ears",
+  "locator": "Mellomøret",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1343",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles de små krystallkornene som påvirker sansecellene i forgården?",
+  "answer": "Otolitter",
+  "options": [
+   "Otolitter",
+   "Alveoler",
+   "Ribosomer",
+   "Nevroner"
+  ],
+  "source": "ears",
+  "locator": "Forgården",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1344",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles vann i gassform?",
+  "answer": "Vanndamp",
+  "options": [
+   "Vanndamp",
+   "Is",
+   "Snø",
+   "Hagl"
+  ],
+  "source": "water",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1345",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles vann i fast form?",
+  "answer": "Is",
+  "options": [
+   "Is",
+   "Damp",
+   "Tåke",
+   "Regn"
+  ],
+  "source": "water",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1346",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva er vannets kjemiske formel?",
+  "answer": "H₂O",
+  "options": [
+   "H₂O",
+   "CO₂",
+   "NaCl",
+   "O₂"
+  ],
+  "source": "water",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1347",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvor mange atomer består ett vannmolekyl av?",
+  "answer": "Tre",
+  "options": [
+   "Tre",
+   "To",
+   "Fire",
+   "Fem"
+  ],
+  "source": "water",
+  "locator": "Vassmolekylet og eigenskapar til vatn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1348",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles prosessen der vanndamp blir til flytende vann ved avkjøling?",
+  "answer": "Kondensering",
+  "options": [
+   "Kondensering",
+   "Fordamping",
+   "Smelting",
+   "Sublimering"
+  ],
+  "source": "water",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1349",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilket av disse stoffene har høyest tetthet: flytende vann eller vanlig is?",
+  "answer": "Flytende vann",
+  "options": [
+   "Flytende vann",
+   "Vanlig is",
+   "De har alltid lik tetthet",
+   "Ingen av dem har tetthet"
+  ],
+  "source": "water",
+  "locator": "Strukturen til flytande vatn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1350",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det latinske ordet for vann?",
+  "answer": "Aqua",
+  "options": [
+   "Aqua",
+   "Ignis",
+   "Terra",
+   "Aer"
+  ],
+  "source": "water",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1351",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken type binding mellom vannmolekyler bidrar til vannets høye overflatespenning?",
+  "answer": "Hydrogenbinding",
+  "options": [
+   "Hydrogenbinding",
+   "Ionebinding",
+   "Metallbinding",
+   "Disulfidbinding"
+  ],
+  "source": "water",
+  "locator": "Vassmolekylet og eigenskapar til vatn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1352",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles blandingen av is og fibre som gjør isen sterkere?",
+  "answer": "Pykrete",
+  "options": [
+   "Pykrete",
+   "Betong",
+   "Asfalt",
+   "Gelatin"
+  ],
+  "source": "water",
+  "locator": "Strukturen til snøfnugg",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1353",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken australsk fugl er kjent under navnet undulat?",
+  "answer": "En papegøyefugl",
+  "options": [
+   "En papegøyefugl",
+   "En pingvin",
+   "En måke",
+   "En struts"
+  ],
+  "source": "oceania",
+  "locator": "Klima og dyreliv",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
+ },
+ {
+  "id": "1354",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er et annet navn på den newzealandske fuglen kakapo?",
+  "answer": "Uglepapegøye",
+  "options": [
+   "Uglepapegøye",
+   "Kongeørn",
+   "Havhest",
+   "Keiserpingvin"
+  ],
+  "source": "oceania",
+  "locator": "Klima og dyreliv",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 8
  }
 ];

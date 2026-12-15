@@ -622,5 +622,131 @@ export const sources = {
     "url": "https://snl.no/golf_-_idrett",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "lutefisk": {
+    "apa": "Høberg, E. N. (2025, 3. oktober). lutefisk. I Store norske leksikon.",
+    "url": "https://snl.no/lutefisk",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "ribbe": {
+    "apa": "Høberg, E. N. (2026, 19. november). ribbe. I Store norske leksikon.",
+    "url": "https://snl.no/ribbe",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "christmasDay": {
+    "apa": "Stovner, I. L., & Dybdahl, A. (2024, 26. november). første juledag. I Store norske leksikon.",
+    "url": "https://snl.no/f%C3%B8rste_juledag",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "namerica": {
+    "apa": "Nord-Amerika. (2026, 21. juli). I Store norske leksikon.",
+    "url": "https://snl.no/Nord-Amerika",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "oceania": {
+    "apa": "Thuesen, N. P. (2026, 8. oktober). Oseania. I Store norske leksikon.",
+    "url": "https://snl.no/Oseania",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "antarctica": {
+    "apa": "Njåstad, B. (2026, 29. august). Antarktis. I Store norske leksikon.",
+    "url": "https://snl.no/Antarktis",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "heyerdahl": {
+    "apa": "Håland, G. (2025, 23. juli). Thor Heyerdahl. I Store norske leksikon.",
+    "url": "https://snl.no/Thor_Heyerdahl",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "shakespeare": {
+    "apa": "Myklebost, S.-A., & Smidt, K. (2026, 18. mai). William Shakespeare. I Store norske leksikon.",
+    "url": "https://snl.no/William_Shakespeare",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "lindgren": {
+    "apa": "Bjorvand, A.-M. (2026, 17. september). Astrid Lindgren. I Store norske leksikon.",
+    "url": "https://snl.no/Astrid_Lindgren",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "fairytales": {
+    "apa": "Beyer, E. (2024, 10. mai). Asbjørnsen og Moe. I Store norske leksikon.",
+    "url": "https://snl.no/Asbj%C3%B8rnsen_og_Moe",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "rome": {
+    "apa": "Iddeng, J. W., Steen, T., & Tvedt, K. A. (2025, 10. september). Romerriket. I Store norske leksikon.",
+    "url": "https://snl.no/Romerriket",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "aha": {
+    "apa": "Barstein, B. M. B. B., Bergan, J. V., & Paus, M. (2025, 4. juni). a-ha. I Store norske leksikon.",
+    "url": "https://snl.no/a-ha",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "queen": {
+    "apa": "Bergan, J. V. (2026, 29. juni). Queen. I Store norske leksikon.",
+    "url": "https://snl.no/Queen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "jackson": {
+    "apa": "Holen, Ø., & Bergan, J. V. (2026, 29. juni). Michael Jackson. I Store norske leksikon.",
+    "url": "https://snl.no/Michael_Jackson",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "elton": {
+    "apa": "Bergan, J. V., & Hansen, K. A. (2026, 6. juli). Elton John. I Store norske leksikon.",
+    "url": "https://snl.no/Elton_John",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "flaaklypa": {
+    "apa": "Jansen, I. A. (2026, 20. november). Flåklypa Grand Prix. I Store norske leksikon.",
+    "url": "https://snl.no/Fl%C3%A5klypa_Grand_Prix",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "curling": {
+    "apa": "Bryhn, R. (2026, 18. mai). curling. I Store norske leksikon.",
+    "url": "https://snl.no/curling",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "gymnastics": {
+    "apa": "Bryhn, R., & Cederstrøm, J. M. (2026, 30. oktober). turn. I Store norske leksikon.",
+    "url": "https://snl.no/turn",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "rowing": {
+    "apa": "Bryhn, R. (2026, 17. november). roing. I Store norske leksikon.",
+    "url": "https://snl.no/roing",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "ears": {
+    "apa": "Holck, P. (2025, 17. februar). ørene. I Store medisinske leksikon.",
+    "url": "https://sml.snl.no/%C3%B8rene",
+    "italic": "Store medisinske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "water": {
+    "apa": "Pedersen, B., Kaland, T., & Egeland, E. S. (2026, 12. februar). vatn. I Store norske leksikon.",
+    "url": "https://snl.no/vatn",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };

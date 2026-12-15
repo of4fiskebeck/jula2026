@@ -1,67 +1,67 @@
 {
   "target": 1200,
-  "verified": 1081,
+  "verified": 1211,
   "legacyPending": 144,
   "byCategory": [
     [
-      43,
-      45,
-      44,
-      49
-    ],
-    [
-      36,
-      45,
-      47,
-      50
-    ],
-    [
-      37,
-      47,
+      50,
+      50,
       50,
       50
     ],
     [
-      35,
-      45,
-      49,
+      50,
+      50,
+      50,
       50
     ],
     [
-      36,
-      46,
-      44,
-      43
+      50,
+      50,
+      50,
+      50
     ],
     [
-      44,
-      39,
-      46,
+      50,
+      50,
+      50,
+      50
+    ],
+    [
+      50,
+      50,
+      50,
+      50
+    ],
+    [
+      50,
+      50,
+      50,
       50
     ]
   ],
-  "sourceCount": 104,
+  "sourceCount": 125,
   "reviewDate": "2026-12-15",
   "note": "Target 200 per category, 50 per level. Excess highest-level questions retained as reserve with stable IDs. Difficulty judgement not calibrated. Prior batches not independently reverified.",
-  "remaining": 130,
-  "activeBank": 1070,
+  "remaining": 0,
+  "activeBank": 1200,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
-    "added": 118,
+    "added": 130,
     "reserved": 0,
-    "metadataCheckedSources": 18,
+    "metadataCheckedSources": 21,
     "reviewDate": "2026-12-15",
-    "scope": "Batch 7: new questions written from inspected source passages and article metadata. No full independent answer or distractor audit."
+    "scope": "New questions based on inspected source passages and article metadata. Full re-audit of previous questions and reference formatting remains outstanding."
   },
   "perCategory": 200,
   "perDifficulty": 50,
   "reserve": 11,
   "structuralReview": {
     "date": "2026-12-15",
-    "questions": 1081,
-    "sources": 104,
+    "questions": 1211,
+    "sources": 125,
     "issues": [],
-    "note": "Structural review only, not full factual or APA 7 audit."
+    "note": "Structural review, not full factual or APA 7 audit."
   },
   "fullIndividualReviewComplete": false
 }

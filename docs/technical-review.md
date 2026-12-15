@@ -17,3 +17,7 @@
 - 1081 registrerte spørsmål kontrollert strukturelt. 130 aktive spørsmål mangler før mål. Kontroll av 18 kildeoppføringer og nye spørsmål, ikke alle gamle fasiter.
 - Rettet mulig visning av gamle resultatdata ved kontobytte. Forespørsler kontrollerer UID og sesjonsgenerasjon.
 - Full emulator-/mobiltest og uavhengig fagrevisjon gjenstår.
+
+## Fullført bankkvote
+- 1200 aktive, 11 reserve; strukturell kontroll av alle 1211 registrerte spørsmål, 125 kildeoppføringer.
+- Innholds- og referansegjennomgang av nye spørsmål mot åpnet kildegrunnlag. Ikke uavhengig fullrevisjon av alle tidligere fasiter.

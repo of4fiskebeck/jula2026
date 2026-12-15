@@ -5,3 +5,5 @@ test('all six categories contain all four difficulty levels',()=>{for(let c=0;c<
 test('random selection respects the remaining difficulty pool',()=>{const p=playableQuestions.filter(q=>q.category===0);for(const v of [0,.3,.6,.99])assert.ok(p.includes(pickBalanced(p,()=>v)));assert.equal(pickBalanced([],()=>0),undefined)});
 
 test('active bank caps each category and difficulty at 50 without discarding reserve IDs',()=>{for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.ok(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length<=50);assert.ok(verifiedQuestions.filter(q=>q.reserve).every(q=>!playableQuestions.includes(q)));});
+
+test('exactly 1200 active questions, 50 per category and difficulty',()=>{assert.equal(playableQuestions.length,1200);for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.equal(playableQuestions.filter(q=>q.category===c&&q.difficulty===d).length,50)});

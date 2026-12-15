@@ -62,3 +62,6 @@ Se `docs/technical-review.md` for utførte kontroller og gjenværende produksjon
 
 ## Spørsmålsbank – revisjon 7
 118 nye spørsmål, 1070 aktive av 1200. 18 kildeoppføringer gjennomgått, inkludert eksisterende Sør-Amerika-kilde. Full individuell APA 7-, fakta- og distraktorrevisjon er ikke ferdig. Kontobytte nullstiller resultatoversikten og forsinkede resultatforespørsler forkastes.
+
+## Spørsmålsbank – revisjon 8
+1200 aktive spørsmål: 200 i hver kategori, 50 på hvert nivå. 11 reservespørsmål og 144 eldre spørsmål holdes utenfor aktive trekk. Full individuell fasit- og APA 7-revisjon er fortsatt ikke ferdig. Kildeplasseringer er angitt som avsnitt eller tabell, ikke konstruerte sidetall.
