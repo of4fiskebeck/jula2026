@@ -404,5 +404,65 @@ export const sources = {
     "url": "https://movies.disney.com/dumbo",
     "italic": "Dumbo",
     "metadataChecked": "2026-12-15"
+  },
+  "julebord": {
+    "apa": "Stovner, I. L. (2026, 17. juni). julebord. I Store norske leksikon.",
+    "url": "https://snl.no/julebord",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "julestri": {
+    "apa": "Klepp, I. G. (2025, 1. april). julestri. I Store norske leksikon.",
+    "url": "https://snl.no/julestri",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "julenatt": {
+    "apa": "Stovner, I. L. (2022, 15. desember). julenatt. I Store norske leksikon.",
+    "url": "https://snl.no/julenatt",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "langrenn": {
+    "apa": "Sundby, J. (2025, 29. september). langrenn. I Store norske leksikon.",
+    "url": "https://snl.no/langrenn",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "alpint": {
+    "apa": "Bryhn, R., & Jørgensen, H. J. (2026, 29. september). alpint. I Store norske leksikon.",
+    "url": "https://snl.no/alpint",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "samerica": {
+    "apa": "Thuesen, N. P. (2026, 23. august). Sør-Amerika. I Store norske leksikon.",
+    "url": "https://snl.no/S%C3%B8r-Amerika",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "hist1815": {
+    "apa": "Mardal, M. A., & Dørum, K. (2026, 15. september). Norges historie fra 1815 til 1905. I Store norske leksikon.",
+    "url": "https://snl.no/Norges_historie_fra_1815_til_1905",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "storting": {
+    "apa": "Berg, O. T., & Gisle, J. (2025, 4. september). Stortinget. I Store norske leksikon.",
+    "url": "https://snl.no/Stortinget",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "beatles": {
+    "apa": "Bergan, J. V., & Forsgren, A. (2025, 16. september). The Beatles. I Store norske leksikon.",
+    "url": "https://snl.no/The_Beatles",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "lungs": {
+    "apa": "Holck, P. (2025, 4. juli). lungene. I Store medisinske leksikon.",
+    "url": "https://sml.snl.no/lungene",
+    "italic": "Store medisinske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };

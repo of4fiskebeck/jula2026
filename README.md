@@ -52,3 +52,6 @@ Ny tur: +1 med bekreftelse. Tilfeldig kategoritrekk med animasjon. Riktig: +2 (b
 
 ## Vanskelighetsgrad, pause og resultatoversikt
 Begge spillmodusene lar verten velge blandet eller ett av fire nivåer ved oppstart. Valgt nivå beholdes under hele spillet; ved oppbrukt nivå gjenbrukes spørsmål fra samme nivå. Pause kan aktiveres under flytting, kategoritrekk eller spørsmål, men ikke i den aktive angreperioden/tilbakemeldingen. Verten styrer felles pause. Lokal pause bevares i lagret spill. Nye lokale spill lagrer antall riktige/gale og beste rekke; gamle kamper uten statistikk får ikke oppdiktede verdier. Julemesterskapet er en privat oversikt basert på kampene lagret under egen konto (1. desember 2026–6. januar 2027), ikke en global resultattavle. Samme normaliserte navn slås sammen; spill med identiske navn kan derfor ikke skilles. Personstatistikken bruker samme navnegrunnlag. Firebase-reglene må publiseres sammen med hosting. Test på faktiske mobiler og emulator gjenstår.
+
+## Spørsmålsbank – revisjon 5
+61 nye spørsmål med 10 kildeoppføringer, 928 aktive. Kildetekst og bibliografiske opplysninger kontrollert for nye spørsmål. Full individuell revisjon av eldre fasiter gjenstår.

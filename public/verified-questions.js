@@ -14423,5 +14423,1042 @@ export const verifiedQuestions = [
   "locator": "Hjertets oppbygning",
   "reviewed": "2026-12-15",
   "reviewBatch": 4
+ },
+ {
+  "id": "1022",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken frukt ble tradisjonelt lagt i munnen på grisehodet på julebordet?",
+  "answer": "Eple",
+  "options": [
+   "Eple",
+   "Pære",
+   "Appelsin",
+   "Plomme"
+  ],
+  "source": "julebord",
+  "locator": "Maten",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1023",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilke serveringssteder tilbød egne julemenyer da moderne julebord vokste frem?",
+  "answer": "Turisthoteller og restauranter",
+  "options": [
+   "Turisthoteller og restauranter",
+   "Skoler og biblioteker",
+   "Kirker og museer",
+   "Postkontorer og banker"
+  ],
+  "source": "julebord",
+  "locator": "En moderne førjulstradisjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1024",
+  "category": 0,
+  "difficulty": 2,
+  "question": "På hvilket tiår ble julebord betegnelsen for en buffet med varme og kalde juleretter?",
+  "answer": "1960-tallet",
+  "options": [
+   "1960-tallet",
+   "1920-tallet",
+   "1980-tallet",
+   "2000-tallet"
+  ],
+  "source": "julebord",
+  "locator": "En moderne førjulstradisjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1025",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva betyr ordet julestri?",
+  "answer": "Strev med juleforberedelser",
+  "options": [
+   "Strev med juleforberedelser",
+   "En julelek",
+   "En juledans",
+   "En julesang"
+  ],
+  "source": "julestri",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1026",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken av disse kakene formes ofte som et kremmerhus?",
+  "answer": "Krumkake",
+  "options": [
+   "Krumkake",
+   "Goro",
+   "Smultring",
+   "Sandkake"
+  ],
+  "source": "julestri",
+  "locator": "Baking og matlaging",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1027",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilke to typer brød dominerte julebaksten før midten av 1800-tallet?",
+  "answer": "Lefse og flatbrød",
+  "options": [
+   "Lefse og flatbrød",
+   "Baguette og brioche",
+   "Rundstykker og loff",
+   "Ciabatta og focaccia"
+  ],
+  "source": "julestri",
+  "locator": "Baking og matlaging",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1028",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva betyr det norrøne ordet strið i sammenhengen julestri?",
+  "answer": "Innsats eller strev",
+  "options": [
+   "Innsats eller strev",
+   "Høytid eller fest",
+   "Vinter eller snø",
+   "Sang eller musikk"
+  ],
+  "source": "julestri",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1029",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket symbol ble i eldre norsk folketro tegnet over dørene før julenatten?",
+  "answer": "Et kors",
+  "options": [
+   "Et kors",
+   "En sirkel",
+   "En spiral",
+   "En firkant"
+  ],
+  "source": "julenatt",
+  "locator": "Beskyttelse mot onde makter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1030",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva var det vanlig å sove på i stuen julenatten i eldre norsk tradisjon?",
+  "answer": "Halm",
+  "options": [
+   "Halm",
+   "Reinskinn",
+   "Bjørkebark",
+   "Granbar"
+  ],
+  "source": "julenatt",
+  "locator": "Julevake",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1031",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva kaltes kirkens våkenatt før store kristne høytider?",
+  "answer": "Vigilie",
+  "options": [
+   "Vigilie",
+   "Litani",
+   "Offertorium",
+   "Antifon"
+  ],
+  "source": "julenatt",
+  "locator": "Julevake",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1032",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilket treslag ble brukt til sopelimen kalt briskefut?",
+  "answer": "Einer",
+  "options": [
+   "Einer",
+   "Eik",
+   "Osp",
+   "Bøk"
+  ],
+  "source": "julenatt",
+  "locator": "Beskyttelse mot onde makter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1033",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket hav ligger vest for Sør-Amerika?",
+  "answer": "Stillehavet",
+  "options": [
+   "Stillehavet",
+   "Indiahavet",
+   "Atlanterhavet",
+   "Polhavet"
+  ],
+  "source": "samerica",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1034",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket land har størst areal i Sør-Amerika?",
+  "answer": "Brasil",
+  "options": [
+   "Brasil",
+   "Argentina",
+   "Chile",
+   "Peru"
+  ],
+  "source": "samerica",
+  "locator": "Stater og områder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1035",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter den lange fjellkjeden langs Sør-Amerikas vestside?",
+  "answer": "Andesfjellene",
+  "options": [
+   "Andesfjellene",
+   "Alpene",
+   "Himalaya",
+   "Rocky Mountains"
+  ],
+  "source": "samerica",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1036",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket sund skiller Sør-Amerika fra Antarktis?",
+  "answer": "Drakestredet",
+  "options": [
+   "Drakestredet",
+   "Beringstredet",
+   "Gibraltarstredet",
+   "Øresund"
+  ],
+  "source": "samerica",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1037",
+  "category": 1,
+  "difficulty": 1,
+  "question": "På grensen mellom hvilke land ligger Titicacasjøen?",
+  "answer": "Peru og Bolivia",
+  "options": [
+   "Peru og Bolivia",
+   "Brasil og Uruguay",
+   "Chile og Argentina",
+   "Colombia og Venezuela"
+  ],
+  "source": "samerica",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1038",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter Sør-Amerikas høyeste fjell?",
+  "answer": "Aconcagua",
+  "options": [
+   "Aconcagua",
+   "Chimborazo",
+   "Cotopaxi",
+   "Huascarán"
+  ],
+  "source": "samerica",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1039",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket land ligger Angelfossen i?",
+  "answer": "Venezuela",
+  "options": [
+   "Venezuela",
+   "Peru",
+   "Brasil",
+   "Ecuador"
+  ],
+  "source": "samerica",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1040",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilke tre land deler våtmarksområdet Pantanal?",
+  "answer": "Brasil, Paraguay og Bolivia",
+  "options": [
+   "Brasil, Paraguay og Bolivia",
+   "Chile, Peru og Ecuador",
+   "Argentina, Uruguay og Chile",
+   "Guyana, Surinam og Colombia"
+  ],
+  "source": "samerica",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1041",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter øygruppen ved Sør-Amerikas sørspiss?",
+  "answer": "Ildlandet",
+  "options": [
+   "Ildlandet",
+   "Galápagos",
+   "Azorene",
+   "Kanariøyene"
+  ],
+  "source": "samerica",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1042",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter det høyereliggende platåområdet lengst sør i Sør-Amerika?",
+  "answer": "Patagonia",
+  "options": [
+   "Patagonia",
+   "Tibet",
+   "Deccan",
+   "Anatolia"
+  ],
+  "source": "samerica",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1043",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket land kom prins Carl fra før han ble norsk konge i 1905?",
+  "answer": "Danmark",
+  "options": [
+   "Danmark",
+   "Sverige",
+   "Tyskland",
+   "Belgia"
+  ],
+  "source": "hist1815",
+  "locator": "Forhandlinger og folkeavstemminger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1044",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken svensk by ble det forhandlet om unionsoppløsningen i 1905?",
+  "answer": "Karlstad",
+  "options": [
+   "Karlstad",
+   "Göteborg",
+   "Malmö",
+   "Uppsala"
+  ],
+  "source": "hist1815",
+  "locator": "Forhandlinger og folkeavstemminger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1045",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken konge satt på den svenske og norske tronen før unionsoppløsningen?",
+  "answer": "Oscar II",
+  "options": [
+   "Oscar II",
+   "Karl XIV Johan",
+   "Oscar I",
+   "Gustav V"
+  ],
+  "source": "hist1815",
+  "locator": "Forhandlinger og folkeavstemminger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1046",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken dato ble folkeavstemningen om unionsoppløsningen avholdt?",
+  "answer": "13. august 1905",
+  "options": [
+   "13. august 1905",
+   "7. juni 1905",
+   "17. mai 1905",
+   "25. november 1905"
+  ],
+  "source": "hist1815",
+  "locator": "Forhandlinger og folkeavstemminger",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1047",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva heter den norske nasjonalforsamlingen?",
+  "answer": "Stortinget",
+  "options": [
+   "Stortinget",
+   "Folketinget",
+   "Riksdagen",
+   "Senatet"
+  ],
+  "source": "storting",
+  "locator": "Viktige hendelser i Stortingets historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1048",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år ble dagens stortingsbygning innviet?",
+  "answer": "1866",
+  "options": [
+   "1866",
+   "1814",
+   "1905",
+   "1913"
+  ],
+  "source": "storting",
+  "locator": "Viktige hendelser i Stortingets historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1049",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem var den første kvinnen som møtte på Stortinget?",
+  "answer": "Anna Rogstad",
+  "options": [
+   "Anna Rogstad",
+   "Gina Krog",
+   "Camilla Collett",
+   "Fredrikke Marie Qvam"
+  ],
+  "source": "storting",
+  "locator": "Viktige hendelser i Stortingets historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1050",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år fikk menn alminnelig stemmerett ved stortingsvalg?",
+  "answer": "1898",
+  "options": [
+   "1898",
+   "1814",
+   "1913",
+   "1945"
+  ],
+  "source": "storting",
+  "locator": "Viktige hendelser i Stortingets historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1051",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilket år ble de årlige stortingene vedtatt?",
+  "answer": "1869",
+  "options": [
+   "1869",
+   "1819",
+   "1919",
+   "1849"
+  ],
+  "source": "storting",
+  "locator": "Viktige hendelser i Stortingets historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1052",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvor mange stortingsrepresentanter ble det etter utvidelsen i 1919?",
+  "answer": "150",
+  "options": [
+   "150",
+   "100",
+   "169",
+   "200"
+  ],
+  "source": "storting",
+  "locator": "Viktige hendelser i Stortingets historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1053",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken gruppe hadde John Lennon og Paul McCartney som medlemmer?",
+  "answer": "The Beatles",
+  "options": [
+   "The Beatles",
+   "The Rolling Stones",
+   "Queen",
+   "ABBA"
+  ],
+  "source": "beatles",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1054",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem spilte trommer i The Beatles fra platedebuten?",
+  "answer": "Ringo Starr",
+  "options": [
+   "Ringo Starr",
+   "Mick Jagger",
+   "David Bowie",
+   "Elton John"
+  ],
+  "source": "beatles",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1055",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket band ga ut Hey Jude i 1968?",
+  "answer": "The Beatles",
+  "options": [
+   "The Beatles",
+   "Pink Floyd",
+   "The Kinks",
+   "The Who"
+  ],
+  "source": "beatles",
+  "locator": "Singler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1056",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva het debutsingelen til The Beatles fra 1962?",
+  "answer": "Love Me Do",
+  "options": [
+   "Love Me Do",
+   "Help!",
+   "Hey Jude",
+   "Let It Be"
+  ],
+  "source": "beatles",
+  "locator": "De første årene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1057",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket instrument spilte Paul McCartney i The Beatles ved platedebuten?",
+  "answer": "Bass",
+  "options": [
+   "Bass",
+   "Trommer",
+   "Saksofon",
+   "Fiolin"
+  ],
+  "source": "beatles",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1058",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket Beatles-album fra 1969 er oppkalt etter en gate i London?",
+  "answer": "Abbey Road",
+  "options": [
+   "Abbey Road",
+   "Rubber Soul",
+   "Revolver",
+   "Let It Be"
+  ],
+  "source": "beatles",
+  "locator": "Britiske originalalbum",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1059",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva ble den voldsomme populariteten til The Beatles kalt?",
+  "answer": "Beatlemania",
+  "options": [
+   "Beatlemania",
+   "Discomania",
+   "Rockabilly",
+   "Britpop"
+  ],
+  "source": "beatles",
+  "locator": "Popularitet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1060",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem var manager for The Beatles under gjennombruddet?",
+  "answer": "Brian Epstein",
+  "options": [
+   "Brian Epstein",
+   "George Martin",
+   "Phil Spector",
+   "Andrew Loog Oldham"
+  ],
+  "source": "beatles",
+  "locator": "Popularitet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1061",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem ble ofte omtalt som den femte Beatle på grunn av arbeidet som produsent?",
+  "answer": "George Martin",
+  "options": [
+   "George Martin",
+   "Pete Best",
+   "Eric Clapton",
+   "Billy Preston"
+  ],
+  "source": "beatles",
+  "locator": "Musikalsk utvikling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1062",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hva het bassisten som forlot bandet i 1961?",
+  "answer": "Stuart Sutcliffe",
+  "options": [
+   "Stuart Sutcliffe",
+   "Pete Best",
+   "Brian Epstein",
+   "Neil Aspinall"
+  ],
+  "source": "beatles",
+  "locator": "De første årene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1063",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvem laget plateomslaget til Revolver fra 1966?",
+  "answer": "Klaus Voormann",
+  "options": [
+   "Klaus Voormann",
+   "Peter Blake",
+   "Andy Warhol",
+   "Richard Hamilton"
+  ],
+  "source": "beatles",
+  "locator": "Musikalsk utvikling",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1064",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva heter langrennsøvelsen der lagmedlemmene går hver sin etappe?",
+  "answer": "Stafett",
+  "options": [
+   "Stafett",
+   "Utfor",
+   "Slalåm",
+   "Kombinert hopp"
+  ],
+  "source": "langrenn",
+  "locator": "Øvelser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1065",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange etapper bestod herrestafetten av da den ble innført i ski-VM i 1933?",
+  "answer": "Fire",
+  "options": [
+   "Fire",
+   "To",
+   "Tre",
+   "Fem"
+  ],
+  "source": "langrenn",
+  "locator": "Øvelser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1066",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilket år ble sprint første gang arrangert som VM-øvelse i langrenn?",
+  "answer": "2001",
+  "options": [
+   "2001",
+   "1991",
+   "2011",
+   "1981"
+  ],
+  "source": "langrenn",
+  "locator": "Øvelser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1067",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken skiløper ble den siste verdensmesteren på treski i 1974?",
+  "answer": "Magne Myrmo",
+  "options": [
+   "Magne Myrmo",
+   "Oddvar Brå",
+   "Thomas Wassberg",
+   "Gunde Svan"
+  ],
+  "source": "langrenn",
+  "locator": "Utstyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1068",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilket treslag ble særlig brukt til langrennsski i Finland før andre verdenskrig?",
+  "answer": "Bjørk",
+  "options": [
+   "Bjørk",
+   "Eik",
+   "Bøk",
+   "Ask"
+  ],
+  "source": "langrenn",
+  "locator": "Utstyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1069",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år kom stafett på VM-programmet i langrenn?",
+  "answer": "1933",
+  "options": [
+   "1933",
+   "1923",
+   "1943",
+   "1953"
+  ],
+  "source": "langrenn",
+  "locator": "Øvelser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1070",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken av disse er en gren i alpint?",
+  "answer": "Storslalåm",
+  "options": [
+   "Storslalåm",
+   "Langrenn",
+   "Skihopp",
+   "Skøyter"
+  ],
+  "source": "alpint",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1071",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange konkurranseomganger kjøres normalt i alpine teknikkøvelser?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Én",
+   "Tre",
+   "Fire"
+  ],
+  "source": "alpint",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1072",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilket tiår kom alpint på OL-programmet?",
+  "answer": "1930-tallet",
+  "options": [
+   "1930-tallet",
+   "1920-tallet",
+   "1950-tallet",
+   "1970-tallet"
+  ],
+  "source": "alpint",
+  "locator": "Konkurranser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1073",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilket år ble verdenscupen i alpint etablert?",
+  "answer": "1967",
+  "options": [
+   "1967",
+   "1957",
+   "1977",
+   "1987"
+  ],
+  "source": "alpint",
+  "locator": "Konkurranser",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1074",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvem regnes som opphavsmann til moderne alpin skiidrett?",
+  "answer": "Arnold Lunn",
+  "options": [
+   "Arnold Lunn",
+   "Sondre Nordheim",
+   "Fridtjof Nansen",
+   "Mathias Zdarsky"
+  ],
+  "source": "alpint",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1075",
+  "category": 4,
+  "difficulty": 3,
+  "question": "På hvilket sveitsisk sted innførte Arnold Lunn porter i slalåm i 1922?",
+  "answer": "Mürren",
+  "options": [
+   "Mürren",
+   "Davos",
+   "Zermatt",
+   "St. Moritz"
+  ],
+  "source": "alpint",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1076",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter muskelskilleveggen mellom brysthulen og bukhulen?",
+  "answer": "Mellomgulvet",
+  "options": [
+   "Mellomgulvet",
+   "Brystbeinet",
+   "Kragebeinet",
+   "Bukhinnen"
+  ],
+  "source": "lungs",
+  "locator": "Innledning og anatomi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1077",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles de små luftblærene i lungene?",
+  "answer": "Alveoler",
+  "options": [
+   "Alveoler",
+   "Nevroner",
+   "Nefroner",
+   "Trombocytter"
+  ],
+  "source": "lungs",
+  "locator": "Bronkialtreet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1078",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles de minste forgreningene av bronkiene?",
+  "answer": "Bronkioler",
+  "options": [
+   "Bronkioler",
+   "Kapillærer",
+   "Sener",
+   "Lymfeknuter"
+  ],
+  "source": "lungs",
+  "locator": "Bronkialtreet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1079",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva heter lungesekken på latin?",
+  "answer": "Pleura",
+  "options": [
+   "Pleura",
+   "Perikard",
+   "Peritoneum",
+   "Dura"
+  ],
+  "source": "lungs",
+  "locator": "Lungesekken",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1080",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Omtrent hvor mange alveoler inneholder lungene ifølge artikkelen?",
+  "answer": "300 millioner",
+  "options": [
+   "300 millioner",
+   "3 millioner",
+   "30 millioner",
+   "3 milliarder"
+  ],
+  "source": "lungs",
+  "locator": "Bronkialtreet – bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1081",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Omtrent hvor stort samlet areal har alveolene ifølge artikkelen?",
+  "answer": "80 kvadratmeter",
+  "options": [
+   "80 kvadratmeter",
+   "8 kvadratmeter",
+   "0,8 kvadratmeter",
+   "800 kvadratmeter"
+  ],
+  "source": "lungs",
+  "locator": "Bronkialtreet – bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
+ },
+ {
+  "id": "1082",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter stoffet som reduserer overflatespenningen i alveolene?",
+  "answer": "Surfaktant",
+  "options": [
+   "Surfaktant",
+   "Insulin",
+   "Adrenalin",
+   "Glykogen"
+  ],
+  "source": "lungs",
+  "locator": "Alveoleveggen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 5
  }
 ];
