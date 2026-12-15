@@ -24527,16 +24527,16 @@ export const verifiedQuestions = [
   "id": "1616",
   "category": 5,
   "difficulty": 0,
-  "question": "Utenfor hvilket land ligger Great Barrier Reef?",
-  "answer": "Australia",
+  "question": "Hva slags miljø er korallrev i havet særlig viktige som for mange arter?",
+  "answer": "Leveområder",
   "options": [
-   "Australia",
-   "Brasil",
-   "Japan",
-   "Sør-Afrika"
+   "Leveområder",
+   "Atmosfæriske luftlag",
+   "Ferskvannsmagasiner",
+   "Isbreer"
   ],
   "source": "coral",
-  "locator": "Tropiske korallrev",
+  "locator": "Innledningen, korallrevenes betydning for artsmangfold",
   "reviewed": "2026-12-15",
   "reviewBatch": 12
  },
