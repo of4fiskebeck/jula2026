@@ -1,0 +1,92 @@
+import {categories,questions} from './questions.js';
+import {validName} from './results.js';
+import {newRoom,mySeat,answerSeat,readSeat,role,joinRoom,reorder,startRoom,canChoose,chooseQuestion,mark,nextTurn,matchResult} from './multi-core.js';
+const icons=['🎄','🌍','📚','🎵','🏆','🔬'],root=document.querySelector('#multi'),account=document.querySelector('#account');
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let auth,authApi,fs,live,db,liveDb,user=null,profile=null,code='',room=null,unsub=null,loading=true,busy=false,error='',count=4,showOptions=false,showAnswer=false,viewRound=-1,saved=false,saving=false,saveError='',epoch=0,listenerError='',profileDraft='',joinDraft='',profileFailed=false;
+const params=new URLSearchParams(location.search);
+const validCode=x=>/^[A-F0-9]{16}$/.test(x);
+const normalize=x=>x.toUpperCase().replace(/[^A-F0-9]/g,'');
+joinDraft=normalize(params.get('room')||'');
+const codeKey=()=> 'jula2026-room:'+user.uid;
+const roomRef=c=>fs.doc(db,'quizRooms',c);
+const profileRef=()=>fs.doc(db,'quizUsers',user.uid);
+function setError(e){error=e?.message||String(e);render()}
+function stop(){epoch++;if(unsub)unsub();unsub=null;room=null;code='';busy=false;saving=false;saved=false;saveError='';listenerError='';showOptions=false;showAnswer=false;viewRound=-1}
+function forget(){if(user)try{localStorage.removeItem(codeKey())}catch{};stop();error='';render()}
+function name(id){return esc(room?.names[id]||id)}
+function wall(id){const p=room.scores[id];return '<section class="panel"><div class="room-meta"><h2>'+name(id)+'</h2><span class="token">'+esc(id)+'</span></div><p class="scoreline">'+p.pos+'/24 ruter · '+p.earned.length+'/6 kategorier</p><div class="category-wall">'+categories.map((c,i)=>'<div class="cat-tile '+(p.earned.includes(i)?'collected':'')+'"><span class="symbol">'+icons[i]+'</span><b>'+c+'</b><small>'+(p.earned.includes(i)?'✓ Samlet':'Mangler')+'</small></div>').join('')+'</div></section>'}
+function lobby(){return '<section class="panel"><p class="eyebrow">Spillrom · '+room.order.length+'/'+room.count+' deltakere</p><h2>Inviter de andre</h2><p>Åpne Jula 2026 på hver mobil og bruk koden under. Alle må logge inn med sin egen Google-konto.</p><div class="room-code">'+esc(code)+'</div><div class="actions"><button data-a="share">Kopier invitasjonslenke</button></div><h3>Sitterekkefølge</h3><p class="muted">Neste i listen sitter til høyre. Brikken tildeles automatisk, helst etter forbokstaven i navnet.</p>'+room.order.map((id,i)=>'<div class="lobby-person"><span class="token">'+id+'</span><strong>'+name(id)+(room.members[id]===user.uid?' (deg)':'')+'</strong>'+(room.host===user.uid?'<button data-move="'+i+':-1" '+(i===0||busy?'disabled':'')+' aria-label="Flytt opp">↑</button><button data-move="'+i+':1" '+(i===room.order.length-1||busy?'disabled':'')+' aria-label="Flytt ned">↓</button>':'')+'</div>').join('')+(room.host===user.uid?'<button class="primary wide" data-a="start" '+(room.order.length!==room.count||busy?'disabled':'')+'>Start julequizen</button>':'<p class="muted">Venter på at verten starter.</p>')+'</section>'}
+function render(){
+ account.innerHTML=user?'<div class="account">'+esc(profile?.name||'Google-innlogget')+' <button data-a="logout">Logg ut</button></div>':'';
+ let out='';
+ if(loading)out='<section class="panel">Kobler til Firebase …</section>';
+ else if(!user)out='<section class="panel"><h2>Spill sammen på hver deres mobil</h2><p>Logg inn med Google for å opprette eller bli med i et spillrom.</p><button class="primary wide" data-a="login" '+(!auth||busy?'disabled':'')+'>Logg inn med Google</button></section>';
+ else if(!profile)out='<section class="panel"><h2>Din spillerprofil</h2>'+(profileFailed?'<p>Profilen kunne ikke hentes.</p><button data-a="retry-profile">Prøv igjen</button>':'<label>Ditt navn<input id="profile-name" maxlength="60" autocomplete="name" value="'+esc(profileDraft)+'" placeholder="Skriv navn"></label><button class="primary wide" data-a="name" '+(busy?'disabled':'')+'>Lagre navn</button>')+'</section>';
+ else if(!room)out='<section class="panel"><h2>Spill på flere mobiler</h2><p>Opprett ett felles rom, eller bruk koden fra verten.</p><div class="count-choice">'+[2,3,4].map(n=>'<button class="'+(n===count?'primary':'')+'" data-count="'+n+'">'+n+' spillere</button>').join('')+'</div><button class="primary wide" data-a="create" '+(busy?'disabled':'')+'>Opprett spillrom</button></section><section class="panel"><h2>Bli med i spill</h2><label>Spillkode<input id="join-code" autocapitalize="characters" autocomplete="off" maxlength="20" value="'+esc(joinDraft)+'" placeholder="Skriv spillkoden"></label><button class="wide" data-a="join" '+(busy?'disabled':'')+'>Bli med</button></section>';
+ else{
+ const id=mySeat(room,user.uid),r=role(room,user.uid),ans=answerSeat(room),reader=readSeat(room);
+ out='<section class="panel room-meta"><span><b>'+name(id)+'</b> · brikke '+esc(id)+' · rom '+esc(code.slice(0,4))+'…</span><button data-a="leave">Forlat visning</button></section>';
+ if(room.phase==='lobby')out+=lobby();
+ else if(room.phase==='finished'){
+ out+='<section class="panel feedback-screen"><div class="feedback-icon">🏆</div><h2>'+name(room.winner)+' vant!</h2><p>Alle seks kategorier og julaften er nådd.</p><p>'+ (saved?'✓ Spillresultatet er lagret på kontoen din.':saving?'Lagrer resultat …':'Resultatet er ikke bekreftet lagret.')+'</p>'+(saveError?'<p class="room-error">'+esc(saveError)+'</p>':'')+(!saved&&!saving?'<button data-a="save">Prøv å lagre igjen</button>':'')+'</section>'+wall(id);
+ }else if(room.phase==='feedback'&&r==='answer'){
+ const f=room.feedback,ok=f.ok;
+ out+='<section class="panel feedback-screen '+(ok?'feedback-right':'feedback-wrong')+'"><p class="eyebrow">'+name(id)+'</p><div class="feedback-icon">'+(ok?icons[f.category]:'💪')+'</div><h2>'+(ok?'Helt riktig!':'Det var dessverre feil')+'</h2><p><strong>'+(ok?(f.newBadge?'Du samlet '+categories[f.category]+'!':'Bra jobbet – enda et riktig svar!'):'Neste spørsmål er en ny sjanse!')+'</strong></p><p>'+(ok?'Fantastisk innsats! Fortsett slik.':'Stå på – du har fortsatt mange muligheter på veien mot jul.')+'</p><p>'+room.scores[id].pos+'/24 ruter · '+room.scores[id].earned.length+'/6 kategorier</p><button class="primary wide" data-a="next" '+(busy?'disabled':'')+'>Fortsett</button></section>';
+ }else if(room.phase==='choose'&&r==='answer'){
+ out+='<section class="panel"><p class="eyebrow">Din tur · '+name(reader)+' leser</p><h2>Velg kategori</h2><div class="cats">'+categories.map((c,i)=>'<button data-category="'+i+'" '+(!canChoose(room,i)||busy?'disabled':'')+'><b>'+icons[i]+' '+c+'</b><span class="muted">'+(room.scores[id].earned.includes(i)?'✓ Samlet':'Mangler')+'</span></button>').join('')+'</div></section>'+wall(id);
+ }else if(room.phase==='question'&&(r==='answer'||r==='read')){
+ const q=questions.find(q=>q.id===room.question);
+ if(!q)out+='<section class="panel">Fant ikke spørsmålet. Oppdater siden.</section>';
+ else if(r==='answer')out+='<section class="panel answer-screen"><p class="eyebrow">'+icons[q.category]+' '+categories[q.category]+' · '+name(reader)+' leser</p><div class="big-question">'+esc(q.question)+'</div><p class="muted">Svar muntlig. Leseren registrerer svaret.</p></section>';
+ else out+='<section class="panel"><p class="eyebrow">Du leser for '+name(ans)+'</p><p>'+icons[q.category]+' '+categories[q.category]+'</p><div class="reader-question">'+esc(q.question)+'</div><div class="actions"><button data-a="options">'+(showOptions?'Skjul alternativer':'Vis alternativer')+'</button><button data-a="answer">'+(showAnswer?'Skjul fasit':'Vis fasit')+'</button></div>'+(showOptions?'<div class="answers">'+optionsFor(q,room.round).map((o,i)=>'<div class="option">'+String.fromCharCode(65+i)+'. '+esc(o)+'</div>').join('')+'</div>':'')+(showAnswer?'<div class="solution"><strong>Fasit: '+esc(q.answer)+'</strong></div>':'')+'<div class="multi-actions"><button class="primary" data-a="right" '+(busy||!showAnswer?'disabled':'')+'>✓ Riktig</button><button class="red" data-a="wrong" '+(busy||!showAnswer?'disabled':'')+'>✕ Feil</button></div><p class="muted">Vis fasiten før du registrerer svaret. Alternativer og fasit vises bare i leservisningen.</p></section>';
+ }else out+='<section class="panel"><p class="eyebrow">'+(room.phase==='feedback'?'Venter på '+name(ans):r==='read'?'Du leser neste spørsmål':name(ans)+' har turen')+'</p><p class="muted">'+(room.phase==='choose'?name(ans)+' velger kategori.':room.phase==='feedback'?'Spilleren ser tilbakemeldingen.':'Spørsmålet er i gang.')+'</p></section>'+wall(id);
+ }
+ if(listenerError)out+='<section class="panel room-error">'+esc(listenerError)+' <button data-a="refresh">Koble til på nytt</button></section>';
+ if(error)out+='<p class="room-error" role="alert">'+esc(error)+'</p>';
+ root.innerHTML=out;
+}
+function optionsFor(q,round){const a=[...q.options];let seed=(round*7919+Number(q.id)*31)>>>0;for(let i=a.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=seed%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+function accept(data){if(!mySeat(data,user.uid)){forget();return}room=data;if(viewRound!==room.round){viewRound=room.round;showOptions=false;showAnswer=false}listenerError='';render();if(room.phase==='finished')saveMatch()}
+function listen(c){
+ stop();code=c;try{localStorage.setItem(codeKey(),c)}catch{};const e=epoch;
+ unsub=live.onSnapshot(live.doc(liveDb,'quizRooms',c),{includeMetadataChanges:false},snap=>{if(e!==epoch)return;if(!snap.exists()){forget();setError('Spillrommet finnes ikke.');return}accept(snap.data())},err=>{if(e!==epoch)return;listenerError='Forbindelsen til spillrommet ble avbrutt: '+(err.code||err.message);render()});
+}
+async function update(change){
+ if(!code||busy)return;busy=true;error='';render();const c=code,e=epoch;
+ try{const data=await fs.runTransaction(db,async tx=>{const ref=roomRef(c),snap=await tx.get(ref);if(!snap.exists())throw Error('Rommet finnes ikke.');const old=snap.data(),next=change(old);if(next!==old)tx.set(ref,next);return next});if(e===epoch)accept(data)}
+ catch(err){if(e===epoch)setError(err)}finally{if(e===epoch){busy=false;render()}}
+}
+async function create(){const c=Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,'0')).join('').toUpperCase();const data=newRoom(user.uid,profile.name,count);await fs.runTransaction(db,async tx=>{const ref=roomRef(c),snap=await tx.get(ref);if(snap.exists())throw Error('Prøv å opprette rommet igjen.');tx.set(ref,data)});listen(c);accept(data)}
+async function join(c){if(!validCode(c))throw Error('Skriv inn hele spillkoden (16 tegn).');const data=await fs.runTransaction(db,async tx=>{const ref=roomRef(c),snap=await tx.get(ref);if(!snap.exists())throw Error('Fant ikke spillrommet.');const old=snap.data(),next=joinRoom(old,user.uid,profile.name);if(next!==old)tx.set(ref,next);return next});listen(c);accept(data)}
+async function saveMatch(){
+ if(saved||saving||!room||!profile||room.phase!=='finished')return;const data=matchResult(room,profile.name),e=epoch,c=code,uid=user.uid;if(!data)return;saving=true;saveError='';render();
+ try{await fs.setDoc(fs.doc(db,'quizUsers',uid,'results','room-'+c),data);if(e===epoch)saved=true}catch(err){if(e===epoch)saveError=err.code||err.message}finally{if(e===epoch){saving=false;render()}}
+}
+async function loadProfile(){loading=true;profileFailed=false;error='';render();try{const snap=await fs.getDoc(profileRef());profile=snap.exists()?snap.data():null;if(!validName(profile?.name))profile=null;if(profile){const c=validCode(joinDraft)?joinDraft:localStorage.getItem(codeKey());if(validCode(c||''))try{await join(c)}catch(err){error='Kunne ikke åpne rommet: '+(err.code||err.message)}}}catch(err){profileFailed=true;setError(err)}finally{loading=false;render()}}
+root.addEventListener('input',e=>{if(e.target.id==='profile-name')profileDraft=e.target.value;if(e.target.id==='join-code')joinDraft=e.target.value});
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.a;
+ if(b.dataset.count){count=Number(b.dataset.count);render();return}
+ if(b.dataset.category!==undefined){const c=Number(b.dataset.category),round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return chooseQuestion(r,user.uid,c,questions)})}
+ if(b.dataset.move){const [i,d]=b.dataset.move.split(':').map(Number);return update(r=>reorder(r,user.uid,i,d))}
+ if(a==='start')return update(r=>startRoom(r,user.uid));
+ if(a==='right'||a==='wrong'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Spørsmålet er allerede avsluttet.');return mark(r,user.uid,a==='right')})}
+ if(a==='next'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return nextTurn(r,user.uid)})}
+ if(a==='options'){showOptions=!showOptions;render();return}if(a==='answer'){showAnswer=!showAnswer;render();return}
+ if(a==='save')return saveMatch();
+ if(a==='leave'){if(confirm('Vil du forlate visningen? Du kan gå inn igjen med spillkoden.'))forget();return}
+ if(a==='refresh'){const c=code;if(c){try{await join(c)}catch(err){setError(err)}}return}
+ if(a==='share'){const url=new URL('./multi.html',location.href);url.searchParams.set('room',code);try{await navigator.clipboard.writeText(url.href);error='Invitasjonslenken er kopiert.';render()}catch{prompt('Kopier invitasjonslenken',url.href)}return}
+ if(a==='retry-profile')return loadProfile();
+ if(busy)return;busy=true;error='';render();
+ try{
+ if(a==='login')await authApi.signInWithPopup(auth,new authApi.GoogleAuthProvider());
+ if(a==='logout'){await authApi.signOut(auth);stop();profile=null;profileDraft='';joinDraft='';}
+ if(a==='name'){if(!validName(profileDraft))throw Error('Skriv et navn med 2–60 tegn.');await fs.setDoc(profileRef(),{name:profileDraft.trim()});profile={name:profileDraft.trim()};if(validCode(normalize(joinDraft)))await join(normalize(joinDraft))}
+ if(a==='create')await create();
+ if(a==='join')await join(normalize(joinDraft));
+ }catch(err){setError(err)}finally{busy=false;render()}
+});
+render();
+(async()=>{try{const response=await fetch('/__/firebase/init.json');if(!response.ok)throw Error('Firebase Hosting er ikke konfigurert.');const config=await response.json();if(config.projectId!=='jula2026-1754b')throw Error('Feil Firebase-prosjekt.');const [f,a,l,s]=await Promise.all([import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-lite.js')]);const instance=f.initializeApp(config);authApi=a;live=l;fs=s;db=fs.getFirestore(instance);liveDb=live.initializeFirestore(instance,{experimentalForceLongPolling:true});auth=a.getAuth(instance);a.onAuthStateChanged(auth,u=>{stop();user=u;profile=null;error='';if(u)loadProfile();else{loading=false;render()}})}catch(err){loading=false;setError(err)}})();

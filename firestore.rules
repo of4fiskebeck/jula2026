@@ -23,6 +23,101 @@ service cloud.firestore {
         && (!('P' in d.players) || validPlayer(d.players.P, d.winner == 'P'))
         && (!('I' in d.players) || validPlayer(d.players.I, d.winner == 'I'));
     }
+    match /quizRooms/{code} {
+      function signed() { return request.auth != null; }
+      function member(d) { return signed() && request.auth.uid in d.members.values(); }
+      function ownSeat(d, id) { return signed() && d.members[id] == request.auth.uid; }
+      function answer(d) { return d.order[d.turn]; }
+      function reader(d) { return d.order[(d.turn + 1) % d.order.size()]; }
+      function changes(keys) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys); }
+      function basic(d) {
+        return d.keys().hasOnly(['host','count','order','members','names','scores','phase','turn','round','question','category','feedback','winner','used','createdAt','finishedAt'])
+          && d.count in [2,3,4] && d.order is list && d.order.size() >= 1 && d.order.size() <= d.count
+          && d.order.toSet().size() == d.order.size() && d.order.hasOnly(['J','E','P','I'])
+          && d.members is map && d.names is map && d.scores is map
+          && d.members.keys().toSet() == d.order.toSet() && d.names.keys().toSet() == d.order.toSet() && d.scores.keys().toSet() == d.order.toSet()
+          && d.members.values().toSet().size() == d.order.size() && d.host in d.members.values()
+          && d.turn is int && d.turn >= 0 && d.turn < d.order.size() && d.round is int && d.round >= 0
+          && d.used is list && d.used.size() <= 144;
+      }
+      function initialSeat(d,id) {
+        return d.members[id] == request.auth.uid && validName(d.names[id])
+          && d.scores[id] == {'pos':0,'earned':[]};
+      }
+      function joinValid(old,d) {
+        let id = d.order[d.order.size()-1];
+        return old.phase == 'lobby' && !member(old) && old.order.size() < old.count
+          && changes(['order','members','names','scores'])
+          && d.order == old.order.concat([id]) && !(id in old.order)
+          && d.members.diff(old.members).affectedKeys().hasOnly([id])
+          && d.names.diff(old.names).affectedKeys().hasOnly([id])
+          && d.scores.diff(old.scores).affectedKeys().hasOnly([id]) && initialSeat(d,id);
+      }
+      function hostAction(old,d) {
+        return old.phase == 'lobby' && request.auth.uid == old.host &&
+          ((changes(['order']) && d.order.toSet() == old.order.toSet())
+           || (changes(['phase']) && old.order.size() == old.count && d.phase == 'choose'));
+      }
+      function chooseValid(old,d) {
+        let score = old.scores[answer(old)];
+        return old.phase == 'choose' && ownSeat(old,answer(old))
+          && changes(['phase','question','category','used','round','feedback'])
+          && d.phase == 'question' && d.question is string && d.question.size() <= 4
+          && d.category is int && d.category >= 0 && d.category < 6
+          && !(score.pos == 23 && score.earned.size() < 6 && d.category in score.earned)
+          && d.round == old.round + 1 && d.feedback == null;
+      }
+      function scoreValid(old,d) {
+        let id = answer(old);
+        let before = old.scores[id];
+        let after = d.scores[id];
+        let f = d.feedback;
+        let got = f.ok && !(old.category in before.earned);
+        let limit = after.earned.size() == 6 ? 24 : 23;
+        return old.phase == 'question' && ownSeat(old,reader(old))
+          && changes(['scores','phase','feedback','winner','finishedAt']) && d.phase == 'feedback'
+          && f is map && f.keys().hasOnly(['id','ok','category','newBadge']) && f.id == id && f.ok is bool && f.category == old.category && f.newBadge == got
+          && d.scores.diff(old.scores).affectedKeys().hasOnly([id])
+          && after.keys().hasOnly(['pos','earned']) && after.earned == (got ? before.earned.concat([old.category]) : before.earned)
+          && after.pos == (f.ok ? (before.pos + 1 > limit ? limit : before.pos + 1) : before.pos)
+          && (after.pos == 24 ? (d.winner == id && d.finishedAt is int && d.finishedAt > 0) : (d.winner == null && d.finishedAt == null));
+      }
+      function nextValid(old,d) {
+        return old.phase == 'feedback' && ownSeat(old,answer(old)) && changes(['phase','turn','question','category','feedback'])
+          && d.question == null && d.category == null && d.feedback == null
+          && (old.winner == null ? (d.phase == 'choose' && d.turn == (old.turn + 1) % old.order.size()) : (d.phase == 'finished' && d.turn == old.turn));
+      }
+      allow get: if signed() && (resource == null || resource.data.phase == 'lobby' || member(resource.data));
+      allow create: if signed() && code.matches('^[A-F0-9]{16}
+      allow get: if owns(uid);
+      allow create, update: if owns(uid) && request.resource.data.keys().hasOnly(['name']) && validName(request.resource.data.name);
+      match /results/{gameId} {
+        allow get, list: if owns(uid);
+        allow create, update: if owns(uid) && exists(/databases/$(database)/documents/quizUsers/$(uid))
+          && (validMatch(request.resource.data) || (request.resource.data.keys().hasOnly(['name','letter','position','categories','won','winner','finishedAt'])
+          && validName(request.resource.data.name)
+          && letter(request.resource.data.letter) && letter(request.resource.data.winner)
+          && request.resource.data.position is int && request.resource.data.position >= 0 && request.resource.data.position <= 24
+          && request.resource.data.categories is int && request.resource.data.categories >= 0 && request.resource.data.categories <= 6
+          && request.resource.data.won is bool && request.resource.data.won == (request.resource.data.letter == request.resource.data.winner)
+          && (request.resource.data.won ? (request.resource.data.position == 24 && request.resource.data.categories == 6) : request.resource.data.position < 24)
+          && request.resource.data.finishedAt is int && request.resource.data.finishedAt > 0));
+      }
+    }
+  }
+}
+) && basic(request.resource.data)
+        && request.resource.data.host == request.auth.uid && request.resource.data.order.size() == 1
+        && initialSeat(request.resource.data,request.resource.data.order[0])
+        && request.resource.data.phase == 'lobby' && request.resource.data.turn == 0 && request.resource.data.round == 0
+        && request.resource.data.question == null && request.resource.data.category == null && request.resource.data.feedback == null
+        && request.resource.data.winner == null && request.resource.data.finishedAt == null && request.resource.data.used == []
+        && request.resource.data.createdAt is int;
+      allow update: if signed() && basic(request.resource.data)
+        && (joinValid(resource.data,request.resource.data) || (member(resource.data) &&
+          (hostAction(resource.data,request.resource.data) || chooseValid(resource.data,request.resource.data)
+          || scoreValid(resource.data,request.resource.data) || nextValid(resource.data,request.resource.data))));
+    }
     match /quizUsers/{uid} {
       allow get: if owns(uid);
       allow create, update: if owns(uid) && request.resource.data.keys().hasOnly(['name']) && validName(request.resource.data.name);
