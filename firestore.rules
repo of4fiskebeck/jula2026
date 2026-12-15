@@ -5,7 +5,8 @@ service cloud.firestore {
     function validName(n) { return n is string && n.size() >= 2 && n.size() <= 60; }
     function letter(l) { return l in ['J','E','P','I']; }
     function validPlayer(p, isWinner) {
-      return p is map && p.keys().hasOnly(['position','categories'])
+      return p is map && p.keys().hasOnly(['position','categories','name'])
+        && (!('name' in p) || validName(p.name))
         && p.position is int && p.position >= 0 && p.position <= 24
         && p.categories is int && p.categories >= 0 && p.categories <= 6
         && (isWinner ? (p.position == 24 && p.categories == 6) : p.position < 24);
