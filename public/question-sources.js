@@ -1991,5 +1991,47 @@ export const sources = {
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15",
     "versionStatus": "Metadata fra åpnet artikkel; arkivversjon ikke bekreftet."
+  },
+  "familySanta": {
+    "apa": "Alver, B., & Stovner, I. L. (2024, 20. november). Julenissen. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/julenissen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "familyCaprino": {
+    "apa": "Haddal, P., Strøm, G., & Jansen, I. A. (2025, 18. november). Ivo Caprino. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Ivo_Caprino",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "familyFootball": {
+    "apa": "Holm, J. (2026, 31. mai). Fotball. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/fotball",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "familyMay": {
+    "apa": "Tvedt, K. A., Mardal, M. A., & Scott, I. (2025, 15. mai). 17. mai. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/17._mai",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "familySun": {
+    "apa": "Engvold, O. (2025, 12. september). Sola. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Sola",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
+  },
+  "familyNorway": {
+    "apa": "Thuesen, N. P., Thorsnæs, G., & Røvik, S. (2026, 16. oktober). Norge. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Norge",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Gjeldende artikkel kontrollert; arkivversjon ikke kontrollert."
   }
 };

@@ -32681,5 +32681,277 @@ export const verifiedQuestions = [
   "locator": "Fjernmåling",
   "reviewed": "2026-12-15",
   "reviewBatch": 22
+ },
+ {
+  "id": "2095",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilke dyr trekker julenissens slede i amerikansk juletradisjon?",
+  "answer": "Reinsdyr",
+  "options": [
+   "Reinsdyr",
+   "Hester",
+   "Elger",
+   "Hunder"
+  ],
+  "source": "familySanta",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2096",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvor kommer julenissen inn i huset ifølge amerikansk juletradisjon?",
+  "answer": "Gjennom pipa",
+  "options": [
+   "Gjennom pipa",
+   "Gjennom kjelleren",
+   "Gjennom garasjen",
+   "Gjennom vinduet"
+  ],
+  "source": "familySanta",
+  "locator": "Den amerikanske julenissen",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2097",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva henger amerikanske barn opp til julenissens gaver?",
+  "answer": "Julestrømper",
+  "options": [
+   "Julestrømper",
+   "Votter",
+   "Skjerf",
+   "Luer"
+  ],
+  "source": "familySanta",
+  "locator": "Den amerikanske julenissen",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2098",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvor ligger julenissens verksted i den amerikanske tradisjonen?",
+  "answer": "Nordpolen",
+  "options": [
+   "Nordpolen",
+   "Sydpolen",
+   "Ekvator",
+   "Månen"
+  ],
+  "source": "familySanta",
+  "locator": "Den amerikanske julenissen",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2099",
+  "category": 2,
+  "difficulty": 0,
+  "question": "På hvilken dato feirer Norge nasjonaldagen?",
+  "answer": "17. mai",
+  "options": [
+   "17. mai",
+   "1. mai",
+   "7. juni",
+   "24. desember"
+  ],
+  "source": "familyMay",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2100",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva slags tog er særlig typisk for norsk 17. mai-feiring?",
+  "answer": "Barnetog",
+  "options": [
+   "Barnetog",
+   "Godstog",
+   "Nattog",
+   "Ekspresstog"
+  ],
+  "source": "familyMay",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2101",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva slags dyr er Ludvig i Flåklypa Grand Prix?",
+  "answer": "Pinnsvin",
+  "options": [
+   "Pinnsvin",
+   "Ekorn",
+   "Hare",
+   "Rev"
+  ],
+  "source": "familyCaprino",
+  "locator": "Flåklypa Grand Prix",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2102",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva slags fugl er Solan Gundersen i Flåklypa Grand Prix?",
+  "answer": "Skjære",
+  "options": [
+   "Skjære",
+   "Kråke",
+   "Spurv",
+   "Måke"
+  ],
+  "source": "familyCaprino",
+  "locator": "Flåklypa Grand Prix",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2103",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva heter oppfinneren i Flåklypa Grand Prix?",
+  "answer": "Reodor Felgen",
+  "options": [
+   "Reodor Felgen",
+   "Solan Gundersen",
+   "Ludvig",
+   "Rudolf Blodstrupmoen"
+  ],
+  "source": "familyCaprino",
+  "locator": "Flåklypa Grand Prix",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2104",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange spillere har et fullt fotballag på banen i vanlig elleverfotball?",
+  "answer": "11",
+  "options": [
+   "11",
+   "7",
+   "9",
+   "13"
+  ],
+  "source": "familyFootball",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2105",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken farge har kortet dommeren viser ved utvisning i fotball?",
+  "answer": "Rød",
+  "options": [
+   "Rød",
+   "Gul",
+   "Grønn",
+   "Blå"
+  ],
+  "source": "familyFootball",
+  "locator": "Regler og regelbrudd",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2106",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken farge har kortet som gir en fotballspiller en advarsel?",
+  "answer": "Gul",
+  "options": [
+   "Gul",
+   "Rød",
+   "Grønn",
+   "Hvit"
+  ],
+  "source": "familyFootball",
+  "locator": "Regler og regelbrudd",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2107",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles spilleren som passer på målet i fotball?",
+  "answer": "Målvakt",
+  "options": [
+   "Målvakt",
+   "Spiss",
+   "Midtbanespiller",
+   "Kantspiller"
+  ],
+  "source": "familyFootball",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2108",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter stjernen som ligger nærmest jorda?",
+  "answer": "Sola",
+  "options": [
+   "Sola",
+   "Sirius",
+   "Polarstjernen",
+   "Vega"
+  ],
+  "source": "familySun",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2109",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva slags himmellegeme er sola?",
+  "answer": "En stjerne",
+  "options": [
+   "En stjerne",
+   "En planet",
+   "En måne",
+   "En komet"
+  ],
+  "source": "familySun",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2110",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter galaksen som solsystemet ligger i?",
+  "answer": "Melkeveien",
+  "options": [
+   "Melkeveien",
+   "Andromedagalaksen",
+   "Trekantgalaksen",
+   "Malstrømgalaksen"
+  ],
+  "source": "familySun",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "fulltextChecked": "2026-12-15"
  }
 ];

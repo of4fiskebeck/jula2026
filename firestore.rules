@@ -50,7 +50,7 @@ service cloud.firestore {
           && d.members.keys().toSet() == d.order.toSet() && d.names.keys().toSet() == d.order.toSet() && d.scores.keys().toSet() == d.order.toSet()
           && d.members.values().toSet().size() == d.order.size() && d.host in d.members.values()
           && d.turn is int && d.turn >= 0 && d.turn < d.order.size() && d.round is int && d.round >= 0
-          && d.used is list && d.used.size() <= 1944 && d.get('history',[]) is list && d.get('history',[]).size() <= 1944;
+          && d.used is list && d.used.size() <= 8192 && d.get('history',[]) is list && d.get('history',[]).size() <= 8192;
       }
       function ownHistory() {
         let path = /databases/$(database)/documents/quizUsers/$(request.auth.uid)/questionHistory/seen;
@@ -223,7 +223,7 @@ service cloud.firestore {
           let before = get(path).data;
           let after = getAfter(path).data;
           return request.auth != null && d.keys().hasOnly(['seen','room']) && d.room is string && d.room.matches('^[A-F0-9]{16}$')
-            && d.seen is list && d.seen.size() <= 1944 && d.seen.toSet() == old.toSet().union([after.question].toSet())
+            && d.seen is list && d.seen.size() <= 8192 && d.seen.toSet() == old.toSet().union([after.question].toSet())
             && before.phase == 'choose' && after.phase == 'question' && after.round == before.round + 1
             && before.members[before.order[before.turn]] == request.auth.uid && uid in after.members.values();
         }
