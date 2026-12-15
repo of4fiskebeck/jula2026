@@ -76,3 +76,5 @@ Revisjon 11: 96 nye spørsmål fra 22 nye kildeoppføringer. Nytt mål etter bes
 Revisjon 12: 48 nye spørsmål, 1464 aktive, 61 per kategori/nivå. 336 gjenstår av ny bestilling. 18 nye kildeoppføringer, inkludert museums-/reiselivskilder og fagartikler. Elefantens støttenner korrigert til fortenner med Smithsonian som kilde.
 
 Revisjon 13: 48 nye spørsmål. 1512 aktive, 63 per kategori/nivå, 288 gjenstår av ny bestilling. 13 nye kildeoppføringer. Referanser uten navngitt forfatter starter med artikkeltittel.
+
+Revisjon 14: 48 nye spørsmål. 1560 aktive, 65 per kategori/nivå, 240 gjenstår av ny bestilling. 12 nye kildeoppføringer. Referansene til udaterte turistartikler bruker u.å.

@@ -1216,5 +1216,77 @@ export const sources = {
     "url": "https://snl.no/magnetisme",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "befana": {
+    "apa": "Italia.it (u.å.). History, traditions and events for the Epiphany.",
+    "url": "https://www.italia.it/en/italy/things-to-do/epiphany-in-italy-befana-meaning-and-traditions",
+    "italic": "History, traditions and events for the Epiphany",
+    "metadataChecked": "2026-12-15"
+  },
+  "spainXmas": {
+    "apa": "Spain.info (u.å.). Five presents for a Spanish Christmas.",
+    "url": "https://www.spain.info/en/top/christmas-traditions-spain/",
+    "italic": "Five presents for a Spanish Christmas",
+    "metadataChecked": "2026-12-15"
+  },
+  "nile": {
+    "apa": "Sæbø, M., Pedersen, F. L., & Askheim, S. (2025, 30. oktober). Nilen. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Nilen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "everest": {
+    "apa": "Larsen, A., Askheim, S., & Tørre, D. A. (2026, 1. juni). Mount Everest. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Mount_Everest",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "pompeii": {
+    "apa": "Lindhagen, M. P. (2026, 16. januar). Pompeii. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Pompeii",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "nightingale": {
+    "apa": "Simensen, A. S. (2026, 18. mai). Florence Nightingale. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Florence_Nightingale",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "tango": {
+    "apa": "Knudsen, J. S. (2025, 1. desember). Tango. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/tango",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "morricone": {
+    "apa": "Svendsen, T. O. (2025, 22. februar). Ennio Morricone. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Ennio_Morricone",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "triatlon": {
+    "apa": "Bryhn, R., Aamaas, N. S., & Askheim, S. (2026, 10. februar). Triatlon. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/triatlon",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "padel": {
+    "apa": "Hervik, S. E. K. (2026, 23. juni). Padel. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/padel",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "rainbow": {
+    "apa": "Holtsmark, T., Holm, A. K., & Gjelten, H. M. (2025, 20. februar). Regnbue. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/regnbue",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "echo": {
+    "apa": "Ormestad, H., Bøe, M. V., & Gjestland, T. (2025, 16. desember). Ekko. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/ekko",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };

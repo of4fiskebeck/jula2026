@@ -25389,5 +25389,821 @@ export const verifiedQuestions = [
   "locator": "Teori – Diamagnetisme og paramagnetisme",
   "reviewed": "2026-12-15",
   "reviewBatch": 13
+ },
+ {
+  "id": "1667",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva bruker den italienske julefiguren Befana tradisjonelt som fremkomstmiddel?",
+  "answer": "Et kosteskaft",
+  "options": [
+   "Et kosteskaft",
+   "En slede",
+   "En hest",
+   "En gondol"
+  ],
+  "source": "befana",
+  "locator": "The origins and history of the Befana",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1668",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilken italiensk by arrangeres et rokappløp på Canal Grande til ære for Befana?",
+  "answer": "Venezia",
+  "options": [
+   "Venezia",
+   "Roma",
+   "Bologna",
+   "Milano"
+  ],
+  "source": "befana",
+  "locator": "Traditions and events for celebrating 6 January",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1669",
+  "category": 0,
+  "difficulty": 2,
+  "question": "I hvilken italiensk by kan man besøke Befanas hus i det historiske sentrum?",
+  "answer": "Urbania",
+  "options": [
+   "Urbania",
+   "Siena",
+   "Pisa",
+   "Ravenna"
+  ],
+  "source": "befana",
+  "locator": "Traditions and events for celebrating 6 January",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1670",
+  "category": 0,
+  "difficulty": 3,
+  "question": "I hvilken italiensk region er befanini, småkaker med romsmak, en tradisjon ved helligtrekongersdag?",
+  "answer": "Toscana",
+  "options": [
+   "Toscana",
+   "Sicilia",
+   "Liguria",
+   "Lombardia"
+  ],
+  "source": "befana",
+  "locator": "The Befana's sweets",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1671",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken frukt spiser mange spanjoler til hvert klokkeslag ved midnatt på nyttårsaften?",
+  "answer": "Druer",
+  "options": [
+   "Druer",
+   "Fiken",
+   "Epler",
+   "Aprikoser"
+  ],
+  "source": "spainXmas",
+  "locator": "The 12 most festive grapes of the year",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1672",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken dato trekkes det tradisjonelle spanske julelotteriet?",
+  "answer": "22. desember",
+  "options": [
+   "22. desember",
+   "24. desember",
+   "26. desember",
+   "31. desember"
+  ],
+  "source": "spainXmas",
+  "locator": "El Gordo Christmas lottery",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1673",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvem synger de vinnende tallene ved trekningen av det spanske julelotteriet?",
+  "answer": "Barn",
+  "options": [
+   "Barn",
+   "Operasangere",
+   "Ordførere",
+   "Militærmusikere"
+  ],
+  "source": "spainXmas",
+  "locator": "El Gordo Christmas lottery",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1674",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilken plass i Madrid er særlig kjent for klokkeslagene som markerer den spanske nyttårstradisjonen?",
+  "answer": "Puerta del Sol",
+  "options": [
+   "Puerta del Sol",
+   "Plaza de España",
+   "Plaza de Cibeles",
+   "Plaza de Oriente"
+  ],
+  "source": "spainXmas",
+  "locator": "The 12 most festive grapes of the year",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1675",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket hav munner Nilen ut i?",
+  "answer": "Middelhavet",
+  "options": [
+   "Middelhavet",
+   "Svartehavet",
+   "Rødehavet",
+   "Arabiahavet"
+  ],
+  "source": "nile",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1676",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilken by møtes Den hvite Nilen og Den blå Nilen?",
+  "answer": "Khartoum",
+  "options": [
+   "Khartoum",
+   "Kairo",
+   "Kampala",
+   "Nairobi"
+  ],
+  "source": "nile",
+  "locator": "Elvens forløp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1677",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Fra hvilken innsjø kommer Den blå Nilen?",
+  "answer": "Tanasjøen",
+  "options": [
+   "Tanasjøen",
+   "Victoriasjøen",
+   "Albertsjøen",
+   "Malawisjøen"
+  ],
+  "source": "nile",
+  "locator": "Elvens forløp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1678",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter det store våtmarksområdet Nilen danner i Sør-Sudan?",
+  "answer": "Sudd",
+  "options": [
+   "Sudd",
+   "Okavango",
+   "Pantanal",
+   "Everglades"
+  ],
+  "source": "nile",
+  "locator": "Elvens forløp",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1679",
+  "category": 1,
+  "difficulty": 0,
+  "question": "På grensen mellom hvilke to land ligger toppen av Mount Everest?",
+  "answer": "Nepal og Kina",
+  "options": [
+   "Nepal og Kina",
+   "India og Bhutan",
+   "Pakistan og Kina",
+   "Nepal og India"
+  ],
+  "source": "everest",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1680",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva er det nepalske navnet på Mount Everest?",
+  "answer": "Sagarmatha",
+  "options": [
+   "Sagarmatha",
+   "Denali",
+   "Aconcagua",
+   "Kangchenjunga"
+  ],
+  "source": "everest",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1681",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken bergart dominerer helt på toppen av Mount Everest ifølge leksikonet?",
+  "answer": "Metamorf kalkstein",
+  "options": [
+   "Metamorf kalkstein",
+   "Basalt",
+   "Granitt",
+   "Sandstein"
+  ],
+  "source": "everest",
+  "locator": "Geologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1682",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Omtrent hvor høyt ligger snøgrensen ved Mount Everest ifølge leksikonet?",
+  "answer": "5800 moh.",
+  "options": [
+   "5800 moh.",
+   "3800 moh.",
+   "6800 moh.",
+   "7800 moh."
+  ],
+  "source": "everest",
+  "locator": "Geologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1683",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken vulkan begravde den romerske byen Pompeii?",
+  "answer": "Vesuv",
+  "options": [
+   "Vesuv",
+   "Etna",
+   "Stromboli",
+   "Hekla"
+  ],
+  "source": "pompeii",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1684",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken annen romersk by ble begravet ved samme utbrudd som Pompeii?",
+  "answer": "Herculaneum",
+  "options": [
+   "Herculaneum",
+   "Ostia",
+   "Capua",
+   "Rimini"
+  ],
+  "source": "pompeii",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1685",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilket år ble Pompeii gjenoppdaget ifølge leksikonet?",
+  "answer": "1748",
+  "options": [
+   "1748",
+   "1648",
+   "1848",
+   "1948"
+  ],
+  "source": "pompeii",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1686",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilket tall betyr ordet pompe på oskisk, som bynavnet Pompeii knyttes til?",
+  "answer": "Fem",
+  "options": [
+   "Fem",
+   "Tre",
+   "Sju",
+   "Ti"
+  ],
+  "source": "pompeii",
+  "locator": "Faktaboks, etymologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1687",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken kjent sykepleier fikk tilnavnet Damen med lampen?",
+  "answer": "Florence Nightingale",
+  "options": [
+   "Florence Nightingale",
+   "Clara Barton",
+   "Marie Curie",
+   "Jane Addams"
+  ],
+  "source": "nightingale",
+  "locator": "Sykepleier under Krimkrigen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1688",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Under hvilken krig ble Florence Nightingale kjent for sitt sykepleierarbeid?",
+  "answer": "Krimkrigen",
+  "options": [
+   "Krimkrigen",
+   "Boerkrigen",
+   "Første verdenskrig",
+   "Den amerikanske borgerkrigen"
+  ],
+  "source": "nightingale",
+  "locator": "Sykepleier under Krimkrigen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1689",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilken bydel ved dagens Istanbul lå det britiske feltsykehuset Nightingale arbeidet ved?",
+  "answer": "Üsküdar",
+  "options": [
+   "Üsküdar",
+   "Galata",
+   "Beyoğlu",
+   "Kadıköy"
+  ],
+  "source": "nightingale",
+  "locator": "Sykepleier under Krimkrigen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1690",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilken britisk avis stod bak Timesfondet som finansierte deler av Nightingales arbeid?",
+  "answer": "The Times",
+  "options": [
+   "The Times",
+   "The Guardian",
+   "Daily Telegraph",
+   "Daily Mail"
+  ],
+  "source": "nightingale",
+  "locator": "Sykepleier under Krimkrigen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1691",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken danseform oppstod særlig i Buenos Aires og Montevideo omkring 1870?",
+  "answer": "Tango",
+  "options": [
+   "Tango",
+   "Vals",
+   "Polka",
+   "Flamenco"
+  ],
+  "source": "tango",
+  "locator": "Tidlig historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1692",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket trekkspillinstrument ble særlig karakteristisk for argentinsk tango?",
+  "answer": "Bandoneon",
+  "options": [
+   "Bandoneon",
+   "Melodika",
+   "Harmonium",
+   "Konsertina"
+  ],
+  "source": "tango",
+  "locator": "Tidlig historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1693",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken tangosanger var kjent for sangen Volver?",
+  "answer": "Carlos Gardel",
+  "options": [
+   "Carlos Gardel",
+   "Astor Piazzolla",
+   "Julio Iglesias",
+   "Caetano Veloso"
+  ],
+  "source": "tango",
+  "locator": "Tidlig historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1694",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hva heter den finske byen som arrangerer en stor årlig tangofestival?",
+  "answer": "Seinäjoki",
+  "options": [
+   "Seinäjoki",
+   "Kuopio",
+   "Lahti",
+   "Porvoo"
+  ],
+  "source": "tango",
+  "locator": "Tango i Finland",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1695",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken italiensk komponist skrev musikken til Den gode, den onde og den grusomme?",
+  "answer": "Ennio Morricone",
+  "options": [
+   "Ennio Morricone",
+   "Nino Rota",
+   "Hans Zimmer",
+   "John Williams"
+  ],
+  "source": "morricone",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1696",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken filmregissør samarbeidet Morricone med på For en neve dollars?",
+  "answer": "Sergio Leone",
+  "options": [
+   "Sergio Leone",
+   "Federico Fellini",
+   "Luchino Visconti",
+   "Bernardo Bertolucci"
+  ],
+  "source": "morricone",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1697",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken av disse filmene fra 1986 har musikk komponert av Ennio Morricone?",
+  "answer": "The Mission",
+  "options": [
+   "The Mission",
+   "Amadeus",
+   "Platoon",
+   "The Last Emperor"
+  ],
+  "source": "morricone",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1698",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken av disse filmene fra 1978 skrev Morricone musikken til?",
+  "answer": "La Cage aux Folles",
+  "options": [
+   "La Cage aux Folles",
+   "Grease",
+   "Superman",
+   "Midnight Express"
+  ],
+  "source": "morricone",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1699",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken av disse idrettene er en del av vanlig triatlon?",
+  "answer": "Svømming",
+  "options": [
+   "Svømming",
+   "Roing",
+   "Skøyter",
+   "Klatring"
+  ],
+  "source": "triatlon",
+  "locator": "De offisielle distansene i Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1700",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor lang er løpsetappen på olympisk triatlondistanse?",
+  "answer": "10 km",
+  "options": [
+   "10 km",
+   "5 km",
+   "21 km",
+   "42 km"
+  ],
+  "source": "triatlon",
+  "locator": "De offisielle distansene i Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1701",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor lang er svømmeetappen på sprintdistansen i triatlon?",
+  "answer": "750 m",
+  "options": [
+   "750 m",
+   "375 m",
+   "1000 m",
+   "1500 m"
+  ],
+  "source": "triatlon",
+  "locator": "De offisielle distansene i Norge",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1702",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble International Triathlon Union stiftet?",
+  "answer": "1989",
+  "options": [
+   "1989",
+   "1979",
+   "1999",
+   "2009"
+  ],
+  "source": "triatlon",
+  "locator": "Historikk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1703",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange spillere er det på hvert lag i vanlig double i padel?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Én",
+   "Tre",
+   "Fire"
+  ],
+  "source": "padel",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1704",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvordan er slagflaten på en vanlig padelracket konstruert?",
+  "answer": "Solid og uten strenger",
+  "options": [
+   "Solid og uten strenger",
+   "Med tette strenger",
+   "Med metallnetting",
+   "Med en avlang trelist"
+  ],
+  "source": "padel",
+  "locator": "Regler og utstyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1705",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor stor er en standard padelbane?",
+  "answer": "10 × 20 meter",
+  "options": [
+   "10 × 20 meter",
+   "8 × 16 meter",
+   "12 × 24 meter",
+   "15 × 30 meter"
+  ],
+  "source": "padel",
+  "locator": "Regler og utstyr",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1706",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvem utviklet padel i Acapulco i 1969?",
+  "answer": "Enrique Corcuera",
+  "options": [
+   "Enrique Corcuera",
+   "Juan Carlos Ferrero",
+   "Manuel Santana",
+   "Guillermo Vilas"
+  ],
+  "source": "padel",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1707",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvor må sola normalt være i forhold til deg når du ser en regnbue foran deg?",
+  "answer": "Bak deg",
+  "options": [
+   "Bak deg",
+   "Rett foran deg",
+   "Rett over deg",
+   "Under horisonten"
+  ],
+  "source": "rainbow",
+  "locator": "Hvordan en regnbue oppstår",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1708",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken synlig farge brytes mest når sollys går inn i en vanndråpe?",
+  "answer": "Fiolett",
+  "options": [
+   "Fiolett",
+   "Rød",
+   "Gul",
+   "Oransje"
+  ],
+  "source": "rainbow",
+  "locator": "Hvordan en regnbue oppstår",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1709",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvor mange ganger reflekteres lyset inne i dråpen for å danne sekundærregnbuen?",
+  "answer": "To ganger",
+  "options": [
+   "To ganger",
+   "Én gang",
+   "Tre ganger",
+   "Fire ganger"
+  ],
+  "source": "rainbow",
+  "locator": "Dobbel regnbue",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1710",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Omtrent hvilken vinkel fra sentralaksen har det røde båndet i sekundærregnbuen?",
+  "answer": "51 grader",
+  "options": [
+   "51 grader",
+   "42 grader",
+   "22 grader",
+   "90 grader"
+  ],
+  "source": "rainbow",
+  "locator": "Dobbel regnbue",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1711",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva skyldes et ekko?",
+  "answer": "Reflektert lyd",
+  "options": [
+   "Reflektert lyd",
+   "Brutt lys",
+   "Elektrisk strøm",
+   "Magnetisme"
+  ],
+  "source": "echo",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1712",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken dyregruppe bruker ofte ekko av egne lyder til å orientere seg og jakte?",
+  "answer": "Flaggermus",
+  "options": [
+   "Flaggermus",
+   "Pingviner",
+   "Skilpadder",
+   "Frosker"
+  ],
+  "source": "echo",
+  "locator": "Bruk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1713",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken undersøkelsesmetode bruker lydekko til å lage bilder av innsiden av kroppen?",
+  "answer": "Ultralyd",
+  "options": [
+   "Ultralyd",
+   "Vanlig røntgen",
+   "Elektrokardiografi",
+   "Termografi"
+  ],
+  "source": "echo",
+  "locator": "Bruk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
+ },
+ {
+  "id": "1714",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilken nymfe i gresk mytologi har gitt navn til fenomenet ekko?",
+  "answer": "Ekho",
+  "options": [
+   "Ekho",
+   "Dafne",
+   "Kalypso",
+   "Eurydike"
+  ],
+  "source": "echo",
+  "locator": "Faktaboks, etymologi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 14
  }
 ];
