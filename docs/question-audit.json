@@ -1,64 +1,64 @@
 {
-  "target": 1800,
-  "verified": 1571,
+  "target": 6000,
+  "verified": 1619,
   "legacyPending": 144,
   "byCategory": [
     [
-      65,
-      65,
-      65,
-      65
+      67,
+      67,
+      67,
+      67
     ],
     [
-      65,
-      65,
-      65,
-      65
+      67,
+      67,
+      67,
+      67
     ],
     [
-      65,
-      65,
-      65,
-      65
+      67,
+      67,
+      67,
+      67
     ],
     [
-      65,
-      65,
-      65,
-      65
+      67,
+      67,
+      67,
+      67
     ],
     [
-      65,
-      65,
-      65,
-      65
+      67,
+      67,
+      67,
+      67
     ],
     [
-      65,
-      65,
-      65,
-      65
+      67,
+      67,
+      67,
+      67
     ]
   ],
-  "sourceCount": 215,
+  "sourceCount": 227,
   "reviewDate": "2026-12-15",
-  "note": "New request: 480 from baseline 1320 to target 1800; batches 11–14 add 240 (10 per category/level). Reserve IDs retained. Difficulty estimated.",
-  "remaining": 240,
-  "activeBank": 1560,
+  "note": "Minimum target 6000 active; 1000/category, 250/category/level. Batch 15 adds 48 from 12 opened articles. Reserve IDs retained. Difficulty estimated. Prior bank not independently re-audited.",
+  "remaining": 4392,
+  "activeBank": 1608,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
     "added": 48,
     "reviewDate": "2026-12-15",
     "metadataCheckedSources": 12,
-    "scope": "Source passages and available author/date information reviewed; undated tourism articles use u.å. No archived SNL versions verified."
+    "scope": "New items authored from inspected source passages; author and date from opened article. Archive version lists inaccessible; live URLs with retrieval date used as fallback. Full version-specific APA verification pending."
   },
-  "perCategory": 300,
-  "perDifficulty": 75,
+  "perCategory": 1000,
+  "perDifficulty": 250,
   "reserve": 11,
   "structuralReview": {
     "date": "2026-12-15",
-    "questions": 1571,
-    "sources": 215,
+    "questions": 1619,
+    "sources": 227,
     "issues": [],
     "note": "Structural checks only for older items."
   },

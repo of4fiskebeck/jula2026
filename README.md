@@ -78,3 +78,6 @@ Revisjon 12: 48 nye spørsmål, 1464 aktive, 61 per kategori/nivå. 336 gjenstå
 Revisjon 13: 48 nye spørsmål. 1512 aktive, 63 per kategori/nivå, 288 gjenstår av ny bestilling. 13 nye kildeoppføringer. Referanser uten navngitt forfatter starter med artikkeltittel.
 
 Revisjon 14: 48 nye spørsmål. 1560 aktive, 65 per kategori/nivå, 240 gjenstår av ny bestilling. 12 nye kildeoppføringer. Referansene til udaterte turistartikler bruker u.å.
+
+## Mål: minimum 6000 aktive spørsmål
+1000 per kategori og 250 på hvert nivå per kategori. Revisjon 15: 48 nye spørsmål, 1608 aktive, 67 per kategori/nivå; 4392 gjenstår. 12 nye kildeoppføringer. Kildeversjonenes historikk kunne ikke åpnes, så oppdateringsdato fra åpnet artikkel, levende URL og lesedato er dokumentert. Ingen endring i spillmotor eller sikkerhetsregler. Før banken når målet må grensene i spørsmålshistorikken og Firestore testes for 6000 ID-er.

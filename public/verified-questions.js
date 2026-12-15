@@ -26205,5 +26205,821 @@ export const verifiedQuestions = [
   "locator": "Faktaboks, etymologi",
   "reviewed": "2026-12-15",
   "reviewBatch": 14
+ },
+ {
+  "id": "1715",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken form har tradisjonelle gorokaker vanligvis?",
+  "answer": "Flate rektangler",
+  "options": [
+   "Flate rektangler",
+   "Små kuler",
+   "Trekantede horn",
+   "Høye sylindre"
+  ],
+  "source": "goro15",
+  "locator": "Innledningen, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1716",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva gjør man tradisjonelt med gorodeigen før den legges i jernet?",
+  "answer": "Kjevler den tynt",
+  "options": [
+   "Kjevler den tynt",
+   "Lar den heve som gjærbakst",
+   "Former den til kuler",
+   "Fryser den i terninger"
+  ],
+  "source": "goro15",
+  "locator": "Tilberedelse og oppbevaring",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1717",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva kalles goro på svensk?",
+  "answer": "Gorån",
+  "options": [
+   "Gorån",
+   "Pepparkakor",
+   "Lussekatter",
+   "Mandelmusslor"
+  ],
+  "source": "goro15",
+  "locator": "Historikk, andre avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1718",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva ble de tidlige kakejernene med religiøs symbolikk kalt?",
+  "answer": "Aposteljern",
+  "options": [
+   "Aposteljern",
+   "Klosterjern",
+   "Katedraljern",
+   "Pilgrimsjern"
+  ],
+  "source": "goro15",
+  "locator": "Historikk, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1719",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken type sang er Deilig er jorden?",
+  "answer": "En salme",
+  "options": [
+   "En salme",
+   "En sjømannsvise",
+   "En joik",
+   "En marsj"
+  ],
+  "source": "deiligJorden",
+  "locator": "Innledningen, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1720",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken nasjonalitet hadde forfatteren av teksten til Deilig er jorden?",
+  "answer": "Dansk",
+  "options": [
+   "Dansk",
+   "Norsk",
+   "Svensk",
+   "Islandsk"
+  ],
+  "source": "deiligJorden",
+  "locator": "Innledningen, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1721",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilket av disse minoritetsspråkene står Deilig er jorden på i Norsk salmebok 2013?",
+  "answer": "Kvensk",
+  "options": [
+   "Kvensk",
+   "Romani",
+   "Færøysk",
+   "Jiddisk"
+  ],
+  "source": "deiligJorden",
+  "locator": "Innledningen, andre avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1722",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Under hvilken overskrift ble teksten til Deilig er jorden publisert i Dansk Kirketidende i 1850?",
+  "answer": "Pilgrimssang",
+  "options": [
+   "Pilgrimssang",
+   "Julehymne",
+   "Vandresalme",
+   "Fredssang"
+  ],
+  "source": "deiligJorden",
+  "locator": "Innledningen, tredje avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1723",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken av New Zealands to hovedøyer har størst areal?",
+  "answer": "Sørøya",
+  "options": [
+   "Sørøya",
+   "Nordøya",
+   "De er like store",
+   "Ingen av dem"
+  ],
+  "source": "nzGeo",
+  "locator": "Innledningen, avsnittet om øyene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1724",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket sund skiller Nordøya og Sørøya på New Zealand?",
+  "answer": "Cookstredet",
+  "options": [
+   "Cookstredet",
+   "Bass-stredet",
+   "Torresstredet",
+   "Fovauxstredet"
+  ],
+  "source": "nzGeo",
+  "locator": "Avsnittet om Nordøya",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1725",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter den store innsjøen nord for vulkanen Ruapehu?",
+  "answer": "Taupo",
+  "options": [
+   "Taupo",
+   "Wakatipu",
+   "Tekapo",
+   "Wanaka"
+  ],
+  "source": "nzGeo",
+  "locator": "Avsnittet om Nordøya",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1726",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter isbreen som oppgis som New Zealands lengste i leksikonartikkelen?",
+  "answer": "Tasmanbreen",
+  "options": [
+   "Tasmanbreen",
+   "Franz Josef-breen",
+   "Foxbreen",
+   "Hookerbreen"
+  ],
+  "source": "nzGeo",
+  "locator": "Avsnittet om Sørøya",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1727",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken del av Storbritannia tilhører Orknøyene?",
+  "answer": "Skottland",
+  "options": [
+   "Skottland",
+   "Wales",
+   "England",
+   "Nord-Irland"
+  ],
+  "source": "orkney",
+  "locator": "Faktaboks, land",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1728",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter administrasjonssenteret på Orknøyene?",
+  "answer": "Kirkwall",
+  "options": [
+   "Kirkwall",
+   "Lerwick",
+   "Inverness",
+   "Stornoway"
+  ],
+  "source": "orkney",
+  "locator": "Faktaboks, hovedstad",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1729",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter sundet mellom Orknøyene og det skotske fastlandet?",
+  "answer": "Pentland Firth",
+  "options": [
+   "Pentland Firth",
+   "Moray Firth",
+   "Firth of Forth",
+   "Firth of Clyde"
+  ],
+  "source": "orkney",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1730",
+  "category": 1,
+  "difficulty": 3,
+  "question": "Hva heter Orknøyenes høyeste punkt?",
+  "answer": "Ward Hill",
+  "options": [
+   "Ward Hill",
+   "Ben Nevis",
+   "Scafell Pike",
+   "Snaefell"
+  ],
+  "source": "orkney",
+  "locator": "Faktaboks, høyeste punkt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1731",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket land oppstod kunst- og designskolen Bauhaus i?",
+  "answer": "Tyskland",
+  "options": [
+   "Tyskland",
+   "Frankrike",
+   "Italia",
+   "Østerrike"
+  ],
+  "source": "bauhaus",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1732",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem grunnla Bauhaus-skolen?",
+  "answer": "Walter Gropius",
+  "options": [
+   "Walter Gropius",
+   "Le Corbusier",
+   "Alvar Aalto",
+   "Arne Jacobsen"
+  ],
+  "source": "bauhaus",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1733",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilken tysk by ble Bauhaus etablert i 1919?",
+  "answer": "Weimar",
+  "options": [
+   "Weimar",
+   "Dresden",
+   "Hamburg",
+   "Bonn"
+  ],
+  "source": "bauhaus",
+  "locator": "Skolens historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1734",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvem ledet Bauhaus-skolens veveriavdeling før Anni Albers, ifølge artikkelen?",
+  "answer": "Gunta Stölzl",
+  "options": [
+   "Gunta Stölzl",
+   "Marianne Brandt",
+   "Lilly Reich",
+   "Otti Berger"
+  ],
+  "source": "bauhaus",
+  "locator": "Skolens historie, veveriavdelingen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1735",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem malte Blått interiør fra 1883?",
+  "answer": "Harriet Backer",
+  "options": [
+   "Harriet Backer",
+   "Kitty Kielland",
+   "Christian Krohg",
+   "Nikolai Astrup"
+  ],
+  "source": "backer",
+  "locator": "Innledningen, hovedverket Blått interiør",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1736",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken norsk by ble Harriet Backer født?",
+  "answer": "Holmestrand",
+  "options": [
+   "Holmestrand",
+   "Larvik",
+   "Halden",
+   "Moss"
+  ],
+  "source": "backer",
+  "locator": "Faktaboks, fødested",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1737",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilken norsk komponist var Harriet Backers søster?",
+  "answer": "Agathe Backer Grøndahl",
+  "options": [
+   "Agathe Backer Grøndahl",
+   "Pauline Hall",
+   "Signe Lund",
+   "Borghild Holmsen"
+  ],
+  "source": "backer",
+  "locator": "Faktaboks, familie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1738",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Hvilket maleri ble antatt ved Salon de Paris i 1880 og ga Harriet Backer hennes første kunstneriske suksess?",
+  "answer": "Solitude",
+  "options": [
+   "Solitude",
+   "Blått interiør",
+   "Fra Sandvikselven",
+   "Andante"
+  ],
+  "source": "backer",
+  "locator": "Paris: friluftsmaleriet innendørs",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1739",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken britisk artist fikk sitt første store hit med Space Oddity i 1969?",
+  "answer": "David Bowie",
+  "options": [
+   "David Bowie",
+   "Rod Stewart",
+   "Elton John",
+   "Phil Collins"
+  ],
+  "source": "bowie",
+  "locator": "Bakgrunn, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1740",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva het David Bowies glamrockfigur fra gjennombruddet i 1972?",
+  "answer": "Ziggy Stardust",
+  "options": [
+   "Ziggy Stardust",
+   "Major Tom",
+   "The Thin White Duke",
+   "Aladdin Sane"
+  ],
+  "source": "bowie",
+  "locator": "Bakgrunn, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1741",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken musiker bidro til David Bowies albumtrilogi fra 1977 til 1979?",
+  "answer": "Brian Eno",
+  "options": [
+   "Brian Eno",
+   "George Martin",
+   "Rick Rubin",
+   "Quincy Jones"
+  ],
+  "source": "bowie",
+  "locator": "Bakgrunn, andre avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1742",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilket David Bowie-album avsluttet den såkalte Berlin-trilogien i 1979?",
+  "answer": "Lodger",
+  "options": [
+   "Lodger",
+   "Low",
+   "Heroes",
+   "Station to Station"
+  ],
+  "source": "bowie",
+  "locator": "Studioalbum, utgivelsen fra 1979",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1743",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket kjent Grieg-stykke hører til scenemusikken i Peer Gynt?",
+  "answer": "I Dovregubbens hall",
+  "options": [
+   "I Dovregubbens hall",
+   "Bruremarsj fra Lødingen",
+   "Våren",
+   "Bryllupsdag på Troldhaugen"
+  ],
+  "source": "peerMusic",
+  "locator": "Edvard Griegs Peer Gynt, andre akt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1744",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket stykke i Griegs scenemusikk til Peer Gynt markerer morens bortgang?",
+  "answer": "Åses død",
+  "options": [
+   "Åses død",
+   "Anitras dans",
+   "Morgenstemning",
+   "Arabisk dans"
+  ],
+  "source": "peerMusic",
+  "locator": "Edvard Griegs Peer Gynt, tredje akt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1745",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken tysk komponist skrev en opera basert på Peer Gynt i 1938?",
+  "answer": "Werner Egk",
+  "options": [
+   "Werner Egk",
+   "Carl Orff",
+   "Richard Strauss",
+   "Paul Hindemith"
+  ],
+  "source": "peerMusic",
+  "locator": "Innledningen, andre avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1746",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken kapellmester sammenstilte en utgave av Griegs Peer Gynt-musikk som ble utgitt i 1908?",
+  "answer": "Johan Halvorsen",
+  "options": [
+   "Johan Halvorsen",
+   "Johan Svendsen",
+   "Christian Sinding",
+   "Ludvig Mathias Lindeman"
+  ],
+  "source": "peerMusic",
+  "locator": "Edvard Griegs Peer Gynt, tredje avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1747",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken vegg må ballen slås mot i squash for å sprette tilbake i banen?",
+  "answer": "Frontveggen",
+  "options": [
+   "Frontveggen",
+   "Bare bakveggen",
+   "Bare høyre sidevegg",
+   "Ingen vegg"
+  ],
+  "source": "squash15",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1748",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange spillere deltar totalt i en doublekamp i squash?",
+  "answer": "Fire",
+  "options": [
+   "Fire",
+   "To",
+   "Tre",
+   "Seks"
+  ],
+  "source": "squash15",
+  "locator": "Innledningen, etter faktaboksen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1749",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor lang er en standard squashbane ifølge den åpnete artikkelversjonen?",
+  "answer": "9,75 meter",
+  "options": [
+   "9,75 meter",
+   "7,50 meter",
+   "12,00 meter",
+   "15,00 meter"
+  ],
+  "source": "squash15",
+  "locator": "Bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1750",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble Norges Squashforbund stiftet?",
+  "answer": "1978",
+  "options": [
+   "1978",
+   "1968",
+   "1988",
+   "1998"
+  ],
+  "source": "squash15",
+  "locator": "Historikk, norsk organisering",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1751",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles klatring på lave vegger uten tau, vanligvis med matter på bakken?",
+  "answer": "Buldring",
+  "options": [
+   "Buldring",
+   "Skihopping",
+   "Rappellering",
+   "Hinderløp"
+  ],
+  "source": "climbing",
+  "locator": "Sportsklatring",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1752",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken konkurransegren i sportsklatring har et engelsk navn som betyr hurtigklatring?",
+  "answer": "Speedklatring",
+  "options": [
+   "Speedklatring",
+   "Buldring",
+   "Ledklatring",
+   "Isklatring"
+  ],
+  "source": "climbing",
+  "locator": "Sportsklatring",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1753",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilket år ble Mont Blanc besteget første gang?",
+  "answer": "1786",
+  "options": [
+   "1786",
+   "1686",
+   "1886",
+   "1986"
+  ],
+  "source": "climbing",
+  "locator": "Historie, avsnittet om sportens opphav",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1754",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilket navn har den franske graderingsskalaen som benyttes i buldring?",
+  "answer": "Fontainebleau-skalaen",
+  "options": [
+   "Fontainebleau-skalaen",
+   "Beaufort-skalaen",
+   "Richter-skalaen",
+   "Mohs-skalaen"
+  ],
+  "source": "climbing",
+  "locator": "Gradering",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1755",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvor mange vinger har en voksen øyenstikker normalt?",
+  "answer": "Fire",
+  "options": [
+   "Fire",
+   "To",
+   "Seks",
+   "Åtte"
+  ],
+  "source": "dragonfly",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1756",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles øynene hos øyenstikkere, som består av mange små synsenheter?",
+  "answer": "Fasettøyne",
+  "options": [
+   "Fasettøyne",
+   "Linseøyne",
+   "Punktøyne",
+   "Kameraøyne"
+  ],
+  "source": "dragonfly",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1757",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken gruppe øyenstikkere kan folde vingene over kroppen i hvile, i motsetning til libellene?",
+  "answer": "Vannymfer",
+  "options": [
+   "Vannymfer",
+   "Døgnfluer",
+   "Steinfluer",
+   "Vårfluer"
+  ],
+  "source": "dragonfly",
+  "locator": "Systematikk, underordener",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1758",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva er det vitenskapelige navnet på ordenen øyenstikkere?",
+  "answer": "Odonata",
+  "options": [
+   "Odonata",
+   "Coleoptera",
+   "Diptera",
+   "Hemiptera"
+  ],
+  "source": "dragonfly",
+  "locator": "Faktaboks, vitenskapelig navn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1759",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilke to himmellegemer forårsaker i hovedsak tidevannet på jorden?",
+  "answer": "Månen og sola",
+  "options": [
+   "Månen og sola",
+   "Mars og Venus",
+   "Jupiter og Saturn",
+   "Merkur og Uranus"
+  ],
+  "source": "tides",
+  "locator": "Årsak, første avsnitt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1760",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilke værforhold kan få vannstanden til å avvike fra beregnet astronomisk tidevann?",
+  "answer": "Vind og lufttrykk",
+  "options": [
+   "Vind og lufttrykk",
+   "Luftens farge og solhøyde",
+   "Lyn og regnbuer alene",
+   "Snøfnuggenes form"
+  ],
+  "source": "tides",
+  "locator": "Årsak, meteorologiske faktorer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1761",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Omtrent hvor lang er perioden til den viktigste halvdaglige månekomponenten i tidevannet?",
+  "answer": "12,42 timer",
+  "options": [
+   "12,42 timer",
+   "6,21 timer",
+   "24 timer",
+   "48 timer"
+  ],
+  "source": "tides",
+  "locator": "Årsak, tidevannskomponenter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
+ },
+ {
+  "id": "1762",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hva kalles et punkt i et tidevannssystem der tidevannsforskjellen teoretisk er null?",
+  "answer": "Amfidromisk punkt",
+  "options": [
+   "Amfidromisk punkt",
+   "Duggpunkt",
+   "Solflekk",
+   "Trippelpunkt"
+  ],
+  "source": "tides",
+  "locator": "Tidevannsforskjeller",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 15
  }
 ];

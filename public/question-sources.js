@@ -1288,5 +1288,89 @@ export const sources = {
     "url": "https://snl.no/ekko",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "goro15": {
+    "apa": "Høberg, E. N. (2025, 14. mai). Goro. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/goro",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "deiligJorden": {
+    "apa": "Holter, S. W. (2021, 29. januar). Deilig er jorden. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Deilig_er_jorden",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "nzGeo": {
+    "apa": "Wicklund-Hansen, G. (2024, 26. november). New Zealands geografi. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/New_Zealands_geografi",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "orkney": {
+    "apa": "Jørstad, J., & Pihl, R. (2026, 18. februar). Orknøyene. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Orkn%C3%B8yene",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "bauhaus": {
+    "apa": "Gunnarsjaa, A., & Rygh, P. (2024, 26. november). Bauhaus. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Bauhaus",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "backer": {
+    "apa": "Kirkholt, T. (2025, 3. desember). Harriet Backer. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Harriet_Backer",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "bowie": {
+    "apa": "Bergan, J. V. (2025, 25. juni). David Bowie. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/David_Bowie",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "peerMusic": {
+    "apa": "Andersen, R. J. (2026, 29. juni). Peer Gynt – musikk. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/Peer_Gynt_-_musikk",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "squash15": {
+    "apa": "Bryhn, R. (2021, 1. februar). Squash (ballspill). I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/squash_-_ballspill",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "climbing": {
+    "apa": "Grønhaug, G. (2026, 9. mars). Klatring. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/klatring",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "dragonfly": {
+    "apa": "Ottesen, P. S., & Skei, J. K. (2026, 3. mai). Øyenstikkere. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/%C3%B8yenstikkere",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
+  },
+  "tides": {
+    "apa": "Sælen, O. H., Weber, J. E., & Barthel, K. (2025, 2. juli). Tidevann. I Store norske leksikon. Hentet 15. desember 2026 fra",
+    "url": "https://snl.no/tidevann",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15",
+    "versionStatus": "Arkivversjon ikke tilgjengelig ved kontroll; artikkeldato fra åpnet kilde."
   }
 };
