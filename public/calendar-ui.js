@@ -24,3 +24,9 @@ export function gateMarkup(p,categories,icons){
 export function calendarOverview(rows,active,before=null){
  return '<section class="panel calendar-overview"><h3>Alle spillernes desemberdato</h3><div class="calendar-rows">'+rows.map(p=>'<div class="calendar-row '+(p.id===active?'calendar-active':'')+'"><div class="calendar-person"><span class="token">'+escape(p.id)+'</span><div><strong>'+escape(p.name)+'</strong>'+(p.id===active?'<small>Har turen</small>':'')+'</div></div><div class="calendar-score">'+dateStatusMarkup(p,p.id===active?before:null)+'<small>'+p.earned.length+'/6 kategorier'+(atGate(p)?' · Sperret':'')+'</small></div></div>').join('')+'</div></section>';
 }
+
+// Show the actual destination, never a date calculated from the number of correct answers.
+export function bonusMoveMarkup(from,to,pending,mode){
+ const steps=to-from,attr=mode==='local'?'data-local-move':'data-move-instruction',instruction=moveInstruction(from,to);
+ return '<div class="move-banner calendar-bonus"><span>+'+steps+'</span><b '+attr+'="'+escape(instruction)+'">'+escape(pending?'Vent med å flytte brikken til angrefristen er ute.':instruction)+'</b><div class="calendar-target"><small>'+(steps?'MÅLDATO':'BLI STÅENDE')+'</small><strong class="calendar-destination">'+escape(dateLabel(to))+'</strong></div></div>';
+}
