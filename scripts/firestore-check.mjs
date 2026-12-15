@@ -2,7 +2,7 @@
 import {readFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 import {initializeTestEnvironment,assertSucceeds,assertFails} from '@firebase/rules-unit-testing';
-import {doc,setDoc,getDoc,serverTimestamp,Timestamp,runTransaction} from 'firebase/firestore';
+import {doc,setDoc,getDoc,serverTimestamp,Timestamp,runTransaction,collection,getDocs,deleteDoc} from 'firebase/firestore';
 import {newRoom,joinRoom,startRoom,moveOne,mark,undoMark,nextTurn,answerSeat} from '../public/multi-core.js';
 if(!process.env.FIRESTORE_EMULATOR_HOST)throw Error('Start Firestore-emulatoren først.');
 const env=await initializeTestEnvironment({projectId:'demo-jula2026',firestore:{rules:readFileSync(new URL('../firestore.rules',import.meta.url),'utf8')}});
@@ -14,6 +14,23 @@ function room(n,legacy=false){let r=newRoom('host','Espen',n,123,[],'mixed');for
 async function markAs(db,uid,ok){return runTransaction(db,async tx=>{const snap=await tx.get(ref(db));const next=mark(snap.data(),uid,ok);tx.set(ref(db),{...next,markedAt:serverTimestamp()});return next})}
 let checks=0;
 try{
+ // Active-room index: atomic creation/join, account isolation, legacy migration.
+ const hostDb=as('indexHost'),guestDb=as('indexGuest'),outsiderDb=as('indexOutsider');
+ const indexCode='ABCDEF1234567890', roomAt=db=>doc(db,'quizRooms',indexCode);
+ const indexAt=(db,uid)=>doc(db,'quizUsers',uid,'activeRooms',indexCode);
+ const initial=newRoom('indexHost','Espen',2,123,[],'mixed');
+ await assertSucceeds(runTransaction(hostDb,async tx=>{tx.set(roomAt(hostDb),initial);tx.set(indexAt(hostDb,'indexHost'),{code:indexCode})}));
+ await assertFails(setDoc(indexAt(outsiderDb,'indexOutsider'),{code:indexCode}));
+ await assertFails(getDoc(indexAt(guestDb,'indexHost')));
+ await assertFails(getDocs(collection(guestDb,'quizUsers','indexHost','activeRooms')));
+ await assertSucceeds(runTransaction(guestDb,async tx=>{const snap=await tx.get(roomAt(guestDb));tx.set(roomAt(guestDb),joinRoom(snap.data(),'indexGuest','Joho'));tx.set(indexAt(guestDb,'indexGuest'),{code:indexCode})}));
+ const otherDevice=as('indexGuest');
+ assert.equal((await assertSucceeds(getDocs(collection(otherDevice,'quizUsers','indexGuest','activeRooms')))).size,1);
+ await assertFails(setDoc(indexAt(guestDb,'indexGuest'),{code:indexCode,extra:true}));
+ await assertSucceeds(deleteDoc(indexAt(guestDb,'indexGuest')));
+ await assertSucceeds(setDoc(indexAt(guestDb,'indexGuest'),{code:indexCode}));
+ await assertFails(deleteDoc(indexAt(guestDb,'indexHost')));
+ console.log('Bestått: aktiv spillindeks, kontoisolasjon og migrering.');
  for(const n of [2,3,4])for(const legacy of [false,true])for(const ok of [false,true]){
    const r=room(n,legacy),reader=as('reader1'),host=as('host'),outsider=as('outsider');
    await seed(r);
