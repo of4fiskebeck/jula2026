@@ -56,7 +56,7 @@ async function syncResult(){
 function resultCard(r){
  const date=esc(new Date(r.finishedAt).toLocaleString('nb-NO'));
  if(r.type==='match'&&r.players&&typeof r.players==='object'){
- const rows=Object.entries(r.players).sort((a,b)=>b[1].position-a[1].position||b[1].categories-a[1].categories).map(([id,p])=>'<div>'+esc(playerName({id,name:p.name}))+' ('+esc(id)+')'+(id===r.winner?' 🏆':'')+' · '+esc(p.position)+'/24 ruter · '+esc(p.categories)+'/6 kategorier</div>').join('');
+ const rows=Object.entries(r.players).sort((a,b)=>b[1].position-a[1].position||b[1].categories-a[1].categories).map(([id,p])=>'<div>'+esc(playerName({id,name:p.name}))+' ('+esc(id)+')'+(id===r.winner?' 🏆':'')+' · '+esc(p.position)+'/24 ruter · '+esc(p.categories)+'/6 kategorier'+(p.stats?'<small> · '+esc(p.stats.right)+' riktige · '+(p.stats.accuracy==null?'–':esc(p.stats.accuracy)+'%')+' · Beste rekke '+esc(p.stats.best)+'</small>':'')+'</div>').join('');
  return '<article><strong>Vinner: '+esc(playerName({id:r.winner,name:r.players[r.winner]?.name}))+'</strong>'+rows+'<small>'+date+' · Registrert av '+esc(r.name)+'</small></article>';
  }
  return '<article><strong>'+esc(r.name)+' · '+(r.won?'🏆 Seier':'Fullført spill')+'</strong><div>'+esc(r.letter)+' · '+esc(r.position)+'/24 ruter · '+esc(r.categories)+'/6 kategorier</div><small>'+date+' · Vinner: '+esc(r.winner)+' · Tidligere personlig resultat</small></article>';

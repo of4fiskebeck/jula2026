@@ -19,3 +19,6 @@ Deltakernavn registreres for hver aktiv brikke ved spillstart, vises i turrekkef
 
 ## Ny turregel i flerspiller
 Ved hver ny tur flytter spilleren én rute, bekrefter flyttingen og trekker en tilfeldig kategori. Kategorivelgeren animeres på leserens og svarerens mobil før spørsmålet vises. Riktig svar gir to bonusruter (begrenset av målregelen) og nytt trekk på samme tur. Feil svar avslutter turen. Rute 23 er sperre hvis kategorier mangler; da trekkes bare manglende kategorier, og ved alle seks kategorier kan rute 24 nås. Opprett nytt rom etter oppdatering. Én-mobil-modus beholder tidligere regler. Publiser både firestore:rules og hosting.
+
+## Juleeffekter og resultatseremoni
+Flerspillermodus har originale syntetiserte klokkelyder, konfetti og vibrasjon der nettleseren støtter det. Lyd/vibrasjon kan slås av på hver mobil; redusert bevegelse respekteres. Nye rom teller riktige/feil svar, løpende og beste svarrekke; historiske rom uten statistikk viser –. Rangering: vinner, ruter, kategorier, riktige svar; lik score gir delt plass. Fullførte spill lagrer statistikken under hver deltakers konto. Publiser nye regler sammen med Hosting. Opprett nytt rom for komplett statistikk.

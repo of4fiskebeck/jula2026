@@ -1,6 +1,7 @@
 import {categories,questions} from './questions.js';
 import {validName} from './results.js';
-import {newRoom,mySeat,answerSeat,readSeat,role,joinRoom,reorder,startRoom,moveOne,drawCategory,mark,nextTurn,matchResult} from './multi-core.js';
+import {newRoom,mySeat,answerSeat,readSeat,role,joinRoom,reorder,startRoom,moveOne,drawCategory,mark,nextTurn,matchResult,standings} from './multi-core.js';
+import {soundOn,toggleSound,celebrate} from './effects.js';
 const icons=['🎄','🌍','📚','🎵','🏆','🔬'],root=document.querySelector('#multi'),account=document.querySelector('#account');
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let auth,authApi,fs,live,db,liveDb,user=null,profile=null,code='',room=null,unsub=null,loading=true,busy=false,error='',count=4,showOptions=false,showAnswer=false,viewRound=-1,saved=false,saving=false,saveError='',epoch=0,listenerError='',profileDraft='',joinDraft='',profileFailed=false,pollTimer=null,lastLive=0,pollBusy=false,revealTimer=null,revealRound=-1,revealing=false;
@@ -18,19 +19,21 @@ function name(id){return esc(room?.names[id]||id)}
 function wall(id){const p=room.scores[id];return '<section class="panel"><div class="room-meta"><h2>'+name(id)+'</h2><span class="token">'+esc(id)+'</span></div><p class="scoreline">'+p.pos+'/24 ruter · '+p.earned.length+'/6 kategorier</p><div class="category-wall">'+categories.map((c,i)=>'<div class="cat-tile '+(p.earned.includes(i)?'collected':'')+'"><span class="symbol">'+icons[i]+'</span><b>'+c+'</b><small>'+(p.earned.includes(i)?'✓ Samlet':'Mangler')+'</small></div>').join('')+'</div></section>'}
 function howTo(){return '<section class="panel rules-mini"><h3>Slik spiller dere</h3><p><b>1.</b> Flytt én rute når turen starter.</p><p><b>2.</b> Trykk på Kategorivelgeren – en kategori trekkes tilfeldig.</p><p><b>3.</b> Riktig svar: flytt to ekstra ruter og trekk igjen. Feil svar: turen går videre.</p><p><b>4.</b> Samle alle seks kategorier for å nå julaften.</p></section>'}
 function lobby(){return '<section class="panel"><p class="eyebrow">Spillrom · '+room.order.length+'/'+room.count+' deltakere</p><h2>Inviter de andre</h2><p>Åpne Jula 2026 på hver mobil og bruk koden under. Alle må logge inn med sin egen Google-konto.</p><div class="room-code">'+esc(code)+'</div><div class="actions"><button data-a="share">Kopier invitasjonslenke</button></div><h3>Sitterekkefølge</h3><p class="muted">Neste i listen sitter til høyre. Brikken tildeles automatisk, helst etter forbokstaven i navnet.</p>'+room.order.map((id,i)=>'<div class="lobby-person"><span class="token">'+id+'</span><strong>'+name(id)+(room.members[id]===user.uid?' (deg)':'')+'</strong>'+(room.host===user.uid?'<button data-move="'+i+':-1" '+(i===0||busy?'disabled':'')+' aria-label="Flytt opp">↑</button><button data-move="'+i+':1" '+(i===room.order.length-1||busy?'disabled':'')+' aria-label="Flytt ned">↓</button>':'')+'</div>').join('')+(room.host===user.uid?'<button class="primary wide" data-a="start" '+(room.order.length!==room.count||busy?'disabled':'')+'>Start julequizen</button>':'<p class="muted">Venter på at verten starter.</p>')+'</section>'}
+function ceremony(){return '<section class="panel ceremony"><p class="eyebrow">Jula 2026 · Resultatseremoni</p><div class="winner-crown">🏆</div><h2>'+name(room.winner)+' vant!</h2><p>Julaften er nådd – alle seks kategorier samlet!</p><div class="rank-list">'+standings(room).map(p=>'<article class="rank-card '+(p.rank===1?'rank-winner':'')+'"><div class="rank-top"><b class="rank-number">'+(p.rank===1?'🥇':p.rank===2?'🥈':p.rank===3?'🥉':p.rank+'.')+'</b><strong>'+esc(p.name)+'</strong><span>'+p.pos+'/24 · '+p.categories+'/6</span></div><div class="rank-stats"><div><b>'+(p.stats?.right??'–')+'</b><small>Riktige svar</small></div><div><b>'+(p.stats?.accuracy==null?'–':p.stats.accuracy+'%')+'</b><small>Treffprosent</small></div><div><b>'+(p.stats?.best??'–')+'</b><small>Beste rekke</small></div></div></article>').join('')+'</div><p class="status-note">Sortert etter ruter, kategorier og riktige svar. Lik score gir delt plass.</p><p>'+(saved?'✓ Spillresultatet er lagret på kontoen din.':saving?'Lagrer resultat …':'Resultatet er ikke bekreftet lagret.')+'</p>'+(saveError?'<p class="room-error">'+esc(saveError)+'</p>':'')+(!saved&&!saving?'<button data-a="save">Prøv å lagre igjen</button>':'')+'<button class="primary wide" data-a="leave">Til spillrom</button></section>'}
+function playEffect(){if(!room||!user)return;const own=role(room,user.uid)==='answer';const kind=room.phase==='finished'?'win':room.phase==='feedback'&&own?(room.feedback.ok?(room.feedback.newBadge?'badge':'right'):'wrong'):null;if(!kind)return;const k='jula2026-effect:'+user.uid+':'+code+':'+room.round+':'+kind;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch{}celebrate(kind)}
 function render(){
- account.innerHTML=user?'<div class="account">'+esc(profile?.name||'Google-innlogget')+' <button data-a="logout">Logg ut</button></div>':'';
+ account.innerHTML=user?'<div class="account">'+esc(profile?.name||'Google-innlogget')+' <button class="sound-toggle" data-a="sound" aria-pressed="'+soundOn()+'" aria-label="Lyd og vibrasjon">'+(soundOn()?'🔔 Lyd på':'🔕 Lyd av')+'</button> <button data-a="logout">Logg ut</button></div>':'';
  let out='';
  if(loading)out='<section class="panel">Kobler til Firebase …</section>';
  else if(!user)out='<section class="panel"><h2>Spill sammen på hver deres mobil</h2><p>Logg inn med Google for å opprette eller bli med i et spillrom.</p><button class="primary wide" data-a="login" '+(!auth||busy?'disabled':'')+'>Logg inn med Google</button></section>';
  else if(!profile)out='<section class="panel"><h2>Din spillerprofil</h2>'+(profileFailed?'<p>Profilen kunne ikke hentes.</p><button data-a="retry-profile">Prøv igjen</button>':'<label>Ditt navn<input id="profile-name" maxlength="60" autocomplete="name" value="'+esc(profileDraft)+'" placeholder="Skriv navn"></label><button class="primary wide" data-a="name" '+(busy?'disabled':'')+'>Lagre navn</button>')+'</section>';
- else if(!room)out='<section class="panel"><h2>Spill på flere mobiler</h2><p>Opprett ett felles rom, eller bruk koden fra verten.</p><div class="count-choice">'+[2,3,4].map(n=>'<button class="'+(n===count?'primary':'')+'" data-count="'+n+'">'+n+' spillere</button>').join('')+'</div><button class="primary wide" data-a="create" '+(busy?'disabled':'')+'>Opprett spillrom</button></section><section class="panel"><h2>Bli med i spill</h2><label>Spillkode<input id="join-code" autocapitalize="characters" autocomplete="off" maxlength="20" value="'+esc(joinDraft)+'" placeholder="Skriv spillkoden"></label><button class="wide" data-a="join" '+(busy?'disabled':'')+'>Bli med</button></section>';
+ else if(!room)out='<section class="panel"><h2>Spill på flere mobiler</h2><p>Opprett ett felles rom, eller bruk koden fra verten.</p><p class="status-note">Legg spillet på hjemskjermen via nettleserens meny for appvisning.</p><div class="count-choice">'+[2,3,4].map(n=>'<button class="'+(n===count?'primary':'')+'" data-count="'+n+'">'+n+' spillere</button>').join('')+'</div><button class="primary wide" data-a="create" '+(busy?'disabled':'')+'>Opprett spillrom</button></section><section class="panel"><h2>Bli med i spill</h2><label>Spillkode<input id="join-code" autocapitalize="characters" autocomplete="off" maxlength="20" value="'+esc(joinDraft)+'" placeholder="Skriv spillkoden"></label><button class="wide" data-a="join" '+(busy?'disabled':'')+'>Bli med</button></section>';
  else{
  const id=mySeat(room,user.uid),r=role(room,user.uid),ans=answerSeat(room),reader=readSeat(room);
  out='<section class="panel room-meta"><span><b>'+name(id)+'</b> · brikke '+esc(id)+' · rom '+esc(code.slice(0,4))+'…</span><button data-a="leave">Forlat visning</button></section>';
  if(room.phase==='lobby')out+=lobby()+howTo();
  else if(room.phase==='finished'){
- out+='<section class="panel feedback-screen"><div class="feedback-icon">🏆</div><h2>'+name(room.winner)+' vant!</h2><p>Alle seks kategorier og julaften er nådd.</p><p>'+ (saved?'✓ Spillresultatet er lagret på kontoen din.':saving?'Lagrer resultat …':'Resultatet er ikke bekreftet lagret.')+'</p>'+(saveError?'<p class="room-error">'+esc(saveError)+'</p>':'')+(!saved&&!saving?'<button data-a="save">Prøv å lagre igjen</button>':'')+'</section>'+wall(id);
+ out+=ceremony()+wall(id);
  }else if(room.phase==='feedback'&&r==='answer'){
  const f=room.feedback,ok=f.ok,steps=f.steps??(ok?1:0);
  const moveText=steps===2?'Flytt brikken to ruter frem!':steps===1?'Flytt brikken én rute frem!':'Bli stående på rute 23 til du har alle kategoriene.';
@@ -66,7 +69,7 @@ function accept(data){
   const e=epoch,round=room.round;
   revealTimer=setTimeout(()=>{if(e===epoch&&room?.round===round){revealing=false;render()}},matchMedia('(prefers-reduced-motion: reduce)').matches?300:1900);
  }else if(room.phase!=='question'){revealing=false;if(revealTimer)clearTimeout(revealTimer);revealTimer=null}
- listenerError='';render();if(room.phase==='finished')saveMatch()
+ listenerError='';render();playEffect();if(room.phase==='finished')saveMatch()
 }
 function listen(c){
  stop();code=c;try{localStorage.setItem(codeKey(),c)}catch{};const e=epoch;
@@ -89,6 +92,7 @@ async function loadProfile(){loading=true;profileFailed=false;error='';render();
 root.addEventListener('input',e=>{if(e.target.id==='profile-name')profileDraft=e.target.value;if(e.target.id==='join-code')joinDraft=e.target.value});
 document.addEventListener('click',async e=>{
  const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.a;
+ if(a==='sound'){toggleSound();render();return}
  if(b.dataset.count){count=Number(b.dataset.count);render();return}
  if(a==='move'||a==='draw'){const round=room.round;return update(r=>{if(r.round!==round)throw Error('Runden er allerede endret.');return a==='move'?moveOne(r,user.uid):drawCategory(r,user.uid,questions)})}
  if(b.dataset.move){const [i,d]=b.dataset.move.split(':').map(Number);return update(r=>reorder(r,user.uid,i,d))}

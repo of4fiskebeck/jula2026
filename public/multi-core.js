@@ -1,9 +1,12 @@
 import {ids} from './game.js';
 import {validName} from './results.js';
+export const emptyScore=()=>({pos:0,earned:[],right:0,wrong:0,streak:0,best:0});
+export function scoreStats(p){if(!['right','wrong','streak','best'].every(k=>Number.isInteger(p[k])&&p[k]>=0))return null;return {right:p.right,wrong:p.wrong,streak:p.streak,best:p.best,accuracy:p.right+p.wrong?Math.round(100*p.right/(p.right+p.wrong)):null}}
+export function standings(r){const rows=r.order.map(id=>({id,name:r.names[id],pos:r.scores[id].pos,categories:r.scores[id].earned.length,stats:scoreStats(r.scores[id])}));rows.sort((a,b)=>Number(b.id===r.winner)-Number(a.id===r.winner)||b.pos-a.pos||b.categories-a.categories||(b.stats?.right??-1)-(a.stats?.right??-1));let rank=0;return rows.map((p,i)=>{const prev=rows[i-1];if(!prev||prev.id===r.winner||p.pos!==prev.pos||p.categories!==prev.categories||(p.stats?.right??-1)!==(prev.stats?.right??-1))rank=i+1;return {...p,rank}})}
 export function newRoom(uid,name,count,now=Date.now()){
  if(![2,3,4].includes(count)||!validName(name))throw Error('Velg antall spillere og navn.');
  const id=ids.includes(name.trim()[0].toUpperCase())?name.trim()[0].toUpperCase():ids[0];
- return {host:uid,count,order:[id],members:{[id]:uid},names:{[id]:name.trim()},scores:{[id]:{pos:0,earned:[]}},phase:'lobby',turn:0,round:0,question:null,category:null,feedback:null,winner:null,used:[],createdAt:now,finishedAt:null};
+ return {host:uid,count,order:[id],members:{[id]:uid},names:{[id]:name.trim()},scores:{[id]:emptyScore()},phase:'lobby',turn:0,round:0,question:null,category:null,feedback:null,winner:null,used:[],createdAt:now,finishedAt:null};
 }
 export const mySeat=(r,uid)=>r.order.find(id=>r.members[id]===uid);
 export const answerSeat=r=>r.order[r.turn];
@@ -13,7 +16,7 @@ export function joinRoom(r,uid,name){
  if(mySeat(r,uid))return r;
  if(r.phase!=='lobby'||r.order.length>=r.count||!validName(name))throw Error('Spillrommet er fullt eller har startet.');
  const initial=name.trim()[0].toUpperCase(),id=ids.includes(initial)&&!r.order.includes(initial)?initial:ids.find(i=>!r.order.includes(i));
- return {...r,round:r.round+1,order:[...r.order,id],members:{...r.members,[id]:uid},names:{...r.names,[id]:name.trim()},scores:{...r.scores,[id]:{pos:0,earned:[]}}};
+ return {...r,round:r.round+1,order:[...r.order,id],members:{...r.members,[id]:uid},names:{...r.names,[id]:name.trim()},scores:{...r.scores,[id]:emptyScore()}};
 }
 export function reorder(r,uid,index,delta){
  if(uid!==r.host||r.phase!=='lobby')throw Error('Bare verten kan endre rekkefølgen.');
@@ -43,7 +46,8 @@ export function mark(r,uid,ok,now=Date.now()){
  if(r.phase!=='question'||role(r,uid)!=='read'||typeof ok!=='boolean')throw Error('Bare leseren kan registrere svaret.');
  const id=answerSeat(r),old=r.scores[id],earned=ok?[...new Set([...old.earned,r.category])]:old.earned;
  const pos=ok?Math.min(earned.length===6?24:23,old.pos+2):old.pos;
- return {...r,scores:{...r.scores,[id]:{pos,earned}},phase:'feedback',round:r.round+1,feedback:{id,ok,category:r.category,newBadge:ok&&!old.earned.includes(r.category),steps:pos-old.pos},winner:pos===24?id:null,finishedAt:pos===24?now:null};
+ const stats=scoreStats(old);const streak=ok?(stats?.streak??0)+1:0;const counts=stats?{right:stats.right+Number(ok),wrong:stats.wrong+Number(!ok),streak,best:Math.max(stats.best,streak)}:{};
+ return {...r,scores:{...r.scores,[id]:{...old,pos,earned,...counts}},phase:'feedback',round:r.round+1,feedback:{id,ok,category:r.category,newBadge:ok&&!old.earned.includes(r.category),steps:pos-old.pos},winner:pos===24?id:null,finishedAt:pos===24?now:null};
 }
 export function nextTurn(r,uid){if(r.phase!=='feedback'||role(r,uid)!=='answer')throw Error('Vent på spilleren som svarte.');return {...r,round:r.round+1,phase:r.winner?'finished':r.feedback.ok?'choose':'move',turn:r.winner||r.feedback.ok?r.turn:(r.turn+1)%r.order.length,question:null,category:null,feedback:null}}
-export function matchResult(r,name){if(!r.winner||!r.finishedAt||!validName(name))return null;return {type:'match',name:name.trim(),winner:r.winner,finishedAt:r.finishedAt,players:Object.fromEntries(r.order.map(id=>[id,{name:r.names[id],position:r.scores[id].pos,categories:r.scores[id].earned.length}]))}}
+export function matchResult(r,name){if(!r.winner||!r.finishedAt||!validName(name))return null;return {type:'match',name:name.trim(),winner:r.winner,finishedAt:r.finishedAt,players:Object.fromEntries(r.order.map(id=>[id,{name:r.names[id],position:r.scores[id].pos,categories:r.scores[id].earned.length,...(scoreStats(r.scores[id])?{stats:scoreStats(r.scores[id])}:{})}]))}}
