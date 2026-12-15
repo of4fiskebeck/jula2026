@@ -39,3 +39,16 @@ test('batch 22 completes interim bank with balanced levels and references',()=>{
 
 // The stem must stand on its own: do not refer to unspoken choices or unnamed sources.
 test('active questions avoid references to unspoken alternatives and unnamed articles',()=>{for(const q of playableQuestions)assert.ok(!/av (?:disse|følgende|alternativene)|\\b(?:ifølge|i) (?:artikkelen|leksikonet|tabellen|oversikten|listen|teksten)\\b/i.test(q.question),q.id+': '+q.question)});
+
+test('active quiz questions do not depend on unspoken options or unnamed articles',()=>{
+ const dependent=/av (?:disse|følgende|alternativene)|\b(?:ifølge|i) (?:artikkelen|leksikonet|tabellen|oversikten|listen|teksten)\b/i;
+ for(const q of playableQuestions){
+  assert.ok(!dependent.test(q.question),q.id+': '+q.question);
+  assert.ok(!/ifølge Store norske leksikon/i.test(q.question)||sources[q.source].url.startsWith('https://snl.no/'),q.id+': incorrect source attribution');
+  assert.ok(q.question.endsWith('?'),q.id+': missing question mark');
+ }
+});
+test('representative sport questions explicitly name the sport or event',()=>{
+ const required={'882':/fotball-VM/,'899':/fotball-VM/,'900':/fotball-VM/,'901':/fotballspiller/,'999':/volleyball/,'1003':/volleyball/,'1326':/konkurranseroing/,'1826':/bridge/};
+ for(const [id,pattern] of Object.entries(required))assert.match(playableQuestions.find(q=>q.id===id).question,pattern);
+});

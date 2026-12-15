@@ -15424,7 +15424,7 @@ export const verifiedQuestions = [
   "id": "1080",
   "category": 5,
   "difficulty": 2,
-  "question": "Omtrent hvor mange alveoler inneholder lungene ifølge Store norske leksikon?",
+  "question": "Omtrent hvor mange alveoler inneholder menneskets lunger?",
   "answer": "300 millioner",
   "options": [
    "300 millioner",
@@ -15441,7 +15441,7 @@ export const verifiedQuestions = [
   "id": "1081",
   "category": 5,
   "difficulty": 2,
-  "question": "Omtrent hvor stort samlet areal har alveolene ifølge Store norske leksikon?",
+  "question": "Omtrent hvor stort samlet overflateareal har alveolene i menneskets lunger?",
   "answer": "80 kvadratmeter",
   "options": [
    "80 kvadratmeter",
@@ -16172,7 +16172,7 @@ export const verifiedQuestions = [
   "id": "1124",
   "category": 1,
   "difficulty": 1,
-  "question": "I hvilken hovedretning renner Ganges fra de asiatiske fjellområdene, i motsetning til elven Lena som renner nordover?",
+  "question": "I hvilken hovedretning renner Ganges fra Himalaya ned mot slettelandet?",
   "answer": "Sørover",
   "options": [
    "Sørover",
@@ -17821,7 +17821,7 @@ export const verifiedQuestions = [
   "id": "1221",
   "category": 5,
   "difficulty": 0,
-  "question": "Omtrent hvor mange ganger puster et voksent menneske i hvile per minutt ifølge Store norske leksikon?",
+  "question": "Omtrent hvor mange ganger puster et voksent menneske i hvile per minutt?",
   "answer": "12–16",
   "options": [
    "12–16",
@@ -18014,7 +18014,7 @@ export const verifiedQuestions = [
    "Ribbe",
    "Lutefisk",
    "Pinnekjøtt",
-   "Alle tre har like lang tradisjon"
+   "Rakfisk"
   ],
   "source": "ribbe",
   "locator": "Innledningen",
@@ -18811,9 +18811,9 @@ export const verifiedQuestions = [
   "answer": "Asbjørnsen og Moe",
   "options": [
    "Asbjørnsen og Moe",
-   "Jacob og Wilhelm Grimm",
-   "H.C. Andersen og Charles Perrault",
-   "Peter Christen Asbjørnsen og Henrik Ibsen"
+   "Brødrene Grimm",
+   "H.C. Andersen og B.S. Ingemann",
+   "Aasmund Olavsson Vinje og Ivar Aasen"
   ],
   "source": "fairytales",
   "locator": "Innledningen, bilde av bokomslag",
@@ -23877,7 +23877,7 @@ export const verifiedQuestions = [
   "id": "1577",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilken finsk by har sendt et juletre til Brussel hvert år siden 1954 ifølge Store norske leksikon?",
+  "question": "Hvilken finsk by har ifølge ThisisFINLAND tradisjon for å sende et juletre til Brussel, med oppstart i 1954?",
   "answer": "Helsinki",
   "options": [
    "Helsinki",
@@ -23928,7 +23928,7 @@ export const verifiedQuestions = [
   "id": "1580",
   "category": 1,
   "difficulty": 2,
-  "question": "Hva heter fjelltoppen i Andesfjellene med en høyde på 6768 meter over havet?",
+  "question": "Hvilken fjelltopp i Andesfjellene er oppgitt til 6768 meter over havet i Store norske leksikons oversikt over høye topper?",
   "answer": "Huascarán",
   "options": [
    "Huascarán",
@@ -26325,7 +26325,7 @@ export const verifiedQuestions = [
   "id": "1721",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilket språk står salmen Deilig er jorden på i Norsk salmebok 2013, i tillegg til bokmål, nordsamisk og sørsamisk?",
+  "question": "Hvilket fjerde språk står salmen Deilig er jorden på i Norsk salmebok 2013, ved siden av bokmål, nordsamisk og sørsamisk?",
   "answer": "Kvensk",
   "options": [
    "Kvensk",
@@ -30582,9 +30582,9 @@ export const verifiedQuestions = [
   "answer": "Smågnagere",
   "options": [
    "Smågnagere",
+   "Store hovdyr",
    "Koraller",
-   "Maneter",
-   "Meitemark som eneste bytte"
+   "Maneter"
   ],
   "source": "owls20",
   "locator": "Kost og jaktatferd",

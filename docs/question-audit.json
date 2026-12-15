@@ -251,6 +251,21 @@
       "2081",
       "2085"
     ],
-    "scope": "Targeted editing of option-dependent and context-deficient questions; no independent full-text validation of every question. Category/difficulty/IDs retained."
+    "scope": "Targeted editing of option-dependent and context-deficient questions; no independent full-text validation of every question. Category/difficulty/IDs retained.",
+    "followUp": {
+      "ids": [
+        "1080",
+        "1081",
+        "1124",
+        "1221",
+        "1232",
+        "1279",
+        "1577",
+        "1580",
+        "1721",
+        "1971"
+      ],
+      "scope": "Corrected source attribution, wording and option consistency; pattern regression tests. Selected source facts checked; not full individual review."
+    }
   }
 }
