@@ -38,7 +38,8 @@ service cloud.firestore {
       function reader(d) { return d.order[(d.turn + 1) % d.order.size()]; }
       function changes(keys) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys); }
       function basic(d) {
-        return d.keys().hasOnly(['host','count','order','members','names','scores','phase','turn','round','question','category','feedback','winner','used','history','markedAt','createdAt','finishedAt'])
+        return d.keys().hasOnly(['host','count','order','members','names','scores','phase','turn','round','question','category','feedback','winner','used','history','markedAt','createdAt','finishedAt','difficulty','paused'])
+          && d.get('difficulty','mixed') in ['mixed','easy','medium','hard','expert'] && d.get('paused',false) is bool
           && d.count in [2,3,4] && d.order is list && d.order.size() >= 1 && d.order.size() <= d.count
           && d.order.toSet().size() == d.order.size() && d.order.hasOnly(['J','E','P','I'])
           && d.members is map && d.names is map && d.scores is map
@@ -69,6 +70,9 @@ service cloud.firestore {
         return old.phase == 'lobby' && request.auth.uid == old.host &&
           ((changes(['order','round']) && d.order.toSet() == old.order.toSet())
            || (changes(['phase','round']) && old.order.size() == old.count && d.phase == 'move'));
+      }
+      function pauseValid(old,d) {
+        return request.auth.uid == old.host && old.phase in ['move','choose','question'] && changes(['paused','round']) && d.get('paused',false) != old.get('paused',false);
       }
       function moveValid(old,d) {
         let id = answer(old);
@@ -138,12 +142,12 @@ service cloud.firestore {
         && request.resource.data.phase == 'lobby' && request.resource.data.turn == 0 && request.resource.data.round == 0
         && request.resource.data.question == null && request.resource.data.category == null && request.resource.data.feedback == null
         && request.resource.data.winner == null && request.resource.data.finishedAt == null && request.resource.data.used == []
-        && request.resource.data.createdAt is int && request.resource.data.get('markedAt',null) == null
+        && request.resource.data.get('paused',false) == false && request.resource.data.createdAt is int && request.resource.data.get('markedAt',null) == null
         && request.resource.data.get('history',[]).toSet() == ownHistory();
       allow update: if signed() && basic(request.resource.data) && request.resource.data.round == resource.data.round + 1
         && (joinValid(resource.data,request.resource.data) || (member(resource.data) &&
-          (hostAction(resource.data,request.resource.data) || moveValid(resource.data,request.resource.data) || chooseValid(resource.data,request.resource.data)
-          || (resource.data.phase == 'question' && scoreValid(resource.data,request.resource.data)) || undoValid(resource.data,request.resource.data) || nextValid(resource.data,request.resource.data))));
+          (pauseValid(resource.data,request.resource.data) || (!resource.data.get('paused',false) && (hostAction(resource.data,request.resource.data) || moveValid(resource.data,request.resource.data) || chooseValid(resource.data,request.resource.data)
+          || (resource.data.phase == 'question' && scoreValid(resource.data,request.resource.data)) || undoValid(resource.data,request.resource.data) || nextValid(resource.data,request.resource.data))))));
     }
     match /quizUsers/{uid} {
       allow get: if owns(uid);
