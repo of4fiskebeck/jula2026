@@ -1,57 +1,57 @@
 {
   "target": 1200,
-  "verified": 769,
+  "verified": 878,
   "legacyPending": 144,
   "byCategory": [
     [
+      35,
+      35,
       33,
-      32,
-      29,
-      33
+      38
     ],
     [
-      23,
+      28,
+      36,
+      40,
+      50
+    ],
+    [
+      18,
       31,
-      35,
+      41,
       50
     ],
     [
-      12,
-      24,
-      34,
-      50
-    ],
-    [
-      16,
-      27,
-      39,
-      41
-    ],
-    [
-      19,
-      29,
-      30,
-      26
-    ],
-    [
-      35,
-      27,
+      22,
       33,
+      43,
+      44
+    ],
+    [
+      26,
+      37,
+      35,
+      31
+    ],
+    [
+      41,
+      32,
+      38,
       50
     ]
   ],
-  "sourceCount": 56,
+  "sourceCount": 70,
   "reviewDate": "2026-12-15",
   "note": "Target 200 per category, 50 per level. Excess highest-level questions retained as reserve with stable IDs. Difficulty judgement not calibrated. Prior batches not independently reverified.",
-  "remaining": 442,
-  "activeBank": 758,
+  "remaining": 333,
+  "activeBank": 867,
   "referenceStyle": "APA 7, norske datoer; dynamiske sider med hentet dato; tabellrad/avsnitt som kildeplassering. Ikke fagfellekontrollert.",
   "lastBatch": {
-    "added": 126,
-    "reserved": 11,
-    "metadataCheckedSources": 15,
+    "added": 109,
+    "reserved": 0,
+    "metadataCheckedSources": 14,
     "reviewDate": "2026-12-15",
-    "scope": "New batch checked against opened source excerpts and author/date records. Existing entries not individually re-audited."
+    "scope": "Batch 4: new questions based on inspected article excerpts and author/date metadata; previous questions not individually re-audited."
   },
   "perCategory": 200,
   "perDifficulty": 50,

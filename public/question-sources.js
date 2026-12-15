@@ -308,5 +308,89 @@ export const sources = {
     "url": "https://snl.no/Oversikt_over_Norges_historie",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-15"
+  },
+  "newyear": {
+    "apa": "Skaar, A.-S. S., & Stovner, I. L. (2026, 7. januar). Nyttårsaften. I Store norske leksikon.",
+    "url": "https://snl.no/nytt%C3%A5rsaften",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "twelfth": {
+    "apa": "Dybdahl, A., & Skaar, A.-S. S. (2026, 2. februar). Trettendedagen. I Store norske leksikon.",
+    "url": "https://snl.no/trettendedagen",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "vikings": {
+    "apa": "Bandlien, B. (2026, 24. mars). Vikingtiden. I Store norske leksikon.",
+    "url": "https://snl.no/vikingtiden",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "plague": {
+    "apa": "Moseng, O. G. (2026, 5. november). Svartedauden. I Store norske leksikon.",
+    "url": "https://snl.no/svartedauden",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "frenchrev": {
+    "apa": "Østberg, K. P., & Tønnesson, K. (2025, 17. desember). Den franske revolusjon. I Store norske leksikon.",
+    "url": "https://snl.no/den_franske_revolusjon",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "chaplin": {
+    "apa": "Svendsen, T. O., & Emilsen, A.-S. S. (2026, 18. mai). Charlie Chaplin. I Store norske leksikon.",
+    "url": "https://snl.no/Charlie_Chaplin",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "disney": {
+    "apa": "Strøm, G., & Emilsen, A.-S. S. (2025, 28. november). Walt Disney. I Store norske leksikon.",
+    "url": "https://snl.no/Walt_Disney",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "tennis": {
+    "apa": "Bryhn, R., & Francke, C. (2025, 13. november). Tennis. I Store norske leksikon.",
+    "url": "https://snl.no/tennis",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "badminton": {
+    "apa": "Bryhn, R., Francke, C., & Hervik, S. E. K. (2026, 1. juli). Badminton. I Store norske leksikon.",
+    "url": "https://snl.no/badminton",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "volley": {
+    "apa": "Sjursen, Ø., Bryhn, R., & Lillesvangstu, R. F. (2026, 23. september). Volleyball. I Store norske leksikon.",
+    "url": "https://snl.no/volleyball",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "africa": {
+    "apa": "Thuesen, N. P., Leraand, D., Sæbø, M., & Theil, R. (2026, 25. april). Afrika. I Store norske leksikon.",
+    "url": "https://snl.no/Afrika",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "europe": {
+    "apa": "Thuesen, N. P., Endresen, C., Lundbo, S., & Hofstad, K. (2025, 2. august). Europa. I Store norske leksikon.",
+    "url": "https://snl.no/Europa",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "photosyn": {
+    "apa": "Nyléhn, J. (2024, 25. november). Fotosyntese. I Store norske leksikon.",
+    "url": "https://snl.no/fotosyntese",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-15"
+  },
+  "heart": {
+    "apa": "Arnesen, H., Holck, P., & Hisdal, J. (2026, 30. mars). Hjertet. I Store medisinske leksikon.",
+    "url": "https://sml.snl.no/hjertet",
+    "italic": "Store medisinske leksikon",
+    "metadataChecked": "2026-12-15"
   }
 };

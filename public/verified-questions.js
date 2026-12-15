@@ -12570,5 +12570,1858 @@ export const verifiedQuestions = [
   "locator": "Ledd",
   "reviewed": "2026-12-15",
   "reviewBatch": 3
+ },
+ {
+  "id": "913",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvem holder den tradisjonelle norske nyttårstalen på nyttårsaften?",
+  "answer": "Kongen",
+  "options": [
+   "Kongen",
+   "Statsministeren",
+   "Stortingspresidenten",
+   "Høyesterettsjustitiarius"
+  ],
+  "source": "newyear",
+  "locator": "Norsk nyttårsfeiring – nyttårstalen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "914",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva kalles personlige mål man setter seg ved inngangen til et nytt år?",
+  "answer": "Nyttårsforsetter",
+  "options": [
+   "Nyttårsforsetter",
+   "Juleønsker",
+   "Adventsløfter",
+   "Årsregnskap"
+  ],
+  "source": "newyear",
+  "locator": "Norsk nyttårsfeiring – nyttårsforsetter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "915",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilken dag holder statsministeren tradisjonelt sin nyttårstale?",
+  "answer": "Første nyttårsdag",
+  "options": [
+   "Første nyttårsdag",
+   "Julaften",
+   "Andre juledag",
+   "Nyttårsaften"
+  ],
+  "source": "newyear",
+  "locator": "Norsk nyttårsfeiring – nyttårstalen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "916",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hvilket astronomisk fenomen markerte lenge nyttår i gammel norsk kultur?",
+  "answer": "Vintersolverv",
+  "options": [
+   "Vintersolverv",
+   "Sommersolverv",
+   "Vårjevndøgn",
+   "Høstjevndøgn"
+  ],
+  "source": "newyear",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "917",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken måned begynte det romerske året opprinnelig i?",
+  "answer": "Mars",
+  "options": [
+   "Mars",
+   "Januar",
+   "Juli",
+   "September"
+  ],
+  "source": "newyear",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "918",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken sagnfigur kunne man ifølge gammel folketro lære felespill av på nyttårsnatten?",
+  "answer": "Fossegrimen",
+  "options": [
+   "Fossegrimen",
+   "Draugen",
+   "Huldra",
+   "Nissen"
+  ],
+  "source": "newyear",
+  "locator": "Nyttårsskikker i eldre norsk folketro",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "919",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvilket år før vår tidsregning begynte romerne å innsette konsulen 1. januar?",
+  "answer": "153",
+  "options": [
+   "153",
+   "46",
+   "44",
+   "753"
+  ],
+  "source": "newyear",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "920",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Frem til hvilket år fortsatte England ifølge artikkelen å regne nyttår fra mars?",
+  "answer": "1751",
+  "options": [
+   "1751",
+   "1651",
+   "1851",
+   "1551"
+  ],
+  "source": "newyear",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "921",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva skulle en stjerneklar nyttårsnatt varsle et godt år for ifølge gammel norsk folketro?",
+  "answer": "Multer",
+  "options": [
+   "Multer",
+   "Epler",
+   "Poteter",
+   "Blåbær"
+  ],
+  "source": "newyear",
+  "locator": "Nyttårsskikker i eldre norsk folketro",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "922",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva ble skoleguttene som gikk utkledd fra dør til dør og sang på trettendedagen kalt?",
+  "answer": "Stjernegutter",
+  "options": [
+   "Stjernegutter",
+   "Nyttårsgutter",
+   "Adventsgutter",
+   "Påskegutter"
+  ],
+  "source": "twelfth",
+  "locator": "I norsk kulturhistorie – bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "923",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilken gammel norsk lov fastsatte at trettendedagen skulle holdes like hellig som juledagen?",
+  "answer": "Frostatingsloven",
+  "options": [
+   "Frostatingsloven",
+   "Magnus Lagabøtes landslov",
+   "Christian Vs Norske Lov",
+   "Grunnloven"
+  ],
+  "source": "twelfth",
+  "locator": "I norsk kulturhistorie – Skikker",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "924",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hvilket bibelsk under i Kana ble etter hvert knyttet til feiringen av trettendedagen?",
+  "answer": "Vann ble til vin",
+  "options": [
+   "Vann ble til vin",
+   "En storm stilnet",
+   "En syk ble helbredet",
+   "Brød ble mangfoldiggjort"
+  ],
+  "source": "twelfth",
+  "locator": "Religiøs bakgrunn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "925",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvor mange uker fremover skulle været på trettendedagen varsle ifølge folketroen?",
+  "answer": "13 uker",
+  "options": [
+   "13 uker",
+   "4 uker",
+   "7 uker",
+   "20 uker"
+  ],
+  "source": "twelfth",
+  "locator": "Varsler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "926",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hva ble en fremmed mann som kom inn til kvinner som satt og spant rett etter jul, kalt?",
+  "answer": "Rokkmann",
+  "options": [
+   "Rokkmann",
+   "Stjernemann",
+   "Julesvenn",
+   "Kornmann"
+  ],
+  "source": "twelfth",
+  "locator": "Varsler",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "927",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter Afrikas høyeste fjell?",
+  "answer": "Kilimanjaro",
+  "options": [
+   "Kilimanjaro",
+   "Mount Kenya",
+   "Atlas",
+   "Drakensberg"
+  ],
+  "source": "africa",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "928",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken stor øy ligger utenfor Afrikas sørøstkyst?",
+  "answer": "Madagaskar",
+  "options": [
+   "Madagaskar",
+   "Island",
+   "Grønland",
+   "Sri Lanka"
+  ],
+  "source": "africa",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "929",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter verdens største varme ørken?",
+  "answer": "Sahara",
+  "options": [
+   "Sahara",
+   "Gobi",
+   "Kalahari",
+   "Atacama"
+  ],
+  "source": "africa",
+  "locator": "Klima",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "930",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter Afrikas nest høyeste fjelltopp?",
+  "answer": "Mount Kenya",
+  "options": [
+   "Mount Kenya",
+   "Kilimanjaro",
+   "Toubkal",
+   "Table Mountain"
+  ],
+  "source": "africa",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "931",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket land ligger Kapp Agulhas, Afrikas sørligste fastlandspunkt, i?",
+  "answer": "Sør-Afrika",
+  "options": [
+   "Sør-Afrika",
+   "Namibia",
+   "Mosambik",
+   "Angola"
+  ],
+  "source": "africa",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "932",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken fjellkjede i Nordvest-Afrika skiller middelhavsområdet fra innlandet?",
+  "answer": "Atlasfjellene",
+  "options": [
+   "Atlasfjellene",
+   "Alpene",
+   "Andesfjellene",
+   "Uralfjellene"
+  ],
+  "source": "africa",
+  "locator": "Klima – bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "933",
+  "category": 1,
+  "difficulty": 2,
+  "question": "I hvilket land ligger Ras Hafun, det østligste fastlandspunktet i Afrika?",
+  "answer": "Somalia",
+  "options": [
+   "Somalia",
+   "Kenya",
+   "Etiopia",
+   "Djibouti"
+  ],
+  "source": "africa",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "934",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Omtrent hvor stor er høyden til Kilimanjaro?",
+  "answer": "5895 meter",
+  "options": [
+   "5895 meter",
+   "5199 meter",
+   "4810 meter",
+   "6961 meter"
+  ],
+  "source": "africa",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "935",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken stor bukt ligger på Afrikas vestkyst?",
+  "answer": "Guineabukta",
+  "options": [
+   "Guineabukta",
+   "Bengalbukta",
+   "Hudsonbukta",
+   "Biscayabukta"
+  ],
+  "source": "africa",
+  "locator": "Geografi",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "936",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva er Europas minste selvstendige stat?",
+  "answer": "Vatikanstaten",
+  "options": [
+   "Vatikanstaten",
+   "Monaco",
+   "San Marino",
+   "Liechtenstein"
+  ],
+  "source": "europe",
+  "locator": "Stater og områder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "937",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket land ligger Algarvekysten?",
+  "answer": "Portugal",
+  "options": [
+   "Portugal",
+   "Spania",
+   "Frankrike",
+   "Italia"
+  ],
+  "source": "europe",
+  "locator": "Stater og områder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "938",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Mellom hvilke to land ligger fjellet Matterhorn?",
+  "answer": "Italia og Sveits",
+  "options": [
+   "Italia og Sveits",
+   "Frankrike og Spania",
+   "Østerrike og Tyskland",
+   "Norge og Sverige"
+  ],
+  "source": "europe",
+  "locator": "Stater og områder – Matterhorn",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "939",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken klimatype preger størstedelen av Europa?",
+  "answer": "Temperert klima",
+  "options": [
+   "Temperert klima",
+   "Tropisk klima",
+   "Ørkenklima",
+   "Polarklima"
+  ],
+  "source": "europe",
+  "locator": "Klima – Generelt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "940",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter havstrømmen som fører atlanterhavsvann videre langs norskekysten mot Polhavet?",
+  "answer": "Den norske atlanterhavsstrømmen",
+  "options": [
+   "Den norske atlanterhavsstrømmen",
+   "Benguelastrømmen",
+   "Humboldtstrømmen",
+   "Labradorstrømmen"
+  ],
+  "source": "europe",
+  "locator": "Klima – Generelt",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "941",
+  "category": 1,
+  "difficulty": 2,
+  "question": "I hvilket land ligger regionen Transnistria, som erklærte seg som egen stat i 1990?",
+  "answer": "Moldova",
+  "options": [
+   "Moldova",
+   "Romania",
+   "Bulgaria",
+   "Slovakia"
+  ],
+  "source": "europe",
+  "locator": "Stater og områder",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "942",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva kalles språket som ble snakket i Skandinavia i vikingtiden?",
+  "answer": "Norrønt",
+  "options": [
+   "Norrønt",
+   "Latin",
+   "Gammelgresk",
+   "Gotisk"
+  ],
+  "source": "vikings",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "943",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket tidsrom betegnes vanligvis som vikingtiden?",
+  "answer": "Omtrent 800–1050",
+  "options": [
+   "Omtrent 800–1050",
+   "Omtrent 1500–1700",
+   "Omtrent 300–500",
+   "Omtrent 1100–1300"
+  ],
+  "source": "vikings",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "944",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva ble ufri arbeidskraft i vikingtidens samfunn kalt?",
+  "answer": "Treller",
+  "options": [
+   "Treller",
+   "Fogder",
+   "Prester",
+   "Jarler"
+  ],
+  "source": "vikings",
+  "locator": "Hushold og treller",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "945",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Utenfor hvilken norsk by ligger Oseberghaugen?",
+  "answer": "Tønsberg",
+  "options": [
+   "Tønsberg",
+   "Bergen",
+   "Trondheim",
+   "Bodø"
+  ],
+  "source": "vikings",
+  "locator": "Innledning – Oseberghaugen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "946",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva heter det største av de bevarte norske vikingskipene?",
+  "answer": "Gokstadskipet",
+  "options": [
+   "Gokstadskipet",
+   "Osebergskipet",
+   "Tuneskipet",
+   "Klåstadskipet"
+  ],
+  "source": "vikings",
+  "locator": "Nettverk – bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "947",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken religion erstattet gradvis den norrøne religionen i vikingtiden?",
+  "answer": "Kristendommen",
+  "options": [
+   "Kristendommen",
+   "Buddhismen",
+   "Islam",
+   "Hinduismen"
+  ],
+  "source": "vikings",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "948",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Til hvilket år er gravleggingen i Oseberghaugen datert?",
+  "answer": "834",
+  "options": [
+   "834",
+   "872",
+   "955",
+   "1030"
+  ],
+  "source": "vikings",
+  "locator": "Innledning – Oseberghaugen",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "949",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvor langt er Gokstadskipet ifølge artikkelen?",
+  "answer": "24 meter",
+  "options": [
+   "24 meter",
+   "12 meter",
+   "36 meter",
+   "48 meter"
+  ],
+  "source": "vikings",
+  "locator": "Nettverk – bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "950",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva innebærer et bilateralt slektskapssystem i vikingtidens samfunn?",
+  "answer": "Slekten regnes gjennom både mor og far",
+  "options": [
+   "Slekten regnes gjennom både mor og far",
+   "Slekten regnes bare gjennom far",
+   "Slekten regnes bare gjennom mor",
+   "Slekten regnes gjennom bosted"
+  ],
+  "source": "vikings",
+  "locator": "Nettverk",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "951",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva slags epidemi var svartedauden?",
+  "answer": "En pestpandemi",
+  "options": [
+   "En pestpandemi",
+   "En influensapandemi",
+   "En koppeepidemi",
+   "En meslingepidemi"
+  ],
+  "source": "plague",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "952",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år nådde svartedauden Norge?",
+  "answer": "1349",
+  "options": [
+   "1349",
+   "1249",
+   "1449",
+   "1549"
+  ],
+  "source": "plague",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "953",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva heter svartedauden på engelsk?",
+  "answer": "Black Death",
+  "options": [
+   "Black Death",
+   "Great Fire",
+   "Dark Ages",
+   "Long Winter"
+  ],
+  "source": "plague",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "954",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvem malte Dødens triumf fra 1562, som ofte brukes til å illustrere svartedauden?",
+  "answer": "Pieter Brueghel den eldre",
+  "options": [
+   "Pieter Brueghel den eldre",
+   "Rembrandt",
+   "Edvard Munch",
+   "Claude Monet"
+  ],
+  "source": "plague",
+  "locator": "Innledning – bildebeskrivelse",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "955",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken festning falt 14. juli 1789 under den franske revolusjonen?",
+  "answer": "Bastillen",
+  "options": [
+   "Bastillen",
+   "Versailles",
+   "Louvre",
+   "Notre-Dame"
+  ],
+  "source": "frenchrev",
+  "locator": "Kronologisk oversikt 1788–1799",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "956",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva erstattet det franske monarkiet i 1792?",
+  "answer": "En republikk",
+  "options": [
+   "En republikk",
+   "Et føderalt kongerike",
+   "Et keiserdømme",
+   "En bystat"
+  ],
+  "source": "frenchrev",
+  "locator": "Kronologisk oversikt 1788–1799",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "957",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken fransk konge ble avsatt under revolusjonen?",
+  "answer": "Ludvig XVI",
+  "options": [
+   "Ludvig XVI",
+   "Ludvig XIV",
+   "Ludvig XVIII",
+   "Karl X"
+  ],
+  "source": "frenchrev",
+  "locator": "Kronologisk oversikt 1788–1799",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "958",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år ble den franske menneskerettighetserklæringen vedtatt?",
+  "answer": "1789",
+  "options": [
+   "1789",
+   "1776",
+   "1814",
+   "1848"
+  ],
+  "source": "frenchrev",
+  "locator": "Kronologisk oversikt 1788–1799",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "959",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilken by ble Ludvig XVI arrestert under flukten i juni 1791?",
+  "answer": "Varennes",
+  "options": [
+   "Varennes",
+   "Lyon",
+   "Marseille",
+   "Nantes"
+  ],
+  "source": "frenchrev",
+  "locator": "Kronologisk oversikt 1788–1799",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "960",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilket land erklærte Frankrike krig mot i april 1792?",
+  "answer": "Østerrike",
+  "options": [
+   "Østerrike",
+   "Portugal",
+   "Danmark",
+   "Russland"
+  ],
+  "source": "frenchrev",
+  "locator": "Kronologisk oversikt 1788–1799",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "961",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilket år ble Velferdskomiteen opprettet?",
+  "answer": "1793",
+  "options": [
+   "1793",
+   "1788",
+   "1799",
+   "1804"
+  ],
+  "source": "frenchrev",
+  "locator": "Kronologisk oversikt 1788–1799",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "962",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken filmskaper er særlig kjent for sin landstrykerfigur med bart og stokk?",
+  "answer": "Charlie Chaplin",
+  "options": [
+   "Charlie Chaplin",
+   "Alfred Hitchcock",
+   "John Ford",
+   "Orson Welles"
+  ],
+  "source": "chaplin",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "963",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken komiker regisserte filmen Diktatoren fra 1940?",
+  "answer": "Charlie Chaplin",
+  "options": [
+   "Charlie Chaplin",
+   "Buster Keaton",
+   "Harold Lloyd",
+   "Stan Laurel"
+  ],
+  "source": "chaplin",
+  "locator": "Politisk brodd",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "964",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilken by vokste Charlie Chaplin opp?",
+  "answer": "London",
+  "options": [
+   "London",
+   "Paris",
+   "New York",
+   "Roma"
+  ],
+  "source": "chaplin",
+  "locator": "Tidlige år",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "965",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken Chaplin-film fra 1925 heter The Gold Rush på engelsk?",
+  "answer": "Gullfeber",
+  "options": [
+   "Gullfeber",
+   "Byens lys",
+   "Rampelys",
+   "Moderne tider"
+  ],
+  "source": "chaplin",
+  "locator": "Politisk brodd",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "966",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter sangen fra Chaplins Modern Times som senere ble en kjent standard?",
+  "answer": "Smile",
+  "options": [
+   "Smile",
+   "Yesterday",
+   "Blue Moon",
+   "Moon River"
+  ],
+  "source": "chaplin",
+  "locator": "Politisk brodd",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "967",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hva heter filmselskapet Chaplin var med på å grunnlegge i 1919?",
+  "answer": "United Artists",
+  "options": [
+   "United Artists",
+   "Paramount",
+   "Universal",
+   "Warner Bros."
+  ],
+  "source": "chaplin",
+  "locator": "Tidlige år",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "968",
+  "category": 3,
+  "difficulty": 2,
+  "question": "For musikken til hvilken film fikk Chaplin en Oscar?",
+  "answer": "Rampelys",
+  "options": [
+   "Rampelys",
+   "Gullfeber",
+   "Byens lys",
+   "Diktatoren"
+  ],
+  "source": "chaplin",
+  "locator": "Politisk brodd",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "969",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvilken filmprodusent oppdaget Chaplins talent som filmkomiker?",
+  "answer": "Mack Sennett",
+  "options": [
+   "Mack Sennett",
+   "Louis B. Mayer",
+   "Samuel Goldwyn",
+   "David O. Selznick"
+  ],
+  "source": "chaplin",
+  "locator": "Tidlige år",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "970",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken Disney-figur er kjent som Mickey Mouse på engelsk?",
+  "answer": "Mikke Mus",
+  "options": [
+   "Mikke Mus",
+   "Donald Duck",
+   "Langbein",
+   "Pluto"
+  ],
+  "source": "disney",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "971",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken Disney-film fra 1942 handler om et rådyr?",
+  "answer": "Bambi",
+  "options": [
+   "Bambi",
+   "Dumbo",
+   "Pinocchio",
+   "Fantasia"
+  ],
+  "source": "disney",
+  "locator": "Langfilmer med animasjon fra Disney-selskapet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "972",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva heter Disney-filmen fra 1941 med en elefant i tittelrollen?",
+  "answer": "Dumbo",
+  "options": [
+   "Dumbo",
+   "Bambi",
+   "Peter Pan",
+   "Tornerose"
+  ],
+  "source": "disney",
+  "locator": "Langfilmer med animasjon fra Disney-selskapet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "973",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva heter Disney-filmen fra 1961 om en stor gruppe dalmatinere på norsk?",
+  "answer": "Sjarmør i pels",
+  "options": [
+   "Sjarmør i pels",
+   "Lady og landstrykeren",
+   "Aristokattene",
+   "Sverdet i stenen"
+  ],
+  "source": "disney",
+  "locator": "Langfilmer med animasjon fra Disney-selskapet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "974",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilket år kom Disney-filmen Snehvit og de syv dverger?",
+  "answer": "1937",
+  "options": [
+   "1937",
+   "1947",
+   "1957",
+   "1967"
+  ],
+  "source": "disney",
+  "locator": "Langfilmer med animasjon fra Disney-selskapet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "975",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken kortfilm fra 1928 ble Walt Disneys gjennombrudd med synkronisert lyd og bilde?",
+  "answer": "Steamboat Willie",
+  "options": [
+   "Steamboat Willie",
+   "Fantasia",
+   "Plane Crazy",
+   "Dumbo"
+  ],
+  "source": "disney",
+  "locator": "Gjennombruddet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "976",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilket år åpnet den første Disneyland-parken i California?",
+  "answer": "1955",
+  "options": [
+   "1955",
+   "1945",
+   "1965",
+   "1975"
+  ],
+  "source": "disney",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "977",
+  "category": 3,
+  "difficulty": 2,
+  "question": "I hvilken californisk by åpnet Disneyland i 1955?",
+  "answer": "Anaheim",
+  "options": [
+   "Anaheim",
+   "San Diego",
+   "Sacramento",
+   "San Francisco"
+  ],
+  "source": "disney",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "978",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken film fra 1964 kombinerer i hovedsak realfilm med animasjon?",
+  "answer": "Mary Poppins",
+  "options": [
+   "Mary Poppins",
+   "Jungelboken",
+   "Tornerose",
+   "Peter Pan"
+  ],
+  "source": "disney",
+  "locator": "Langfilmer med animasjon fra Disney-selskapet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "979",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hva var Walt Disneys fulle fødenavn?",
+  "answer": "Walter Elias Disney",
+  "options": [
+   "Walter Elias Disney",
+   "Walter Edward Disney",
+   "William Elias Disney",
+   "Walter Ernest Disney"
+  ],
+  "source": "disney",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "980",
+  "category": 3,
+  "difficulty": 3,
+  "question": "Hvor mange ordinære Oscar-priser og ærespriser vant Walt Disney til sammen ifølge leksikonet?",
+  "answer": "26",
+  "options": [
+   "26",
+   "16",
+   "36",
+   "46"
+  ],
+  "source": "disney",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "981",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles et mislykket andre serveforsøk i tennis?",
+  "answer": "Dobbeltfeil",
+  "options": [
+   "Dobbeltfeil",
+   "Offside",
+   "Frispark",
+   "Retur"
+  ],
+  "source": "tennis",
+  "locator": "Spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "982",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange ganger kan tennisballen sprette før den returneres?",
+  "answer": "Én gang",
+  "options": [
+   "Én gang",
+   "To ganger",
+   "Tre ganger",
+   "Fire ganger"
+  ],
+  "source": "tennis",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "983",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva kalles en tenniskamp med to spillere på hvert lag?",
+  "answer": "Double",
+  "options": [
+   "Double",
+   "Single",
+   "Trippel",
+   "Stafett"
+  ],
+  "source": "tennis",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "984",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva kalles null poeng i tennis?",
+  "answer": "Love",
+  "options": [
+   "Love",
+   "Deuce",
+   "Ace",
+   "Let"
+  ],
+  "source": "tennis",
+  "locator": "Spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "985",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva kalles stillingen 40–40 i et tennisgame?",
+  "answer": "Deuce",
+  "options": [
+   "Deuce",
+   "Matchball",
+   "Love",
+   "Break"
+  ],
+  "source": "tennis",
+  "locator": "Spillet",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "986",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilket land oppstod moderne plentennis?",
+  "answer": "Storbritannia",
+  "options": [
+   "Storbritannia",
+   "Frankrike",
+   "USA",
+   "Australia"
+  ],
+  "source": "tennis",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "987",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor langt er en ordinær tennisbane?",
+  "answer": "23,77 meter",
+  "options": [
+   "23,77 meter",
+   "18 meter",
+   "28 meter",
+   "30 meter"
+  ],
+  "source": "tennis",
+  "locator": "Bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "988",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvor høyt er tennisnettet på midten?",
+  "answer": "91,4 centimeter",
+  "options": [
+   "91,4 centimeter",
+   "107 centimeter",
+   "120 centimeter",
+   "76 centimeter"
+  ],
+  "source": "tennis",
+  "locator": "Bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "989",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva slags ball brukes tradisjonelt i badminton?",
+  "answer": "Fjærball",
+  "options": [
+   "Fjærball",
+   "Tennisball",
+   "Golfball",
+   "Skumball"
+  ],
+  "source": "badminton",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "990",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Kan fjærballen treffe gulvet før den returneres i badminton?",
+  "answer": "Nei",
+  "options": [
+   "Nei",
+   "Ja, én gang",
+   "Ja, to ganger",
+   "Ja, tre ganger"
+  ],
+  "source": "badminton",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "991",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange sett må man normalt vinne for å vinne en badmintonkamp?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Ett",
+   "Tre",
+   "Fire"
+  ],
+  "source": "badminton",
+  "locator": "Poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "992",
+  "category": 4,
+  "difficulty": 1,
+  "question": "I hvilket asiatisk land ble forløperen poona spilt av britiske offiserer?",
+  "answer": "India",
+  "options": [
+   "India",
+   "Kina",
+   "Japan",
+   "Thailand"
+  ],
+  "source": "badminton",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "993",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange fjær har en tradisjonell badmintonball?",
+  "answer": "16",
+  "options": [
+   "16",
+   "12",
+   "20",
+   "24"
+  ],
+  "source": "badminton",
+  "locator": "Utstyr og bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "994",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor lang er en badmintonbane?",
+  "answer": "13,4 meter",
+  "options": [
+   "13,4 meter",
+   "10,4 meter",
+   "16,4 meter",
+   "19,4 meter"
+  ],
+  "source": "badminton",
+  "locator": "Utstyr og bane",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "995",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Hvilken form hadde badmintonbanen frem til 1901 ifølge artikkelen?",
+  "answer": "Timeglassform",
+  "options": [
+   "Timeglassform",
+   "Sirkel",
+   "Trekant",
+   "Oval"
+  ],
+  "source": "badminton",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "996",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år utga Bath Badminton Club de første spillereglene?",
+  "answer": "1877",
+  "options": [
+   "1877",
+   "1857",
+   "1897",
+   "1917"
+  ],
+  "source": "badminton",
+  "locator": "Historie",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "997",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange spillere har hvert lag på banen i vanlig innendørs volleyball?",
+  "answer": "Seks",
+  "options": [
+   "Seks",
+   "Fem",
+   "Sju",
+   "Åtte"
+  ],
+  "source": "volley",
+  "locator": "Spillerroller",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "998",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvor mange sett må et lag vinne for å vinne en vanlig volleyballkamp?",
+  "answer": "Tre",
+  "options": [
+   "Tre",
+   "To",
+   "Fire",
+   "Fem"
+  ],
+  "source": "volley",
+  "locator": "Poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "999",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange poeng spilles de fire første settene normalt til?",
+  "answer": "25",
+  "options": [
+   "25",
+   "15",
+   "21",
+   "30"
+  ],
+  "source": "volley",
+  "locator": "Poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1000",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange poengs ledelse må et volleyballag minst ha for å vinne et sett?",
+  "answer": "To",
+  "options": [
+   "To",
+   "Ett",
+   "Tre",
+   "Fire"
+  ],
+  "source": "volley",
+  "locator": "Poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1001",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hva kalles den spesialiserte forsvarsspilleren som kan erstatte en bakspiller?",
+  "answer": "Libero",
+  "options": [
+   "Libero",
+   "Keeper",
+   "Point guard",
+   "Sweeper"
+  ],
+  "source": "volley",
+  "locator": "Spillerroller",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1002",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilket navn ble volleyball introdusert under i Norge i 1936?",
+  "answer": "Nettball",
+  "options": [
+   "Nettball",
+   "Slagball",
+   "Kasteball",
+   "Kurvball"
+  ],
+  "source": "volley",
+  "locator": "Volleyball i Noreg",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1003",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange poeng spilles et avgjørende femte sett normalt til?",
+  "answer": "15",
+  "options": [
+   "15",
+   "11",
+   "21",
+   "25"
+  ],
+  "source": "volley",
+  "locator": "Poengberegning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1004",
+  "category": 4,
+  "difficulty": 3,
+  "question": "I hvilket år ble Norges Volleyballforbund stiftet?",
+  "answer": "1946",
+  "options": [
+   "1946",
+   "1936",
+   "1956",
+   "1966"
+  ],
+  "source": "volley",
+  "locator": "Volleyball i Noreg",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1005",
+  "category": 4,
+  "difficulty": 3,
+  "question": "Til og med hvilket år ble NM-finalene i volleyball spilt utendørs?",
+  "answer": "1969",
+  "options": [
+   "1969",
+   "1959",
+   "1979",
+   "1989"
+  ],
+  "source": "volley",
+  "locator": "Volleyball i Noreg",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1006",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken gass frigir grønne planter ved fotosyntese?",
+  "answer": "Oksygen",
+  "options": [
+   "Oksygen",
+   "Nitrogen",
+   "Helium",
+   "Metan"
+  ],
+  "source": "photosyn",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1007",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken gass tar planter opp fra atmosfæren til fotosyntesen?",
+  "answer": "Karbondioksid",
+  "options": [
+   "Karbondioksid",
+   "Helium",
+   "Argon",
+   "Hydrogen"
+  ],
+  "source": "photosyn",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1008",
+  "category": 5,
+  "difficulty": 0,
+  "question": "I hvilken plantedel skjer en stor andel av fotosyntesen hos karplanter?",
+  "answer": "Bladene",
+  "options": [
+   "Bladene",
+   "Røttene",
+   "Frøene",
+   "Pollenet"
+  ],
+  "source": "photosyn",
+  "locator": "Hvor fotosyntesen skjer",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1009",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva heter det viktigste grønne fargestoffet i fotosyntesen?",
+  "answer": "Klorofyll",
+  "options": [
+   "Klorofyll",
+   "Hemoglobin",
+   "Melanin",
+   "Keratin"
+  ],
+  "source": "photosyn",
+  "locator": "Fotosyntesepigmenter",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1010",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva heter organellene der fotosyntesen foregår i planteceller?",
+  "answer": "Kloroplaster",
+  "options": [
+   "Kloroplaster",
+   "Ribosomer",
+   "Lysosomer",
+   "Cellekjerner"
+  ],
+  "source": "photosyn",
+  "locator": "Kloroplastene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1011",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Fra hvilket stoff stammer oksygenet som frigjøres i fotosyntesen?",
+  "answer": "Vann",
+  "options": [
+   "Vann",
+   "Karbondioksid",
+   "Nitrogen",
+   "Glukose"
+  ],
+  "source": "photosyn",
+  "locator": "Formel for fotosyntese",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1012",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles stablene av tylakoidmembraner i kloroplastene?",
+  "answer": "Grana",
+  "options": [
+   "Grana",
+   "Kromosomer",
+   "Alveoler",
+   "Synapser"
+  ],
+  "source": "photosyn",
+  "locator": "Kloroplastene",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1013",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvor mange kamre har menneskehjertet?",
+  "answer": "Fire",
+  "options": [
+   "Fire",
+   "To",
+   "Tre",
+   "Seks"
+  ],
+  "source": "heart",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1014",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket organ pumper blodet rundt i kroppen?",
+  "answer": "Hjertet",
+  "options": [
+   "Hjertet",
+   "Leveren",
+   "Nyrene",
+   "Magesekken"
+  ],
+  "source": "heart",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1015",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket organ mottar blod fra hjertets høyre hovedkammer for gassutveksling?",
+  "answer": "Lungene",
+  "options": [
+   "Lungene",
+   "Leveren",
+   "Hjernen",
+   "Milten"
+  ],
+  "source": "heart",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1016",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva heter hovedpulsåren som fører blod ut fra venstre hjertekammer?",
+  "answer": "Aorta",
+  "options": [
+   "Aorta",
+   "Lungevenen",
+   "Portvenen",
+   "Hulvenen"
+  ],
+  "source": "heart",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1017",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva er det latinske ordet for hjertet?",
+  "answer": "Cor",
+  "options": [
+   "Cor",
+   "Hepar",
+   "Ren",
+   "Pulmo"
+  ],
+  "source": "heart",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1018",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles trykkbølgen som kan kjennes når hjertet trekker seg sammen?",
+  "answer": "Puls",
+  "options": [
+   "Puls",
+   "Refleks",
+   "Resonans",
+   "Diffusjon"
+  ],
+  "source": "heart",
+  "locator": "Innledning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1019",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter hjertets sammentrekningsfase?",
+  "answer": "Systole",
+  "options": [
+   "Systole",
+   "Diastole",
+   "Peristaltikk",
+   "Osmose"
+  ],
+  "source": "heart",
+  "locator": "Hjertets funksjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1020",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter hjertets fyllings- og hvilefase?",
+  "answer": "Diastole",
+  "options": [
+   "Diastole",
+   "Systole",
+   "Diffusjon",
+   "Trombose"
+  ],
+  "source": "heart",
+  "locator": "Hjertets funksjon",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
+ },
+ {
+  "id": "1021",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter hinnen eller posen rundt hjertet?",
+  "answer": "Perikard",
+  "options": [
+   "Perikard",
+   "Pleura",
+   "Peritoneum",
+   "Dura mater"
+  ],
+  "source": "heart",
+  "locator": "Hjertets oppbygning",
+  "reviewed": "2026-12-15",
+  "reviewBatch": 4
  }
 ];
