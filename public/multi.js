@@ -119,11 +119,11 @@ function render(){
  if(!q)out+='<section class="panel">Fant ikke spørsmålet. Oppdater siden.</section>';
  else if(r==='answer')out+='<section class="panel answer-screen"><p class="eyebrow">'+dateLabel(room.scores[ans].pos)+' · '+icons[q.category]+' '+categories[q.category]+levelLabel(q)+'</p>'+gateMarkup(room.scores[ans],categories,icons)+'<p style="color:var(--gold);font-weight:700;border-top:1px solid #8c8055;padding-top:16px">'+name(reader)+' sitter til høyre for deg og leser spørsmålet.</p><div class="big-question">'+esc(q.question)+'</div><p class="muted">Svar muntlig. Leseren registrerer svaret.</p></section>';
  else out+='<section class="panel"><p class="eyebrow">Du leser for '+name(ans)+' · '+dateLabel(room.scores[ans].pos)+'</p><p>'+icons[q.category]+' '+categories[q.category]+levelLabel(q)+'</p>'+gateMarkup(room.scores[ans],categories,icons)+'<div class="reader-question">'+esc(q.question)+'</div><div class="actions"><button data-a="options">'+(showOptions?'Skjul alternativer':'Vis alternativer')+'</button><button data-a="answer">'+(showAnswer?'Skjul fasit':'Vis fasit')+'</button></div>'+(showOptions?'<div class="answers">'+optionsFor(q,room.round).map((o,i)=>'<div class="option">'+String.fromCharCode(65+i)+'. '+esc(o)+'</div>').join('')+'</div>':'')+(showAnswer?'<div class="solution"><strong>Fasit: '+esc(q.answer)+'</strong>'+sourceMarkup(q)+'</div>':'')+'<div class="multi-actions"><button class="primary" data-a="right" '+(busy||!showAnswer?'disabled':'')+'>✓ Riktig</button><button class="red" data-a="wrong" '+(busy||!showAnswer?'disabled':'')+'>✕ Feil</button></div><p class="muted">Vis fasiten før du registrerer svaret. Alternativene vises bare i leservisningen. Fasiten vises for svareren når svaret er låst.</p></section>';
- }else out+='<section class="panel"><p class="eyebrow">'+(room.phase==='feedback'?'Venter på '+name(ans):r==='read'?'Du leser neste spørsmål':name(ans)+' har turen')+'</p><p class="muted">'+(room.phase==='move'?name(ans)+' flytter brikken.':room.phase==='choose'?name(ans)+' trekker kategori.':room.phase==='feedback'?'Spilleren ser tilbakemeldingen.':'Spørsmålet er i gang.')+'</p></section>'+wall(id);
+ }else out+='<section class="panel"><p class="eyebrow">'+(room.phase==='feedback'?'Venter på '+name(ans):r==='read'?name(ans)+' har turen – du leser neste spørsmål':name(ans)+' har turen')+'</p><p class="muted">'+(room.phase==='move'?name(ans)+' flytter brikken.':room.phase==='choose'?name(ans)+' trekker kategori.':room.phase==='feedback'?'Spilleren ser tilbakemeldingen.':'Spørsmålet er i gang.')+'</p></section>'+wall(id);
  if(room.phase!=='lobby')out+=calendarOverview(room.order.map(k=>({id:k,name:room.names[k],...room.scores[k]})),room.phase==='finished'?null:ans,room.phase==='feedback'&&remaining()>0?room.feedback.before:null);
  }
- if(listenerError)out+='<section class="panel room-error">'+esc(listenerError)+' <button data-a="refresh">Koble til på nytt</button></section>';
- if(error)out+='<p class="room-error" role="alert">'+esc(error)+'</p>';
+ if(listenerError)out='<section class="panel room-error">'+esc(listenerError)+' <button data-a="refresh">Oppdater spill</button></section>'+out;
+ if(error)out='<p class="room-error" role="alert">'+esc(error)+'</p>'+out;
  root.innerHTML=out;tickUndo();
 }
 function optionsFor(q,round){const a=[...q.options];let seed=(round*7919+Number(q.id)*31)>>>0;for(let i=a.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=seed%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -141,15 +141,29 @@ function accept(data){
  }else if(room.phase!=='question'){revealing=false;if(revealTimer)clearTimeout(revealTimer);revealTimer=null}
  listenerError='';render();playEffect();if(room.phase==='finished')saveMatch()
 }
+// Server reads are a secondary sync path even when the live listener appears healthy.
+async function syncRoom(force=false){
+ const c=code,e=epoch;if(!c||!user||pollBusy||(!force&&(document.hidden||room?.phase==='finished')))return;
+ pollBusy=true;let timer;
+ try{const snap=await Promise.race([fs.getDoc(roomRef(c)),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('Tidsavbrudd ved oppdatering.')),6500)})]);
+  if(e!==epoch)return;
+  if(!snap.exists()){forget();setError('Spillrommet finnes ikke.');return}
+  accept(snap.data());
+ }catch(err){if(e===epoch&&Date.now()-lastLive>5000){listenerError='Kunne ikke oppdatere spillrommet: '+(err.code||err.message);render()}}
+ finally{clearTimeout(timer);if(e===epoch)pollBusy=false}
+}
 function listen(c){
  stop();code=c;resumeCode=c;rememberRoom(c);try{localStorage.setItem(codeKey(),c)}catch{};const e=epoch;
  lastLive=Date.now();
- unsub=live.onSnapshot(live.doc(liveDb,'quizRooms',c),{includeMetadataChanges:true},snap=>{if(e!==epoch||snap.metadata.fromCache)return;lastLive=Date.now();if(!snap.exists()){forget();setError('Spillrommet finnes ikke.');return}accept(snap.data())},err=>{if(e!==epoch)return;lastLive=0;listenerError='Sanntidsforbindelsen ble avbrutt. Prøver alternativ tilkobling.';render()});
- pollTimer=setInterval(async()=>{if(e!==epoch||pollBusy||document.hidden||room?.phase==='finished'||Date.now()-lastLive<10000)return;pollBusy=true;try{const s=await fs.getDoc(roomRef(c));if(e===epoch&&s.exists())accept(s.data())}catch(err){if(e===epoch){listenerError='Kunne ikke oppdatere spillrommet: '+(err.code||err.message);render()}}finally{if(e===epoch)pollBusy=false}},4000);
+ unsub=live.onSnapshot(live.doc(liveDb,'quizRooms',c),{includeMetadataChanges:true},snap=>{if(e!==epoch||snap.metadata.fromCache)return;lastLive=Date.now();if(!snap.exists()){forget();setError('Spillrommet finnes ikke.');return}accept(snap.data())},err=>{if(e!==epoch)return;lastLive=0;listenerError='Sanntidsforbindelsen ble avbrutt. Prøver alternativ tilkobling.';render();void syncRoom(true)});
+ pollTimer=setInterval(()=>{if(e===epoch)void syncRoom()},2500);
 }
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)void syncRoom(true)});
+window.addEventListener('online',()=>{void syncRoom(true)});
+window.addEventListener('pageshow',()=>{void syncRoom(true)});
 async function update(change){
  if(!code||busy)return;busy=true;error='';render();const c=code,e=epoch;
- try{const data=await fs.runTransaction(db,async tx=>{const ref=roomRef(c),snap=await tx.get(ref);if(!snap.exists())throw Error('Rommet finnes ikke.');const old=snap.data(),next=change(old);if(next!==old){const marked=next.phase==='feedback'&&old.phase==='question';tx.set(ref,marked?{...next,markedAt:fs.serverTimestamp()}:next);if(next.phase==='question'&&old.phase==='choose'){for(const uid of Object.values(old.members))tx.set(seenRef(uid),{seen:fs.arrayUnion(next.question),room:c},{merge:true})}}return next});if(e===epoch)accept(data)}
+ try{const data=await fs.runTransaction(db,async tx=>{const ref=roomRef(c),snap=await tx.get(ref);if(!snap.exists())throw Error('Rommet finnes ikke.');const old=snap.data(),next=change(old);if(next!==old){const marked=next.phase==='feedback'&&old.phase==='question';tx.set(ref,marked?{...next,markedAt:fs.serverTimestamp()}:next);if(next.phase==='question'&&old.phase==='choose'){for(const uid of Object.values(old.members))tx.set(seenRef(uid),{seen:fs.arrayUnion(next.question),room:c},{merge:true})}}return next});if(e===epoch){accept(data);void syncRoom(true)}}
  catch(err){if(e===epoch){if(String(err.code||'').includes('permission-denied')||/missing or insufficient permissions/i.test(err.message||'')){setError(new Error('Firebase avviste oppdateringen. Svaret er ikke bekreftet lagret. Ikke flytt brikken ennå. Oppdater siden og prøv igjen. Hvis feilen fortsetter, må verten kontrollere at de nyeste Firestore-reglene er publisert.'))}else setError(err)}}finally{if(e===epoch){busy=false;render()}}
 }
 async function create(){const uid=user?.uid,g=authGeneration,name=profile?.name,n=count,level=difficulty;if(!uid||!validName(name))throw Error('Logg inn først.');const c=Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,'0')).join('').toUpperCase();const data=await fs.runTransaction(db,async tx=>{if(g!==authGeneration||user?.uid!==uid)throw Error('Kontoen er endret.');const ref=roomRef(c),snap=await tx.get(ref),h=await tx.get(seenRef(uid));if(snap.exists())throw Error('Prøv å opprette rommet igjen.');if(g!==authGeneration||user?.uid!==uid)throw Error('Kontoen er endret.');const next=newRoom(uid,name,n,Date.now(),h.exists()?h.data().seen:[],level);tx.set(ref,next);tx.set(activeRef(uid,c),{code:c});return next});if(g===authGeneration&&user?.uid===uid){listen(c);accept(data)}}
@@ -183,7 +197,7 @@ document.addEventListener('click',async e=>{
  if(a==='options'){showOptions=!showOptions;render();return}if(a==='answer'){showAnswer=!showAnswer;render();return}
  if(a==='save')return saveMatch();
  if(a==='leave'){if(confirm('Vil du gå til hovedmenyen? Spillet beholdes i Firebase.'))forget();return}
- if(a==='refresh'){const c=code;if(c){try{await join(c)}catch(err){setError(err)}}return}
+ if(a==='refresh'){await syncRoom(true);return}
  if(a==='invite'||a==='share'){const url=invitationUrl(code);if(a==='invite'&&navigator.share){try{await navigator.share({title:'Jula 2026',text:'Bli med i julequizen!',url});return}catch(e){if(e.name==='AbortError')return}}try{await navigator.clipboard.writeText(url);error='Invitasjonslenken er kopiert.';render()}catch{prompt('Kopier invitasjonslenken',url)}return}
  if(a==='retry-profile')return loadProfile();
  if(busy)return;busy=true;error='';render();
