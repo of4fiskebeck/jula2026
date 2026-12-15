@@ -100,7 +100,7 @@ function render(){
  else if(!room)out=menuPage();
  else{
  const id=mySeat(room,user.uid),r=role(room,user.uid),ans=answerSeat(room),reader=readSeat(room);
- out='<section class="panel room-meta"><span><b>'+name(id)+'</b> · brikke '+esc(id)+' · rom '+esc(code.slice(0,4))+'…</span></section>';
+ out='';
  out+='<p class="muted room-difficulty">Nivå: '+esc(modeLabels[room.difficulty||'mixed'])+'</p>';if(room.paused)out+='<section class="panel feedback-screen"><h2>Spillet er på pause</h2><p>Fremdriften er lagret. Verten kan fortsette når dere er klare.</p></section>'+wall(id);
  else if(room.phase==='lobby')out+=room.host===user.uid?lobby()+howTo():waitingLobby();
  else if(room.phase==='finished'){
