@@ -98,7 +98,7 @@ service cloud.firestore {
           && d.used.toSet() == old.used.toSet().union([d.question].toSet())
           && d.phase == 'question' && d.question is string && d.question.size() <= 4
           && d.category is int && d.category >= 0 && d.category < 6
-          && (!(p.pos == 23 && p.earned.size() < 6 && p.get('gateDraws',0) % 2 == 1) || !(d.category in p.earned))
+          && (!(p.earned.size() < 6 && p.get('gateDraws',0) % 2 == 1) || !(d.category in p.earned))
           && d.round == old.round + 1 && d.feedback == null;
       }
       function statsTransition(before,after,ok) {
@@ -134,7 +134,7 @@ service cloud.firestore {
           && f is map && f.keys().hasOnly(['id','ok','category','newBadge','steps','before']) && f.before == before && f.id == id && f.ok is bool && f.category == old.category && f.newBadge == got
           && d.scores.diff(old.scores).affectedKeys().hasOnly([id])
           && after.keys().hasOnly(['pos','earned','right','wrong','streak','best','categoryRight','categoryWrong','gateDraws'])
-          && after.get('gateDraws',0) == before.get('gateDraws',0) + (before.pos == 23 && before.earned.size() < 6 ? 1 : 0) && statsTransition(before,after,f.ok) && categoryTransition(before,after,old.category,f.ok)
+          && after.get('gateDraws',0) == before.get('gateDraws',0) + (before.earned.size() < 6 ? 1 : 0) && statsTransition(before,after,f.ok) && categoryTransition(before,after,old.category,f.ok)
           && after.earned == (got ? before.earned.concat([old.category]) : before.earned)
           && after.pos == (f.ok ? (before.pos + 2 > limit ? limit : before.pos + 2) : before.pos) && f.steps == after.pos - before.pos
           && (after.pos == 24 ? (d.winner == id && d.finishedAt is int && d.finishedAt > 0) : (d.winner == null && d.finishedAt == null));
