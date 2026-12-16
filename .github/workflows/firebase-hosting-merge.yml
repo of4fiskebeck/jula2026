@@ -17,11 +17,32 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Test quiz and app
         run: npm test
+      - name: Detect changed Firestore rules
+        id: rules
+        shell: bash
+        env:
+          PREVIOUS: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || ! git cat-file -e "${PREVIOUS}^{commit}" 2>/dev/null || git diff --name-only "${PREVIOUS}" "$GITHUB_SHA" | grep -qx 'firestore.rules'; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Authenticate for Firestore rules
+        if: steps.rules.outputs.changed == 'true'
+        uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JULA2026_1754B }}
+      - name: Publish Firestore rules
+        if: steps.rules.outputs.changed == 'true'
+        run: npx --yes firebase-tools@14 deploy --only firestore:rules --project jula2026-1754b --non-interactive
       - name: Publish Firebase Hosting
         uses: FirebaseExtended/action-hosting-deploy@v0
         with:
