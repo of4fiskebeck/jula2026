@@ -61,3 +61,19 @@ test('geographic weighting is 70/15/15 when all groups are available',()=>{const
 test('all active questions have a geographic tag',()=>{for(const q of playableQuestions)assert.ok(['norway','nordic','world'].includes(questionRegions[q.id]),q.id)});
 
 test('second calibration preserves representative family quiz thresholds',()=>{for(const [id,d] of Object.entries({'144':0,'772':0,'754':0,'2159':0,'774':2,'483':1,'2024':2,'2144':3,'1580':3,'1370':3,'734':1}))assert.equal(playableQuestions.find(q=>q.id===id).difficulty,d,id)});
+
+test('football World Cup questions always identify the sport',()=>{
+ const vague=/VM-finalen|finalen i VM|kvinne-VM/i;
+ for(const q of playableQuestions.filter(q=>q.category===4))assert.ok(!vague.test(q.question),q.id+': '+q.question);
+});
+test('Oscar questions specify the award ceremony year',()=>{
+ for(const q of playableQuestions.filter(q=>q.source==='oscar'))assert.match(q.question,/ved utdelingen i \d{4}\?$/);
+});
+test('revised factual and contextual questions retain a distinct correct answer',()=>{
+ const expected={'1156':'Fysikk','1901':'Litt over ett år','990':'Null','2014':'Ett'};
+ for(const [id,a] of Object.entries(expected)){
+   const q=playableQuestions.find(q=>q.id===id);
+   assert.equal(q.answer,a);
+   assert.equal(q.options.filter(o=>o===a).length,1);
+ }
+});

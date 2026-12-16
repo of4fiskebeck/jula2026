@@ -51,7 +51,7 @@ export const verifiedQuestions = [
   "id": "147",
   "category": 0,
   "difficulty": 2,
-  "question": "I hvilket århundre ble mange av dagens juletradisjoner vanlige?",
+  "question": "I hvilket århundre ble mange av dagens juletradisjoner, som pyntede juletrær, utbredt i Norge?",
   "answer": "1800-tallet",
   "options": [
    "1800-tallet",
@@ -67,7 +67,7 @@ export const verifiedQuestions = [
   "id": "148",
   "category": 0,
   "difficulty": 0,
-  "question": "Når åpnes julegavene vanligvis i Norden?",
+  "question": "Når i julen åpner mange familier i Norge og Norden tradisjonelt julegavene?",
   "answer": "Om kvelden på julaften",
   "options": [
    "Om kvelden på julaften",
@@ -131,7 +131,7 @@ export const verifiedQuestions = [
   "id": "152",
   "category": 0,
   "difficulty": 0,
-  "question": "Hva er vanlig å sette øverst i juletreet i dag?",
+  "question": "Hva plasseres ofte i toppen av et norsk juletre som symbol på Betlehemsstjernen?",
   "answer": "En stjerne",
   "options": [
    "En stjerne",
@@ -211,7 +211,7 @@ export const verifiedQuestions = [
   "id": "157",
   "category": 0,
   "difficulty": 3,
-  "question": "I hvilken amerikansk by ble et moderne offentlig utendørs juletre satt opp i 1912?",
+  "question": "I hvilken amerikansk by ble et tidlig moderne offentlig utendørs juletre satt opp i 1912?",
   "answer": "New York",
   "options": [
    "New York",
@@ -404,13 +404,13 @@ export const verifiedQuestions = [
   "id": "169",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken type frø er hovedingrediensen i marsipan?",
-  "answer": "Mandel",
+  "question": "Hvilken nøttekjerne males og blandes med sukker i tradisjonell marsipan?",
+  "answer": "Mandler",
   "options": [
-   "Mandel",
-   "Hasselnøtt",
-   "Valnøtt",
-   "Pistasj"
+   "Mandler",
+   "Hasselnøtter",
+   "Valnøtter",
+   "Pistasjnøtter"
   ],
   "source": "marzipan",
   "locator": "Fremstilling",
@@ -455,7 +455,7 @@ export const verifiedQuestions = [
   "id": "172",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvilket evangelium inneholder fortellingen som vanligvis kalles juleevangeliet?",
+  "question": "Hvilket evangelium i Det nye testamentet inneholder den tradisjonelle fortellingen om Jesu fødsel i Betlehem med gjeterne på marken?",
   "answer": "Lukas",
   "options": [
    "Lukas",
@@ -3971,7 +3971,7 @@ export const verifiedQuestions = [
   "id": "391",
   "category": 3,
   "difficulty": 1,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1997 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1998?",
   "answer": "Titanic",
   "options": [
    "Titanic",
@@ -3987,7 +3987,7 @@ export const verifiedQuestions = [
   "id": "392",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1994 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1995?",
   "answer": "Forrest Gump",
   "options": [
    "Forrest Gump",
@@ -4003,7 +4003,7 @@ export const verifiedQuestions = [
   "id": "393",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2000 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2001?",
   "answer": "Gladiator",
   "options": [
    "Gladiator",
@@ -4019,7 +4019,7 @@ export const verifiedQuestions = [
   "id": "394",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1995 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1996?",
   "answer": "Braveheart",
   "options": [
    "Braveheart",
@@ -4035,7 +4035,7 @@ export const verifiedQuestions = [
   "id": "395",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1996 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1997?",
   "answer": "The English Patient",
   "options": [
    "The English Patient",
@@ -4051,7 +4051,7 @@ export const verifiedQuestions = [
   "id": "396",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2001 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2002?",
   "answer": "A Beautiful Mind",
   "options": [
    "A Beautiful Mind",
@@ -4067,7 +4067,7 @@ export const verifiedQuestions = [
   "id": "397",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2002 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2003?",
   "answer": "Chicago",
   "options": [
    "Chicago",
@@ -4083,7 +4083,7 @@ export const verifiedQuestions = [
   "id": "398",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2008 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2009?",
   "answer": "Slumdog Millionaire",
   "options": [
    "Slumdog Millionaire",
@@ -4099,7 +4099,7 @@ export const verifiedQuestions = [
   "id": "399",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2010 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2011?",
   "answer": "The King's Speech",
   "options": [
    "The King's Speech",
@@ -4115,7 +4115,7 @@ export const verifiedQuestions = [
   "id": "400",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2012 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2013?",
   "answer": "Argo",
   "options": [
    "Argo",
@@ -4131,7 +4131,7 @@ export const verifiedQuestions = [
   "id": "401",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2013 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2014?",
   "answer": "12 Years a Slave",
   "options": [
    "12 Years a Slave",
@@ -4147,7 +4147,7 @@ export const verifiedQuestions = [
   "id": "402",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1984 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1985?",
   "answer": "Amadeus",
   "options": [
    "Amadeus",
@@ -4163,7 +4163,7 @@ export const verifiedQuestions = [
   "id": "403",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1982 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1983?",
   "answer": "Gandhi",
   "options": [
    "Gandhi",
@@ -4179,7 +4179,7 @@ export const verifiedQuestions = [
   "id": "404",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1965 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1966?",
   "answer": "The Sound of Music",
   "options": [
    "The Sound of Music",
@@ -4195,7 +4195,7 @@ export const verifiedQuestions = [
   "id": "405",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1998 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1999?",
   "answer": "Shakespeare in Love",
   "options": [
    "Shakespeare in Love",
@@ -4211,7 +4211,7 @@ export const verifiedQuestions = [
   "id": "406",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1999 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2000?",
   "answer": "American Beauty",
   "options": [
    "American Beauty",
@@ -4227,7 +4227,7 @@ export const verifiedQuestions = [
   "id": "407",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2007 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2008?",
   "answer": "No Country for Old Men",
   "options": [
    "No Country for Old Men",
@@ -4243,7 +4243,7 @@ export const verifiedQuestions = [
   "id": "408",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2009 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2010?",
   "answer": "The Hurt Locker",
   "options": [
    "The Hurt Locker",
@@ -4259,7 +4259,7 @@ export const verifiedQuestions = [
   "id": "409",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 2011 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2012?",
   "answer": "The Artist",
   "options": [
    "The Artist",
@@ -4275,7 +4275,7 @@ export const verifiedQuestions = [
   "id": "410",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1980 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1981?",
   "answer": "Ordinary People",
   "options": [
    "Ordinary People",
@@ -4291,7 +4291,7 @@ export const verifiedQuestions = [
   "id": "411",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1981 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1982?",
   "answer": "Chariots of Fire",
   "options": [
    "Chariots of Fire",
@@ -4307,7 +4307,7 @@ export const verifiedQuestions = [
   "id": "412",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1983 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1984?",
   "answer": "Terms of Endearment",
   "options": [
    "Terms of Endearment",
@@ -4323,7 +4323,7 @@ export const verifiedQuestions = [
   "id": "413",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1985 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1986?",
   "answer": "Out of Africa",
   "options": [
    "Out of Africa",
@@ -4339,7 +4339,7 @@ export const verifiedQuestions = [
   "id": "414",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1986 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1987?",
   "answer": "Platoon",
   "options": [
    "Platoon",
@@ -4355,7 +4355,7 @@ export const verifiedQuestions = [
   "id": "415",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1987 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1988?",
   "answer": "The Last Emperor",
   "options": [
    "The Last Emperor",
@@ -4371,7 +4371,7 @@ export const verifiedQuestions = [
   "id": "416",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1988 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1989?",
   "answer": "Rain Man",
   "options": [
    "Rain Man",
@@ -4387,7 +4387,7 @@ export const verifiedQuestions = [
   "id": "417",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1989 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1990?",
   "answer": "Driving Miss Daisy",
   "options": [
    "Driving Miss Daisy",
@@ -4403,7 +4403,7 @@ export const verifiedQuestions = [
   "id": "418",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1962 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1963?",
   "answer": "Lawrence of Arabia",
   "options": [
    "Lawrence of Arabia",
@@ -4419,7 +4419,7 @@ export const verifiedQuestions = [
   "id": "419",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1964 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1965?",
   "answer": "My Fair Lady",
   "options": [
    "My Fair Lady",
@@ -4435,7 +4435,7 @@ export const verifiedQuestions = [
   "id": "420",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1968 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1969?",
   "answer": "Oliver!",
   "options": [
    "Oliver!",
@@ -4451,7 +4451,7 @@ export const verifiedQuestions = [
   "id": "421",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1969 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1970?",
   "answer": "Midnight Cowboy",
   "options": [
    "Midnight Cowboy",
@@ -4467,7 +4467,7 @@ export const verifiedQuestions = [
   "id": "422",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1970 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1971?",
   "answer": "Patton",
   "options": [
    "Patton",
@@ -4483,7 +4483,7 @@ export const verifiedQuestions = [
   "id": "423",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1971 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1972?",
   "answer": "The French Connection",
   "options": [
    "The French Connection",
@@ -4499,7 +4499,7 @@ export const verifiedQuestions = [
   "id": "424",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1943 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1944?",
   "answer": "Casablanca",
   "options": [
    "Casablanca",
@@ -4515,7 +4515,7 @@ export const verifiedQuestions = [
   "id": "425",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1942 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1943?",
   "answer": "Mrs. Miniver",
   "options": [
    "Mrs. Miniver",
@@ -4531,7 +4531,7 @@ export const verifiedQuestions = [
   "id": "426",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1944 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1945?",
   "answer": "Going My Way",
   "options": [
    "Going My Way",
@@ -4547,7 +4547,7 @@ export const verifiedQuestions = [
   "id": "427",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1945 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1946?",
   "answer": "The Lost Weekend",
   "options": [
    "The Lost Weekend",
@@ -4563,7 +4563,7 @@ export const verifiedQuestions = [
   "id": "428",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1946 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1947?",
   "answer": "The Best Years of Our Lives",
   "options": [
    "The Best Years of Our Lives",
@@ -4579,7 +4579,7 @@ export const verifiedQuestions = [
   "id": "429",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1947 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1948?",
   "answer": "Gentleman's Agreement",
   "options": [
    "Gentleman's Agreement",
@@ -4595,7 +4595,7 @@ export const verifiedQuestions = [
   "id": "430",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1948 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1949?",
   "answer": "Hamlet",
   "options": [
    "Hamlet",
@@ -4611,7 +4611,7 @@ export const verifiedQuestions = [
   "id": "431",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1949 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1950?",
   "answer": "All the King's Men",
   "options": [
    "All the King's Men",
@@ -4627,7 +4627,7 @@ export const verifiedQuestions = [
   "id": "432",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1950 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1951?",
   "answer": "All About Eve",
   "options": [
    "All About Eve",
@@ -4643,7 +4643,7 @@ export const verifiedQuestions = [
   "id": "433",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1951 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1952?",
   "answer": "An American in Paris",
   "options": [
    "An American in Paris",
@@ -4659,7 +4659,7 @@ export const verifiedQuestions = [
   "id": "434",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1963 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1964?",
   "answer": "Tom Jones",
   "options": [
    "Tom Jones",
@@ -4675,7 +4675,7 @@ export const verifiedQuestions = [
   "id": "435",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1966 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1967?",
   "answer": "A Man for All Seasons",
   "options": [
    "A Man for All Seasons",
@@ -4691,7 +4691,7 @@ export const verifiedQuestions = [
   "id": "436",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken film vant Oscar for beste film for filmåret 1967 (utdelingen året etter)?",
+  "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1968?",
   "answer": "In the Heat of the Night",
   "options": [
    "In the Heat of the Night",
@@ -4931,7 +4931,7 @@ export const verifiedQuestions = [
   "id": "451",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Non ho l'eta»?",
+  "question": "Hvilken artist vant Eurovision Song Contest med «Non ho l'età»?",
   "answer": "Gigliola Cinquetti",
   "options": [
    "Gigliola Cinquetti",
@@ -5044,9 +5044,9 @@ export const verifiedQuestions = [
   "category": 3,
   "difficulty": 3,
   "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «A-Ba-Ni-Bi»?",
-  "answer": "Itzar Cohen og Alphabeta",
+  "answer": "Izhar Cohen og Alphabeta",
   "options": [
-   "Itzar Cohen og Alphabeta",
+   "Izhar Cohen og Alphabeta",
    "Jacqueline Boyer",
    "Jean Claude Pascal",
    "Isabelle Aubret"
@@ -5507,7 +5507,7 @@ export const verifiedQuestions = [
   "id": "487",
   "category": 4,
   "difficulty": 1,
-  "question": "I hvilken by ble sommer-OL arrangert i 2021?",
+  "question": "Hvilken by var hovedvert for sommer-OL 2020, som ble utsatt og arrangert i 2021?",
   "answer": "Tokyo",
   "options": [
    "Tokyo",
@@ -5891,7 +5891,7 @@ export const verifiedQuestions = [
   "id": "511",
   "category": 4,
   "difficulty": 0,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1994?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1994?",
   "answer": "Lillehammer",
   "options": [
    "Lillehammer",
@@ -5907,7 +5907,7 @@ export const verifiedQuestions = [
   "id": "512",
   "category": 4,
   "difficulty": 1,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1952?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1952?",
   "answer": "Oslo",
   "options": [
    "Oslo",
@@ -5923,7 +5923,7 @@ export const verifiedQuestions = [
   "id": "513",
   "category": 4,
   "difficulty": 1,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2022?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 2022?",
   "answer": "Beijing",
   "options": [
    "Beijing",
@@ -5939,7 +5939,7 @@ export const verifiedQuestions = [
   "id": "514",
   "category": 4,
   "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2018?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 2018?",
   "answer": "Pyeongchang",
   "options": [
    "Pyeongchang",
@@ -5955,7 +5955,7 @@ export const verifiedQuestions = [
   "id": "515",
   "category": 4,
   "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2014?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 2014?",
   "answer": "Sotsji",
   "options": [
    "Sotsji",
@@ -5971,7 +5971,7 @@ export const verifiedQuestions = [
   "id": "516",
   "category": 4,
   "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2010?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 2010?",
   "answer": "Vancouver",
   "options": [
    "Vancouver",
@@ -5987,7 +5987,7 @@ export const verifiedQuestions = [
   "id": "517",
   "category": 4,
   "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2006?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 2006?",
   "answer": "Torino",
   "options": [
    "Torino",
@@ -6003,7 +6003,7 @@ export const verifiedQuestions = [
   "id": "518",
   "category": 4,
   "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 2002?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 2002?",
   "answer": "Salt Lake City",
   "options": [
    "Salt Lake City",
@@ -6019,7 +6019,7 @@ export const verifiedQuestions = [
   "id": "519",
   "category": 4,
   "difficulty": 2,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1998?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1998?",
   "answer": "Nagano",
   "options": [
    "Nagano",
@@ -6035,7 +6035,7 @@ export const verifiedQuestions = [
   "id": "520",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1992?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1992?",
   "answer": "Albertville",
   "options": [
    "Albertville",
@@ -6051,7 +6051,7 @@ export const verifiedQuestions = [
   "id": "521",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1988?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1988?",
   "answer": "Calgary",
   "options": [
    "Calgary",
@@ -6067,7 +6067,7 @@ export const verifiedQuestions = [
   "id": "522",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1984?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1984?",
   "answer": "Sarajevo",
   "options": [
    "Sarajevo",
@@ -6083,7 +6083,7 @@ export const verifiedQuestions = [
   "id": "523",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1980?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1980?",
   "answer": "Lake Placid",
   "options": [
    "Lake Placid",
@@ -6099,7 +6099,7 @@ export const verifiedQuestions = [
   "id": "524",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1976?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1976?",
   "answer": "Innsbruck",
   "options": [
    "Innsbruck",
@@ -6115,7 +6115,7 @@ export const verifiedQuestions = [
   "id": "525",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1972?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1972?",
   "answer": "Sapporo",
   "options": [
    "Sapporo",
@@ -6131,7 +6131,7 @@ export const verifiedQuestions = [
   "id": "526",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1968?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1968?",
   "answer": "Grenoble",
   "options": [
    "Grenoble",
@@ -6147,7 +6147,7 @@ export const verifiedQuestions = [
   "id": "527",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1964?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1964?",
   "answer": "Innsbruck",
   "options": [
    "Innsbruck",
@@ -6163,7 +6163,7 @@ export const verifiedQuestions = [
   "id": "528",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1960?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1960?",
   "answer": "Squaw Valley",
   "options": [
    "Squaw Valley",
@@ -6179,7 +6179,7 @@ export const verifiedQuestions = [
   "id": "529",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1956?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1956?",
   "answer": "Cortina d'Ampezzo",
   "options": [
    "Cortina d'Ampezzo",
@@ -6195,7 +6195,7 @@ export const verifiedQuestions = [
   "id": "530",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1948?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1948?",
   "answer": "St. Moritz",
   "options": [
    "St. Moritz",
@@ -6211,7 +6211,7 @@ export const verifiedQuestions = [
   "id": "531",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1936?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1936?",
   "answer": "Garmisch-Partenkirchen",
   "options": [
    "Garmisch-Partenkirchen",
@@ -6227,7 +6227,7 @@ export const verifiedQuestions = [
   "id": "532",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1932?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1932?",
   "answer": "Lake Placid",
   "options": [
    "Lake Placid",
@@ -6243,7 +6243,7 @@ export const verifiedQuestions = [
   "id": "533",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1928?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1928?",
   "answer": "St. Moritz",
   "options": [
    "St. Moritz",
@@ -6259,7 +6259,7 @@ export const verifiedQuestions = [
   "id": "534",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by eller på hvilket sted ble vinter-OL arrangert i 1924?",
+  "question": "Hvilket sted var hovedvert for vinter-OL i 1924?",
   "answer": "Chamonix",
   "options": [
    "Chamonix",
@@ -6435,7 +6435,7 @@ export const verifiedQuestions = [
   "id": "545",
   "category": 5,
   "difficulty": 1,
-  "question": "Hvilken planet er nest størst i diameter?",
+  "question": "Hvilken planet i solsystemet er nest størst målt i diameter?",
   "answer": "Saturn",
   "options": [
    "Saturn",
@@ -6883,7 +6883,7 @@ export const verifiedQuestions = [
   "id": "573",
   "category": 5,
   "difficulty": 3,
-  "question": "Hva er det kjemiske symbolet for scandium?",
+  "question": "Hva er det kjemiske symbolet for skandium?",
   "answer": "Sc",
   "options": [
    "Sc",
@@ -8471,7 +8471,7 @@ export const verifiedQuestions = [
   "id": "672",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilket kirkelig år begynner på første søndag i advent i Den norske kirkes tradisjon?",
+  "question": "Hva kalles året for kirkens høytider og gudstjenester som begynner første søndag i advent?",
   "answer": "Kirkeåret",
   "options": [
    "Kirkeåret",
@@ -8624,7 +8624,7 @@ export const verifiedQuestions = [
   "id": "681",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvilken dato ble Barnedagen tradisjonelt markert?",
+  "question": "Hvilken dato markeres barnedagen, også kalt de uskyldige barns dag, i den vestlige kirketradisjonen?",
   "answer": "28. desember",
   "options": [
    "28. desember",
@@ -8659,7 +8659,7 @@ export const verifiedQuestions = [
   "id": "683",
   "category": 0,
   "difficulty": 2,
-  "question": "Hva kunne en spillemann i julebukkfølget spille på?",
+  "question": "Hvilket strykeinstrument kunne spillemannen i det tradisjonelle norske julebukkfølget spille?",
   "answer": "Fele",
   "options": [
    "Fele",
@@ -8764,7 +8764,7 @@ export const verifiedQuestions = [
   "id": "689",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvilken kornsort ble opprinnelig brukt i det hevede julebrødet med tørket frukt?",
+  "question": "Hvilken kornsort brukte man opprinnelig i norsk julekake, også kalt julebrød, før hvetemel ble vanlig?",
   "answer": "Rug",
   "options": [
    "Rug",
@@ -8781,7 +8781,7 @@ export const verifiedQuestions = [
   "id": "690",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvem utga i 1846 en kokebok med småkaker beregnet som tilbehør til syltetøy?",
+  "question": "Hvilken norsk kokebokforfatter utga i 1846 en kokebok med småkaker til syltetøy?",
   "answer": "Hanna Winsnes",
   "options": [
    "Hanna Winsnes",
@@ -8832,7 +8832,7 @@ export const verifiedQuestions = [
   "id": "693",
   "category": 0,
   "difficulty": 2,
-  "question": "På hvilken dato er den tradisjonelle festdagen til Sinterklaas?",
+  "question": "Hvilken dato er den tradisjonelle minnedagen for den hellige Nikolaus, kjent som Sinterklaas i Nederland?",
   "answer": "6. desember",
   "options": [
    "6. desember",
@@ -8951,7 +8951,7 @@ export const verifiedQuestions = [
   "id": "700",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken julekake smaksettes gjerne med nellik, kanel, ingefær og pepper?",
+  "question": "Hva heter den brune, sprø julekaken som gjerne smaksettes med nellik, kanel, ingefær og pepper?",
   "answer": "Pepperkake",
   "options": [
    "Pepperkake",
@@ -9104,7 +9104,7 @@ export const verifiedQuestions = [
   "id": "709",
   "category": 0,
   "difficulty": 0,
-  "question": "I hvilken by blir Jesus født ifølge juleevangeliet?",
+  "question": "I hvilken by blir Jesus født ifølge Lukasevangeliets julefortelling?",
   "answer": "Betlehem",
   "options": [
    "Betlehem",
@@ -9121,7 +9121,7 @@ export const verifiedQuestions = [
   "id": "710",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilken by reiste Josef fra ifølge juleevangeliet?",
+  "question": "Fra hvilken by reiser Josef og Maria til Betlehem ifølge Lukasevangeliets julefortelling?",
   "answer": "Nasaret",
   "options": [
    "Nasaret",
@@ -9172,7 +9172,7 @@ export const verifiedQuestions = [
   "id": "713",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvem har alle stemmene i den klassiske norske dubbingen av Tre nøtter til Askepott?",
+  "question": "Hvilken norsk skuespiller leser alle rollene i NRKs klassiske norske versjon av Tre nøtter til Askepott fra 1973?",
   "answer": "Knut Risan",
   "options": [
    "Knut Risan",
@@ -9189,7 +9189,7 @@ export const verifiedQuestions = [
   "id": "714",
   "category": 3,
   "difficulty": 1,
-  "question": "Hvilken norsk artist spilte Askepott i nyinnspillingen fra 2021?",
+  "question": "Hvilken norsk artist spiller Askepott i den norske filmversjonen av Tre nøtter til Askepott fra 2021?",
   "answer": "Astrid S",
   "options": [
    "Astrid S",
@@ -9206,7 +9206,7 @@ export const verifiedQuestions = [
   "id": "715",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvem regisserte den klassiske filmen Tre nøtter til Askepott?",
+  "question": "Hvem regisserte den tsjekkoslovakisk-østtyske spillefilmen Tre nøtter til Askepott fra 1973?",
   "answer": "Václav Vorlíček",
   "options": [
    "Václav Vorlíček",
@@ -9615,7 +9615,7 @@ export const verifiedQuestions = [
   "id": "739",
   "category": 2,
   "difficulty": 1,
-  "question": "Hvilken norsk institusjon ble opprettet i 1816?",
+  "question": "Hva heter den norske sentralbanken som ble opprettet i 1816?",
   "answer": "Norges Bank",
   "options": [
    "Norges Bank",
@@ -9668,7 +9668,7 @@ export const verifiedQuestions = [
   "id": "742",
   "category": 2,
   "difficulty": 3,
-  "question": "Hva het faren til Magnus som arbeidet for å få sønnen kronet?",
+  "question": "Hva het faren til den norske kongen Magnus Erlingsson, som arbeidet for å få sønnen kronet?",
   "answer": "Erling Skakke",
   "options": [
    "Erling Skakke",
@@ -9686,7 +9686,7 @@ export const verifiedQuestions = [
   "id": "743",
   "category": 2,
   "difficulty": 3,
-  "question": "Hvor ble Norges første erkebispesete opprettet?",
+  "question": "I hvilken middelalderby ble Norges første erkebispesete opprettet?",
   "answer": "Nidaros",
   "options": [
    "Nidaros",
@@ -10044,7 +10044,7 @@ export const verifiedQuestions = [
   "id": "764",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvor lang tid har et angripende basketballag normalt på å avfyre et skudd etter at skuddklokken starter?",
+  "question": "Hvor mange sekunder har et basketballag normalt på å avslutte et angrep etter at laget får kontroll over ballen og skuddklokken settes til full tid?",
   "answer": "24 sekunder",
   "options": [
    "24 sekunder",
@@ -10061,7 +10061,7 @@ export const verifiedQuestions = [
   "id": "765",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvor langt fra kurven ligger trepoengslinjen i basketball etter FIBA-reglene, utenom hjørnene?",
+  "question": "Hvor langt fra punktet rett under kurven ligger trepoengslinjen i basketball etter FIBA-reglene, målt langs buen?",
   "answer": "6,75 meter",
   "options": [
    "6,75 meter",
@@ -10231,7 +10231,7 @@ export const verifiedQuestions = [
   "id": "775",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvor dyp er Sognefjorden ifølge leksikonets oversikt?",
+  "question": "Omtrent hvor dyp er Sognefjorden på sitt dypeste, målt i meter?",
   "answer": "1303 meter",
   "options": [
    "1303 meter",
@@ -10506,7 +10506,7 @@ export const verifiedQuestions = [
   "id": "791",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvor mange vise menn oppgir Matteusevangeliet at det var?",
+  "question": "Hvor mange vise menn oppgis uttrykkelig i Matteusevangeliets fortelling om Jesu fødsel?",
   "answer": "Antallet er ikke oppgitt",
   "options": [
    "Antallet er ikke oppgitt",
@@ -10693,7 +10693,7 @@ export const verifiedQuestions = [
   "id": "802",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilken høytid ble Händels Messias opprinnelig skrevet for?",
+  "question": "Hvilken kristen høytid var Händels oratorium Messias opprinnelig beregnet på, selv om det ofte fremføres i julen?",
   "answer": "Påske",
   "options": [
    "Påske",
@@ -10795,7 +10795,7 @@ export const verifiedQuestions = [
   "id": "808",
   "category": 0,
   "difficulty": 0,
-  "question": "Hva setter mange på graver på julaften?",
+  "question": "Hva tenner mange nordmenn på gravsteder på julaften til minne om sine nærmeste?",
   "answer": "Lys",
   "options": [
    "Lys",
@@ -10880,7 +10880,7 @@ export const verifiedQuestions = [
   "id": "813",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvem er juleneket først og fremst beregnet på?",
+  "question": "Hvilke dyr er et tradisjonelt julenek i hagen særlig ment som mat for?",
   "answer": "Fuglene",
   "options": [
    "Fuglene",
@@ -11033,7 +11033,7 @@ export const verifiedQuestions = [
   "id": "822",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilke områder forbindes med opphavet til fersk juletorsk som tradisjonsmat?",
+  "question": "Hvilke norske landsdeler har særlig lange tradisjoner for fersk torsk til julemiddag?",
   "answer": "Sørlandet og Sør-Vestlandet",
   "options": [
    "Sørlandet og Sør-Vestlandet",
@@ -11429,7 +11429,7 @@ export const verifiedQuestions = [
   "id": "845",
   "category": 2,
   "difficulty": 2,
-  "question": "I hvilket år ble Ja, vi elsker fremført for første gang?",
+  "question": "I hvilket år ble Ja, vi elsker fremført offentlig på Eidsvoll under feiringen av Grunnlovens 50-årsjubileum?",
   "answer": "1864",
   "options": [
    "1864",
@@ -11616,7 +11616,7 @@ export const verifiedQuestions = [
   "id": "856",
   "category": 2,
   "difficulty": 1,
-  "question": "Hvilken stor trygdeordning fikk Norge lov om i 1967?",
+  "question": "Hvilken omfattende norsk trygdeordning ble innført i 1967?",
   "answer": "Folketrygden",
   "options": [
    "Folketrygden",
@@ -11854,7 +11854,7 @@ export const verifiedQuestions = [
   "id": "870",
   "category": 3,
   "difficulty": 2,
-  "question": "Hva het duoen Ingrid Bjørnov og Benedicte Adrian dannet?",
+  "question": "Under hvilket duonavn var Ingrid Bjørnov og Benedicte Adrian kjent da de skapte musikalen Which Witch?",
   "answer": "Dollie de Luxe",
   "options": [
    "Dollie de Luxe",
@@ -12041,7 +12041,7 @@ export const verifiedQuestions = [
   "id": "881",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvilket lag slo Brasil i finalen i fotball-VM i 1998?",
+  "question": "Hvilket herrelandslag slo Brasil i finalen i fotball-VM i 1998?",
   "answer": "Frankrike",
   "options": [
    "Frankrike",
@@ -12109,7 +12109,7 @@ export const verifiedQuestions = [
   "id": "885",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvilket land møtte Brasil i VM-finalen i 1958?",
+  "question": "Hvilket land møtte Brasil i herrefinalen i fotball-VM i 1958?",
   "answer": "Sverige",
   "options": [
    "Sverige",
@@ -12143,7 +12143,7 @@ export const verifiedQuestions = [
   "id": "887",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvilket land tapte VM-finalen for menn i 2006 på straffespark?",
+  "question": "Hvilket land tapte finalen i fotball-VM for menn i 2006 etter straffesparkkonkurranse?",
   "answer": "Frankrike",
   "options": [
    "Frankrike",
@@ -12160,7 +12160,7 @@ export const verifiedQuestions = [
   "id": "888",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by ble VM-finalen for menn i 1982 spilt?",
+  "question": "I hvilken by ble finalen i fotball-VM for menn i 1982 spilt?",
   "answer": "Madrid",
   "options": [
    "Madrid",
@@ -12177,7 +12177,7 @@ export const verifiedQuestions = [
   "id": "889",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvem scoret Spanias vinnermål i VM-finalen i 2010?",
+  "question": "Hvem scoret Spanias vinnermål i finalen i fotball-VM for menn i 2010?",
   "answer": "Andrés Iniesta",
   "options": [
    "Andrés Iniesta",
@@ -12194,7 +12194,7 @@ export const verifiedQuestions = [
   "id": "890",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken sveitsisk by ble VM-finalen i 1954 spilt?",
+  "question": "I hvilken sveitsisk by ble finalen i fotball-VM for menn i 1954 spilt?",
   "answer": "Bern",
   "options": [
    "Bern",
@@ -12211,7 +12211,7 @@ export const verifiedQuestions = [
   "id": "891",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvilket landslag tapte mot Brasil i VM-finalen i 1962?",
+  "question": "Hvilket herrelandslag tapte mot Brasil i finalen i fotball-VM i 1962?",
   "answer": "Tsjekkoslovakia",
   "options": [
    "Tsjekkoslovakia",
@@ -12228,7 +12228,7 @@ export const verifiedQuestions = [
   "id": "892",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvem scoret det eneste målet i VM-finalen i 1990?",
+  "question": "Hvem scoret det eneste målet i finalen i fotball-VM for menn i 1990?",
   "answer": "Andreas Brehme",
   "options": [
    "Andreas Brehme",
@@ -12279,7 +12279,7 @@ export const verifiedQuestions = [
   "id": "895",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvilket land vant kvinne-VM i 2011?",
+  "question": "Hvilket land vant fotball-VM for kvinner i 2011?",
   "answer": "Japan",
   "options": [
    "Japan",
@@ -12296,7 +12296,7 @@ export const verifiedQuestions = [
   "id": "896",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvilket lag tapte finalen mot USA i kvinne-VM i 2019?",
+  "question": "Hvilket landslag tapte finalen i fotball-VM for kvinner mot USA i 2019?",
   "answer": "Nederland",
   "options": [
    "Nederland",
@@ -12313,7 +12313,7 @@ export const verifiedQuestions = [
   "id": "897",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvem vant kvinne-VM i 2003?",
+  "question": "Hvilket land vant fotball-VM for kvinner i 2003?",
   "answer": "Tyskland",
   "options": [
    "Tyskland",
@@ -12330,7 +12330,7 @@ export const verifiedQuestions = [
   "id": "898",
   "category": 4,
   "difficulty": 2,
-  "question": "I hvilket land ble kvinne-VM arrangert i 2007?",
+  "question": "I hvilket land ble fotball-VM for kvinner arrangert i 2007?",
   "answer": "Kina",
   "options": [
    "Kina",
@@ -12381,7 +12381,7 @@ export const verifiedQuestions = [
   "id": "901",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvilken amerikansk fotballspiller scoret tre mål i VM-finalen for kvinner i 2015?",
+  "question": "Hvilken amerikansk fotballspiller scoret tre mål i finalen i fotball-VM for kvinner i 2015?",
   "answer": "Carli Lloyd",
   "options": [
    "Carli Lloyd",
@@ -12619,7 +12619,7 @@ export const verifiedQuestions = [
   "id": "915",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvilken dag holder statsministeren tradisjonelt sin nyttårstale?",
+  "question": "På hvilken dato holder Norges statsminister tradisjonelt sin nyttårstale?",
   "answer": "Første nyttårsdag",
   "options": [
    "Første nyttårsdag",
@@ -13027,7 +13027,7 @@ export const verifiedQuestions = [
   "id": "939",
   "category": 1,
   "difficulty": 2,
-  "question": "Hvilken klimatype preger størstedelen av Europa?",
+  "question": "Hvilken hovedklimasone ligger det meste av Europas areal i?",
   "answer": "Temperert klima",
   "options": [
    "Temperert klima",
@@ -13690,7 +13690,7 @@ export const verifiedQuestions = [
   "id": "978",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken film fra 1964 kombinerer i hovedsak realfilm med animasjon?",
+  "question": "Hva heter Disney-filmen fra 1964 med Julie Andrews i rollen som en magisk barnepike?",
   "answer": "Mary Poppins",
   "options": [
    "Mary Poppins",
@@ -13758,7 +13758,7 @@ export const verifiedQuestions = [
   "id": "982",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvor mange ganger kan tennisballen sprette før den returneres?",
+  "question": "Hvor mange ganger kan tennisballen sprette på din side av banen før du må returnere den?",
   "answer": "Én gang",
   "options": [
    "Én gang",
@@ -13894,13 +13894,13 @@ export const verifiedQuestions = [
   "id": "990",
   "category": 4,
   "difficulty": 0,
-  "question": "Kan fjærballen treffe gulvet før den returneres i badminton?",
-  "answer": "Nei",
+  "question": "Hvor mange ganger kan fjærballen sprette på gulvet før den må returneres under en badmintonballveksling?",
+  "answer": "Null",
   "options": [
-   "Nei",
-   "Ja, én gang",
-   "Ja, to ganger",
-   "Ja, tre ganger"
+   "Null",
+   "Én",
+   "To",
+   "Tre"
   ],
   "source": "badminton",
   "locator": "Innledning",
@@ -14472,7 +14472,7 @@ export const verifiedQuestions = [
   "id": "1024",
   "category": 0,
   "difficulty": 3,
-  "question": "På hvilket tiår ble julebord betegnelsen for en buffet med varme og kalde juleretter?",
+  "question": "I hvilket tiår fikk ordet julebord betydningen buffet med varme og kalde juleretter?",
   "answer": "1960-tallet",
   "options": [
    "1960-tallet",
@@ -14778,7 +14778,7 @@ export const verifiedQuestions = [
   "id": "1042",
   "category": 1,
   "difficulty": 3,
-  "question": "Hva heter det høyereliggende platåområdet lengst sør i Sør-Amerika?",
+  "question": "Hva heter landskapsregionen sør i Argentina og Chile, kjent for store platåområder øst for Andesfjellene?",
   "answer": "Patagonia",
   "options": [
    "Patagonia",
@@ -14982,7 +14982,7 @@ export const verifiedQuestions = [
   "id": "1054",
   "category": 3,
   "difficulty": 1,
-  "question": "Hvem spilte trommer i The Beatles fra platedebuten?",
+  "question": "Hvem var fast trommeslager i The Beatles da gruppen slo gjennom på 1960-tallet?",
   "answer": "Ringo Starr",
   "options": [
    "Ringo Starr",
@@ -15118,7 +15118,7 @@ export const verifiedQuestions = [
   "id": "1062",
   "category": 3,
   "difficulty": 3,
-  "question": "Hva het bassisten som forlot bandet i 1961?",
+  "question": "Hva het bassisten som forlot The Beatles i 1961?",
   "answer": "Stuart Sutcliffe",
   "options": [
    "Stuart Sutcliffe",
@@ -15730,7 +15730,7 @@ export const verifiedQuestions = [
   "id": "1098",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvor stor andel oppga i SIFOs undersøkelse julen 2018 at de skiftet til julegardiner?",
+  "question": "I en norsk SIFO-undersøkelse i 2018 ble folk spurt om å skifte til julegardiner. Omtrent hvor mange prosent svarte at de gjorde det?",
   "answer": "36 prosent",
   "options": [
    "56 prosent",
@@ -15849,7 +15849,7 @@ export const verifiedQuestions = [
   "id": "1105",
   "category": 2,
   "difficulty": 3,
-  "question": "Hvilken tysk historiker tok sannsynligvis først i bruk middelalderen som historisk periodebetegnelse?",
+  "question": "Hvilken tysk historiker lanserte tidlig betegnelsen middelalderen som historisk periode?",
   "answer": "Christoph Cellarius",
   "options": [
    "Leopold von Ranke",
@@ -16325,7 +16325,7 @@ export const verifiedQuestions = [
   "id": "1133",
   "category": 1,
   "difficulty": 3,
-  "question": "Hva heter det store kunstige vannreservoaret i Brasil som Store norske leksikon omtaler som Sør-Amerikas største?",
+  "question": "Hva heter det store kunstige vannreservoaret ved elven São Francisco i Brasil, omtalt som Sør-Amerikas største av Store norske leksikon?",
   "answer": "Sobradinho-reservoaret",
   "options": [
    "Sobradinho-reservoaret",
@@ -16715,17 +16715,17 @@ export const verifiedQuestions = [
  {
   "id": "1156",
   "category": 2,
-  "difficulty": 3,
-  "question": "Hvilken vitenskapelig disiplin oppgir Store norske leksikon i faktaboksen om Marie Curie?",
-  "answer": "Kjemi",
+  "difficulty": 1,
+  "question": "I hvilket fag mottok Marie Curie sin første nobelpris, sammen med Pierre Curie og Henri Becquerel, i 1903?",
+  "answer": "Fysikk",
   "options": [
+   "Fysikk",
    "Kjemi",
-   "Botanikk",
-   "Geologi",
-   "Astronomi"
+   "Medisin",
+   "Litteratur"
   ],
   "source": "curie",
-  "locator": "Faktaboks",
+  "locator": "Innledning – Nobelprisene i fysikk og kjemi",
   "reviewed": "2026-12-15",
   "reviewBatch": 7
  },
@@ -16869,7 +16869,7 @@ export const verifiedQuestions = [
   "id": "1165",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken artist sang Goldfinger?",
+  "question": "Hvilken britisk artist fremførte tittellåten til James Bond-filmen Goldfinger fra 1964?",
   "answer": "Shirley Bassey",
   "options": [
    "Shirley Bassey",
@@ -17447,7 +17447,7 @@ export const verifiedQuestions = [
   "id": "1199",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvor stor andel av tykkelsen på et bordtennisracketblad må minst være av naturlig tre?",
+  "question": "Hvor stor prosentandel av tykkelsen på slagbladet i en konkurranseracket i bordtennis må minst bestå av naturlig tre?",
   "answer": "85 prosent",
   "options": [
    "85 prosent",
@@ -17481,7 +17481,7 @@ export const verifiedQuestions = [
   "id": "1201",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvor mange korrekte returer må mottakeren klare for å vinne poenget etter tellemetoden i bordtennis?",
+  "question": "Ved tellemetoden i bordtennis, også kalt expedite system, hvor mange korrekte returer må mottakeren klare for å vinne poenget?",
   "answer": "13",
   "options": [
    "13",
@@ -18025,7 +18025,7 @@ export const verifiedQuestions = [
   "id": "1233",
   "category": 0,
   "difficulty": 1,
-  "question": "Er kjøttet til tradisjonell juleribbe i utgangspunktet ferskt eller konservert?",
+  "question": "I hvilken tilstand er svinekjøttet til tradisjonell norsk juleribbe vanligvis før tilberedning?",
   "answer": "Ferskt",
   "options": [
    "Ferskt",
@@ -18059,7 +18059,7 @@ export const verifiedQuestions = [
   "id": "1235",
   "category": 0,
   "difficulty": 0,
-  "question": "Hva er vanlig å spise på første juledag i mange norske hjem?",
+  "question": "Hva er en vanlig mattradisjon i mange norske hjem på første juledag med utgangspunkt i middagen som ble servert kvelden før?",
   "answer": "Rester fra julemiddagen",
   "options": [
    "Rester fra julemiddagen",
@@ -18110,7 +18110,7 @@ export const verifiedQuestions = [
   "id": "1238",
   "category": 0,
   "difficulty": 2,
-  "question": "Hva fikk husdyrene ekstra tidlig om morgenen første juledag i gammel tradisjon?",
+  "question": "Hva kalte man den ekstra matserveringen som husdyrene fikk tidlig første juledag i gammel norsk tradisjon?",
   "answer": "Julesmaken",
   "options": [
    "Julesmaken",
@@ -18450,7 +18450,7 @@ export const verifiedQuestions = [
   "id": "1258",
   "category": 1,
   "difficulty": 2,
-  "question": "Hvilken av de tre øyregionene i Oseania omfatter Samoa og Tonga?",
+  "question": "Hvilken øyregion i Oseania omfatter Samoa og Tonga?",
   "answer": "Polynesia",
   "options": [
    "Polynesia",
@@ -18552,7 +18552,7 @@ export const verifiedQuestions = [
   "id": "1264",
   "category": 1,
   "difficulty": 3,
-  "question": "Hva heter forskningsstasjonen der den laveste målte lufttemperaturen på jorden ble registrert i 1983?",
+  "question": "Ved hvilken forskningsstasjon i Antarktis ble verdens laveste offisielt målte lufttemperatur registrert i 1983?",
   "answer": "Vostok",
   "options": [
    "Vostok",
@@ -18739,7 +18739,7 @@ export const verifiedQuestions = [
   "id": "1275",
   "category": 2,
   "difficulty": 0,
-  "question": "Hvilken barnebok handler om en jente som blir født inn i en røverfamilie?",
+  "question": "Hvilken barnebok av Astrid Lindgren handler om en jente som blir født inn i en røverfamilie?",
   "answer": "Ronja Røverdatter",
   "options": [
    "Ronja Røverdatter",
@@ -18977,7 +18977,7 @@ export const verifiedQuestions = [
   "id": "1289",
   "category": 3,
   "difficulty": 1,
-  "question": "Hvilken Queen-sang er mye brukt ved feiring på idrettsarenaer?",
+  "question": "Hvilken Queen-låt fra albumet News of the World (1977) er kjent som en seiershymne på idrettsarenaer?",
   "answer": "We Are the Champions",
   "options": [
    "We Are the Champions",
@@ -19436,13 +19436,13 @@ export const verifiedQuestions = [
   "id": "1316",
   "category": 4,
   "difficulty": 0,
-  "question": "Hva henger turneren i når øvelsen ringer utføres?",
-  "answer": "To fritthengende ringer",
+  "question": "Hvilket apparat bruker en turner til øvelsen der kroppen henger fra to fritthengende håndtak?",
+  "answer": "Ringer",
   "options": [
-   "To fritthengende ringer",
-   "En bom",
-   "En stige",
-   "En bøyle"
+   "Ringer",
+   "Skranke",
+   "Svingstang",
+   "Bøylehest"
   ],
   "source": "gymnastics",
   "locator": "Apparater, turn menn",
@@ -19521,13 +19521,13 @@ export const verifiedQuestions = [
   "id": "1321",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva skiller kvinners skranke fra menns skranke i høyden på stengene?",
+  "question": "Hva kjennetegner høyden på de to stengene i konkurranseapparatet dameskranke i turn?",
   "answer": "Stengene har ulik høyde",
   "options": [
    "Stengene har ulik høyde",
-   "Stengene ligger på bakken",
-   "Begge stengene er vertikale",
-   "Stengene har samme høyde"
+   "Begge stengene har samme lave høyde",
+   "Begge stengene har samme høye høyde",
+   "Stengene kan bare brukes på gulvet"
   ],
   "source": "gymnastics",
   "locator": "Apparater, turn kvinner",
@@ -19538,7 +19538,7 @@ export const verifiedQuestions = [
   "id": "1322",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvor stort er gulvet til frittstående turn?",
+  "question": "Hvor mange meter bredt og langt er konkurransefeltet i frittstående turn?",
   "answer": "12 × 12 meter",
   "options": [
    "12 × 12 meter",
@@ -19589,7 +19589,7 @@ export const verifiedQuestions = [
   "id": "1325",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva kalles en konkurransebåt i roing med én roer?",
+  "question": "Hva kalles en konkurransebåt med én roer som bruker to årer?",
   "answer": "Singlesculler",
   "options": [
    "Singlesculler",
@@ -19691,7 +19691,7 @@ export const verifiedQuestions = [
   "id": "1331",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva kalles roeren som vanligvis bestemmer takten for resten av laget i konkurranseroing?",
+  "question": "Hva kalles roeren som vanligvis setter takten for de øvrige roerne i en konkurransebåt?",
   "answer": "Stroke",
   "options": [
    "Stroke",
@@ -19997,13 +19997,13 @@ export const verifiedQuestions = [
   "id": "1349",
   "category": 5,
   "difficulty": 1,
-  "question": "Hva har høyest tetthet, flytende vann eller vanlig is?",
+  "question": "Hvilken tilstand av vann har størst tetthet ved omtrent 0 °C under normalt trykk?",
   "answer": "Flytende vann",
   "options": [
    "Flytende vann",
    "Vanlig is",
-   "Begge har samme tetthet",
-   "Tettheten kan ikke sammenlignes"
+   "Vanndamp",
+   "Alle har lik tetthet"
   ],
   "source": "water",
   "locator": "Strukturen til flytande vatn",
@@ -20473,7 +20473,7 @@ export const verifiedQuestions = [
   "id": "1377",
   "category": 1,
   "difficulty": 3,
-  "question": "I hvilket år ble Øvre Pasvik nasjonalpark først fredet?",
+  "question": "I hvilket år ble Øvre Pasvik opprettet som nasjonalpark?",
   "answer": "1970",
   "options": [
    "1970",
@@ -21306,7 +21306,7 @@ export const verifiedQuestions = [
   "id": "1426",
   "category": 5,
   "difficulty": 3,
-  "question": "Hvor mange fingre har tannhvalene ifølge Store norske leksikon?",
+  "question": "Hvor mange fingre finnes normalt i skjelettet inne i hver sveiv hos tannhvaler?",
   "answer": "Fem",
   "options": [
    "Fem",
@@ -21905,7 +21905,7 @@ export const verifiedQuestions = [
   "id": "1461",
   "category": 4,
   "difficulty": 3,
-  "question": "I hvilken by ble seiling arrangert som OL-idrett i 1900?",
+  "question": "Hvilken by var hovedvert for sommer-OL i 1900, da seiling for første gang var på OL-programmet?",
   "answer": "Paris",
   "options": [
    "Paris",
@@ -22109,7 +22109,7 @@ export const verifiedQuestions = [
   "id": "1473",
   "category": 5,
   "difficulty": 3,
-  "question": "Hvor mange gjeller har blekkspruter i underklassen Nautiloidea?",
+  "question": "Hvor mange gjeller har blekkspruter som tilhører gruppen nautiler, Nautiloidea?",
   "answer": "Fire",
   "options": [
    "Fire",
@@ -22228,7 +22228,7 @@ export const verifiedQuestions = [
   "id": "1480",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilket annet navn på tjuendedagen viser til at julegjestene skulle dra hjem?",
+  "question": "Hvilket gammelt navn på tjuendedag jul viser til at julegjestene skulle reise hjem?",
   "answer": "Avfaredagen",
   "options": [
    "Avfaredagen",
@@ -22670,7 +22670,7 @@ export const verifiedQuestions = [
   "id": "1506",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvilket dyr viser det gamle lokale øynavnet Nossi dambo til?",
+  "question": "Hvilket dyr viser det gamle lokale navnet Nossi dambo på Madagaskar til?",
   "answer": "Villsvin",
   "options": [
    "Villsvin",
@@ -22688,9 +22688,9 @@ export const verifiedQuestions = [
   "category": 2,
   "difficulty": 2,
   "question": "Hvilken fransk konge var gift med Marie Antoinette?",
-  "answer": "Ludvig 16.",
+  "answer": "Ludvig XVI",
   "options": [
-   "Ludvig 16.",
+   "Ludvig XVI",
    "Ludvig 14.",
    "Henrik 4.",
    "Karl 10."
@@ -23112,7 +23112,7 @@ export const verifiedQuestions = [
   "id": "1532",
   "category": 3,
   "difficulty": 2,
-  "question": "Hva kalles spilleteknikken der fiolinisten knipser strengene i stedet for å bruke buen?",
+  "question": "Hva heter spilleteknikken der en fiolinist knipser strengene i stedet for å bruke buen?",
   "answer": "Pizzicato",
   "options": [
    "Pizzicato",
@@ -23503,10 +23503,10 @@ export const verifiedQuestions = [
   "id": "1555",
   "category": 5,
   "difficulty": 2,
-  "question": "Tilhører sopp planteriket, dyreriket eller sitt eget biologiske rike?",
-  "answer": "Sitt eget rike",
+  "question": "Hva kalles det biologiske riket som omfatter gjærsopp, muggsopp og matsopp?",
+  "answer": "Soppriket",
   "options": [
-   "Sitt eget rike",
+   "Soppriket",
    "Planteriket",
    "Dyreriket",
    "Bakterieriket"
@@ -23928,7 +23928,7 @@ export const verifiedQuestions = [
   "id": "1580",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvilken fjelltopp i Andesfjellene er oppgitt til 6768 meter over havet i Store norske leksikons oversikt over høye topper?",
+  "question": "Hvilken fjelltopp i Peru oppgis til 6768 meter over havet i Store norske leksikons oversikt over Andesfjellene?",
   "answer": "Huascarán",
   "options": [
    "Huascarán",
@@ -24353,7 +24353,7 @@ export const verifiedQuestions = [
   "id": "1605",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva kalles en seier i backgammon der motstanderen ikke har tatt ut noen brikker, men heller ikke står i vinnerens hjemland eller på baren?",
+  "question": "Hva kalles dobbeltseieren i backgammon når motstanderen ikke har tatt ut noen brikker, og heller ikke har brikker på baren eller i vinnerens hjemmekvarter?",
   "answer": "Gammon",
   "options": [
    "Gammon",
@@ -24540,13 +24540,13 @@ export const verifiedQuestions = [
   "id": "1616",
   "category": 5,
   "difficulty": 1,
-  "question": "Hva slags miljø er korallrev i havet særlig viktige som for mange arter?",
-  "answer": "Leveområder",
+  "question": "Hvilken viktig funksjon har korallrev for et stort antall fiskearter og andre marine organismer?",
+  "answer": "De er leveområder",
   "options": [
-   "Leveområder",
-   "Atmosfæriske luftlag",
-   "Ferskvannsmagasiner",
-   "Isbreer"
+   "De er leveområder",
+   "De tilfører ferskvann",
+   "De stopper havstrømmene",
+   "De skaper tidevann"
   ],
   "source": "coral",
   "locator": "Innledningen, korallrevenes betydning for artsmangfold",
@@ -24931,7 +24931,7 @@ export const verifiedQuestions = [
   "id": "1639",
   "category": 2,
   "difficulty": 2,
-  "question": "Hvilken italiensk by ble Marco Polo født i ifølge Store norske leksikon?",
+  "question": "I hvilken italiensk by skal Marco Polo ifølge den tradisjonelle oppfatningen ha blitt født?",
   "answer": "Venezia",
   "options": [
    "Venezia",
@@ -26036,13 +26036,13 @@ export const verifiedQuestions = [
   "id": "1704",
   "category": 4,
   "difficulty": 1,
-  "question": "Hvordan er slagflaten på en vanlig padelracket konstruert?",
-  "answer": "Solid og uten strenger",
+  "question": "Hva skiller slagflaten på en padelracket fra slagflaten på en vanlig tennisracket?",
+  "answer": "Den er fast og uten strenger",
   "options": [
-   "Solid og uten strenger",
-   "Med tette strenger",
-   "Med metallnetting",
-   "Med en avlang trelist"
+   "Den er fast og uten strenger",
+   "Den har tette strenger",
+   "Den består av metallnetting",
+   "Den har en avlang trelist"
   ],
   "source": "padel",
   "locator": "Regler og utstyr",
@@ -26138,7 +26138,7 @@ export const verifiedQuestions = [
   "id": "1710",
   "category": 5,
   "difficulty": 3,
-  "question": "Omtrent hvilken vinkel fra sentralaksen har det røde båndet i sekundærregnbuen?",
+  "question": "Omtrent hvor stor vinkel fra retningen rett bort fra sola har den indre røde kanten av sekundærregnbuen?",
   "answer": "51 grader",
   "options": [
    "51 grader",
@@ -26410,7 +26410,7 @@ export const verifiedQuestions = [
   "id": "1726",
   "category": 1,
   "difficulty": 3,
-  "question": "Hva heter isbreen som oppgis som New Zealands lengste i leksikonartikkelen?",
+  "question": "Hva heter New Zealands lengste isbre, som ligger på Sørøya?",
   "answer": "Tasmanbreen",
   "options": [
    "Tasmanbreen",
@@ -26631,7 +26631,7 @@ export const verifiedQuestions = [
   "id": "1739",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken britisk artist fikk sitt første store hit med Space Oddity i 1969?",
+  "question": "Hvilken britisk artist fikk sin første store hit med Space Oddity i 1969?",
   "answer": "David Bowie",
   "options": [
    "David Bowie",
@@ -26699,7 +26699,7 @@ export const verifiedQuestions = [
   "id": "1743",
   "category": 3,
   "difficulty": 1,
-  "question": "Hvilket kjent Grieg-stykke hører til scenemusikken i Peer Gynt?",
+  "question": "Hva heter stykket fra Griegs scenemusikk til Peer Gynt som skildrer møtet med trollkongen?",
   "answer": "I Dovregubbens hall",
   "options": [
    "I Dovregubbens hall",
@@ -27056,7 +27056,7 @@ export const verifiedQuestions = [
   "id": "1764",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilken del av egget fjernes delvis fra fattigmanndeigen for at kakene ikke skal bli for harde?",
+  "question": "Hvilken del av egget brukes det relativt mindre av i noen tradisjonelle fattigmannoppskrifter for å unngå at kakene blir for harde?",
   "answer": "Eggehviten",
   "options": [
    "Eggehviten",
@@ -28314,7 +28314,7 @@ export const verifiedQuestions = [
   "id": "1838",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilken organisasjon nevner Store norske leksikon, ved siden av Frimurerlogen, som arrangør av offentlige juletrefester for fattige barn på 1800-tallet?",
+  "question": "Hvilken kristen hjelpeorganisasjon arrangerte offentlige juletrefester for fattige barn i norske byer på 1800-tallet?",
   "answer": "Frelsesarmeen",
   "options": [
    "Frelsesarmeen",
@@ -28875,13 +28875,13 @@ export const verifiedQuestions = [
   "id": "1871",
   "category": 4,
   "difficulty": 0,
-  "question": "Spilles vanlig bandy på is med ball eller puck?",
+  "question": "Hva heter det runde spilleobjektet som bandyspillere forsøker å slå i motstanderens mål?",
   "answer": "Ball",
   "options": [
    "Ball",
    "Puck",
-   "Begge deler samtidig",
-   "Ingen av delene"
+   "Stein",
+   "Ring"
   ],
   "source": "bandy18",
   "locator": "Innledningen",
@@ -29130,7 +29130,7 @@ export const verifiedQuestions = [
   "id": "1886",
   "category": 0,
   "difficulty": 3,
-  "question": "Hva er det vitenskapelige artsnavnet på julekaktus i leksikonartikkelen?",
+  "question": "Hva er det vitenskapelige navnet på julekaktusarten som har sitt naturlige opphav i Brasil og er kjent for flate, leddelte stengler med røde blomster?",
   "answer": "Schlumbergera truncata",
   "options": [
    "Schlumbergera truncata",
@@ -29384,14 +29384,14 @@ export const verifiedQuestions = [
  {
   "id": "1901",
   "category": 2,
-  "difficulty": 2,
-  "question": "Hvor mange dager varte bussboikotten i Montgomery ifølge leksikonartikkelen?",
-  "answer": "382",
+  "difficulty": 1,
+  "question": "Omtrent hvor lenge varte bussboikotten i Montgomery i Alabama, som startet i desember 1955?",
+  "answer": "Litt over ett år",
   "options": [
-   "382",
-   "82",
-   "182",
-   "582"
+   "Litt over ett år",
+   "Omtrent én måned",
+   "Omtrent tre måneder",
+   "Omtrent fem år"
   ],
   "source": "parks19",
   "locator": "Bussboikotten i Montgomery",
@@ -29436,7 +29436,7 @@ export const verifiedQuestions = [
   "id": "1904",
   "category": 2,
   "difficulty": 2,
-  "question": "Hvilken konge begynte å bygge en steinkirke på stedet omkring 1070?",
+  "question": "Hvilken norsk konge begynte å bygge steinkirken som senere ble Nidarosdomen omkring år 1070?",
   "answer": "Olav Kyrre",
   "options": [
    "Olav Kyrre",
@@ -29470,7 +29470,7 @@ export const verifiedQuestions = [
   "id": "1906",
   "category": 2,
   "difficulty": 3,
-  "question": "Hvilken helgen var Johanneskapellet viet til sammen med døperen Johannes og Sankt Vincent?",
+  "question": "Hvilken helgen var Johanneskapellet i Nidarosdomen viet til, sammen med døperen Johannes og Sankt Vincent?",
   "answer": "Sankt Silvester",
   "options": [
    "Sankt Silvester",
@@ -29691,7 +29691,7 @@ export const verifiedQuestions = [
   "id": "1919",
   "category": 4,
   "difficulty": 2,
-  "question": "I hvilket land regnes cricket som nasjonalsport?",
+  "question": "Hvilket sørasiatisk land, med New Delhi som hovedstad, har cricket som en av sine mest populære idretter?",
   "answer": "India",
   "options": [
    "India",
@@ -29708,7 +29708,7 @@ export const verifiedQuestions = [
   "id": "1920",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvor mange kastserier per lag er det i cricketvarianten Twenty20?",
+  "question": "Hvor mange overs (kastserier) har hvert lag maksimalt i en ordinær omgang i cricketvarianten Twenty20?",
   "answer": "20",
   "options": [
    "20",
@@ -30017,13 +30017,13 @@ export const verifiedQuestions = [
   "id": "1938",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken nøtt brukes tradisjonelt i kransekakemasse?",
-  "answer": "Mandel",
+  "question": "Hvilken råvare males og blandes med sukker og eggehvite i tradisjonell kransekakemasse?",
+  "answer": "Mandler",
   "options": [
-   "Mandel",
-   "Pistasjnøtt",
-   "Valnøtt",
-   "Cashewnøtt"
+   "Mandler",
+   "Pistasjnøtter",
+   "Valnøtter",
+   "Cashewnøtter"
   ],
   "source": "cakes20",
   "locator": "Stadig utvikling",
@@ -30782,7 +30782,7 @@ export const verifiedQuestions = [
   "id": "1983",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilket kirkelig instrument viser ordet kimer til i Det kimer nå til julefest?",
+  "question": "Hvilke instrumenter viser verbet kimer til i tittelen på julesalmen Det kimer nå til julefest?",
   "answer": "Kirkeklokker",
   "options": [
    "Kirkeklokker",
@@ -31241,7 +31241,7 @@ export const verifiedQuestions = [
   "id": "2010",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken norsk jazzmusiker er nevnt som medvirkende på Charlie Parker in Sweden fra 1950?",
+  "question": "Hvilken norsk jazzmusiker medvirket på innspillingen Charlie Parker in Sweden fra 1950?",
   "answer": "Rowland Greenberg",
   "options": [
    "Rowland Greenberg",
@@ -31309,13 +31309,13 @@ export const verifiedQuestions = [
   "id": "2014",
   "category": 4,
   "difficulty": 2,
-  "question": "Hva skiller åren i konkurransekano fra en vanlig kajakkåre?",
-  "answer": "Den har ett blad",
+  "question": "Hvor mange blader har en vanlig åre for konkurransepadling i kano, i motsetning til en kajakkåre?",
+  "answer": "Ett",
   "options": [
-   "Den har ett blad",
-   "Den har tre blader",
-   "Den er uten blad",
-   "Den har fire blader"
+   "Ett",
+   "To",
+   "Tre",
+   "Fire"
   ],
   "source": "paddling21",
   "locator": "Konkurransebåter",
@@ -31921,7 +31921,7 @@ export const verifiedQuestions = [
   "id": "2050",
   "category": 1,
   "difficulty": 3,
-  "question": "Hva heter den viktigste sideelva til Loire fra høyre side ifølge Store norske leksikon?",
+  "question": "Hva heter sideelva til Loire i Frankrike som dannes ved sammenløpet av Mayenne og Sarthe?",
   "answer": "Maine",
   "options": [
    "Maine",
@@ -32125,7 +32125,7 @@ export const verifiedQuestions = [
   "id": "2062",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilken amerikansk komponist har vunnet fem Oscar-priser for filmmusikk og var dirigent for Boston Pops Orchestra?",
+  "question": "Hvilken amerikansk filmkomponist bak musikken til blant annet Star Wars har vunnet fem Oscar-priser og ledet Boston Pops Orchestra?",
   "answer": "John Williams",
   "options": [
    "John Williams",
@@ -32652,7 +32652,7 @@ export const verifiedQuestions = [
   "id": "2093",
   "category": 5,
   "difficulty": 1,
-  "question": "Hvilken type satellitt brukes til å bestemme posisjon og rute?",
+  "question": "Hvilken type satellitt sender signaler som GPS-mottakere bruker til å beregne posisjon?",
   "answer": "Navigasjonssatellitt",
   "options": [
    "Navigasjonssatellitt",
@@ -32839,7 +32839,7 @@ export const verifiedQuestions = [
   "id": "2104",
   "category": 4,
   "difficulty": 0,
-  "question": "Hvor mange spillere har et fullt fotballag på banen i vanlig elleverfotball?",
+  "question": "Hvor mange spillere inkludert målvakten starter hvert lag med i vanlig elleverfotball?",
   "answer": "11",
   "options": [
    "11",
@@ -33451,7 +33451,7 @@ export const verifiedQuestions = [
   "id": "2140",
   "category": 5,
   "difficulty": 0,
-  "question": "Spiser elgen hovedsakelig planter eller kjøtt?",
+  "question": "Hva består elgens kosthold hovedsakelig av?",
   "answer": "Planter",
   "options": [
    "Planter",
@@ -33638,7 +33638,7 @@ export const verifiedQuestions = [
   "id": "2151",
   "category": 2,
   "difficulty": 2,
-  "question": "Hvilket dyr er avbildet som et hode i Vadsøs kommunevåpen?",
+  "question": "Hvilket dyrs hode er avbildet i Vadsøs kommunevåpen?",
   "answer": "Rein",
   "options": [
    "Rein",
@@ -33944,7 +33944,7 @@ export const verifiedQuestions = [
   "id": "2169",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilket helgennavn er Nis og Nils kortformer av ifølge en forklaring på nissens tilknytning til jul?",
+  "question": "Hvilket helgennavn er Nis og Nils kortformer av i forklaringen på nissens tilknytning til jul?",
   "answer": "Nikolaus",
   "options": [
    "Nikolaus",
@@ -34352,13 +34352,13 @@ export const verifiedQuestions = [
   "id": "2193",
   "category": 2,
   "difficulty": 0,
-  "question": "Er norske politiske valg hemmelige eller åpne når det gjelder hva den enkelte stemmer?",
-  "answer": "Hemmelige",
+  "question": "Hva kalles prinsippet om at ingen andre skal kunne se hva den enkelte velger stemmer ved norske politiske valg?",
+  "answer": "Hemmelig valg",
   "options": [
-   "Hemmelige",
-   "Åpne",
-   "Bare hemmelige ved lokalvalg",
-   "Bare hemmelige ved stortingsvalg"
+   "Hemmelig valg",
+   "Åpent valg",
+   "Offentlig avstemning",
+   "Navneopprop"
   ],
   "source": "valEdu25",
   "locator": "Hvordan stemmer jeg?",
