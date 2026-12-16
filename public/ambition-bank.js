@@ -1,4 +1,4 @@
-// Reviewed replacement batch, 16 December 2026. Historical question IDs are retained.
+// Reviewed replacement batches, 16 December 2026. Historical question IDs are retained.
 export const ambitionQuestions = [
  {
   "id": "2249",
@@ -3450,6 +3450,2777 @@ export const ambitionQuestions = [
   "locator": "Innledning",
   "reviewed": "2026-12-16",
   "reviewBatch": 26
+ },
+ {
+  "id": "2452",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva heter guttekoret som tradisjonelt synger julen inn på NRK på julaften?",
+  "answer": "Sølvguttene",
+  "options": [
+   "Sølvguttene",
+   "Nidarosdomens Guttekor",
+   "Bergen Domkantori",
+   "Oslo Gospel Choir"
+  ],
+  "source": "songs",
+  "locator": "Bildetekst, Sølvguttene",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2453",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken rund, mild hvitost fra Nederland selges gjerne i rød innpakning til jul i Norge?",
+  "answer": "Edamer",
+  "options": [
+   "Edamer",
+   "Brunost",
+   "Jarlsberg",
+   "Camembert"
+  ],
+  "source": "amb27_0",
+  "locator": "Framstilling; Bruk i Norge",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2454",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva heter den tradisjonelle norske juleretten der ørret eller røye er modnet ved salting og gjæring?",
+  "answer": "Rakfisk",
+  "options": [
+   "Rakfisk",
+   "Lutefisk",
+   "Gravlaks",
+   "Klippfisk"
+  ],
+  "source": "amb27_1",
+  "locator": "Innledning; Tilberedning og tilbehør",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2455",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken norsk sanger er kjent for julesangen Hva skal jeg gi deg til jul i år?",
+  "answer": "Wenche Myhre",
+  "options": [
+   "Wenche Myhre",
+   "Sissel Kyrkjebø",
+   "Anita Skorgan",
+   "Hanne Krogh"
+  ],
+  "source": "amb27_2",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2456",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Med hvilken norsk artist sang Maria Mena duetten Jula hjemme?",
+  "answer": "Trygve Skaug",
+  "options": [
+   "Trygve Skaug",
+   "Kurt Nilsen",
+   "Thomas Dybdahl",
+   "Espen Lind"
+  ],
+  "source": "amb27_3",
+  "locator": "Karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2457",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilken norsk spillefilm ble Maria Menas sang Home for Christmas brukt?",
+  "answer": "Hjem til jul",
+  "options": [
+   "Hjem til jul",
+   "Jul i Blåfjell",
+   "Reisen til julestjernen",
+   "Snekker Andersen og julenissen"
+  ],
+  "source": "amb27_3",
+  "locator": "Karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2458",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Tønsberg?",
+  "answer": "Vestfold",
+  "options": [
+   "Vestfold",
+   "Østfold",
+   "Telemark",
+   "Buskerud"
+  ],
+  "source": "amb27_4",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2459",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilken norsk by ligger Slottsfjelltårnet?",
+  "answer": "Tønsberg",
+  "options": [
+   "Tønsberg",
+   "Larvik",
+   "Drammen",
+   "Moss"
+  ],
+  "source": "amb27_4",
+  "locator": "Bybeskrivelse, bildetekst",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2460",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Sandefjord?",
+  "answer": "Vestfold",
+  "options": [
+   "Vestfold",
+   "Agder",
+   "Akershus",
+   "Telemark"
+  ],
+  "source": "amb27_5",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2461",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken vestfoldkommune ble slått sammen med Andebu og Stokke i 2017?",
+  "answer": "Sandefjord",
+  "options": [
+   "Sandefjord",
+   "Larvik",
+   "Tønsberg",
+   "Horten"
+  ],
+  "source": "amb27_5",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2462",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilken østfoldkommune ligger Jeløya?",
+  "answer": "Moss",
+  "options": [
+   "Moss",
+   "Fredrikstad",
+   "Halden",
+   "Sarpsborg"
+  ],
+  "source": "amb27_6",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2463",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter den store innsjøen innenfor Moss i Østfold?",
+  "answer": "Vansjø",
+  "options": [
+   "Vansjø",
+   "Femsjøen",
+   "Aremarksjøen",
+   "Tyrifjorden"
+  ],
+  "source": "amb27_6",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2464",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken norsk by ligger ved Sarpefossen og industribedriften Borregaard?",
+  "answer": "Sarpsborg",
+  "options": [
+   "Sarpsborg",
+   "Fredrikstad",
+   "Halden",
+   "Moss"
+  ],
+  "source": "amb27_7",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2465",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken elv renner gjennom Sarpsborg og driver kraftverk ved byens foss?",
+  "answer": "Glomma",
+  "options": [
+   "Glomma",
+   "Drammenselva",
+   "Numedalslågen",
+   "Otra"
+  ],
+  "source": "amb27_7",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2466",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Haugesund?",
+  "answer": "Rogaland",
+  "options": [
+   "Rogaland",
+   "Vestland",
+   "Agder",
+   "Møre og Romsdal"
+  ],
+  "source": "amb27_8",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2467",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter sundet mellom Karmøy og fastlandet ved Haugesund?",
+  "answer": "Karmsundet",
+  "options": [
+   "Karmsundet",
+   "Boknasundet",
+   "Haugsundet",
+   "Smedasundet"
+  ],
+  "source": "amb27_8",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2468",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken sørlandskommune omfatter Listahalvøya?",
+  "answer": "Farsund",
+  "options": [
+   "Farsund",
+   "Mandal",
+   "Grimstad",
+   "Risør"
+  ],
+  "source": "amb27_9",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2469",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Flekkefjord?",
+  "answer": "Agder",
+  "options": [
+   "Agder",
+   "Rogaland",
+   "Vestland",
+   "Telemark"
+  ],
+  "source": "amb27_10",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2470",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken sørlandsby har Pollen som sentralt havneområde?",
+  "answer": "Arendal",
+  "options": [
+   "Arendal",
+   "Grimstad",
+   "Kristiansand",
+   "Risør"
+  ],
+  "source": "amb27_11",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2471",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket sund fører inn til Arendal sentrum mellom Hisøy og Tromøya?",
+  "answer": "Galtesund",
+  "options": [
+   "Galtesund",
+   "Karmsundet",
+   "Blindleia",
+   "Ny-Hellesund"
+  ],
+  "source": "amb27_11",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2472",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken lofotkommune har Svolvær som administrativt sentrum?",
+  "answer": "Vågan",
+  "options": [
+   "Vågan",
+   "Vestvågøy",
+   "Flakstad",
+   "Moskenes"
+  ],
+  "source": "amb27_12",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2473",
+  "category": 1,
+  "difficulty": 1,
+  "question": "På hvilken av de store øyene i Lofoten ligger Svolvær?",
+  "answer": "Austvågøya",
+  "options": [
+   "Austvågøya",
+   "Vestvågøya",
+   "Flakstadøya",
+   "Moskenesøya"
+  ],
+  "source": "amb27_12",
+  "locator": "Beliggenhet",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2474",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Ved hvilken nordlandsby ligger det kjente fjellet Torghatten?",
+  "answer": "Brønnøysund",
+  "options": [
+   "Brønnøysund",
+   "Sandnessjøen",
+   "Bodø",
+   "Narvik"
+  ],
+  "source": "amb27_13",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2475",
+  "category": 1,
+  "difficulty": 0,
+  "question": "På hvilken stor norsk øy ligger Harstad?",
+  "answer": "Hinnøya",
+  "options": [
+   "Hinnøya",
+   "Senja",
+   "Langøya",
+   "Andøya"
+  ],
+  "source": "amb27_14",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2476",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Alta?",
+  "answer": "Finnmark",
+  "options": [
+   "Finnmark",
+   "Troms",
+   "Nordland",
+   "Trøndelag"
+  ],
+  "source": "amb27_15",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2477",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter det østligste punktet på Fastlands-Norge, ved Kiberg på Varangerhalvøya?",
+  "answer": "Kibergneset",
+  "options": [
+   "Kibergneset",
+   "Kinnarodden",
+   "Nordkapp",
+   "Vardetangen"
+  ],
+  "source": "amb27_16",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2478",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter Norges største kommune målt i areal?",
+  "answer": "Kautokeino",
+  "options": [
+   "Kautokeino",
+   "Karasjok",
+   "Rana",
+   "Alta"
+  ],
+  "source": "amb27_17",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2479",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter Norges nest største kommune målt i areal?",
+  "answer": "Karasjok",
+  "options": [
+   "Karasjok",
+   "Alta",
+   "Sør-Varanger",
+   "Tana"
+  ],
+  "source": "amb27_18",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2480",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken kommune ble Balestrand innlemmet i ved kommunereformen i 2020?",
+  "answer": "Sogndal",
+  "options": [
+   "Sogndal",
+   "Luster",
+   "Vik",
+   "Lærdal"
+  ],
+  "source": "amb27_19",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2481",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter elva som kalles Deatnu på nordsamisk og er Norges nest lengste vassdrag med utløp i havet i Norge?",
+  "answer": "Tanaelva",
+  "options": [
+   "Tanaelva",
+   "Altaelva",
+   "Pasvikelva",
+   "Neidenelva"
+  ],
+  "source": "amb27_20",
+  "locator": "Liste, innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2482",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter Norges tredje lengste vassdrag, som har nedbørfelt i både Norge, Finland og Russland?",
+  "answer": "Pasvikelva",
+  "options": [
+   "Pasvikelva",
+   "Tanaelva",
+   "Glomma",
+   "Drammenselva"
+  ],
+  "source": "amb27_20",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2483",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter Norges nest største innsjø målt i areal?",
+  "answer": "Røssvatnet",
+  "options": [
+   "Røssvatnet",
+   "Femunden",
+   "Tyrifjorden",
+   "Randsfjorden"
+  ],
+  "source": "lakes",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2484",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket norsk fjellområde ligger både Galdhøpiggen og Glittertind?",
+  "answer": "Jotunheimen",
+  "options": [
+   "Jotunheimen",
+   "Dovrefjell",
+   "Rondane",
+   "Breheimen"
+  ],
+  "source": "amb26_39",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2485",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter det norske bilandet på det antarktiske fastlandet?",
+  "answer": "Dronning Maud Land",
+  "options": [
+   "Dronning Maud Land",
+   "Svalbard",
+   "Jan Mayen",
+   "Bouvetøya"
+  ],
+  "source": "norgegeo",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2486",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter den ubebodde norske øya i det sørlige Atlanterhavet?",
+  "answer": "Bouvetøya",
+  "options": [
+   "Bouvetøya",
+   "Peter I. Øy",
+   "Jan Mayen",
+   "Bjørnøya"
+  ],
+  "source": "norgegeo",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2487",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter den store danske halvøya som grenser mot Tyskland?",
+  "answer": "Jylland",
+  "options": [
+   "Jylland",
+   "Sjælland",
+   "Fyn",
+   "Lolland"
+  ],
+  "source": "amb27_21",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2488",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket land har Danmark landegrense mot på det europeiske fastlandet?",
+  "answer": "Tyskland",
+  "options": [
+   "Tyskland",
+   "Nederland",
+   "Polen",
+   "Belgia"
+  ],
+  "source": "amb27_21",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2489",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter fjorden som skjærer tvers gjennom den nordlige delen av Jylland?",
+  "answer": "Limfjorden",
+  "options": [
+   "Limfjorden",
+   "Mariager Fjord",
+   "Vejle Fjord",
+   "Roskilde Fjord"
+  ],
+  "source": "amb27_21",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2490",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken svensk øy i Østersjøen har Visby som administrasjonssenter?",
+  "answer": "Gotland",
+  "options": [
+   "Gotland",
+   "Öland",
+   "Orust",
+   "Tjörn"
+  ],
+  "source": "gotland19",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2491",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilke to land har Sverige en landegrense mot?",
+  "answer": "Norge og Finland",
+  "options": [
+   "Norge og Finland",
+   "Norge og Danmark",
+   "Finland og Russland",
+   "Danmark og Tyskland"
+  ],
+  "source": "amb27_22",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2492",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter den undersjøiske fjellryggen i Atlanterhavet som Island ligger på?",
+  "answer": "Den midtatlantiske ryggen",
+  "options": [
+   "Den midtatlantiske ryggen",
+   "Den østlige Stillehavsryggen",
+   "Lomonosovryggen",
+   "Alpene"
+  ],
+  "source": "icelandGeo",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2493",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket nordisk øysamfunn ligger mellom Skottland og Island og er selvstyrt innenfor Danmark?",
+  "answer": "Færøyene",
+  "options": [
+   "Færøyene",
+   "Åland",
+   "Svalbard",
+   "Bornholm"
+  ],
+  "source": "faroe19",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2494",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva betyr navnet Færøyene omtrent, etter den norrøne opprinnelsen?",
+  "answer": "Saueøyene",
+  "options": [
+   "Saueøyene",
+   "Fugleøyene",
+   "Grønne øyer",
+   "Vulkanøyene"
+  ],
+  "source": "faroe19",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2495",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket nordisk selvstyrt område er verdens største øy?",
+  "answer": "Grønland",
+  "options": [
+   "Grønland",
+   "Island",
+   "Færøyene",
+   "Åland"
+  ],
+  "source": "greenland21",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2496",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilket land er Grønland en selvstyrt del av?",
+  "answer": "Danmark",
+  "options": [
+   "Danmark",
+   "Norge",
+   "Island",
+   "Canada"
+  ],
+  "source": "greenland21",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2497",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken norsk språkforsker la grunnlaget for det nynorske skriftspråket?",
+  "answer": "Ivar Aasen",
+  "options": [
+   "Ivar Aasen",
+   "Knud Knudsen",
+   "Henrik Wergeland",
+   "Aasmund Olavsson Vinje"
+  ],
+  "source": "amb27_23",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2498",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva kalte Ivar Aasen skriftspråket han utviklet på grunnlag av norske dialekter?",
+  "answer": "Landsmål",
+  "options": [
+   "Landsmål",
+   "Riksmål",
+   "Samnorsk",
+   "Bokmål"
+  ],
+  "source": "amb27_23",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2499",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem skrev diktet Nordmannen, også kjent som Mellom bakkar og berg?",
+  "answer": "Ivar Aasen",
+  "options": [
+   "Ivar Aasen",
+   "Aasmund Olavsson Vinje",
+   "Olav H. Hauge",
+   "Arne Garborg"
+  ],
+  "source": "amb27_23",
+  "locator": "Forfatterskap",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2500",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken norsk billedhugger skapte skulpturanlegget i Frognerparken?",
+  "answer": "Gustav Vigeland",
+  "options": [
+   "Gustav Vigeland",
+   "Emanuel Vigeland",
+   "Christian Krohg",
+   "Nils Aas"
+  ],
+  "source": "amb27_24",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2501",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva heter den nesten 17 meter høye steinsøylen med menneskefigurer i Frognerparken?",
+  "answer": "Monolitten",
+  "options": [
+   "Monolitten",
+   "Livshjulet",
+   "Sinnataggen",
+   "Fontenen"
+  ],
+  "source": "amb27_24",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2502",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken sørlandsby ble billedhuggeren Gustav Vigeland født?",
+  "answer": "Mandal",
+  "options": [
+   "Mandal",
+   "Arendal",
+   "Grimstad",
+   "Kristiansand"
+  ],
+  "source": "amb27_24",
+  "locator": "Tidlige arbeider",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2503",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva heter det folkevalgte organet opprettet for å representere samene i Norge?",
+  "answer": "Sametinget",
+  "options": [
+   "Sametinget",
+   "Stortinget",
+   "Nordisk råd",
+   "Fylkestinget"
+  ],
+  "source": "amb27_25",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2504",
+  "category": 2,
+  "difficulty": 0,
+  "question": "I hvilken finnmarkskommune har Sametinget sitt hovedsete?",
+  "answer": "Karasjok",
+  "options": [
+   "Karasjok",
+   "Kautokeino",
+   "Tana",
+   "Alta"
+  ],
+  "source": "amb27_25",
+  "locator": "Beliggenhet",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2505",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken norsk konge åpnet det første Sametinget i 1989?",
+  "answer": "Olav V",
+  "options": [
+   "Olav V",
+   "Harald V",
+   "Haakon VII",
+   "Oscar II"
+  ],
+  "source": "amb27_25",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2506",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilke to andre nordiske land finnes det sameting i tillegg til Norge?",
+  "answer": "Sverige og Finland",
+  "options": [
+   "Sverige og Finland",
+   "Danmark og Sverige",
+   "Island og Finland",
+   "Danmark og Island"
+  ],
+  "source": "amb27_25",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2507",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken norsk arkitekt tegnet Norsk Bremuseum i Fjærland?",
+  "answer": "Sverre Fehn",
+  "options": [
+   "Sverre Fehn",
+   "Christian Norberg-Schulz",
+   "Jan Inge Hovig",
+   "Erik Møller"
+  ],
+  "source": "amb27_26",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2508",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken dansk-norsk forfatter skrev komedien Jeppe på Bjerget?",
+  "answer": "Ludvig Holberg",
+  "options": [
+   "Ludvig Holberg",
+   "Henrik Ibsen",
+   "Bjørnstjerne Bjørnson",
+   "Knut Hamsun"
+  ],
+  "source": "amb27_27",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2509",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken norsk by ble Ludvig Holberg født?",
+  "answer": "Bergen",
+  "options": [
+   "Bergen",
+   "Trondheim",
+   "Oslo",
+   "Stavanger"
+  ],
+  "source": "amb27_27",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2510",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem skrev og illustrerte bøkene Simen, Bror min og Bonden?",
+  "answer": "Kjell Aukrust",
+  "options": [
+   "Kjell Aukrust",
+   "Alf Prøysen",
+   "Thorbjørn Egner",
+   "Knut Hamsun"
+  ],
+  "source": "amb27_28",
+  "locator": "Forfatterskap",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2511",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilken dansk by ble eventyrforfatteren H.C. Andersen født?",
+  "answer": "Odense",
+  "options": [
+   "Odense",
+   "København",
+   "Aarhus",
+   "Aalborg"
+  ],
+  "source": "amb27_29",
+  "locator": "Barndom",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2512",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilket eventyr av H.C. Andersen er grunnlaget for den berømte havfruestatuen i København?",
+  "answer": "Den lille havfruen",
+  "options": [
+   "Den lille havfruen",
+   "Den stygge andungen",
+   "Snødronningen",
+   "Tommelise"
+  ],
+  "source": "amb27_29",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2513",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken finlandssvensk forfatter skapte Mummitrollet?",
+  "answer": "Tove Jansson",
+  "options": [
+   "Tove Jansson",
+   "Selma Lagerlöf",
+   "Astrid Lindgren",
+   "Elsa Beskow"
+  ],
+  "source": "amb27_30",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2514",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilket språk skrev den finske forfatteren Tove Jansson hovedsakelig på?",
+  "answer": "Svensk",
+  "options": [
+   "Svensk",
+   "Finsk",
+   "Norsk",
+   "Islandsk"
+  ],
+  "source": "amb27_30",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2515",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken svensk forfatter skrev Nils Holgerssons forunderlige reise?",
+  "answer": "Selma Lagerlöf",
+  "options": [
+   "Selma Lagerlöf",
+   "Astrid Lindgren",
+   "Tove Jansson",
+   "Sigrid Undset"
+  ],
+  "source": "amb27_31",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2516",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilke to selvstyrte områder inngår i det danske riksfellesskapet?",
+  "answer": "Grønland og Færøyene",
+  "options": [
+   "Grønland og Færøyene",
+   "Island og Åland",
+   "Gotland og Bornholm",
+   "Svalbard og Jan Mayen"
+  ],
+  "source": "amb27_21",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2517",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket norsk rockeband står bak hiten Splitter pine?",
+  "answer": "DumDum Boys",
+  "options": [
+   "DumDum Boys",
+   "deLillos",
+   "Jokke & Valentinerne",
+   "Raga Rockers"
+  ],
+  "source": "amb27_32",
+  "locator": "Platesuksess",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2518",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem er kjent som Prepple, vokalisten i DumDum Boys?",
+  "answer": "Per Øivind Houmb",
+  "options": [
+   "Per Øivind Houmb",
+   "Michael Krohn",
+   "Janove Ottesen",
+   "Lars Lillo-Stenberg"
+  ],
+  "source": "amb27_32",
+  "locator": "Besetning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2519",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hva het DumDum Boys opprinnelig, før de tok sitt nåværende navn i 1985?",
+  "answer": "Wannskrækk",
+  "options": [
+   "Wannskrækk",
+   "The Kids",
+   "Raga Rockers",
+   "Prudence"
+  ],
+  "source": "amb27_32",
+  "locator": "Besetning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2520",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket norsk rockeband er kjent for å bruke blant annet oljefat og pumpeorgel som instrumenter?",
+  "answer": "Kaizers Orchestra",
+  "options": [
+   "Kaizers Orchestra",
+   "DumDum Boys",
+   "deLillos",
+   "D.D.E."
+  ],
+  "source": "amb27_33",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2521",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Fra hvilket tettsted på Jæren kommer bandet Kaizers Orchestra?",
+  "answer": "Bryne",
+  "options": [
+   "Bryne",
+   "Nærbø",
+   "Kleppe",
+   "Varhaug"
+  ],
+  "source": "amb27_33",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2522",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket norsk band ga ut albumet Ompa til du dør?",
+  "answer": "Kaizers Orchestra",
+  "options": [
+   "Kaizers Orchestra",
+   "DumDum Boys",
+   "Seigmen",
+   "Bigbang"
+  ],
+  "source": "amb27_33",
+  "locator": "Gjennombrudd",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2523",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva heter vokalisten som var med på å danne D.D.E. i 1992?",
+  "answer": "Bjarne Brøndbo",
+  "options": [
+   "Bjarne Brøndbo",
+   "Terje Tysland",
+   "Åge Aleksandersen",
+   "Ulf Risnes"
+  ],
+  "source": "amb27_34",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2524",
+  "category": 3,
+  "difficulty": 0,
+  "question": "I hvilken norsk by ble D.D.E. dannet?",
+  "answer": "Namsos",
+  "options": [
+   "Namsos",
+   "Trondheim",
+   "Levanger",
+   "Steinkjer"
+  ],
+  "source": "amb27_34",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2525",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket norsk band gjorde Vinsjan på kaia til en hit?",
+  "answer": "D.D.E.",
+  "options": [
+   "D.D.E.",
+   "Vazelina Bilopphøggers",
+   "Ole Ivars",
+   "Di Derre"
+  ],
+  "source": "amb27_34",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2526",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket norsk rockeband var Åge Aleksandersen medlem av på begynnelsen av 1970-tallet?",
+  "answer": "Prudence",
+  "options": [
+   "Prudence",
+   "The Kids",
+   "Popol Ace",
+   "Vømmøl Spellmannslag"
+  ],
+  "source": "amb27_35",
+  "locator": "Tidlig karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2527",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk artist fikk null poeng i Eurovision-finalen i 1978 med Mil etter mil?",
+  "answer": "Jahn Teigen",
+  "options": [
+   "Jahn Teigen",
+   "Terje Rypdal",
+   "Benny Borg",
+   "Knut Anders Sørum"
+  ],
+  "source": "amb27_36",
+  "locator": "Soloartist",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2528",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken norsk humorgruppe var Jahn Teigen og Herodes Falsk medlemmer av?",
+  "answer": "Prima Vera",
+  "options": [
+   "Prima Vera",
+   "Travellin' Strawberries",
+   "Vazelina Bilopphøggers",
+   "KLM"
+  ],
+  "source": "amb27_36",
+  "locator": "Band",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2529",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvem fremførte Adieu sammen med Jahn Teigen i Melodi Grand Prix i 1982?",
+  "answer": "Anita Skorgan",
+  "options": [
+   "Anita Skorgan",
+   "Wenche Myhre",
+   "Inger Lise Rypdal",
+   "Hanne Krogh"
+  ],
+  "source": "amb27_36",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2530",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk artist er kjent for sangen 66 år?",
+  "answer": "Wenche Myhre",
+  "options": [
+   "Wenche Myhre",
+   "Anne Grete Preus",
+   "Inger Lise Rypdal",
+   "Nora Brockstedt"
+  ],
+  "source": "amb27_2",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2531",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken komponist skrev Norges første vinnerlåt i Eurovision, La det swinge?",
+  "answer": "Rolf Løvland",
+  "options": [
+   "Rolf Løvland",
+   "Jahn Teigen",
+   "Ketil Stokkan",
+   "Alexander Rybak"
+  ],
+  "source": "amb27_37",
+  "locator": "Karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2532",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk popartist slo internasjonalt gjennom med Don't Kill My Vibe?",
+  "answer": "Sigrid",
+  "options": [
+   "Sigrid",
+   "Dagny",
+   "Astrid S",
+   "Aurora"
+  ],
+  "source": "amb27_38",
+  "locator": "Karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2533",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Fra hvilken norsk by kommer popartisten Sigrid?",
+  "answer": "Ålesund",
+  "options": [
+   "Ålesund",
+   "Bergen",
+   "Oslo",
+   "Trondheim"
+  ],
+  "source": "amb27_38",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2534",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk-engelsk DJ fikk et internasjonalt gjennombrudd med låten Faded i 2015?",
+  "answer": "Alan Walker",
+  "options": [
+   "Alan Walker",
+   "Kygo",
+   "Matoma",
+   "Cashmere Cat"
+  ],
+  "source": "amb27_39",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2535",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk musikkprodusent står bak hitlåtene Firestone og Stole the Show?",
+  "answer": "Kygo",
+  "options": [
+   "Kygo",
+   "Alan Walker",
+   "Matoma",
+   "Lido"
+  ],
+  "source": "amb27_40",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2536",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken undersjanger av elektronisk dansemusikk forbindes Kygo særlig med?",
+  "answer": "Tropisk house",
+  "options": [
+   "Tropisk house",
+   "Dubstep",
+   "Trance",
+   "Hardstyle"
+  ],
+  "source": "amb27_40",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2537",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk rapduo består av Magdi og Chirag?",
+  "answer": "Karpe",
+  "options": [
+   "Karpe",
+   "Madcon",
+   "Paperboys",
+   "Tungtvann"
+  ],
+  "source": "amb27_41",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2538",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hva het rapduoen Karpe før navneendringen i 2018?",
+  "answer": "Karpe Diem",
+  "options": [
+   "Karpe Diem",
+   "Gatas Parlament",
+   "Klovner i kamp",
+   "Ravi og DJ Løv"
+  ],
+  "source": "amb27_41",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2539",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken norsk rapduo ga ut musikkprosjektet Omar Sheriff i 2022?",
+  "answer": "Karpe",
+  "options": [
+   "Karpe",
+   "Madcon",
+   "Tungtvann",
+   "Paperboys"
+  ],
+  "source": "amb27_41",
+  "locator": "Utgivelser",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2540",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken norsk artist ga ut You're The Only One i 2004?",
+  "answer": "Maria Mena",
+  "options": [
+   "Maria Mena",
+   "Marit Larsen",
+   "Lene Marlin",
+   "Annie"
+  ],
+  "source": "amb27_3",
+  "locator": "Karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2541",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket instrument ble den norske virtuosen Ole Bull internasjonalt berømt for å spille?",
+  "answer": "Fiolin",
+  "options": [
+   "Fiolin",
+   "Klaver",
+   "Cello",
+   "Fløyte"
+  ],
+  "source": "amb27_42",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2542",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilken norsk by bidro Ole Bull til å grunnlegge Det Norske Theater i 1850?",
+  "answer": "Bergen",
+  "options": [
+   "Bergen",
+   "Oslo",
+   "Trondheim",
+   "Kristiansand"
+  ],
+  "source": "amb27_42",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2543",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken norsk regissør laget filmene Håkon Håkonsen og Birkebeinerne?",
+  "answer": "Nils Gaup",
+  "options": [
+   "Nils Gaup",
+   "Bent Hamer",
+   "Erik Poppe",
+   "Arne Skouen"
+  ],
+  "source": "amb27_43",
+  "locator": "Filmografi",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2544",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken svensk filmregissør samarbeidet Liv Ullmann tett med i blant annet filmen Ansikt til ansikt?",
+  "answer": "Ingmar Bergman",
+  "options": [
+   "Ingmar Bergman",
+   "Lasse Hallström",
+   "Bo Widerberg",
+   "Jan Troell"
+  ],
+  "source": "amb27_44",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2545",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk skuespiller mottok Oscar-akademiets Governors Award i 2022?",
+  "answer": "Liv Ullmann",
+  "options": [
+   "Liv Ullmann",
+   "Wenche Foss",
+   "Ingrid Bolsø Berdal",
+   "Ane Dahl Torp"
+  ],
+  "source": "amb27_44",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2546",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva representerer bokstavene i navnet på den svenske popgruppen ABBA?",
+  "answer": "Førstebokstavene i medlemmenes fornavn",
+  "options": [
+   "Førstebokstavene i medlemmenes fornavn",
+   "Førstebokstavene i fire bynavn",
+   "Førstebokstavene i albumtitlene",
+   "Fire musikkinstrumenter"
+  ],
+  "source": "abba",
+  "locator": "Bakgrunn",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2547",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken sang vant ABBA Eurovision med i 1974?",
+  "answer": "Waterloo",
+  "options": [
+   "Waterloo",
+   "Mamma Mia",
+   "Dancing Queen",
+   "SOS"
+  ],
+  "source": "abba",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2548",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken svensk popduo besto av Marie Fredriksson og Per Gessle?",
+  "answer": "Roxette",
+  "options": [
+   "Roxette",
+   "ABBA",
+   "Ace of Base",
+   "First Aid Kit"
+  ],
+  "source": "amb27_45",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2549",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken svensk popduo er kjent for hitene The Look og Listen to Your Heart?",
+  "answer": "Roxette",
+  "options": [
+   "Roxette",
+   "Aqua",
+   "Eurythmics",
+   "ABBA"
+  ],
+  "source": "amb27_45",
+  "locator": "Karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2550",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken islandsk artist ga ut albumene Debut og Post på 1990-tallet?",
+  "answer": "Björk",
+  "options": [
+   "Björk",
+   "Eivør",
+   "Emilíana Torrini",
+   "Ane Brun"
+  ],
+  "source": "amb27_46",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2551",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken islandsk artist hadde hovedrollen i Lars von Triers film Dancer in the Dark?",
+  "answer": "Björk",
+  "options": [
+   "Björk",
+   "Eivør",
+   "Ane Brun",
+   "Lykke Li"
+  ],
+  "source": "amb27_46",
+  "locator": "Filmroller",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2552",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken dansk skuespiller spilte Le Chiffre i James Bond-filmen Casino Royale fra 2006?",
+  "answer": "Mads Mikkelsen",
+  "options": [
+   "Mads Mikkelsen",
+   "Nikolaj Coster-Waldau",
+   "Pilou Asbæk",
+   "Lars Mikkelsen"
+  ],
+  "source": "amb27_47",
+  "locator": "Karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2553",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken dansk skuespiller spilte tittelrollen i TV-serien Hannibal fra 2013?",
+  "answer": "Mads Mikkelsen",
+  "options": [
+   "Mads Mikkelsen",
+   "Nikolaj Lie Kaas",
+   "Pilou Asbæk",
+   "Ulrich Thomsen"
+  ],
+  "source": "amb27_47",
+  "locator": "Karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2554",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken finsk komponist skrev tonediktet Finlandia?",
+  "answer": "Jean Sibelius",
+  "options": [
+   "Jean Sibelius",
+   "Edvard Grieg",
+   "Carl Nielsen",
+   "Hugo Alfvén"
+  ],
+  "source": "amb27_48",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2555",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken svensk regissør står bak filmen Fanny og Alexander?",
+  "answer": "Ingmar Bergman",
+  "options": [
+   "Ingmar Bergman",
+   "Lasse Hallström",
+   "Jan Troell",
+   "Roy Andersson"
+  ],
+  "source": "amb27_49",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2556",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken norsk fotballklubb spiller hjemmekampene sine på Lerkendal?",
+  "answer": "Rosenborg",
+  "options": [
+   "Rosenborg",
+   "Molde",
+   "Viking",
+   "Brann"
+  ],
+  "source": "amb27_50",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2557",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken trener ledet Rosenborg gjennom store deler av klubbens storhetstid på 1990-tallet og vant en rekke seriemesterskap?",
+  "answer": "Nils Arne Eggen",
+  "options": [
+   "Nils Arne Eggen",
+   "Egil Olsen",
+   "Åge Hareide",
+   "Kjetil Rekdal"
+  ],
+  "source": "amb27_50",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2558",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilket italiensk storlag slo Rosenborg 2–1 på San Siro i Mesterligaen i 1996?",
+  "answer": "AC Milan",
+  "options": [
+   "AC Milan",
+   "Inter",
+   "Juventus",
+   "Roma"
+  ],
+  "source": "amb27_50",
+  "locator": "Historie",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2559",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken norsk fotballklubb ble seriemester for menn i 2025 etter 34 år uten seriegull?",
+  "answer": "Viking",
+  "options": [
+   "Viking",
+   "Brann",
+   "Rosenborg",
+   "Molde"
+  ],
+  "source": "amb27_51",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2560",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Fra hvilken norsk by kommer fotballklubben Viking?",
+  "answer": "Stavanger",
+  "options": [
+   "Stavanger",
+   "Haugesund",
+   "Sandnes",
+   "Kristiansand"
+  ],
+  "source": "amb27_51",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2561",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken norsk eliteserieklubb spiller på Aker stadion?",
+  "answer": "Molde",
+  "options": [
+   "Molde",
+   "Rosenborg",
+   "Brann",
+   "Viking"
+  ],
+  "source": "amb27_52",
+  "locator": "Historie",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2562",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken norsk fotballklubb spiller hjemmekampene sine på Åråsen?",
+  "answer": "Lillestrøm",
+  "options": [
+   "Lillestrøm",
+   "Vålerenga",
+   "Stabæk",
+   "Strømsgodset"
+  ],
+  "source": "amb27_53",
+  "locator": "Historie",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2563",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken Oslo-klubb vant seriemesterskapet i herrefotball i 2005?",
+  "answer": "Vålerenga",
+  "options": [
+   "Vålerenga",
+   "Lyn",
+   "Skeid",
+   "KFUM Oslo"
+  ],
+  "source": "amb27_54",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2564",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken nordnorsk fotballklubb ble cupmester for menn i både 1986 og 1996?",
+  "answer": "Tromsø IL",
+  "options": [
+   "Tromsø IL",
+   "Bodø/Glimt",
+   "FK Mjølner",
+   "Alta IF"
+  ],
+  "source": "amb27_55",
+  "locator": "Meritter",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2565",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket land vant Norges herrelandslag 2–1 over i fotball-VM i 1998?",
+  "answer": "Brasil",
+  "options": [
+   "Brasil",
+   "Argentina",
+   "Italia",
+   "Tyskland"
+  ],
+  "source": "amb27_56",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2566",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvem scoret Norges vinnermål på straffespark mot Brasil i fotball-VM i 1998?",
+  "answer": "Kjetil Rekdal",
+  "options": [
+   "Kjetil Rekdal",
+   "Ole Gunnar Solskjær",
+   "Tore André Flo",
+   "Erik Mykland"
+  ],
+  "source": "amb27_56",
+  "locator": "Bildetekst",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2567",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvem scoret vinnermålet for Norge i kvinnenes OL-fotballfinale mot USA i 2000?",
+  "answer": "Dagny Mellgren",
+  "options": [
+   "Dagny Mellgren",
+   "Hege Riise",
+   "Linda Medalen",
+   "Marianne Pettersen"
+  ],
+  "source": "amb27_56",
+  "locator": "Bildetekst",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2568",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken medalje vant Norges kvinnelandslag i fotball under OL i Sydney i 2000?",
+  "answer": "Gull",
+  "options": [
+   "Gull",
+   "Sølv",
+   "Bronse",
+   "Ingen medalje"
+  ],
+  "source": "amb27_56",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2569",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken norsk langrennsløper vant OL-gull på femmila og i lagsprinten i Vancouver i 2010?",
+  "answer": "Petter Northug",
+  "options": [
+   "Petter Northug",
+   "Martin Johnsrud Sundby",
+   "Eldar Rønning",
+   "Odd-Bjørn Hjelmeset"
+  ],
+  "source": "amb27_57",
+  "locator": "OL",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2570",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken idrett har Therese Johaug vunnet fire OL-gull?",
+  "answer": "Langrenn",
+  "options": [
+   "Langrenn",
+   "Skiskyting",
+   "Alpint",
+   "Skøyter"
+  ],
+  "source": "amb27_58",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2571",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken idrett utenom langrenn har Therese Johaug vunnet NM-gull i?",
+  "answer": "Friidrett",
+  "options": [
+   "Friidrett",
+   "Sykling",
+   "Svømming",
+   "Orientering"
+  ],
+  "source": "amb27_58",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2572",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken norsk langrennsløper vant alle seks mulige gull under ski-VM i Trondheim i 2025?",
+  "answer": "Johannes Høsflot Klæbo",
+  "options": [
+   "Johannes Høsflot Klæbo",
+   "Petter Northug",
+   "Martin Johnsrud Sundby",
+   "Harald Østberg Amundsen"
+  ],
+  "source": "amb27_59",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2573",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Fra hvilken norsk by kommer langrennsløperen Johannes Høsflot Klæbo?",
+  "answer": "Trondheim",
+  "options": [
+   "Trondheim",
+   "Lillehammer",
+   "Bergen",
+   "Oslo"
+  ],
+  "source": "amb27_59",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2574",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange OL-gull vant Marit Bjørgen totalt i langrenn?",
+  "answer": "Åtte",
+  "options": [
+   "Åtte",
+   "Fire",
+   "Seks",
+   "Ti"
+  ],
+  "source": "amb27_60",
+  "locator": "OL",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2575",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken norsk alpinist vant i alt åtte OL-medaljer mellom 1992 og 2006?",
+  "answer": "Kjetil André Aamodt",
+  "options": [
+   "Kjetil André Aamodt",
+   "Lasse Kjus",
+   "Aksel Lund Svindal",
+   "Henrik Kristoffersen"
+  ],
+  "source": "amb27_61",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2576",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken distanse vant Jakob Ingebrigtsen gull på under Tokyo-OL i 2021?",
+  "answer": "1500 meter",
+  "options": [
+   "1500 meter",
+   "800 meter",
+   "5000 meter",
+   "10 000 meter"
+  ],
+  "source": "amb27_62",
+  "locator": "OL",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2577",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilke to eldre brødre av Jakob Ingebrigtsen deltok sammen med ham i 5000-meterfinalen under VM i Doha i 2019?",
+  "answer": "Henrik og Filip",
+  "options": [
+   "Henrik og Filip",
+   "Kristoffer og Martin",
+   "Øystein og Eirik",
+   "Marius og Markus"
+  ],
+  "source": "amb27_62",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2578",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Fra hvilken by i Rogaland kommer brødrene Ingebrigtsen?",
+  "answer": "Sandnes",
+  "options": [
+   "Sandnes",
+   "Stavanger",
+   "Haugesund",
+   "Egersund"
+  ],
+  "source": "amb27_62",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2579",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken type friidrett konkurrerte Karsten Warholm særlig i før han spesialiserte seg på hekk?",
+  "answer": "Mangekamp",
+  "options": [
+   "Mangekamp",
+   "Kappgang",
+   "Maraton",
+   "Stavsprang"
+  ],
+  "source": "amb27_63",
+  "locator": "Junior og mangekjemper",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2580",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Fra hvilket tettsted på Sunnmøre kommer Karsten Warholm?",
+  "answer": "Ulsteinvik",
+  "options": [
+   "Ulsteinvik",
+   "Ørsta",
+   "Volda",
+   "Åndalsnes"
+  ],
+  "source": "amb27_63",
+  "locator": "Junior og mangekjemper",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2581",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva heter det berømte svenske langløpet på ski mellom Sälen og Mora?",
+  "answer": "Vasaloppet",
+  "options": [
+   "Vasaloppet",
+   "Birkebeinerrennet",
+   "Marcialonga",
+   "Engadin Skimarathon"
+  ],
+  "source": "amb27_64",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2582",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvor mange kilometer langt er det svenske Vasaloppet på ski?",
+  "answer": "90 kilometer",
+  "options": [
+   "90 kilometer",
+   "54 kilometer",
+   "70 kilometer",
+   "120 kilometer"
+  ],
+  "source": "amb27_64",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2583",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken finsk Formel 1-fører ble verdensmester i 1998 og 1999?",
+  "answer": "Mika Häkkinen",
+  "options": [
+   "Mika Häkkinen",
+   "Kimi Räikkönen",
+   "Valtteri Bottas",
+   "Keke Rosberg"
+  ],
+  "source": "amb27_65",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2584",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilket Formel 1-team kjørte Mika Häkkinen for da han vant VM i 1998 og 1999?",
+  "answer": "McLaren",
+  "options": [
+   "McLaren",
+   "Ferrari",
+   "Williams",
+   "Benetton"
+  ],
+  "source": "amb27_65",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2585",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken friidrettsøvelse er svenske Armand Mondo Duplantis olympisk mester i?",
+  "answer": "Stavsprang",
+  "options": [
+   "Stavsprang",
+   "Høydehopp",
+   "Lengdehopp",
+   "Tresteg"
+  ],
+  "source": "amb27_66",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2586",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilket kallenavn er stavhopperen Armand Duplantis mest kjent under?",
+  "answer": "Mondo",
+  "options": [
+   "Mondo",
+   "Midas",
+   "Turbo",
+   "Milo"
+  ],
+  "source": "amb27_66",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2587",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken stor gnager i norsk natur bygger hytter og demninger i vassdrag?",
+  "answer": "Bever",
+  "options": [
+   "Bever",
+   "Oter",
+   "Bisam",
+   "Grevling"
+  ],
+  "source": "amb27_67",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2588",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvordan varsler en bever i norske vassdrag gjerne andre bevere om fare når den er i vannet?",
+  "answer": "Slår med halen mot vannflaten",
+  "options": [
+   "Slår med halen mot vannflaten",
+   "Piper gjennom nesen",
+   "Slår med frambeina",
+   "Kaster steiner"
+  ],
+  "source": "amb27_67",
+  "locator": "Levevis",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2589",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket viltlevende norsk pattedyr ruller seg sammen til en ball med pigger når det er truet?",
+  "answer": "Piggsvin",
+  "options": [
+   "Piggsvin",
+   "Grevling",
+   "Mår",
+   "Røyskatt"
+  ],
+  "source": "amb27_68",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2590",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva slags kroppsstruktur er piggsvinets pigger omdannet fra?",
+  "answer": "Hår",
+  "options": [
+   "Hår",
+   "Bein",
+   "Hudskjell",
+   "Tenner"
+  ],
+  "source": "amb27_68",
+  "locator": "Beskrivelse, Pigger",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2591",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter den eneste naturlig forekommende giftslangen i Norge?",
+  "answer": "Hoggorm",
+  "options": [
+   "Hoggorm",
+   "Buorm",
+   "Slettsnok",
+   "Stålorm"
+  ],
+  "source": "amb27_69",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2592",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket karakteristisk mønster har de fleste lyse hoggormer langs ryggen?",
+  "answer": "Sikksakkbånd",
+  "options": [
+   "Sikksakkbånd",
+   "Runde prikker",
+   "Rette tverrstriper",
+   "Ruter"
+  ],
+  "source": "amb27_69",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2593",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken kroppsdel kan den norske nordfirfisla miste for å komme seg unna et rovdyr?",
+  "answer": "Halen",
+  "options": [
+   "Halen",
+   "En fot",
+   "En tå",
+   "En klo"
+  ],
+  "source": "amb27_70",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2594",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken farge har en moden molte?",
+  "answer": "Guloransje",
+  "options": [
+   "Guloransje",
+   "Rød",
+   "Blåsvart",
+   "Grønn"
+  ],
+  "source": "amb27_71",
+  "locator": "Skildring",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2595",
+  "category": 5,
+  "difficulty": 1,
+  "question": "I hvilken norsk naturtype er det spesielt vanlig å finne molter?",
+  "answer": "Myr",
+  "options": [
+   "Myr",
+   "Sandstrand",
+   "Kalkrik åker",
+   "Grusrygg"
+  ],
+  "source": "amb27_71",
+  "locator": "Utbreiing",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2596",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken plantefamilie tilhører molteplanten?",
+  "answer": "Rosefamilien",
+  "options": [
+   "Rosefamilien",
+   "Lyngfamilien",
+   "Erteblomstfamilien",
+   "Kurvplantefamilien"
+  ],
+  "source": "amb27_71",
+  "locator": "Skildring",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2597",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken farge har fruktkjøttet hos amerikanske hageblåbær, i motsetning til vanlige norske skogsblåbær?",
+  "answer": "Hvitt",
+  "options": [
+   "Hvitt",
+   "Mørkeblått",
+   "Rødt",
+   "Svart"
+  ],
+  "source": "amb27_72",
+  "locator": "Ulike typer",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2598",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva heter den norske bjørkearten som vanligvis vokser som en lav busk på fjellet og i arktiske strøk?",
+  "answer": "Dvergbjørk",
+  "options": [
+   "Dvergbjørk",
+   "Hengebjørk",
+   "Vanlig bjørk",
+   "Hassel"
+  ],
+  "source": "amb27_73",
+  "locator": "Innledning, Arter",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2599",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket vanlig bartre finnes vilt i alle norske fylker og har størst utbredelse av de norske treslagene?",
+  "answer": "Furu",
+  "options": [
+   "Furu",
+   "Gran",
+   "Edelgran",
+   "Lerk"
+  ],
+  "source": "amb27_74",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2600",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles småmakrell som man ofte fisker langs norskekysten?",
+  "answer": "Pir",
+  "options": [
+   "Pir",
+   "Smolt",
+   "Skrei",
+   "Mort"
+  ],
+  "source": "amb27_75",
+  "locator": "Generell biologi",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2601",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken vanlig norsk matfisk har spoleformet kropp og karakteristiske blågrønne mønstre på ryggen?",
+  "answer": "Makrell",
+  "options": [
+   "Makrell",
+   "Torsk",
+   "Hyse",
+   "Kveite"
+  ],
+  "source": "amb27_75",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2602",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter den største flyndrefisken som finnes langs norskekysten?",
+  "answer": "Kveite",
+  "options": [
+   "Kveite",
+   "Rødspette",
+   "Skrubbe",
+   "Gapeflyndre"
+  ],
+  "source": "amb27_76",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2603",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken vanlig matfisk langs norskekysten tilhører torskefamilien og kjennes fra lyr på den nesten rette, lyse sidelinjen?",
+  "answer": "Sei",
+  "options": [
+   "Sei",
+   "Hyse",
+   "Lange",
+   "Brosme"
+  ],
+  "source": "amb27_77",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2604",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken flyndrefisk i norske farvann er kjent for røde flekker på den brune øyesiden?",
+  "answer": "Rødspette",
+  "options": [
+   "Rødspette",
+   "Kveite",
+   "Skrubbe",
+   "Slettvar"
+  ],
+  "source": "amb27_78",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2605",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken naturprosess under istidene fordypet mange av de gamle norske elvedalene?",
+  "answer": "Breerosjon",
+  "options": [
+   "Breerosjon",
+   "Vulkanutbrudd",
+   "Sandstormer",
+   "Jordskjelv"
+  ],
+  "source": "amb27_79",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2606",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvorfor hever store deler av Norge seg fremdeles svært langsomt?",
+  "answer": "Fordi ismassene fra istiden har smeltet",
+  "options": [
+   "Fordi ismassene fra istiden har smeltet",
+   "Fordi tidevannet stiger",
+   "Fordi sola varmer berggrunnen",
+   "Fordi fjordene blir dypere av strømmen"
+  ],
+  "source": "amb27_79",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2607",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles fenomenet der sola ikke går ned under horisonten i løpet av et døgn i Nord-Norge?",
+  "answer": "Midnattssol",
+  "options": [
+   "Midnattssol",
+   "Mørketid",
+   "Sommersolverv",
+   "Solformørkelse"
+  ],
+  "source": "amb27_80",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2608",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles vinterperioden nord for polarsirkelen når sola ikke kommer over horisonten?",
+  "answer": "Mørketid",
+  "options": [
+   "Mørketid",
+   "Midnattssol",
+   "Høstjevndøgn",
+   "Solformørkelse"
+  ],
+  "source": "amb27_80",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2609",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilket naturlig felt rundt jorda leder ladde partikler fra sola mot polområdene, der nordlys ofte oppstår?",
+  "answer": "Jordas magnetfelt",
+  "options": [
+   "Jordas magnetfelt",
+   "Jordas tyngdefelt",
+   "Jordas elektriske felt",
+   "Atmosfærens trykkfelt"
+  ],
+  "source": "aurora",
+  "locator": "Beliggenhet",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2610",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilke to rypearter er typiske for norske fjellområder?",
+  "answer": "Lirype og fjellrype",
+  "options": [
+   "Lirype og fjellrype",
+   "Orrfugl og lirype",
+   "Jerpe og fjellrype",
+   "Tiur og orrfugl"
+  ],
+  "source": "amb26_68",
+  "locator": "Fuglelivet i ulike naturtyper",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2611",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Omtrent hvor stor del av Grønland er dekket av is hele året, avrundet til nærmeste ti prosent?",
+  "answer": "80 prosent",
+  "options": [
+   "80 prosent",
+   "20 prosent",
+   "40 prosent",
+   "60 prosent"
+  ],
+  "source": "greenland21",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2612",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken dansk fysiker er særlig kjent for en atommodell og fikk Nobelprisen i 1922?",
+  "answer": "Niels Bohr",
+  "options": [
+   "Niels Bohr",
+   "Hans Christian Ørsted",
+   "Tycho Brahe",
+   "Ole Rømer"
+  ],
+  "source": "amb27_81",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2613",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken svensk naturforsker innførte systemet med latinske, todelte navn på arter?",
+  "answer": "Carl von Linné",
+  "options": [
+   "Carl von Linné",
+   "Anders Celsius",
+   "Carl Wilhelm Scheele",
+   "Alfred Nobel"
+  ],
+  "source": "amb27_82",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
+ },
+ {
+  "id": "2614",
+  "category": 5,
+  "difficulty": 1,
+  "question": "I hvilken svensk universitetsby arbeidet Carl von Linné som professor og botanisk hagebestyrer?",
+  "answer": "Uppsala",
+  "options": [
+   "Uppsala",
+   "Lund",
+   "Göteborg",
+   "Stockholm"
+  ],
+  "source": "amb27_82",
+  "locator": "Karriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 27
  }
 ];
 export const ambitionSources = {
@@ -3963,6 +6734,587 @@ export const ambitionSources = {
   "italic": "Store norske leksikon",
   "metadataChecked": "2026-12-16",
   "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_0": {
+  "apa": "Aursnes, J. P. (2025, 24. februar). Edamer. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/edamer",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_1": {
+  "apa": "Høberg, E. N. (2026, 4. november). Rakfisk. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/rakfisk",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_2": {
+  "apa": "Larsen, S. E. L., & Haug, U. (2026, 11. desember). Wenche Myhre. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Wenche_Myhre",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_3": {
+  "apa": "Bergan, J. V. (2026, 29. september). Maria Mena. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Maria_Mena",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_4": {
+  "apa": "Thorsnæs, G., Lundbo, S., Gjernes, A. B., Redaksjonen i Store norske leksikon, Scott, I., & Mæhlum, L. (2026, 26. oktober). Tønsberg. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/T%C3%B8nsberg",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_5": {
+  "apa": "Lundbo, S., & Mæhlum, L. (2026, 16. juni). Sandefjord. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Sandefjord",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_6": {
+  "apa": "Haugen, M. O., Thorsnæs, G., Askheim, S., & Bjorvand, H. (2026, 1. desember). Moss. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Moss",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_7": {
+  "apa": "Thorsnæs, G. (2026, 17. november). Sarpsborg. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Sarpsborg",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_8": {
+  "apa": "Thorsnæs, G., & Lauritzen, P. R. (2026, 17. november). Haugesund. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Haugesund",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_9": {
+  "apa": "Nilsen, J. E., Thorsnæs, G., & Lauritzen, P. R. (2026, 17. november). Farsund. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Farsund",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_10": {
+  "apa": "Nilsen, J. E., Thorsnæs, G., & Lauritzen, P. R. (2026, 17. november). Flekkefjord. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Flekkefjord",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_11": {
+  "apa": "Thorsnæs, G., & Lauritzen, P. R. (2026, 30. september). Arendal. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Arendal",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_12": {
+  "apa": "Thorsnæs, G. (2026, 30. mars). Svolvær. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Svolv%C3%A6r",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_13": {
+  "apa": "Thorsnæs, G., & Engerengen, L. (2026, 5. mars). Brønnøysund. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Br%C3%B8nn%C3%B8ysund",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_14": {
+  "apa": "Dalfest, T., Thorsnæs, G., & Engerengen, L. (2026, 21. mars). Harstad. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Harstad",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_15": {
+  "apa": "Svendsen, T. O., & Askheim, S. (2026, 3. november). Alta. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Alta",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_16": {
+  "apa": "Thorsnæs, G., & Askheim, S. (2026, 3. november). Vardø. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Vard%C3%B8",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_17": {
+  "apa": "Dalfest, T., & Askheim, S. (2026, 5. mars). Kautokeino. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kautokeino",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_18": {
+  "apa": "Dalfest, T., & Askheim, S. (2026, 28. september). Karasjok. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Karasjok",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_19": {
+  "apa": "Askheim, S., & Helleve, E. (2024, 20. juni). Balestrand - tidligere kommune. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Balestrand_-_tidligere_kommune",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_20": {
+  "apa": "Askheim, S., & Thorsnæs, G. (2025, 26. november). Norges lengste elver. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Norges_lengste_elver",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_21": {
+  "apa": "Pihl, R. (2026, 17. november). Danmark. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Danmark",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_22": {
+  "apa": "Jönsson, A., & Mæhlum, L. (2026, 24. november). Sverige. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Sverige",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_23": {
+  "apa": "Bull, T. (2026, 25. mars). Ivar Aasen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Ivar_Aasen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_24": {
+  "apa": "Gustav Vigeland. (2025, 25. mars). I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Gustav_Vigeland",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_25": {
+  "apa": "Berg-Nordlie, M. (2026, 23. juni). Sametinget. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Sametinget",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_26": {
+  "apa": "Kiran, K., Bøe, E. T., & Seip, E. (2026, 5. juni). Sverre Fehn. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Sverre_Fehn",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_27": {
+  "apa": "Sejersted, J. M. (2026, 23. juni). Ludvig Holberg. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Ludvig_Holberg",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_28": {
+  "apa": "Haverkamp, F. E., Østby, L., & Kalleklev, K. (2026, 25. august). Kjell Aukrust. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kjell_Aukrust",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_29": {
+  "apa": "Undheim, I. H. (2026, 4. november). H.C. Andersen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/H.C._Andersen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_30": {
+  "apa": "Haugen, M. O., & Mundal, R. (2025, 21. mai). Tove Jansson. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Tove_Jansson",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_31": {
+  "apa": "Taube, A. (2025, 28. oktober). Selma Lagerlöf. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Selma_Lagerl%C3%B6f",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_32": {
+  "apa": "Bergan, J. V. (2026, 30. juni). DumDum Boys. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/DumDum_Boys",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_33": {
+  "apa": "Bergan, J. V. (2026, 6. oktober). Kaizers Orchestra. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kaizers_Orchestra",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_34": {
+  "apa": "Bergan, J. V. (2026, 3. juli). D.D.E.. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/D.D.E.",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_35": {
+  "apa": "Nedland, S., & Bergan, J. V. (2026, 21. november). Åge Aleksandersen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/%C3%85ge_Aleksandersen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_36": {
+  "apa": "Bergan, J. V. (2026, 29. juni). Jahn Teigen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Jahn_Teigen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_37": {
+  "apa": "Bergan, J. V. (2026, 2. juli). Bobbysocks. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Bobbysocks",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_38": {
+  "apa": "Hansen, K. A., & Bergan, J. V. (2026, 10. august). Sigrid - artist. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Sigrid_-_artist",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_39": {
+  "apa": "Holen, Ø. (2025, 29. desember). Alan Walker. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Alan_Walker",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_40": {
+  "apa": "Solberg, R. T. (2025, 20. november). Kygo. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kygo",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_41": {
+  "apa": "Aahlin, A. K. (2026, 3. september). Karpe. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Karpe",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_42": {
+  "apa": "Andersen, R. J. (2025, 12. november). Ole Bull. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Ole_Bull",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_43": {
+  "apa": "Svendsen, T. O., & Bikset, L. (2024, 26. november). Nils Gaup. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Nils_Gaup",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_44": {
+  "apa": "Bikset, L., & Larsen, S. E. L. (2026, 28. oktober). Liv Ullmann. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Liv_Ullmann",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_45": {
+  "apa": "Bergan, J. V. (2026, 5. juli). Roxette. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Roxette",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_46": {
+  "apa": "Bergan, J. V. (2026, 15. oktober). Björk. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Bj%C3%B6rk",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_47": {
+  "apa": "Svendsen, T. O., & Emilsen, A.-S. S. (2024, 25. november). Mads Mikkelsen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Mads_Mikkelsen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_48": {
+  "apa": "Møller, T. E. (2025, 21. februar). Jean Sibelius. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Jean_Sibelius",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_49": {
+  "apa": "Arntzen, K. O., Svendsen, T. O., & Emilsen, A.-S. S. (2024, 26. november). Ingmar Bergman. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Ingmar_Bergman",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_50": {
+  "apa": "Holm, J., & Sundby, J. (2026, 31. oktober). Rosenborg Ballklub. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Rosenborg_Ballklub",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_51": {
+  "apa": "Pedersen, O. P., Holm, J., & Tvedt, K. A. (2026, 7. november). Viking Fotballklubb. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Viking_Fotballklubb",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_52": {
+  "apa": "Pedersen, O. P., & Holm, J. (2026, 14. april). Molde Fotballklubb. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Molde_Fotballklubb",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_53": {
+  "apa": "Pedersen, O. P., & Holm, J. (2026, 24. oktober). Lillestrøm Sportsklubb. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Lillestr%C3%B8m_Sportsklubb",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_54": {
+  "apa": "Holm, J. (2026, 6. mai). Vålerenga Fotball. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/V%C3%A5lerenga_Fotball",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_55": {
+  "apa": "Pedersen, O. P., Tvedt, K. A., & Gisle, J. (2026, 3. oktober). Tromsø Idrettslag. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Troms%C3%B8_Idrettslag",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_56": {
+  "apa": "Holm, J., & Aune, T. (2026, 2. oktober). Norsk fotball. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/norsk_fotball",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_57": {
+  "apa": "Bryhn, R., & Sundby, J. (2025, 30. oktober). Petter Northug. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Petter_Northug",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_58": {
+  "apa": "Bryhn, R., Pettersen, S. A., & Sundby, J. (2026, 11. januar). Therese Johaug. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Therese_Johaug",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_59": {
+  "apa": "Bryhn, R., & Sundby, J. (2026, 14. desember). Johannes Høsflot Klæbo. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_60": {
+  "apa": "Bryhn, R. (2026, 10. desember). Marit Bjørgen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Marit_Bj%C3%B8rgen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_61": {
+  "apa": "Bolme, M., Bryhn, R., & Jørgensen, H. J. (2026, 11. februar). Kjetil André Aamodt. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kjetil_Andr%C3%A9_Aamodt",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_62": {
+  "apa": "Sundby, J., & Bryhn, R. (2026, 10. august). Jakob Ingebrigtsen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Jakob_Ingebrigtsen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_63": {
+  "apa": "Bryhn, R., Askheim, S., Enli Kalleberg, J., & Sundby, J. (2026, 28. august). Karsten Warholm. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Karsten_Warholm",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_64": {
+  "apa": "Bryhn, R. (2026, 2. mars). Vasaloppet. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Vasaloppet",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_65": {
+  "apa": "Hansen, F. N. (2024, 25. november). Mika Häkkinen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Mika_H%C3%A4kkinen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_66": {
+  "apa": "Sundby, J., & Enli Kalleberg, J. (2026, 16. mars). Armand Duplantis. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Armand_Duplantis",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_67": {
+  "apa": "Frafjord, K. (2026, 4. november). Bever. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/bever",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_68": {
+  "apa": "Johansen, B. S. (2026, 8. november). Piggsvin. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/piggsvin",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_69": {
+  "apa": "Skei, J. K., & Knutsen, E. (2026, 3. august). Hoggorm. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/hoggorm",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_70": {
+  "apa": "Skei, J. K. (2026, 5. august). Nordfirfisle. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/nordfirfisle",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_71": {
+  "apa": "Vik, U., Vetlesen, K., & Reusch, M. (2026, 6. november). Molte. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/molte",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_72": {
+  "apa": "Vik, U. (2026, 4. november). Blåbær. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/bl%C3%A5b%C3%A6r",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_73": {
+  "apa": "Grindeland, J. M., & Larsen, Ø. S. (2026, 2. desember). Bjørk. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/bj%C3%B8rk",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_74": {
+  "apa": "Sunding, P., Larsen, Ø. S., & Aune, E. I. (2026, 6. november). Furu. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/furu",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_75": {
+  "apa": "Pethon, P., & Vøllestad, L. A. (2026, 6. november). Makrell. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/makrell",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_76": {
+  "apa": "Pethon, P., & Vøllestad, L. A. (2026, 7. november). Kveite. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/kveite",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_77": {
+  "apa": "Vøllestad, L. A. (2026, 7. november). Sei. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/sei",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_78": {
+  "apa": "Pethon, P., & Vøllestad, L. A. (2026, 17. november). Rødspette. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/r%C3%B8dspette",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_79": {
+  "apa": "Bryhni, I., & Fossen, H. (2024, 2. juli). Norges geologi. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Norges_geologi",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_80": {
+  "apa": "Engvold, O. (2025, 21. november). Midnattssol. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/midnattssol",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_81": {
+  "apa": "Holtebekk, T., & Hansen, J.-P. (2026, 6. juni). Niels Bohr. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Niels_Bohr",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb27_82": {
+  "apa": "Løkken, S., & Eckblad, F.-E. (2025, 7. november). Carl von Linné. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Carl_von_Linn%C3%A9",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
  }
 };
 export const ambitionRegions = {
@@ -4208,7 +7560,170 @@ export const ambitionRegions = {
  "2448": "norway",
  "2449": "norway",
  "2450": "norway",
- "2451": "norway"
+ "2451": "norway",
+ "2452": "norway",
+ "2453": "norway",
+ "2454": "norway",
+ "2455": "norway",
+ "2456": "norway",
+ "2457": "norway",
+ "2458": "norway",
+ "2459": "norway",
+ "2460": "norway",
+ "2461": "norway",
+ "2462": "norway",
+ "2463": "norway",
+ "2464": "norway",
+ "2465": "norway",
+ "2466": "norway",
+ "2467": "norway",
+ "2468": "norway",
+ "2469": "norway",
+ "2470": "norway",
+ "2471": "norway",
+ "2472": "norway",
+ "2473": "norway",
+ "2474": "norway",
+ "2475": "norway",
+ "2476": "norway",
+ "2477": "norway",
+ "2478": "norway",
+ "2479": "norway",
+ "2480": "norway",
+ "2481": "norway",
+ "2482": "norway",
+ "2483": "norway",
+ "2484": "norway",
+ "2485": "norway",
+ "2486": "norway",
+ "2487": "nordic",
+ "2488": "nordic",
+ "2489": "nordic",
+ "2490": "nordic",
+ "2491": "nordic",
+ "2492": "nordic",
+ "2493": "nordic",
+ "2494": "nordic",
+ "2495": "nordic",
+ "2496": "nordic",
+ "2497": "norway",
+ "2498": "norway",
+ "2499": "norway",
+ "2500": "norway",
+ "2501": "norway",
+ "2502": "norway",
+ "2503": "norway",
+ "2504": "norway",
+ "2505": "norway",
+ "2506": "nordic",
+ "2507": "norway",
+ "2508": "norway",
+ "2509": "norway",
+ "2510": "norway",
+ "2511": "nordic",
+ "2512": "nordic",
+ "2513": "nordic",
+ "2514": "nordic",
+ "2515": "nordic",
+ "2516": "nordic",
+ "2517": "norway",
+ "2518": "norway",
+ "2519": "norway",
+ "2520": "norway",
+ "2521": "norway",
+ "2522": "norway",
+ "2523": "norway",
+ "2524": "norway",
+ "2525": "norway",
+ "2526": "norway",
+ "2527": "norway",
+ "2528": "norway",
+ "2529": "norway",
+ "2530": "norway",
+ "2531": "norway",
+ "2532": "norway",
+ "2533": "norway",
+ "2534": "norway",
+ "2535": "norway",
+ "2536": "norway",
+ "2537": "norway",
+ "2538": "norway",
+ "2539": "norway",
+ "2540": "norway",
+ "2541": "norway",
+ "2542": "norway",
+ "2543": "norway",
+ "2544": "norway",
+ "2545": "norway",
+ "2546": "nordic",
+ "2547": "nordic",
+ "2548": "nordic",
+ "2549": "nordic",
+ "2550": "nordic",
+ "2551": "nordic",
+ "2552": "nordic",
+ "2553": "nordic",
+ "2554": "nordic",
+ "2555": "nordic",
+ "2556": "norway",
+ "2557": "norway",
+ "2558": "norway",
+ "2559": "norway",
+ "2560": "norway",
+ "2561": "norway",
+ "2562": "norway",
+ "2563": "norway",
+ "2564": "norway",
+ "2565": "norway",
+ "2566": "norway",
+ "2567": "norway",
+ "2568": "norway",
+ "2569": "norway",
+ "2570": "norway",
+ "2571": "norway",
+ "2572": "norway",
+ "2573": "norway",
+ "2574": "norway",
+ "2575": "norway",
+ "2576": "norway",
+ "2577": "norway",
+ "2578": "norway",
+ "2579": "norway",
+ "2580": "norway",
+ "2581": "nordic",
+ "2582": "nordic",
+ "2583": "nordic",
+ "2584": "nordic",
+ "2585": "nordic",
+ "2586": "nordic",
+ "2587": "norway",
+ "2588": "norway",
+ "2589": "norway",
+ "2590": "norway",
+ "2591": "norway",
+ "2592": "norway",
+ "2593": "norway",
+ "2594": "norway",
+ "2595": "norway",
+ "2596": "norway",
+ "2597": "norway",
+ "2598": "norway",
+ "2599": "norway",
+ "2600": "norway",
+ "2601": "norway",
+ "2602": "norway",
+ "2603": "norway",
+ "2604": "norway",
+ "2605": "norway",
+ "2606": "norway",
+ "2607": "norway",
+ "2608": "norway",
+ "2609": "norway",
+ "2610": "norway",
+ "2611": "nordic",
+ "2612": "nordic",
+ "2613": "nordic",
+ "2614": "nordic"
 };
 export const ambitionReserve = [
  "203",
@@ -4382,5 +7897,168 @@ export const ambitionReserve = [
  "1502",
  "1654",
  "1922",
- "2018"
+ "2018",
+ "920",
+ "832",
+ "803",
+ "157",
+ "805",
+ "792",
+ "207",
+ "208",
+ "241",
+ "210",
+ "244",
+ "211",
+ "245",
+ "218",
+ "246",
+ "221",
+ "247",
+ "222",
+ "248",
+ "223",
+ "249",
+ "224",
+ "250",
+ "225",
+ "195",
+ "251",
+ "226",
+ "205",
+ "252",
+ "227",
+ "212",
+ "253",
+ "228",
+ "213",
+ "255",
+ "229",
+ "215",
+ "257",
+ "230",
+ "1038",
+ "258",
+ "231",
+ "1041",
+ "259",
+ "232",
+ "313",
+ "314",
+ "317",
+ "318",
+ "320",
+ "324",
+ "326",
+ "327",
+ "328",
+ "332",
+ "333",
+ "334",
+ "335",
+ "336",
+ "337",
+ "338",
+ "340",
+ "341",
+ "342",
+ "343",
+ "410",
+ "411",
+ "412",
+ "415",
+ "417",
+ "420",
+ "421",
+ "441",
+ "442",
+ "443",
+ "980",
+ "444",
+ "445",
+ "446",
+ "2072",
+ "869",
+ "874",
+ "875",
+ "1062",
+ "876",
+ "1063",
+ "968",
+ "979",
+ "1167",
+ "1457",
+ "969",
+ "1185",
+ "1458",
+ "394",
+ "1527",
+ "395",
+ "1394",
+ "396",
+ "1528",
+ "397",
+ "1395",
+ "398",
+ "1399",
+ "399",
+ "888",
+ "889",
+ "890",
+ "1209",
+ "1311",
+ "1005",
+ "1211",
+ "1313",
+ "1322",
+ "987",
+ "1191",
+ "1323",
+ "1332",
+ "988",
+ "993",
+ "1192",
+ "753",
+ "765",
+ "994",
+ "1066",
+ "1073",
+ "1199",
+ "1412",
+ "766",
+ "996",
+ "1069",
+ "1074",
+ "489",
+ "1201",
+ "517",
+ "2015",
+ "573",
+ "583",
+ "584",
+ "585",
+ "586",
+ "588",
+ "589",
+ "590",
+ "591",
+ "592",
+ "593",
+ "594",
+ "595",
+ "596",
+ "597",
+ "598",
+ "600",
+ "601",
+ "603",
+ "604",
+ "606",
+ "607",
+ "608",
+ "609",
+ "610",
+ "611",
+ "612",
+ "613"
 ];
