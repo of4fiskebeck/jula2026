@@ -1,3 +1,4 @@
+import {ambitionRegions} from './ambition-bank.js';
 export const questionRegions = {
  "144": "norway",
  "145": "norway",
@@ -2103,5 +2104,6 @@ export const questionRegions = {
  "2245": "nordic",
  "2246": "nordic",
  "2247": "nordic",
- "2248": "nordic"
+ "2248": "nordic",
+  ...ambitionRegions
 };

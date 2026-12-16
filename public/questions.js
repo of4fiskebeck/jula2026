@@ -1730,8 +1730,10 @@ export const legacyQuestions = [
   }
 ];
 
-import {verifiedQuestions} from './verified-questions.js';
-export {verifiedQuestions};
+import {verifiedQuestions as baselineQuestions} from './verified-questions.js';
+import {ambitionQuestions,ambitionReserve} from './ambition-bank.js';
+const ambitionReserveIDs=new Set(ambitionReserve);
+export const verifiedQuestions=[...baselineQuestions,...ambitionQuestions].map(q=>ambitionReserveIDs.has(q.id)?{...q,reserve:true,reserveReason:'ambition-rebalance'}:q);
 export const questions=[...legacyQuestions,...verifiedQuestions];
 export const difficultyNames=["Enkel","Middels","Hard","Sinnsykt hard"];
 

@@ -1,3 +1,4 @@
+import {ambitionSources} from './ambition-bank.js';
 export const sources = {
   "jul": {
     "apa": "Stovner, I. L., Lutro, S., & Groth, B. (2025, 10. desember). Jul. I Store norske leksikon. Hentet 16. desember 2026 fra",
@@ -2233,5 +2234,6 @@ export const sources = {
     "url": "https://snl.no/Huascar%C3%A1n",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-16"
-  }
+  },
+  ...ambitionSources
 };

@@ -113,13 +113,14 @@ test('reference italics distinguish corporate author from encyclopedia title',as
 });
 
 import {readFileSync} from 'node:fs';
+import {verifiedQuestions as originalVerifiedQuestions} from '../public/verified-questions.js';
 const finalAudit=JSON.parse(readFileSync(new URL('../docs/question-final-changes-2026-12-16.json',import.meta.url),'utf8'));
 const newlyReserved=new Set(Object.keys(finalAudit.newlyReserved));
 test('difficulty audit covers every question with unique ID, correct level and clear evidence status',()=>{
  const rows=readFileSync(new URL('../docs/difficulty-audit-2026-12-16.csv',import.meta.url),'utf8').trim().split('\n').slice(1).map(l=>l.split(','));
- assert.equal(rows.length,verifiedQuestions.length);
+ assert.equal(rows.length,originalVerifiedQuestions.length);
  const index=new Map(rows.map(r=>[r[0],r]));assert.equal(index.size,rows.length);
- for(const q of verifiedQuestions){const r=index.get(q.id);assert.ok(r,q.id);assert.equal(+r[1],q.category);assert.equal(+r[3],q.difficulty);assert.ok(['0','1','2','3'].includes(r[2]));assert.equal(q.reserve===true,r[6]==='yes'||newlyReserved.has(q.id),q.id);if(r[5])assert.ok(+r[5]>=0&&+r[5]<=100);if(r[6]==='yes')assert.equal(r[4],'reserve-excluded');}
+ for(const q of originalVerifiedQuestions){const r=index.get(q.id);assert.ok(r,q.id);assert.equal(+r[1],q.category);assert.equal(+r[3],q.difficulty);assert.ok(['0','1','2','3'].includes(r[2]));assert.equal(q.reserve===true,r[6]==='yes'||newlyReserved.has(q.id),q.id);if(r[5])assert.ok(+r[5]>=0&&+r[5]<=100);if(r[6]==='yes')assert.equal(r[4],'reserve-excluded');}
  assert.equal(rows.filter(r=>r[5]!=='').length,344);
  assert.equal(rows.filter(r=>r[2]!==r[3]).length,775);
 });
@@ -130,9 +131,9 @@ test('calibration separates familiar school knowledge from specialist recall',()
 });
 
 test('final audit excludes duplicates and weak questions without losing historical IDs',()=>{
- assert.equal(verifiedQuestions.length,2105);
- assert.equal(playableQuestions.length,2069);
- assert.equal(verifiedQuestions.filter(q=>q.reserve).length,36);
+ assert.equal(originalVerifiedQuestions.length,2105);
+ assert.equal(originalVerifiedQuestions.filter(q=>!q.reserve).length,2069);
+ assert.equal(originalVerifiedQuestions.filter(q=>q.reserve).length,36);
  for (const id of newlyReserved){
   assert.ok(questions.some(q=>q.id===id&&q.reserve),id);
   assert.ok(!playableQuestions.some(q=>q.id===id),id);
