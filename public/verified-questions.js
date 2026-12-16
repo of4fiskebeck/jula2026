@@ -98,7 +98,7 @@ export const verifiedQuestions = [
  {
   "id": "150",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken norrøn form ligger bak ordet jul?",
   "answer": "jól",
   "options": [
@@ -194,7 +194,7 @@ export const verifiedQuestions = [
  {
   "id": "156",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Siden hvilket år har Oslo sendt en julegran til London?",
   "answer": "1947",
   "options": [
@@ -322,7 +322,7 @@ export const verifiedQuestions = [
  {
   "id": "164",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken by skal helgenen Lucia ha kommet fra ifølge legenden?",
   "answer": "Siracusa",
   "options": [
@@ -338,7 +338,7 @@ export const verifiedQuestions = [
  {
   "id": "165",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter skikkelsen fra nordisk folketro som forbindes med lussinatten?",
   "answer": "Lussi",
   "options": [
@@ -522,7 +522,7 @@ export const verifiedQuestions = [
  {
   "id": "176",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem grunnla Sølvguttene i 1940?",
   "answer": "Torstein Grythe",
   "options": [
@@ -539,7 +539,7 @@ export const verifiedQuestions = [
  {
   "id": "177",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Fra hvilket år er den norske filmen Tante Pose?",
   "answer": "1940",
   "options": [
@@ -556,7 +556,7 @@ export const verifiedQuestions = [
  {
   "id": "178",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva består sukat hovedsakelig av?",
   "answer": "Syltet sitrusskall",
   "options": [
@@ -590,7 +590,7 @@ export const verifiedQuestions = [
  {
   "id": "180",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken forfatter skrev eventyret som balletten Nøtteknekkeren bygger løselig på?",
   "answer": "E. T. A. Hoffmann",
   "options": [
@@ -607,7 +607,7 @@ export const verifiedQuestions = [
  {
   "id": "181",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket dyr er konge i tittelen på E. T. A. Hoffmanns eventyr om Nøtteknekkeren?",
   "answer": "Mus",
   "options": [
@@ -672,7 +672,7 @@ export const verifiedQuestions = [
  {
   "id": "185",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedstaden i Finland?",
   "answer": "Helsingfors",
   "options": [
@@ -768,7 +768,7 @@ export const verifiedQuestions = [
  {
   "id": "191",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedstaden i Hellas?",
   "answer": "Athen",
   "options": [
@@ -784,7 +784,7 @@ export const verifiedQuestions = [
  {
   "id": "192",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedstaden i Island?",
   "answer": "Reykjavík",
   "options": [
@@ -848,7 +848,7 @@ export const verifiedQuestions = [
  {
   "id": "196",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedstaden i USA?",
   "answer": "Washington, D.C.",
   "options": [
@@ -864,7 +864,7 @@ export const verifiedQuestions = [
  {
   "id": "197",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedstaden i Portugal?",
   "answer": "Lisboa",
   "options": [
@@ -880,7 +880,7 @@ export const verifiedQuestions = [
  {
   "id": "198",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedstaden i Irland?",
   "answer": "Dublin",
   "options": [
@@ -896,7 +896,7 @@ export const verifiedQuestions = [
  {
   "id": "199",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedstaden i Belgia?",
   "answer": "Brussel",
   "options": [
@@ -912,7 +912,7 @@ export const verifiedQuestions = [
  {
   "id": "200",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedstaden i Østerrike?",
   "answer": "Wien",
   "options": [
@@ -960,7 +960,7 @@ export const verifiedQuestions = [
  {
   "id": "203",
   "category": 1,
-  "difficulty": 0,
+  "difficulty": 1,
   "question": "Hva er hovedstaden i Ungarn?",
   "answer": "Budapest",
   "options": [
@@ -994,7 +994,7 @@ export const verifiedQuestions = [
  {
   "id": "205",
   "category": 1,
-  "difficulty": 0,
+  "difficulty": 1,
   "question": "Hva er hovedstaden i Ukraina?",
   "answer": "Kyiv",
   "options": [
@@ -1010,7 +1010,7 @@ export const verifiedQuestions = [
  {
   "id": "206",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedstaden i Nederland?",
   "answer": "Amsterdam",
   "options": [
@@ -1026,7 +1026,7 @@ export const verifiedQuestions = [
  {
   "id": "207",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Estland?",
   "answer": "Tallinn",
   "options": [
@@ -1043,7 +1043,7 @@ export const verifiedQuestions = [
  {
   "id": "208",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Latvia?",
   "answer": "Riga",
   "options": [
@@ -1077,7 +1077,7 @@ export const verifiedQuestions = [
  {
   "id": "210",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Kroatia?",
   "answer": "Zagreb",
   "options": [
@@ -1094,7 +1094,7 @@ export const verifiedQuestions = [
  {
   "id": "211",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Serbia?",
   "answer": "Beograd",
   "options": [
@@ -1143,7 +1143,7 @@ export const verifiedQuestions = [
  {
   "id": "214",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Vietnam?",
   "answer": "Hanoi",
   "options": [
@@ -1192,7 +1192,7 @@ export const verifiedQuestions = [
  {
   "id": "217",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Chile?",
   "answer": "Santiago",
   "options": [
@@ -1208,7 +1208,7 @@ export const verifiedQuestions = [
  {
   "id": "218",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Colombia?",
   "answer": "Bogotá",
   "options": [
@@ -1241,7 +1241,7 @@ export const verifiedQuestions = [
  {
   "id": "220",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Kenya?",
   "answer": "Nairobi",
   "options": [
@@ -1325,7 +1325,7 @@ export const verifiedQuestions = [
  {
   "id": "225",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Montenegro?",
   "answer": "Podgorica",
   "options": [
@@ -1342,7 +1342,7 @@ export const verifiedQuestions = [
  {
   "id": "226",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Nord-Makedonia?",
   "answer": "Skopje",
   "options": [
@@ -1359,7 +1359,7 @@ export const verifiedQuestions = [
  {
   "id": "227",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Moldova?",
   "answer": "Chișinău",
   "options": [
@@ -1376,7 +1376,7 @@ export const verifiedQuestions = [
  {
   "id": "228",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Bosnia-Hercegovina?",
   "answer": "Sarajevo",
   "options": [
@@ -1393,7 +1393,7 @@ export const verifiedQuestions = [
  {
   "id": "229",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Armenia?",
   "answer": "Jerevan",
   "options": [
@@ -1410,7 +1410,7 @@ export const verifiedQuestions = [
  {
   "id": "230",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Aserbajdsjan?",
   "answer": "Baku",
   "options": [
@@ -1427,7 +1427,7 @@ export const verifiedQuestions = [
  {
   "id": "231",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Kasakhstan?",
   "answer": "Astana",
   "options": [
@@ -1444,7 +1444,7 @@ export const verifiedQuestions = [
  {
   "id": "232",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Usbekistan?",
   "answer": "Tasjkent",
   "options": [
@@ -1546,7 +1546,7 @@ export const verifiedQuestions = [
  {
   "id": "238",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Venezuela?",
   "answer": "Caracas",
   "options": [
@@ -1563,7 +1563,7 @@ export const verifiedQuestions = [
  {
   "id": "239",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Costa Rica?",
   "answer": "San José",
   "options": [
@@ -1580,7 +1580,7 @@ export const verifiedQuestions = [
  {
   "id": "240",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Etiopia?",
   "answer": "Addis Abeba",
   "options": [
@@ -1614,7 +1614,7 @@ export const verifiedQuestions = [
  {
   "id": "242",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Ghana?",
   "answer": "Accra",
   "options": [
@@ -1631,7 +1631,7 @@ export const verifiedQuestions = [
  {
   "id": "243",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Senegal?",
   "answer": "Dakar",
   "options": [
@@ -1665,7 +1665,7 @@ export const verifiedQuestions = [
  {
   "id": "245",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er hovedstaden i Uganda?",
   "answer": "Kampala",
   "options": [
@@ -2090,7 +2090,7 @@ export const verifiedQuestions = [
  {
   "id": "270",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er hovedstaden i Madagaskar?",
   "answer": "Antananarivo",
   "options": [
@@ -2175,7 +2175,7 @@ export const verifiedQuestions = [
  {
   "id": "275",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er hovedstaden i Namibia?",
   "answer": "Windhoek",
   "options": [
@@ -2209,7 +2209,7 @@ export const verifiedQuestions = [
  {
   "id": "277",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er hovedstaden i Rwanda?",
   "answer": "Kigali",
   "options": [
@@ -2277,7 +2277,7 @@ export const verifiedQuestions = [
  {
   "id": "281",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er hovedstaden i Somalia?",
   "answer": "Mogadishu",
   "options": [
@@ -2345,7 +2345,7 @@ export const verifiedQuestions = [
  {
   "id": "285",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er hovedstaden i Guyana?",
   "answer": "Georgetown",
   "options": [
@@ -2430,7 +2430,7 @@ export const verifiedQuestions = [
  {
   "id": "290",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er hovedstaden i Trinidad og Tobago?",
   "answer": "Port of Spain",
   "options": [
@@ -2464,7 +2464,7 @@ export const verifiedQuestions = [
  {
   "id": "292",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er hovedstaden i Papua Ny-Guinea?",
   "answer": "Port Moresby",
   "options": [
@@ -2799,7 +2799,7 @@ export const verifiedQuestions = [
  {
   "id": "312",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 2016?",
   "answer": "Bob Dylan",
   "options": [
@@ -2849,7 +2849,7 @@ export const verifiedQuestions = [
  {
   "id": "315",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 1913?",
   "answer": "Rabindranath Tagore",
   "options": [
@@ -2866,7 +2866,7 @@ export const verifiedQuestions = [
  {
   "id": "316",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 1923?",
   "answer": "William Butler Yeats",
   "options": [
@@ -2917,7 +2917,7 @@ export const verifiedQuestions = [
  {
   "id": "319",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 1938?",
   "answer": "Pearl Buck",
   "options": [
@@ -2951,7 +2951,7 @@ export const verifiedQuestions = [
  {
   "id": "321",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 1948?",
   "answer": "T. S. Eliot",
   "options": [
@@ -2968,7 +2968,7 @@ export const verifiedQuestions = [
  {
   "id": "322",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 1969?",
   "answer": "Samuel Beckett",
   "options": [
@@ -3019,7 +3019,7 @@ export const verifiedQuestions = [
  {
   "id": "325",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 1999?",
   "answer": "Günter Grass",
   "options": [
@@ -3087,7 +3087,7 @@ export const verifiedQuestions = [
  {
   "id": "329",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 2010?",
   "answer": "Mario Vargas Llosa",
   "options": [
@@ -3104,7 +3104,7 @@ export const verifiedQuestions = [
  {
   "id": "330",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 2013?",
   "answer": "Alice Munro",
   "options": [
@@ -3121,7 +3121,7 @@ export const verifiedQuestions = [
  {
   "id": "331",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 2017?",
   "answer": "Kazuo Ishiguro",
   "options": [
@@ -3712,7 +3712,7 @@ export const verifiedQuestions = [
  {
   "id": "366",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 1983?",
   "answer": "William Golding",
   "options": [
@@ -3865,7 +3865,7 @@ export const verifiedQuestions = [
  {
   "id": "375",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 2011?",
   "answer": "Tomas Tranströmer",
   "options": [
@@ -3881,7 +3881,7 @@ export const verifiedQuestions = [
  {
   "id": "376",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 2012?",
   "answer": "Mo Yan",
   "options": [
@@ -3932,7 +3932,7 @@ export const verifiedQuestions = [
  {
   "id": "379",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem ble tildelt Nobelprisen i litteratur for 2018?",
   "answer": "Olga Tokarczuk",
   "options": [
@@ -4145,7 +4145,7 @@ export const verifiedQuestions = [
  {
   "id": "392",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1995?",
   "answer": "Forrest Gump",
   "options": [
@@ -4162,7 +4162,7 @@ export const verifiedQuestions = [
  {
   "id": "393",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2001?",
   "answer": "Gladiator",
   "options": [
@@ -4366,7 +4366,7 @@ export const verifiedQuestions = [
  {
   "id": "405",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1999?",
   "answer": "Shakespeare in Love",
   "options": [
@@ -4383,7 +4383,7 @@ export const verifiedQuestions = [
  {
   "id": "406",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2000?",
   "answer": "American Beauty",
   "options": [
@@ -4400,7 +4400,7 @@ export const verifiedQuestions = [
  {
   "id": "407",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2008?",
   "answer": "No Country for Old Men",
   "options": [
@@ -4417,7 +4417,7 @@ export const verifiedQuestions = [
  {
   "id": "408",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2010?",
   "answer": "The Hurt Locker",
   "options": [
@@ -4434,7 +4434,7 @@ export const verifiedQuestions = [
  {
   "id": "409",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 2012?",
   "answer": "The Artist",
   "options": [
@@ -4502,7 +4502,7 @@ export const verifiedQuestions = [
  {
   "id": "413",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1986?",
   "answer": "Out of Africa",
   "options": [
@@ -4519,7 +4519,7 @@ export const verifiedQuestions = [
  {
   "id": "414",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1987?",
   "answer": "Platoon",
   "options": [
@@ -4553,7 +4553,7 @@ export const verifiedQuestions = [
  {
   "id": "416",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1989?",
   "answer": "Rain Man",
   "options": [
@@ -4587,7 +4587,7 @@ export const verifiedQuestions = [
  {
   "id": "418",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1963?",
   "answer": "Lawrence of Arabia",
   "options": [
@@ -4604,7 +4604,7 @@ export const verifiedQuestions = [
  {
   "id": "419",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1965?",
   "answer": "My Fair Lady",
   "options": [
@@ -4689,7 +4689,7 @@ export const verifiedQuestions = [
  {
   "id": "424",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken film vant Oscar for beste film ved utdelingen i 1944?",
   "answer": "Casablanca",
   "options": [
@@ -4960,7 +4960,7 @@ export const verifiedQuestions = [
  {
   "id": "440",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Refrain»?",
   "answer": "Lys Assia",
   "options": [
@@ -5130,7 +5130,7 @@ export const verifiedQuestions = [
  {
   "id": "450",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken artist eller gruppe vant Eurovision Song Contest med «Dansevise»?",
   "answer": "Grethe og Jørgen Ingmann",
   "options": [
@@ -5348,7 +5348,7 @@ export const verifiedQuestions = [
  {
   "id": "463",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem vant norsk Melodi Grand Prix med «Nocturne»?",
   "answer": "Secret Garden",
   "options": [
@@ -5396,7 +5396,7 @@ export const verifiedQuestions = [
  {
   "id": "466",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem vant norsk Melodi Grand Prix med «Spirit in the Sky»?",
   "answer": "KEiiNO",
   "options": [
@@ -5412,7 +5412,7 @@ export const verifiedQuestions = [
  {
   "id": "467",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem vant norsk Melodi Grand Prix med «That's How You Write A Song»?",
   "answer": "Alexander Rybak",
   "options": [
@@ -5428,7 +5428,7 @@ export const verifiedQuestions = [
  {
   "id": "468",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem vant norsk Melodi Grand Prix med «In My Dreams»?",
   "answer": "Wig Wam",
   "options": [
@@ -5444,7 +5444,7 @@ export const verifiedQuestions = [
  {
   "id": "469",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem vant norsk Melodi Grand Prix med «Grab The Moment»?",
   "answer": "JOWST",
   "options": [
@@ -5460,7 +5460,7 @@ export const verifiedQuestions = [
  {
   "id": "470",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem vant norsk Melodi Grand Prix med «Icebreaker»?",
   "answer": "Agnete",
   "options": [
@@ -5476,7 +5476,7 @@ export const verifiedQuestions = [
  {
   "id": "471",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem vant norsk Melodi Grand Prix med «A Monster Like Me»?",
   "answer": "Mørland & Debrah Scarlett",
   "options": [
@@ -5492,7 +5492,7 @@ export const verifiedQuestions = [
  {
   "id": "472",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem vant norsk Melodi Grand Prix med «Ven a bailar conmigo»?",
   "answer": "Guri Schanke",
   "options": [
@@ -5508,7 +5508,7 @@ export const verifiedQuestions = [
  {
   "id": "473",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem vant norsk Melodi Grand Prix med «Alvedansen»?",
   "answer": "Christine Guldbrandsen",
   "options": [
@@ -5524,7 +5524,7 @@ export const verifiedQuestions = [
  {
   "id": "474",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem vant norsk Melodi Grand Prix med «I evighet»?",
   "answer": "Elisabeth Andreassen",
   "options": [
@@ -5636,7 +5636,7 @@ export const verifiedQuestions = [
  {
   "id": "481",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem vant norsk Melodi Grand Prix med «San Francisco»?",
   "answer": "Tor Endresen",
   "options": [
@@ -5732,7 +5732,7 @@ export const verifiedQuestions = [
  {
   "id": "487",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken by var hovedvert for sommer-OL 2020, som ble utsatt og arrangert i 2021?",
   "answer": "Tokyo",
   "options": [
@@ -5748,7 +5748,7 @@ export const verifiedQuestions = [
  {
   "id": "488",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken by ble sommer-OL arrangert i 2004?",
   "answer": "Athen",
   "options": [
@@ -5782,7 +5782,7 @@ export const verifiedQuestions = [
  {
   "id": "490",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken by ble sommer-OL arrangert i 1992?",
   "answer": "Barcelona",
   "options": [
@@ -5884,7 +5884,7 @@ export const verifiedQuestions = [
  {
   "id": "496",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilken by ble sommer-OL arrangert i 1968?",
   "answer": "Mexico by",
   "options": [
@@ -5935,7 +5935,7 @@ export const verifiedQuestions = [
  {
   "id": "499",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilken by ble sommer-OL arrangert i 1952?",
   "answer": "Helsingfors",
   "options": [
@@ -6053,7 +6053,7 @@ export const verifiedQuestions = [
  {
   "id": "506",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilken by ble sommer-OL arrangert i 1912?",
   "answer": "Stockholm",
   "options": [
@@ -6120,7 +6120,7 @@ export const verifiedQuestions = [
  {
   "id": "510",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilken by ble sommer-OL arrangert i 1896?",
   "answer": "Athen",
   "options": [
@@ -6153,7 +6153,7 @@ export const verifiedQuestions = [
  {
   "id": "512",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket sted var hovedvert for vinter-OL i 1952?",
   "answer": "Oslo",
   "options": [
@@ -6185,7 +6185,7 @@ export const verifiedQuestions = [
  {
   "id": "514",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket sted var hovedvert for vinter-OL i 2018?",
   "answer": "Pyeongchang",
   "options": [
@@ -6202,7 +6202,7 @@ export const verifiedQuestions = [
  {
   "id": "515",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket sted var hovedvert for vinter-OL i 2014?",
   "answer": "Sotsji",
   "options": [
@@ -6219,7 +6219,7 @@ export const verifiedQuestions = [
  {
   "id": "516",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket sted var hovedvert for vinter-OL i 2010?",
   "answer": "Vancouver",
   "options": [
@@ -6287,7 +6287,7 @@ export const verifiedQuestions = [
  {
   "id": "520",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket sted var hovedvert for vinter-OL i 1992?",
   "answer": "Albertville",
   "options": [
@@ -6304,7 +6304,7 @@ export const verifiedQuestions = [
  {
   "id": "521",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket sted var hovedvert for vinter-OL i 1988?",
   "answer": "Calgary",
   "options": [
@@ -6321,7 +6321,7 @@ export const verifiedQuestions = [
  {
   "id": "522",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket sted var hovedvert for vinter-OL i 1984?",
   "answer": "Sarajevo",
   "options": [
@@ -6338,7 +6338,7 @@ export const verifiedQuestions = [
  {
   "id": "523",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket sted var hovedvert for vinter-OL i 1980?",
   "answer": "Lake Placid",
   "options": [
@@ -6355,7 +6355,7 @@ export const verifiedQuestions = [
  {
   "id": "524",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket sted var hovedvert for vinter-OL i 1976?",
   "answer": "Innsbruck",
   "options": [
@@ -6440,7 +6440,7 @@ export const verifiedQuestions = [
  {
   "id": "529",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket sted var hovedvert for vinter-OL i 1956?",
   "answer": "Cortina d'Ampezzo",
   "options": [
@@ -6474,7 +6474,7 @@ export const verifiedQuestions = [
  {
   "id": "531",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket sted var hovedvert for vinter-OL i 1936?",
   "answer": "Garmisch-Partenkirchen",
   "options": [
@@ -6525,7 +6525,7 @@ export const verifiedQuestions = [
  {
   "id": "534",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket sted var hovedvert for vinter-OL i 1924?",
   "answer": "Chamonix",
   "options": [
@@ -6641,7 +6641,7 @@ export const verifiedQuestions = [
  {
   "id": "541",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken planet ligger nærmest solen?",
   "answer": "Merkur",
   "options": [
@@ -6657,7 +6657,7 @@ export const verifiedQuestions = [
  {
   "id": "542",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken av de åtte planetene ligger lengst fra solen?",
   "answer": "Neptun",
   "options": [
@@ -6721,7 +6721,7 @@ export const verifiedQuestions = [
  {
   "id": "546",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken planet har omtrent samme diameter som jorden og omtales som jordens tvilling?",
   "answer": "Venus",
   "options": [
@@ -6737,7 +6737,7 @@ export const verifiedQuestions = [
  {
   "id": "547",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken planet er tredje størst målt i ekvatordiameter?",
   "answer": "Uranus",
   "options": [
@@ -6753,7 +6753,7 @@ export const verifiedQuestions = [
  {
   "id": "548",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken dvergplanet har ifølge NASA størst diameter?",
   "answer": "Pluto",
   "options": [
@@ -6837,7 +6837,7 @@ export const verifiedQuestions = [
  {
   "id": "553",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er det kjemiske symbolet for hydrogen?",
   "answer": "H",
   "options": [
@@ -6869,7 +6869,7 @@ export const verifiedQuestions = [
  {
   "id": "555",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for litium?",
   "answer": "Li",
   "options": [
@@ -6886,7 +6886,7 @@ export const verifiedQuestions = [
  {
   "id": "556",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er det kjemiske symbolet for beryllium?",
   "answer": "Be",
   "options": [
@@ -6903,7 +6903,7 @@ export const verifiedQuestions = [
  {
   "id": "557",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for bor?",
   "answer": "B",
   "options": [
@@ -6920,7 +6920,7 @@ export const verifiedQuestions = [
  {
   "id": "558",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er det kjemiske symbolet for karbon?",
   "answer": "C",
   "options": [
@@ -6936,7 +6936,7 @@ export const verifiedQuestions = [
  {
   "id": "559",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er det kjemiske symbolet for nitrogen?",
   "answer": "N",
   "options": [
@@ -6968,7 +6968,7 @@ export const verifiedQuestions = [
  {
   "id": "561",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for fluor?",
   "answer": "F",
   "options": [
@@ -6985,7 +6985,7 @@ export const verifiedQuestions = [
  {
   "id": "562",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for neon?",
   "answer": "Ne",
   "options": [
@@ -7002,7 +7002,7 @@ export const verifiedQuestions = [
  {
   "id": "563",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for natrium?",
   "answer": "Na",
   "options": [
@@ -7018,7 +7018,7 @@ export const verifiedQuestions = [
  {
   "id": "564",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for magnesium?",
   "answer": "Mg",
   "options": [
@@ -7034,7 +7034,7 @@ export const verifiedQuestions = [
  {
   "id": "565",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for aluminium?",
   "answer": "Al",
   "options": [
@@ -7050,7 +7050,7 @@ export const verifiedQuestions = [
  {
   "id": "566",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for silisium?",
   "answer": "Si",
   "options": [
@@ -7066,7 +7066,7 @@ export const verifiedQuestions = [
  {
   "id": "567",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for fosfor?",
   "answer": "P",
   "options": [
@@ -7082,7 +7082,7 @@ export const verifiedQuestions = [
  {
   "id": "568",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for svovel?",
   "answer": "S",
   "options": [
@@ -7098,7 +7098,7 @@ export const verifiedQuestions = [
  {
   "id": "569",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for klor?",
   "answer": "Cl",
   "options": [
@@ -7131,7 +7131,7 @@ export const verifiedQuestions = [
  {
   "id": "571",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for kalium?",
   "answer": "K",
   "options": [
@@ -7147,7 +7147,7 @@ export const verifiedQuestions = [
  {
   "id": "572",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for kalsium?",
   "answer": "Ca",
   "options": [
@@ -7197,7 +7197,7 @@ export const verifiedQuestions = [
  {
   "id": "575",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er det kjemiske symbolet for vanadium?",
   "answer": "V",
   "options": [
@@ -7298,7 +7298,7 @@ export const verifiedQuestions = [
  {
   "id": "581",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for kobber?",
   "answer": "Cu",
   "options": [
@@ -7314,7 +7314,7 @@ export const verifiedQuestions = [
  {
   "id": "582",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for sink?",
   "answer": "Zn",
   "options": [
@@ -7602,7 +7602,7 @@ export const verifiedQuestions = [
  {
   "id": "599",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for sølv?",
   "answer": "Ag",
   "options": [
@@ -7702,7 +7702,7 @@ export const verifiedQuestions = [
  {
   "id": "605",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det kjemiske symbolet for jod?",
   "answer": "I",
   "options": [
@@ -8126,7 +8126,7 @@ export const verifiedQuestions = [
  {
   "id": "630",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er det kjemiske symbolet for platina?",
   "answer": "Pt",
   "options": [
@@ -8159,7 +8159,7 @@ export const verifiedQuestions = [
  {
   "id": "632",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er det kjemiske symbolet for kvikksølv?",
   "answer": "Hg",
   "options": [
@@ -8192,7 +8192,7 @@ export const verifiedQuestions = [
  {
   "id": "634",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er det kjemiske symbolet for bly?",
   "answer": "Pb",
   "options": [
@@ -8836,7 +8836,7 @@ export const verifiedQuestions = [
  {
   "id": "672",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles det kristne året for høytider og gudstjenester som begynner første søndag i advent i Den norske kirke?",
   "answer": "Kirkeåret",
   "options": [
@@ -8853,7 +8853,7 @@ export const verifiedQuestions = [
  {
   "id": "673",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Fra hvilket språk kommer uttrykket adventus Domini?",
   "answer": "Latin",
   "options": [
@@ -8870,7 +8870,7 @@ export const verifiedQuestions = [
  {
   "id": "674",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er tidligste mulige dato for første søndag i advent?",
   "answer": "27. november",
   "options": [
@@ -8887,7 +8887,7 @@ export const verifiedQuestions = [
  {
   "id": "675",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvor mange dager varer den ortodokse kirkens adventsfaste før jul?",
   "answer": "40 dager",
   "options": [
@@ -8973,7 +8973,7 @@ export const verifiedQuestions = [
  {
   "id": "680",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket dyr red deltakerne på under det gamle stefanrittet?",
   "answer": "Hest",
   "options": [
@@ -9007,7 +9007,7 @@ export const verifiedQuestions = [
  {
   "id": "682",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket dyr ga ofte julebukkens leder sitt karakteristiske hode?",
   "answer": "Geit",
   "options": [
@@ -9025,7 +9025,7 @@ export const verifiedQuestions = [
  {
   "id": "683",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket strykeinstrument kunne spillemannen i det tradisjonelle norske julebukkfølget spille?",
   "answer": "Fele",
   "options": [
@@ -9079,7 +9079,7 @@ export const verifiedQuestions = [
  {
   "id": "686",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken tynn julekake kjevles før den stekes i et firkantet kakejern?",
   "answer": "Goro",
   "options": [
@@ -9096,7 +9096,7 @@ export const verifiedQuestions = [
  {
   "id": "687",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken smultstekt julekake får sin karakteristiske form ved at ett hjørne av deigen trekkes gjennom et snitt i midten?",
   "answer": "Fattigmann",
   "options": [
@@ -9113,7 +9113,7 @@ export const verifiedQuestions = [
  {
   "id": "688",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket dyr forbindes vanligvis med det tradisjonelle matfettet smult?",
   "answer": "Gris",
   "options": [
@@ -9130,7 +9130,7 @@ export const verifiedQuestions = [
  {
   "id": "689",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken kornsort brukte man opprinnelig i norsk julekake, også kalt julebrød, før hvetemel ble vanlig?",
   "answer": "Rug",
   "options": [
@@ -9147,7 +9147,7 @@ export const verifiedQuestions = [
  {
   "id": "690",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken norsk kokebokforfatter utga i 1846 en kokebok med småkaker til syltetøy?",
   "answer": "Hanna Winsnes",
   "options": [
@@ -9164,7 +9164,7 @@ export const verifiedQuestions = [
  {
   "id": "691",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva heter den nederlandske figuren som ble forløper til Santa Claus?",
   "answer": "Sinterklaas",
   "options": [
@@ -9181,7 +9181,7 @@ export const verifiedQuestions = [
  {
   "id": "692",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilket selskap brukte Haddon Sundbloms julenisseillustrasjoner i en kampanje fra 1931?",
   "answer": "Coca-Cola",
   "options": [
@@ -9249,7 +9249,7 @@ export const verifiedQuestions = [
  {
   "id": "696",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Fra hvilket land stammer julekalenderen opprinnelig?",
   "answer": "Tyskland",
   "options": [
@@ -9266,7 +9266,7 @@ export const verifiedQuestions = [
  {
   "id": "697",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Etter hvilken historisk hendelse ble julekalendere vanlige i Norge?",
   "answer": "Andre verdenskrig",
   "options": [
@@ -9283,7 +9283,7 @@ export const verifiedQuestions = [
  {
   "id": "698",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilket år startet norske julekalendere på TV?",
   "answer": "1979",
   "options": [
@@ -9368,7 +9368,7 @@ export const verifiedQuestions = [
  {
   "id": "703",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken gresk lege ga navn til middelalderens krydrede vindrikk Hipocras?",
   "answer": "Hippokrates",
   "options": [
@@ -9402,7 +9402,7 @@ export const verifiedQuestions = [
  {
   "id": "705",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket annet navn brukes om pinnekjøtt?",
   "answer": "Saueribbe",
   "options": [
@@ -9487,7 +9487,7 @@ export const verifiedQuestions = [
  {
   "id": "710",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Fra hvilken by reiser Josef og Maria til Betlehem ifølge Lukasevangeliets julefortelling?",
   "answer": "Nasaret",
   "options": [
@@ -9521,7 +9521,7 @@ export const verifiedQuestions = [
  {
   "id": "712",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva het den romerske landshøvdingen i Syria som nevnes i Lukasevangeliets julefortelling?",
   "answer": "Kvirinius",
   "options": [
@@ -9539,7 +9539,7 @@ export const verifiedQuestions = [
  {
   "id": "713",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken norsk skuespiller leser alle rollene i NRKs klassiske norske versjon av Tre nøtter til Askepott fra 1973?",
   "answer": "Knut Risan",
   "options": [
@@ -9556,7 +9556,7 @@ export const verifiedQuestions = [
  {
   "id": "714",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken norsk artist spiller Askepott i den norske filmversjonen av Tre nøtter til Askepott fra 2021?",
   "answer": "Astrid S",
   "options": [
@@ -9607,7 +9607,7 @@ export const verifiedQuestions = [
  {
   "id": "717",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvem spilte Sonja i filmatiseringen av Reisen til julestjernen fra 1976?",
   "answer": "Hanne Krogh",
   "options": [
@@ -9641,7 +9641,7 @@ export const verifiedQuestions = [
  {
   "id": "719",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilket år kom den første filmatiseringen av Reisen til julestjernen?",
   "answer": "1976",
   "options": [
@@ -9709,7 +9709,7 @@ export const verifiedQuestions = [
  {
   "id": "723",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva ga guttekoret Sølvguttene navnet sitt?",
   "answer": "Sølvfargede drakter",
   "options": [
@@ -9761,7 +9761,7 @@ export const verifiedQuestions = [
  {
   "id": "726",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilken by ble balletten Nøtteknekkeren oppført første gang i 1892?",
   "answer": "St. Petersburg",
   "options": [
@@ -9779,7 +9779,7 @@ export const verifiedQuestions = [
  {
   "id": "727",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken norsk komponist skrev I Dovregubbens hall?",
   "answer": "Edvard Grieg",
   "options": [
@@ -9813,7 +9813,7 @@ export const verifiedQuestions = [
  {
   "id": "729",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilken tysk by studerte Edvard Grieg fra 1858?",
   "answer": "Leipzig",
   "options": [
@@ -9932,7 +9932,7 @@ export const verifiedQuestions = [
  {
   "id": "736",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva sa flertallet i den norske folkeavstemningen om EF-medlemskap i 1972?",
   "answer": "Nei",
   "options": [
@@ -9949,7 +9949,7 @@ export const verifiedQuestions = [
  {
   "id": "737",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hvilken politisk styreform regnes som innført i Norge i 1884?",
   "answer": "Parlamentarismen",
   "options": [
@@ -9966,7 +9966,7 @@ export const verifiedQuestions = [
  {
   "id": "738",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva heter unionen mellom Norge, Sverige og Danmark som ble etablert i 1397?",
   "answer": "Kalmarunionen",
   "options": [
@@ -10106,7 +10106,7 @@ export const verifiedQuestions = [
  {
   "id": "746",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mye av fotballen må passere mållinjen for at et mål skal godkjennes?",
   "answer": "Hele ballen",
   "options": [
@@ -10140,7 +10140,7 @@ export const verifiedQuestions = [
  {
   "id": "748",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva kalles en uavgjort avslutning i sjakk?",
   "answer": "Remis",
   "options": [
@@ -10157,7 +10157,7 @@ export const verifiedQuestions = [
  {
   "id": "749",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke to brikker flyttes ved rokade i sjakk?",
   "answer": "Konge og tårn",
   "options": [
@@ -10174,7 +10174,7 @@ export const verifiedQuestions = [
  {
   "id": "750",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange poeng får hver spiller ved remis i en vanlig sjakkturnering?",
   "answer": "Et halvt",
   "options": [
@@ -10259,7 +10259,7 @@ export const verifiedQuestions = [
  {
   "id": "755",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange meter fra mål ligger målfeltlinjen midt foran målet i håndball?",
   "answer": "6",
   "options": [
@@ -10276,7 +10276,7 @@ export const verifiedQuestions = [
  {
   "id": "756",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor lang er en ordinær innendørs håndballbane?",
   "answer": "40 meter",
   "options": [
@@ -10293,7 +10293,7 @@ export const verifiedQuestions = [
  {
   "id": "757",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor bred er en ordinær innendørs håndballbane?",
   "answer": "20 meter",
   "options": [
@@ -10310,7 +10310,7 @@ export const verifiedQuestions = [
  {
   "id": "758",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor bredt er et ordinært håndballmål?",
   "answer": "3 meter",
   "options": [
@@ -10327,7 +10327,7 @@ export const verifiedQuestions = [
  {
   "id": "759",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvor mange dommere leder normalt en håndballkamp ute på banen?",
   "answer": "To",
   "options": [
@@ -10363,7 +10363,7 @@ export const verifiedQuestions = [
  {
   "id": "761",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange spillere har hvert basketballag på banen samtidig i organisert spill?",
   "answer": "Fem",
   "options": [
@@ -10380,7 +10380,7 @@ export const verifiedQuestions = [
  {
   "id": "762",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvor mange poeng gir et vellykket straffekast i basketball?",
   "answer": "Ett",
   "options": [
@@ -10516,7 +10516,7 @@ export const verifiedQuestions = [
  {
   "id": "770",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter den største øya langs fastlands-Norges kyst?",
   "answer": "Hinnøya",
   "options": [
@@ -10567,7 +10567,7 @@ export const verifiedQuestions = [
  {
   "id": "773",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 1,
   "question": "Hva heter Norges dypeste innsjø?",
   "answer": "Hornindalsvatnet",
   "options": [
@@ -10584,7 +10584,7 @@ export const verifiedQuestions = [
  {
   "id": "774",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor høyt over havet ligger toppen av Galdhøpiggen?",
   "answer": "2469 meter",
   "options": [
@@ -10636,7 +10636,7 @@ export const verifiedQuestions = [
  {
   "id": "777",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket verdenshav er nest størst i areal?",
   "answer": "Atlanterhavet",
   "options": [
@@ -10653,7 +10653,7 @@ export const verifiedQuestions = [
  {
   "id": "778",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket verdenshav er minst av de fem etter vanlig geografisk inndeling?",
   "answer": "Polhavet",
   "options": [
@@ -10721,7 +10721,7 @@ export const verifiedQuestions = [
  {
   "id": "782",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 1,
   "question": "Omtrent hvor gamle er isbjørnunger vanligvis når de forlater moren?",
   "answer": "2,5 år",
   "options": [
@@ -10757,7 +10757,7 @@ export const verifiedQuestions = [
  {
   "id": "784",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken del av jordens atmosfære oppstår nordlyset?",
   "answer": "Den øvre polare atmosfæren",
   "options": [
@@ -10827,7 +10827,7 @@ export const verifiedQuestions = [
  {
   "id": "788",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken gave tok de vise menn med til Jesusbarnet i tillegg til gull og røkelse?",
   "answer": "Myrra",
   "options": [
@@ -10861,7 +10861,7 @@ export const verifiedQuestions = [
  {
   "id": "790",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva er de tre tradisjonelle navnene på de vise menn i julefortellingen, slik de brukes i vestlig kristendom?",
   "answer": "Kaspar, Melkior og Baltasar",
   "options": [
@@ -10878,7 +10878,7 @@ export const verifiedQuestions = [
  {
   "id": "791",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange vise menn oppgis uttrykkelig i Matteusevangeliets fortelling om Jesu fødsel?",
   "answer": "Antallet er ikke oppgitt",
   "options": [
@@ -10998,7 +10998,7 @@ export const verifiedQuestions = [
  {
   "id": "798",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hvem skrev teksten til Det lyser i stille grender?",
   "answer": "Jakob Sande",
   "options": [
@@ -11015,7 +11015,7 @@ export const verifiedQuestions = [
  {
   "id": "799",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken norsk artist ga ut Home for Christmas i 2010?",
   "answer": "Maria Mena",
   "options": [
@@ -11032,7 +11032,7 @@ export const verifiedQuestions = [
  {
   "id": "800",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken sanger ga ut julealbumet Glade jul i 1987?",
   "answer": "Sissel Kyrkjebø",
   "options": [
@@ -11083,7 +11083,7 @@ export const verifiedQuestions = [
  {
   "id": "803",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvor mange kantater består Bachs Juleoratorium av?",
   "answer": "Seks",
   "options": [
@@ -11185,7 +11185,7 @@ export const verifiedQuestions = [
  {
   "id": "809",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilken del av 1800-tallet ble pyntede juletrær vanlige i Norge?",
   "answer": "Andre halvdel",
   "options": [
@@ -11270,7 +11270,7 @@ export const verifiedQuestions = [
  {
   "id": "814",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er et annet navn på et julenek, altså en bunt med kornstrå?",
   "answer": "Kornbånd",
   "options": [
@@ -11287,7 +11287,7 @@ export const verifiedQuestions = [
  {
   "id": "815",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem malte Norsk juleskik fra 1846, der et julenek er plassert på stabburet?",
   "answer": "Adolph Tidemand",
   "options": [
@@ -11373,7 +11373,7 @@ export const verifiedQuestions = [
  {
   "id": "820",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilken matvare fra havet var tillatt under den katolske førjulsfasten i Norge?",
   "answer": "Fisk",
   "options": [
@@ -11441,7 +11441,7 @@ export const verifiedQuestions = [
  {
   "id": "824",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken type innhold dominerer moderne norske julehefter?",
   "answer": "Tegneserier",
   "options": [
@@ -11459,7 +11459,7 @@ export const verifiedQuestions = [
  {
   "id": "825",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken norsk tegneserie ble utviklet fra svenske 91:an Karlsson?",
   "answer": "Stomperud",
   "options": [
@@ -11477,7 +11477,7 @@ export const verifiedQuestions = [
  {
   "id": "826",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter den nynorske tegneserien som startet i 1938?",
   "answer": "Smørbukk",
   "options": [
@@ -11601,7 +11601,7 @@ export const verifiedQuestions = [
  {
   "id": "833",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter Norges største uregulerte innsjø?",
   "answer": "Femunden",
   "options": [
@@ -11618,7 +11618,7 @@ export const verifiedQuestions = [
  {
   "id": "834",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 1,
   "question": "I hvilket fylke ligger Røssvatnet?",
   "answer": "Nordland",
   "options": [
@@ -11635,7 +11635,7 @@ export const verifiedQuestions = [
  {
   "id": "835",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket fylke ligger Tyrifjorden?",
   "answer": "Buskerud",
   "options": [
@@ -11652,7 +11652,7 @@ export const verifiedQuestions = [
  {
   "id": "836",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket fylke ligger Snåsavatnet?",
   "answer": "Trøndelag",
   "options": [
@@ -11669,7 +11669,7 @@ export const verifiedQuestions = [
  {
   "id": "837",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket fylke ligger Randsfjorden?",
   "answer": "Innlandet",
   "options": [
@@ -11703,7 +11703,7 @@ export const verifiedQuestions = [
  {
   "id": "839",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilket fylke ligger Møsvatn?",
   "answer": "Telemark",
   "options": [
@@ -11771,7 +11771,7 @@ export const verifiedQuestions = [
  {
   "id": "843",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilket fylke ligger innsjøen Nisser?",
   "answer": "Telemark",
   "options": [
@@ -11822,7 +11822,7 @@ export const verifiedQuestions = [
  {
   "id": "846",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem skrev barnesangen Vi ere en Nation vi med?",
   "answer": "Henrik Wergeland",
   "options": [
@@ -11873,7 +11873,7 @@ export const verifiedQuestions = [
  {
   "id": "849",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket land var Norge i union med frem til 1814?",
   "answer": "Danmark",
   "options": [
@@ -11907,7 +11907,7 @@ export const verifiedQuestions = [
  {
   "id": "851",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken internasjonal organisasjon var Norge med på å grunnlegge i 1945?",
   "answer": "FN",
   "options": [
@@ -11924,7 +11924,7 @@ export const verifiedQuestions = [
  {
   "id": "852",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken konge innledet en omfattende kristning av nordmennene mot slutten av 900-tallet?",
   "answer": "Olav Tryggvason",
   "options": [
@@ -11941,7 +11941,7 @@ export const verifiedQuestions = [
  {
   "id": "853",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilket år fikk Norge sitt eget universitet?",
   "answer": "1811",
   "options": [
@@ -11958,7 +11958,7 @@ export const verifiedQuestions = [
  {
   "id": "854",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilket år ble bilrasjoneringen opphevet i Norge?",
   "answer": "1960",
   "options": [
@@ -12094,7 +12094,7 @@ export const verifiedQuestions = [
  {
   "id": "862",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva het Norges første sparebank?",
   "answer": "Christiania Sparebank",
   "options": [
@@ -12128,7 +12128,7 @@ export const verifiedQuestions = [
  {
   "id": "864",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvor bred økonomisk sone opprettet Norge i 1977?",
   "answer": "200 nautiske mil",
   "options": [
@@ -12145,7 +12145,7 @@ export const verifiedQuestions = [
  {
   "id": "865",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken indisk by ligger hovedsetet for Bollywood?",
   "answer": "Mumbai",
   "options": [
@@ -12162,7 +12162,7 @@ export const verifiedQuestions = [
  {
   "id": "866",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "I hvilken by ligger teatergaten Broadway?",
   "answer": "New York",
   "options": [
@@ -12179,7 +12179,7 @@ export const verifiedQuestions = [
  {
   "id": "867",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvem skapte musikkteateruniverset Kaptein Sabeltann?",
   "answer": "Terje Formoe",
   "options": [
@@ -12213,7 +12213,7 @@ export const verifiedQuestions = [
  {
   "id": "869",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken regissør sto bak filmen Elvis fra 2022?",
   "answer": "Baz Luhrmann",
   "options": [
@@ -12230,7 +12230,7 @@ export const verifiedQuestions = [
  {
   "id": "870",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Under hvilket duonavn var Ingrid Bjørnov og Benedicte Adrian kjent da de skapte musikalen Which Witch?",
   "answer": "Dollie de Luxe",
   "options": [
@@ -12247,7 +12247,7 @@ export const verifiedQuestions = [
  {
   "id": "871",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken operamusikal av Ingrid Bjørnov og Benedicte Adrian hadde urpremiere i London i 1992?",
   "answer": "Which Witch",
   "options": [
@@ -12264,7 +12264,7 @@ export const verifiedQuestions = [
  {
   "id": "872",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken musikal fra 1943 innledet samarbeidet mellom Richard Rodgers og Oscar Hammerstein II?",
   "answer": "Oklahoma!",
   "options": [
@@ -12383,7 +12383,7 @@ export const verifiedQuestions = [
  {
   "id": "879",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem vant fotball-VM for menn i 1966?",
   "answer": "England",
   "options": [
@@ -12621,7 +12621,7 @@ export const verifiedQuestions = [
  {
   "id": "893",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land har vunnet fire VM-titler i kvinnefotball?",
   "answer": "USA",
   "options": [
@@ -12638,7 +12638,7 @@ export const verifiedQuestions = [
  {
   "id": "894",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem vant fotball-VM for kvinner i 2023?",
   "answer": "Spania",
   "options": [
@@ -12774,7 +12774,7 @@ export const verifiedQuestions = [
  {
   "id": "902",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hvor mange knokler har et voksent menneske normalt?",
   "answer": "206",
   "options": [
@@ -12791,7 +12791,7 @@ export const verifiedQuestions = [
  {
   "id": "903",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor i menneskekroppen produseres røde og hvite blodceller?",
   "answer": "Beinmargen",
   "options": [
@@ -12808,7 +12808,7 @@ export const verifiedQuestions = [
  {
   "id": "904",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket mineral er skjelettet kroppens viktigste lager for?",
   "answer": "Kalsium",
   "options": [
@@ -12825,7 +12825,7 @@ export const verifiedQuestions = [
  {
   "id": "905",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles et skjelett som ligger utenpå kroppen hos et dyr?",
   "answer": "Eksoskjelett (ytre skjelett)",
   "options": [
@@ -12842,7 +12842,7 @@ export const verifiedQuestions = [
  {
   "id": "906",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det norske navnet på knokkelen som heter femur?",
   "answer": "Lårbeinet",
   "options": [
@@ -12893,7 +12893,7 @@ export const verifiedQuestions = [
  {
   "id": "909",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva er det norske navnet på ulna?",
   "answer": "Albuebeinet",
   "options": [
@@ -12995,7 +12995,7 @@ export const verifiedQuestions = [
  {
   "id": "915",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "På hvilken dato holder Norges statsminister tradisjonelt sin nyttårstale?",
   "answer": "Første nyttårsdag",
   "options": [
@@ -13012,7 +13012,7 @@ export const verifiedQuestions = [
  {
   "id": "916",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket astronomisk fenomen markerte lenge nyttår i gammel norsk kultur?",
   "answer": "Vintersolverv",
   "options": [
@@ -13117,7 +13117,7 @@ export const verifiedQuestions = [
  {
   "id": "922",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva ble skoleguttene som gikk utkledd fra dør til dør og sang på trettendedagen kalt?",
   "answer": "Stjernegutter",
   "options": [
@@ -13204,7 +13204,7 @@ export const verifiedQuestions = [
  {
   "id": "927",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva heter Afrikas høyeste fjell?",
   "answer": "Kilimanjaro",
   "options": [
@@ -13272,7 +13272,7 @@ export const verifiedQuestions = [
  {
   "id": "931",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land ligger Kapp Agulhas, Afrikas sørligste fastlandspunkt, i?",
   "answer": "Sør-Afrika",
   "options": [
@@ -13289,7 +13289,7 @@ export const verifiedQuestions = [
  {
   "id": "932",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken fjellkjede i Nordvest-Afrika skiller middelhavsområdet fra innlandet?",
   "answer": "Atlasfjellene",
   "options": [
@@ -13408,7 +13408,7 @@ export const verifiedQuestions = [
  {
   "id": "939",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken av de store klimasonene ligger mesteparten av Europa i?",
   "answer": "Temperert klima",
   "options": [
@@ -13425,7 +13425,7 @@ export const verifiedQuestions = [
  {
   "id": "940",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter havstrømmen som fører atlanterhavsvann videre langs norskekysten mot Polhavet?",
   "answer": "Den norske atlanterhavsstrømmen",
   "options": [
@@ -13459,7 +13459,7 @@ export const verifiedQuestions = [
  {
   "id": "942",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva kalles språket som ble snakket i Skandinavia i vikingtiden?",
   "answer": "Norrønt",
   "options": [
@@ -13476,7 +13476,7 @@ export const verifiedQuestions = [
  {
   "id": "943",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket tidsrom betegnes vanligvis som vikingtiden?",
   "answer": "Omtrent 800–1050",
   "options": [
@@ -13493,7 +13493,7 @@ export const verifiedQuestions = [
  {
   "id": "944",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva ble ufri arbeidskraft i vikingtidens samfunn kalt?",
   "answer": "Treller",
   "options": [
@@ -13527,7 +13527,7 @@ export const verifiedQuestions = [
  {
   "id": "946",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hva heter det største av de bevarte norske vikingskipene?",
   "answer": "Gokstadskipet",
   "options": [
@@ -13596,7 +13596,7 @@ export const verifiedQuestions = [
  {
   "id": "950",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva innebærer et bilateralt slektskapssystem i vikingtidens samfunn?",
   "answer": "Slekten regnes gjennom både mor og far",
   "options": [
@@ -13613,7 +13613,7 @@ export const verifiedQuestions = [
  {
   "id": "951",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva slags epidemi var svartedauden?",
   "answer": "En pestpandemi",
   "options": [
@@ -13647,7 +13647,7 @@ export const verifiedQuestions = [
  {
   "id": "953",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva heter svartedauden på engelsk?",
   "answer": "Black Death",
   "options": [
@@ -13681,7 +13681,7 @@ export const verifiedQuestions = [
  {
   "id": "955",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken festning falt 14. juli 1789 under den franske revolusjonen?",
   "answer": "Bastillen",
   "options": [
@@ -13698,7 +13698,7 @@ export const verifiedQuestions = [
  {
   "id": "956",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva erstattet det franske monarkiet i 1792?",
   "answer": "En republikk",
   "options": [
@@ -13715,7 +13715,7 @@ export const verifiedQuestions = [
  {
   "id": "957",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken fransk konge ble avsatt under revolusjonen?",
   "answer": "Ludvig XVI",
   "options": [
@@ -13766,7 +13766,7 @@ export const verifiedQuestions = [
  {
   "id": "960",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilket land erklærte Frankrike krig mot i april 1792?",
   "answer": "Østerrike",
   "options": [
@@ -13800,7 +13800,7 @@ export const verifiedQuestions = [
  {
   "id": "962",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken filmskaper er særlig kjent for sin landstrykerfigur med bart og stokk?",
   "answer": "Charlie Chaplin",
   "options": [
@@ -13817,7 +13817,7 @@ export const verifiedQuestions = [
  {
   "id": "963",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilken komiker regisserte filmen Diktatoren fra 1940?",
   "answer": "Charlie Chaplin",
   "options": [
@@ -13834,7 +13834,7 @@ export const verifiedQuestions = [
  {
   "id": "964",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken by vokste Charlie Chaplin opp?",
   "answer": "London",
   "options": [
@@ -13851,7 +13851,7 @@ export const verifiedQuestions = [
  {
   "id": "965",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken Chaplin-film fra 1925 heter The Gold Rush på engelsk?",
   "answer": "Gullfeber",
   "options": [
@@ -13868,7 +13868,7 @@ export const verifiedQuestions = [
  {
   "id": "966",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter sangen fra Chaplins Modern Times som senere ble en kjent standard?",
   "answer": "Smile",
   "options": [
@@ -13885,7 +13885,7 @@ export const verifiedQuestions = [
  {
   "id": "967",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter filmselskapet Chaplin var med på å grunnlegge i 1919?",
   "answer": "United Artists",
   "options": [
@@ -13987,7 +13987,7 @@ export const verifiedQuestions = [
  {
   "id": "973",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva heter Disney-filmen fra 1961 om en stor gruppe dalmatinere på norsk?",
   "answer": "Sjarmør i pels",
   "options": [
@@ -14021,7 +14021,7 @@ export const verifiedQuestions = [
  {
   "id": "975",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken kortfilm fra 1928 ble Walt Disneys gjennombrudd med synkronisert lyd og bilde?",
   "answer": "Steamboat Willie",
   "options": [
@@ -14072,7 +14072,7 @@ export const verifiedQuestions = [
  {
   "id": "978",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva heter Disney-filmen fra 1964 med Julie Andrews i rollen som en magisk barnepike?",
   "answer": "Mary Poppins",
   "options": [
@@ -14124,7 +14124,7 @@ export const verifiedQuestions = [
  {
   "id": "981",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles det når begge serveforsøkene i tennis mislykkes?",
   "answer": "Dobbeltfeil",
   "options": [
@@ -14141,7 +14141,7 @@ export const verifiedQuestions = [
  {
   "id": "982",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mange ganger kan tennisballen sprette på din side av banen før du må returnere den?",
   "answer": "Én gang",
   "options": [
@@ -14158,7 +14158,7 @@ export const verifiedQuestions = [
  {
   "id": "983",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva kalles en tenniskamp med to spillere på hvert lag?",
   "answer": "Double",
   "options": [
@@ -14175,7 +14175,7 @@ export const verifiedQuestions = [
  {
   "id": "984",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles null poeng i tennis?",
   "answer": "Love",
   "options": [
@@ -14192,7 +14192,7 @@ export const verifiedQuestions = [
  {
   "id": "985",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles stillingen 40–40 i et tennisgame?",
   "answer": "Deuce",
   "options": [
@@ -14260,7 +14260,7 @@ export const verifiedQuestions = [
  {
   "id": "989",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva slags ball brukes tradisjonelt i badminton?",
   "answer": "Fjærball",
   "options": [
@@ -14294,7 +14294,7 @@ export const verifiedQuestions = [
  {
   "id": "991",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvor mange sett må man normalt vinne for å vinne en badmintonkamp?",
   "answer": "To",
   "options": [
@@ -14397,7 +14397,7 @@ export const verifiedQuestions = [
  {
   "id": "997",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange spillere har hvert lag på banen i vanlig innendørs volleyball?",
   "answer": "Seks",
   "options": [
@@ -14414,7 +14414,7 @@ export const verifiedQuestions = [
  {
   "id": "998",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange sett må et lag vinne for å vinne en vanlig volleyballkamp?",
   "answer": "Tre",
   "options": [
@@ -14431,7 +14431,7 @@ export const verifiedQuestions = [
  {
   "id": "999",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange poeng spilles de fire første settene i innendørs volleyball normalt til?",
   "answer": "25",
   "options": [
@@ -14448,7 +14448,7 @@ export const verifiedQuestions = [
  {
   "id": "1000",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange poengs ledelse må et volleyballag minst ha for å vinne et sett?",
   "answer": "To",
   "options": [
@@ -14550,7 +14550,7 @@ export const verifiedQuestions = [
  {
   "id": "1006",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken gass frigir grønne planter ved fotosyntese?",
   "answer": "Oksygen",
   "options": [
@@ -14567,7 +14567,7 @@ export const verifiedQuestions = [
  {
   "id": "1007",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken gass tar planter opp fra atmosfæren til fotosyntesen?",
   "answer": "Karbondioksid",
   "options": [
@@ -14601,7 +14601,7 @@ export const verifiedQuestions = [
  {
   "id": "1009",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter det viktigste grønne fargestoffet i fotosyntesen?",
   "answer": "Klorofyll",
   "options": [
@@ -14618,7 +14618,7 @@ export const verifiedQuestions = [
  {
   "id": "1010",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter organellene der fotosyntesen foregår i planteceller?",
   "answer": "Kloroplaster",
   "options": [
@@ -14669,7 +14669,7 @@ export const verifiedQuestions = [
  {
   "id": "1013",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mange kamre har menneskehjertet?",
   "answer": "Fire",
   "options": [
@@ -14703,7 +14703,7 @@ export const verifiedQuestions = [
  {
   "id": "1015",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilket organ mottar blod fra hjertets høyre hovedkammer for gassutveksling?",
   "answer": "Lungene",
   "options": [
@@ -14720,7 +14720,7 @@ export const verifiedQuestions = [
  {
   "id": "1016",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter hovedpulsåren som fører blod ut fra venstre hjertekammer?",
   "answer": "Aorta",
   "options": [
@@ -14771,7 +14771,7 @@ export const verifiedQuestions = [
  {
   "id": "1019",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter hjertets sammentrekningsfase?",
   "answer": "Systole",
   "options": [
@@ -14788,7 +14788,7 @@ export const verifiedQuestions = [
  {
   "id": "1020",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter hjertets fyllings- og hvilefase?",
   "answer": "Diastole",
   "options": [
@@ -14805,7 +14805,7 @@ export const verifiedQuestions = [
  {
   "id": "1021",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter hinnen eller posen rundt hjertet?",
   "answer": "Perikard",
   "options": [
@@ -14907,7 +14907,7 @@ export const verifiedQuestions = [
  {
   "id": "1027",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke to typer tradisjonelle flate brød preget norsk julebakst før midten av 1800-tallet?",
   "answer": "Lefse og flatbrød",
   "options": [
@@ -14924,7 +14924,7 @@ export const verifiedQuestions = [
  {
   "id": "1028",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva betyr det norrøne ordet strið i sammenhengen julestri?",
   "answer": "Innsats eller strev",
   "options": [
@@ -14941,7 +14941,7 @@ export const verifiedQuestions = [
  {
   "id": "1029",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket symbol ble i eldre norsk folketro tegnet over dørene før julenatten?",
   "answer": "Et kors",
   "options": [
@@ -14958,7 +14958,7 @@ export const verifiedQuestions = [
  {
   "id": "1030",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva var det vanlig å sove på i stuen julenatten i eldre norsk tradisjon?",
   "answer": "Halm",
   "options": [
@@ -15009,7 +15009,7 @@ export const verifiedQuestions = [
  {
   "id": "1033",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket hav ligger vest for Sør-Amerika?",
   "answer": "Stillehavet",
   "options": [
@@ -15043,7 +15043,7 @@ export const verifiedQuestions = [
  {
   "id": "1035",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva heter den lange fjellkjeden langs Sør-Amerikas vestside?",
   "answer": "Andesfjellene",
   "options": [
@@ -15094,7 +15094,7 @@ export const verifiedQuestions = [
  {
   "id": "1038",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter Sør-Amerikas høyeste fjell?",
   "answer": "Aconcagua",
   "options": [
@@ -15145,7 +15145,7 @@ export const verifiedQuestions = [
  {
   "id": "1041",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter øygruppen ved Sør-Amerikas sørspiss?",
   "answer": "Ildlandet",
   "options": [
@@ -15162,7 +15162,7 @@ export const verifiedQuestions = [
  {
   "id": "1042",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 1,
   "question": "Hva heter landskapsregionen sør i Argentina og Chile, kjent for store platåområder øst for Andesfjellene?",
   "answer": "Patagonia",
   "options": [
@@ -15196,7 +15196,7 @@ export const verifiedQuestions = [
  {
   "id": "1044",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken svensk by ble det forhandlet om unionsoppløsningen i 1905?",
   "answer": "Karlstad",
   "options": [
@@ -15213,7 +15213,7 @@ export const verifiedQuestions = [
  {
   "id": "1045",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken konge satt på den svenske og norske tronen før unionsoppløsningen?",
   "answer": "Oscar II",
   "options": [
@@ -15366,7 +15366,7 @@ export const verifiedQuestions = [
  {
   "id": "1054",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem var fast trommeslager i The Beatles da gruppen slo gjennom på 1960-tallet?",
   "answer": "Ringo Starr",
   "options": [
@@ -15400,7 +15400,7 @@ export const verifiedQuestions = [
  {
   "id": "1056",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva het debutsingelen til The Beatles fra 1962?",
   "answer": "Love Me Do",
   "options": [
@@ -15434,7 +15434,7 @@ export const verifiedQuestions = [
  {
   "id": "1058",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket Beatles-album fra 1969 er oppkalt etter en gate i London?",
   "answer": "Abbey Road",
   "options": [
@@ -15451,7 +15451,7 @@ export const verifiedQuestions = [
  {
   "id": "1059",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva ble den voldsomme populariteten til The Beatles kalt?",
   "answer": "Beatlemania",
   "options": [
@@ -15553,7 +15553,7 @@ export const verifiedQuestions = [
  {
   "id": "1065",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvor mange etapper bestod herrestafetten av da den ble innført i ski-VM i 1933?",
   "answer": "Fire",
   "options": [
@@ -15587,7 +15587,7 @@ export const verifiedQuestions = [
  {
   "id": "1067",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken langrennsløper ble den siste verdensmesteren på treski i 1974?",
   "answer": "Magne Myrmo",
   "options": [
@@ -15604,7 +15604,7 @@ export const verifiedQuestions = [
  {
   "id": "1068",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket treslag ble særlig brukt til langrennsski i Finland før andre verdenskrig?",
   "answer": "Bjørk",
   "options": [
@@ -15638,7 +15638,7 @@ export const verifiedQuestions = [
  {
   "id": "1070",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken alpin teknikkøvelse har større avstand mellom portene enn vanlig slalåm?",
   "answer": "Storslalåm",
   "options": [
@@ -15655,7 +15655,7 @@ export const verifiedQuestions = [
  {
   "id": "1071",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange konkurranseomganger kjøres normalt i alpine teknikkøvelser?",
   "answer": "To",
   "options": [
@@ -15740,7 +15740,7 @@ export const verifiedQuestions = [
  {
   "id": "1076",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter muskelskilleveggen mellom brysthulen og bukhulen?",
   "answer": "Mellomgulvet",
   "options": [
@@ -15757,7 +15757,7 @@ export const verifiedQuestions = [
  {
   "id": "1077",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles de små luftblærene i lungene?",
   "answer": "Alveoler",
   "options": [
@@ -15912,7 +15912,7 @@ export const verifiedQuestions = [
  {
   "id": "1086",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva slags julegaver fikk barn oftest da julegaver ble vanlige på 1800-tallet?",
   "answer": "Nye klær",
   "options": [
@@ -15963,7 +15963,7 @@ export const verifiedQuestions = [
  {
   "id": "1089",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem badet tradisjonelt først i husholdningen ved det gamle norske julebadet?",
   "answer": "Far i huset",
   "options": [
@@ -15980,7 +15980,7 @@ export const verifiedQuestions = [
  {
   "id": "1090",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken mørk øltype preget det norske juleølmarkedet på 1900-tallet?",
   "answer": "Bokkøl",
   "options": [
@@ -16065,7 +16065,7 @@ export const verifiedQuestions = [
  {
   "id": "1095",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva startet man med å rengjøre når man skulle vaske rundt før jul i eldre tid?",
   "answer": "Taket",
   "options": [
@@ -16151,7 +16151,7 @@ export const verifiedQuestions = [
  {
   "id": "1100",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket omtrentlig tidsrom, angitt i årstall, regnes som den europeiske middelalderen?",
   "answer": "500–1500",
   "options": [
@@ -16168,7 +16168,7 @@ export const verifiedQuestions = [
  {
   "id": "1101",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken eldre periode hentet renessansehumanistene særlig inspirasjon fra?",
   "answer": "Antikken",
   "options": [
@@ -16270,7 +16270,7 @@ export const verifiedQuestions = [
  {
   "id": "1107",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva kalles et brev der familien forteller om året som gikk, og som sendes sammen med julehilsenen?",
   "answer": "Julebrev",
   "options": [
@@ -16304,7 +16304,7 @@ export const verifiedQuestions = [
  {
   "id": "1109",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken FN-organisasjon har samlet inn penger gjennom salg av julekort?",
   "answer": "UNICEF",
   "options": [
@@ -16338,7 +16338,7 @@ export const verifiedQuestions = [
  {
   "id": "1111",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Omtrent når var det blitt vanlig å sende julekort også i Norge?",
   "answer": "Rundt 1900",
   "options": [
@@ -16406,7 +16406,7 @@ export const verifiedQuestions = [
  {
   "id": "1115",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken juleplante er kjent for sine stikkende, torneformede blader?",
   "answer": "Kristtorn",
   "options": [
@@ -16476,7 +16476,7 @@ export const verifiedQuestions = [
  {
   "id": "1119",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken svensk naturforsker beskrev arten kristtorn vitenskapelig?",
   "answer": "Carl von Linné",
   "options": [
@@ -16493,7 +16493,7 @@ export const verifiedQuestions = [
  {
   "id": "1120",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken fjellkjede brukes ofte som grense mellom Europa og Asia?",
   "answer": "Uralfjellene",
   "options": [
@@ -16561,7 +16561,7 @@ export const verifiedQuestions = [
  {
   "id": "1124",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken hovedretning renner Ganges fra Himalaya ned mot slettelandet?",
   "answer": "Sørover",
   "options": [
@@ -16578,7 +16578,7 @@ export const verifiedQuestions = [
  {
   "id": "1125",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilken region ligger Kapp Tsjeljuskin, Asias nordligste fastlandspunkt?",
   "answer": "Sibir",
   "options": [
@@ -16663,7 +16663,7 @@ export const verifiedQuestions = [
  {
   "id": "1130",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken verdensdel ligger det store høylandet Guyana?",
   "answer": "Sør-Amerika",
   "options": [
@@ -16680,7 +16680,7 @@ export const verifiedQuestions = [
  {
   "id": "1131",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket hav mottar hovedsakelig vannet fra elvene øst for Andesfjellene?",
   "answer": "Atlanterhavet",
   "options": [
@@ -16697,7 +16697,7 @@ export const verifiedQuestions = [
  {
   "id": "1132",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter elvemunningen som dannes der Paraná og Uruguay møtes?",
   "answer": "Río de la Plata",
   "options": [
@@ -16732,7 +16732,7 @@ export const verifiedQuestions = [
  {
   "id": "1134",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken norsk kunstner malte Madonna i 1890-årene?",
   "answer": "Edvard Munch",
   "options": [
@@ -16749,7 +16749,7 @@ export const verifiedQuestions = [
  {
   "id": "1135",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvem står bak maleriet Kyss fra 1897?",
   "answer": "Edvard Munch",
   "options": [
@@ -16800,7 +16800,7 @@ export const verifiedQuestions = [
  {
   "id": "1138",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem skrev det dramatiske diktet Brand?",
   "answer": "Henrik Ibsen",
   "options": [
@@ -16817,7 +16817,7 @@ export const verifiedQuestions = [
  {
   "id": "1139",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket Ibsen-stykke er doktor Stockmann en sentral rollefigur?",
   "answer": "En folkefiende",
   "options": [
@@ -16834,7 +16834,7 @@ export const verifiedQuestions = [
  {
   "id": "1140",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Med hvilket skuespill fikk Ibsen sitt store internasjonale gjennombrudd i 1879?",
   "answer": "Et dukkehjem",
   "options": [
@@ -16885,7 +16885,7 @@ export const verifiedQuestions = [
  {
   "id": "1143",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva het skipet Amundsen brukte gjennom Nordvestpassasjen?",
   "answer": "Gjøa",
   "options": [
@@ -16902,7 +16902,7 @@ export const verifiedQuestions = [
  {
   "id": "1144",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva het luftskipet som Amundsen var med på å føre over Nordpolen i 1926?",
   "answer": "Norge",
   "options": [
@@ -16936,7 +16936,7 @@ export const verifiedQuestions = [
  {
   "id": "1146",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket fylke ble Roald Amundsen født i 1872?",
   "answer": "Østfold",
   "options": [
@@ -16953,7 +16953,7 @@ export const verifiedQuestions = [
  {
   "id": "1147",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilken norsk polarfarer ble tildelt Nobels fredspris i 1922?",
   "answer": "Fridtjof Nansen",
   "options": [
@@ -17021,7 +17021,7 @@ export const verifiedQuestions = [
  {
   "id": "1151",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "På hvilket museum i Paris henger Mona Lisa?",
   "answer": "Louvre",
   "options": [
@@ -17055,7 +17055,7 @@ export const verifiedQuestions = [
  {
   "id": "1153",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "I hvilket nåværende land ble Leonardo da Vinci født?",
   "answer": "Italia",
   "options": [
@@ -17157,7 +17157,7 @@ export const verifiedQuestions = [
  {
   "id": "1159",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva het Marie Curies ektemann og forskningspartner?",
   "answer": "Pierre Curie",
   "options": [
@@ -17174,7 +17174,7 @@ export const verifiedQuestions = [
  {
   "id": "1160",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem spilte James Bond i filmene fra Casino Royale (2006) til No Time to Die (2021)?",
   "answer": "Daniel Craig",
   "options": [
@@ -17191,7 +17191,7 @@ export const verifiedQuestions = [
  {
   "id": "1161",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken skuespiller spilte James Bond i de fem første filmene i den offisielle serien?",
   "answer": "Sean Connery",
   "options": [
@@ -17208,7 +17208,7 @@ export const verifiedQuestions = [
  {
   "id": "1162",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken norsk popgruppe fremførte James Bond-låten The Living Daylights?",
   "answer": "a-ha",
   "options": [
@@ -17225,7 +17225,7 @@ export const verifiedQuestions = [
  {
   "id": "1163",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem spilte James Bond i Goldeneye fra 1995?",
   "answer": "Pierce Brosnan",
   "options": [
@@ -17242,7 +17242,7 @@ export const verifiedQuestions = [
  {
   "id": "1164",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem sang tittellåten til Bond-filmen No Time to Die?",
   "answer": "Billie Eilish",
   "options": [
@@ -17259,7 +17259,7 @@ export const verifiedQuestions = [
  {
   "id": "1165",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken britisk artist fremførte tittellåten til James Bond-filmen Goldfinger fra 1964?",
   "answer": "Shirley Bassey",
   "options": [
@@ -17276,7 +17276,7 @@ export const verifiedQuestions = [
  {
   "id": "1166",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken Bond-skuespiller spilte hovedrollen i On Her Majesty's Secret Service (1969)?",
   "answer": "George Lazenby",
   "options": [
@@ -17310,7 +17310,7 @@ export const verifiedQuestions = [
  {
   "id": "1168",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hvilken filmserie har titler som Grindelwalds forbrytelser og Humlesnurrs hemmeligheter?",
   "answer": "Fabeldyr",
   "options": [
@@ -17412,7 +17412,7 @@ export const verifiedQuestions = [
  {
   "id": "1174",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken popgruppe ga ut Super Trouper?",
   "answer": "ABBA",
   "options": [
@@ -17429,7 +17429,7 @@ export const verifiedQuestions = [
  {
   "id": "1175",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter ABBAs comebackalbum fra 2021?",
   "answer": "Voyage",
   "options": [
@@ -17463,7 +17463,7 @@ export const verifiedQuestions = [
  {
   "id": "1177",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken ABBA-sang fra 1978 har en tittel om å ta en sjanse?",
   "answer": "Take A Chance On Me",
   "options": [
@@ -17497,7 +17497,7 @@ export const verifiedQuestions = [
  {
   "id": "1179",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem hadde sitt store internasjonale gjennombrudd med Heartbreak Hotel?",
   "answer": "Elvis Presley",
   "options": [
@@ -17531,7 +17531,7 @@ export const verifiedQuestions = [
  {
   "id": "1181",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem spilte inn Love Me Tender på 1950-tallet?",
   "answer": "Elvis Presley",
   "options": [
@@ -17548,7 +17548,7 @@ export const verifiedQuestions = [
  {
   "id": "1182",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken amerikansk delstat ble Elvis Presley født?",
   "answer": "Mississippi",
   "options": [
@@ -17582,7 +17582,7 @@ export const verifiedQuestions = [
  {
   "id": "1184",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket tiår ble Elvis' Christmas Album utgitt?",
   "answer": "1950-årene",
   "options": [
@@ -17616,7 +17616,7 @@ export const verifiedQuestions = [
  {
   "id": "1186",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mange spillere har hvert ishockeylag normalt på isen om gangen?",
   "answer": "Seks",
   "options": [
@@ -17803,7 +17803,7 @@ export const verifiedQuestions = [
  {
   "id": "1197",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket materiale er den moderne bordtennisballen vanligvis laget av?",
   "answer": "Plast",
   "options": [
@@ -17923,7 +17923,7 @@ export const verifiedQuestions = [
  {
   "id": "1204",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva kalles det i golf når ballen går i hullet på første slag?",
   "answer": "Hole-in-one",
   "options": [
@@ -17940,7 +17940,7 @@ export const verifiedQuestions = [
  {
   "id": "1205",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land forbindes tradisjonelt med golfens utvikling og organisering?",
   "answer": "Skottland",
   "options": [
@@ -17957,7 +17957,7 @@ export const verifiedQuestions = [
  {
   "id": "1206",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles ett slag under par på et golfhull?",
   "answer": "Birdie",
   "options": [
@@ -17974,7 +17974,7 @@ export const verifiedQuestions = [
  {
   "id": "1207",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles to slag under par på et golfhull?",
   "answer": "Eagle",
   "options": [
@@ -17991,7 +17991,7 @@ export const verifiedQuestions = [
  {
   "id": "1208",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles ett slag over par på et golfhull?",
   "answer": "Bogey",
   "options": [
@@ -18094,7 +18094,7 @@ export const verifiedQuestions = [
  {
   "id": "1214",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor foregår det meste av næringsopptaket fra maten?",
   "answer": "Tynntarmen",
   "options": [
@@ -18111,7 +18111,7 @@ export const verifiedQuestions = [
  {
   "id": "1215",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter den første delen av tynntarmen?",
   "answer": "Tolvfingertarmen",
   "options": [
@@ -18128,7 +18128,7 @@ export const verifiedQuestions = [
  {
   "id": "1216",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange hoveddeler deles tynntarmen inn i?",
   "answer": "Tre",
   "options": [
@@ -18247,7 +18247,7 @@ export const verifiedQuestions = [
  {
   "id": "1223",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er det latinske navnet på én lunge?",
   "answer": "Pulmo",
   "options": [
@@ -18384,7 +18384,7 @@ export const verifiedQuestions = [
  {
   "id": "1231",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva kalles de stekte kakene av finmalt svinekjøtt og spekk som tradisjonelt serveres som tilbehør til norsk juleribbe?",
   "answer": "Medisterkaker",
   "options": [
@@ -18401,7 +18401,7 @@ export const verifiedQuestions = [
  {
   "id": "1232",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken norsk julemiddag fikk vid utbredelse senere enn pinnekjøtt og lutefisk, blant annet fordi den krever en stekeovn?",
   "answer": "Ribbe",
   "options": [
@@ -18418,7 +18418,7 @@ export const verifiedQuestions = [
  {
   "id": "1233",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvordan beskrives svinekjøttet til tradisjonell norsk juleribbe før det krydres og stekes, med tanke på om det er konservert?",
   "answer": "Ferskt",
   "options": [
@@ -18555,7 +18555,7 @@ export const verifiedQuestions = [
  {
   "id": "1241",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken type bartre har blitt et stadig vanligere alternativ til vanlig gran som norsk juletre?",
   "answer": "Edelgran",
   "options": [
@@ -18572,7 +18572,7 @@ export const verifiedQuestions = [
  {
   "id": "1242",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken plantefamilie tilhører norske dyrkede juletrær?",
   "answer": "Furufamilien",
   "options": [
@@ -18625,7 +18625,7 @@ export const verifiedQuestions = [
  {
   "id": "1245",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket hav ligger øst for Nord-Amerika?",
   "answer": "Atlanterhavet",
   "options": [
@@ -18659,7 +18659,7 @@ export const verifiedQuestions = [
  {
   "id": "1247",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "På hvilken verdensdel ligger Mexico?",
   "answer": "Nord-Amerika",
   "options": [
@@ -18693,7 +18693,7 @@ export const verifiedQuestions = [
  {
   "id": "1249",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket kongerike er Grønland en del av?",
   "answer": "Kongeriket Danmark",
   "options": [
@@ -18710,7 +18710,7 @@ export const verifiedQuestions = [
  {
   "id": "1250",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket sund skiller Nord-Amerika og Asia?",
   "answer": "Beringstredet",
   "options": [
@@ -18727,7 +18727,7 @@ export const verifiedQuestions = [
  {
   "id": "1251",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter fjellområdet i det østlige USA?",
   "answer": "Appalachene",
   "options": [
@@ -18812,7 +18812,7 @@ export const verifiedQuestions = [
  {
   "id": "1256",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken øystat i Oseania har Suva som hovedstad?",
   "answer": "Fiji",
   "options": [
@@ -18829,7 +18829,7 @@ export const verifiedQuestions = [
  {
   "id": "1257",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "I hvilket land er maoriene urbefolkning?",
   "answer": "New Zealand",
   "options": [
@@ -18846,7 +18846,7 @@ export const verifiedQuestions = [
  {
   "id": "1258",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken øyregion i Oseania omfatter Samoa og Tonga?",
   "answer": "Polynesia",
   "options": [
@@ -18914,7 +18914,7 @@ export const verifiedQuestions = [
  {
   "id": "1262",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket hav omgir Antarktis?",
   "answer": "Sørishavet",
   "options": [
@@ -18931,7 +18931,7 @@ export const verifiedQuestions = [
  {
   "id": "1263",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "I hvilken form kommer nesten all nedbør i Antarktis?",
   "answer": "Snø",
   "options": [
@@ -19016,7 +19016,7 @@ export const verifiedQuestions = [
  {
   "id": "1268",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva het sivbåten som Thor Heyerdahl krysset Atlanterhavet med i 1970?",
   "answer": "Ra II",
   "options": [
@@ -19050,7 +19050,7 @@ export const verifiedQuestions = [
  {
   "id": "1270",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem skrev skuespillet Hamlet?",
   "answer": "William Shakespeare",
   "options": [
@@ -19067,7 +19067,7 @@ export const verifiedQuestions = [
  {
   "id": "1271",
   "category": 2,
-  "difficulty": 0,
+  "difficulty": 1,
   "question": "Hvilket Shakespeare-skuespill handler om en skotsk hærfører som, oppmuntret av sin kone, tilraner seg kongemakten?",
   "answer": "Macbeth",
   "options": [
@@ -19101,7 +19101,7 @@ export const verifiedQuestions = [
  {
   "id": "1273",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilket år ble den første samlede folioutgaven av Shakespeares skuespill utgitt?",
   "answer": "1623",
   "options": [
@@ -19203,7 +19203,7 @@ export const verifiedQuestions = [
  {
   "id": "1279",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilke norske folkeminnesamlere samlet eventyret De tre bukkene Bruse?",
   "answer": "Asbjørnsen og Moe",
   "options": [
@@ -19220,7 +19220,7 @@ export const verifiedQuestions = [
  {
   "id": "1280",
   "category": 2,
-  "difficulty": 0,
+  "difficulty": 1,
   "question": "Hva var fornavnet til folkeminnesamleren Moe?",
   "answer": "Jørgen",
   "options": [
@@ -19288,7 +19288,7 @@ export const verifiedQuestions = [
  {
   "id": "1284",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket instrument spiller Magne Furuholmen først og fremst i a-ha?",
   "answer": "Keyboard",
   "options": [
@@ -19356,7 +19356,7 @@ export const verifiedQuestions = [
  {
   "id": "1288",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva heter gitaristen i Queen?",
   "answer": "Brian May",
   "options": [
@@ -19390,7 +19390,7 @@ export const verifiedQuestions = [
  {
   "id": "1290",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken by ble Queen dannet?",
   "answer": "London",
   "options": [
@@ -19424,7 +19424,7 @@ export const verifiedQuestions = [
  {
   "id": "1292",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken artist ga ut albumet Bad?",
   "answer": "Michael Jackson",
   "options": [
@@ -19441,7 +19441,7 @@ export const verifiedQuestions = [
  {
   "id": "1293",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken dans er spesielt kjent som Michael Jacksons signaturdans?",
   "answer": "Moonwalk",
   "options": [
@@ -19458,7 +19458,7 @@ export const verifiedQuestions = [
  {
   "id": "1294",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem sang duett med Michael Jackson på Scream?",
   "answer": "Janet Jackson",
   "options": [
@@ -19509,7 +19509,7 @@ export const verifiedQuestions = [
  {
   "id": "1297",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilket instrument spilte Elton John i bandet Bluesology?",
   "answer": "Piano",
   "options": [
@@ -19543,7 +19543,7 @@ export const verifiedQuestions = [
  {
   "id": "1299",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter Elton Johns mangeårige tekstforfatter som han møtte i 1967?",
   "answer": "Bernie Taupin",
   "options": [
@@ -19594,7 +19594,7 @@ export const verifiedQuestions = [
  {
   "id": "1302",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva het radioprogrammet på NRK som populariserte Flåklypa-universet før spillefilmen?",
   "answer": "Flåklypa Radio",
   "options": [
@@ -19645,7 +19645,7 @@ export const verifiedQuestions = [
  {
   "id": "1305",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles det runde målområdet i curling?",
   "answer": "Huset",
   "options": [
@@ -19662,7 +19662,7 @@ export const verifiedQuestions = [
  {
   "id": "1306",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange spillere har et vanlig curlinglag på isen, utenom mixed double?",
   "answer": "Fire",
   "options": [
@@ -19679,7 +19679,7 @@ export const verifiedQuestions = [
  {
   "id": "1307",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilket lag får poeng når en curlingomgang avsluttes?",
   "answer": "Laget med steinen nærmest midten",
   "options": [
@@ -19696,7 +19696,7 @@ export const verifiedQuestions = [
  {
   "id": "1308",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken bergart er curlingsteiner laget av?",
   "answer": "Granitt",
   "options": [
@@ -19747,7 +19747,7 @@ export const verifiedQuestions = [
  {
   "id": "1311",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva kalles curlingsteiner som ligger foran målområdet og beskytter andre steiner?",
   "answer": "Guard-steiner",
   "options": [
@@ -19816,7 +19816,7 @@ export const verifiedQuestions = [
  {
   "id": "1315",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "I hvilken idrett brukes konkurranseapparatet bøylehest?",
   "answer": "Turn",
   "options": [
@@ -19850,7 +19850,7 @@ export const verifiedQuestions = [
  {
   "id": "1317",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "I hvilken idrett konkurrerer kvinner på bom?",
   "answer": "Turn",
   "options": [
@@ -19867,7 +19867,7 @@ export const verifiedQuestions = [
  {
   "id": "1318",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket apparat har to parallelle stenger i samme høyde i herreturn?",
   "answer": "Skranke",
   "options": [
@@ -19884,7 +19884,7 @@ export const verifiedQuestions = [
  {
   "id": "1319",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles turnkonkurransen der resultatene fra alle apparatene legges sammen?",
   "answer": "Mangekamp",
   "options": [
@@ -19918,7 +19918,7 @@ export const verifiedQuestions = [
  {
   "id": "1321",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kjennetegner høyden på de to stengene i konkurranseapparatet dameskranke i turn?",
   "answer": "Stengene har ulik høyde",
   "options": [
@@ -20020,7 +20020,7 @@ export const verifiedQuestions = [
  {
   "id": "1327",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er hovedoppgaven til en styrmann i en robåt?",
   "answer": "Å styre båten",
   "options": [
@@ -20037,7 +20037,7 @@ export const verifiedQuestions = [
  {
   "id": "1328",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken idrett konkurreres det i med scullerbåter på vann?",
   "answer": "Roing",
   "options": [
@@ -20140,7 +20140,7 @@ export const verifiedQuestions = [
  {
   "id": "1334",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket materiale gir øremuslingen sin bøyelige form?",
   "answer": "Brusk",
   "options": [
@@ -20174,7 +20174,7 @@ export const verifiedQuestions = [
  {
   "id": "1336",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange små øreknokler finnes i hvert mellomøre?",
   "answer": "Tre",
   "options": [
@@ -20191,7 +20191,7 @@ export const verifiedQuestions = [
  {
   "id": "1337",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter de tre øreknoklene på norsk?",
   "answer": "Hammeren, ambolten og stigbøylen",
   "options": [
@@ -20208,7 +20208,7 @@ export const verifiedQuestions = [
  {
   "id": "1338",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kan åpne øretrompeten og bidra til å utjevne trykk i mellomøret?",
   "answer": "Svelging",
   "options": [
@@ -20242,7 +20242,7 @@ export const verifiedQuestions = [
  {
   "id": "1340",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket sanseorgan hjelper oss med å registrere hodets stilling og bevegelser?",
   "answer": "Likevektsorganet i øret",
   "options": [
@@ -20362,7 +20362,7 @@ export const verifiedQuestions = [
  {
   "id": "1347",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mange atomer består ett vannmolekyl av?",
   "answer": "Tre",
   "options": [
@@ -20413,7 +20413,7 @@ export const verifiedQuestions = [
  {
   "id": "1350",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er det latinske ordet for vann?",
   "answer": "Aqua",
   "options": [
@@ -20464,7 +20464,7 @@ export const verifiedQuestions = [
  {
   "id": "1353",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken fugleorden tilhører undulaten?",
   "answer": "Papegøyefugler",
   "options": [
@@ -20549,7 +20549,7 @@ export const verifiedQuestions = [
  {
   "id": "1358",
   "category": 0,
-  "difficulty": 0,
+  "difficulty": 1,
   "question": "Hva kalles andre juledag i Storbritannia?",
   "answer": "Boxing Day",
   "options": [
@@ -20652,7 +20652,7 @@ export const verifiedQuestions = [
  {
   "id": "1364",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilket år ble A Christmas Carol av Charles Dickens utgitt?",
   "answer": "1843",
   "options": [
@@ -20720,7 +20720,7 @@ export const verifiedQuestions = [
  {
   "id": "1368",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter Finland på finsk?",
   "answer": "Suomi",
   "options": [
@@ -20737,7 +20737,7 @@ export const verifiedQuestions = [
  {
   "id": "1369",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter Finlands høyeste punkt?",
   "answer": "Haldefjäll",
   "options": [
@@ -20789,7 +20789,7 @@ export const verifiedQuestions = [
  {
   "id": "1372",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter Islands største isbre?",
   "answer": "Vatnajökull",
   "options": [
@@ -20857,7 +20857,7 @@ export const verifiedQuestions = [
  {
   "id": "1376",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket fylke ligger Jomfruland nasjonalpark?",
   "answer": "Telemark",
   "options": [
@@ -20891,7 +20891,7 @@ export const verifiedQuestions = [
  {
   "id": "1378",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter den marine nasjonalparken ved Hvaler i Østfold som ble opprettet i 2009?",
   "answer": "Ytre Hvaler",
   "options": [
@@ -20960,7 +20960,7 @@ export const verifiedQuestions = [
  {
   "id": "1382",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem utviklet spinnemaskinen Spinning Jenny?",
   "answer": "James Hargreaves",
   "options": [
@@ -21011,7 +21011,7 @@ export const verifiedQuestions = [
  {
   "id": "1385",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem skrev romanen Oliver Twist?",
   "answer": "Charles Dickens",
   "options": [
@@ -21062,7 +21062,7 @@ export const verifiedQuestions = [
  {
   "id": "1388",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken konge ble utropt av birkebeinerne i 1177?",
   "answer": "Sverre",
   "options": [
@@ -21079,7 +21079,7 @@ export const verifiedQuestions = [
  {
   "id": "1389",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Ved hvilken fredsavtale mistet Norge Båhuslen og Trondhjems len i 1658?",
   "answer": "Roskildefreden",
   "options": [
@@ -21130,7 +21130,7 @@ export const verifiedQuestions = [
  {
   "id": "1392",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken komponist skrev operaen Figaros bryllup?",
   "answer": "Wolfgang Amadeus Mozart",
   "options": [
@@ -21147,7 +21147,7 @@ export const verifiedQuestions = [
  {
   "id": "1393",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken østerriksk by ble Mozart født?",
   "answer": "Salzburg",
   "options": [
@@ -21215,7 +21215,7 @@ export const verifiedQuestions = [
  {
   "id": "1397",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem komponerte Måneskinnssonaten?",
   "answer": "Ludwig van Beethoven",
   "options": [
@@ -21232,7 +21232,7 @@ export const verifiedQuestions = [
  {
   "id": "1398",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter operaen Beethoven komponerte?",
   "answer": "Fidelio",
   "options": [
@@ -21249,7 +21249,7 @@ export const verifiedQuestions = [
  {
   "id": "1399",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilket nummer har Beethovens Eroica-symfoni?",
   "answer": "3",
   "options": [
@@ -21351,7 +21351,7 @@ export const verifiedQuestions = [
  {
   "id": "1405",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke farger har en vanlig orienteringspostskjerm?",
   "answer": "Oransje og hvit",
   "options": [
@@ -21368,7 +21368,7 @@ export const verifiedQuestions = [
  {
   "id": "1406",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva kalles metoden der stafettlag i orientering besøker enkelte poster i ulik rekkefølge, men til slutt løper de samme strekkene?",
   "answer": "Gafling",
   "options": [
@@ -21436,7 +21436,7 @@ export const verifiedQuestions = [
  {
   "id": "1410",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken skøytegren omfatter isdans og parløp?",
   "answer": "Kunstløp",
   "options": [
@@ -21470,7 +21470,7 @@ export const verifiedQuestions = [
  {
   "id": "1412",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Omtrent hvor langt er det tradisjonelle nederlandske skøyteløpet Elfstedentocht?",
   "answer": "200 kilometer",
   "options": [
@@ -21523,7 +21523,7 @@ export const verifiedQuestions = [
  {
   "id": "1415",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken dyreklasse tilhører pingviner?",
   "answer": "Fugler",
   "options": [
@@ -21677,7 +21677,7 @@ export const verifiedQuestions = [
  {
   "id": "1424",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvordan er hvalens halefinne normalt orientert, sammenlignet med fiskens?",
   "answer": "Vannrett",
   "options": [
@@ -21694,7 +21694,7 @@ export const verifiedQuestions = [
  {
   "id": "1425",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva kalles varmevekslingsprinsippet i blodårene i hvalens sveiver, som reduserer varmetapet?",
   "answer": "Motstrømsprinsippet",
   "options": [
@@ -21711,7 +21711,7 @@ export const verifiedQuestions = [
  {
   "id": "1426",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 1,
   "question": "Hvor mange fingre finnes normalt i skjelettet inne i hver sveiv hos tannhvaler?",
   "answer": "Fem",
   "options": [
@@ -21814,7 +21814,7 @@ export const verifiedQuestions = [
  {
   "id": "1432",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Fra hvilket land stammer tegneserien Vangsgutane?",
   "answer": "Norge",
   "options": [
@@ -21868,7 +21868,7 @@ export const verifiedQuestions = [
  {
   "id": "1435",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket land omtales ofte som Soloppgangens land?",
   "answer": "Japan",
   "options": [
@@ -21885,7 +21885,7 @@ export const verifiedQuestions = [
  {
   "id": "1436",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket hav ligger mellom Japan og Koreahalvøya?",
   "answer": "Japanhavet",
   "options": [
@@ -21902,7 +21902,7 @@ export const verifiedQuestions = [
  {
   "id": "1437",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "På hvilken av Japans hovedøyer ligger fjellet Fuji?",
   "answer": "Honshu",
   "options": [
@@ -21919,7 +21919,7 @@ export const verifiedQuestions = [
  {
   "id": "1438",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken japansk hovedøy forbindes særlig med urfolket ainu?",
   "answer": "Hokkaido",
   "options": [
@@ -21953,7 +21953,7 @@ export const verifiedQuestions = [
  {
   "id": "1440",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken canadisk provins har særlig stor fransktalende befolkning?",
   "answer": "Québec",
   "options": [
@@ -21970,7 +21970,7 @@ export const verifiedQuestions = [
  {
   "id": "1441",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket verdenshav ligger Newfoundland i?",
   "answer": "Atlanterhavet",
   "options": [
@@ -21987,7 +21987,7 @@ export const verifiedQuestions = [
  {
   "id": "1442",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken breddegrad følger store deler av den vestlige grensen mellom Canada og USA?",
   "answer": "49 grader nord",
   "options": [
@@ -22004,7 +22004,7 @@ export const verifiedQuestions = [
  {
   "id": "1443",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem skrev kriminalromanen Mord på Orientekspressen?",
   "answer": "Agatha Christie",
   "options": [
@@ -22021,7 +22021,7 @@ export const verifiedQuestions = [
  {
   "id": "1444",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva heter den belgiske detektiven Agatha Christie skapte?",
   "answer": "Hercule Poirot",
   "options": [
@@ -22038,7 +22038,7 @@ export const verifiedQuestions = [
  {
   "id": "1445",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter den kvinnelige amatørdetektiven Christie introduserte i romanen Mordet i prestegården?",
   "answer": "Jane Marple",
   "options": [
@@ -22072,7 +22072,7 @@ export const verifiedQuestions = [
  {
   "id": "1447",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva het Christies første utgitte detektivroman på norsk?",
   "answer": "Styles-mysteriet",
   "options": [
@@ -22089,7 +22089,7 @@ export const verifiedQuestions = [
  {
   "id": "1448",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter romanen der Hercule Poirot løser sin siste sak, på norsk?",
   "answer": "Teppet faller",
   "options": [
@@ -22157,7 +22157,7 @@ export const verifiedQuestions = [
  {
   "id": "1452",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken skuespiller spilte Han Solo i den opprinnelige Star Wars-trilogien?",
   "answer": "Harrison Ford",
   "options": [
@@ -22174,7 +22174,7 @@ export const verifiedQuestions = [
  {
   "id": "1453",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem spilte prinsesse Leia i de opprinnelige Star Wars-filmene?",
   "answer": "Carrie Fisher",
   "options": [
@@ -22191,7 +22191,7 @@ export const verifiedQuestions = [
  {
   "id": "1454",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket år hadde den første Star Wars-filmen premiere?",
   "answer": "1977",
   "options": [
@@ -22276,7 +22276,7 @@ export const verifiedQuestions = [
  {
   "id": "1459",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva kalles en konkurranse mellom seilbåter?",
   "answer": "Regatta",
   "options": [
@@ -22327,7 +22327,7 @@ export const verifiedQuestions = [
  {
   "id": "1462",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor lang er standardbanen for hurtigløp på skøyter?",
   "answer": "400 meter",
   "options": [
@@ -22344,7 +22344,7 @@ export const verifiedQuestions = [
  {
   "id": "1463",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken retning går skøyteløperne rundt banen i hurtigløp, sett ovenfra?",
   "answer": "Mot klokken",
   "options": [
@@ -22429,7 +22429,7 @@ export const verifiedQuestions = [
  {
   "id": "1468",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvordan formidler honningbier informasjon om retning og avstand til en matkilde?",
   "answer": "Ved dansebevegelser",
   "options": [
@@ -22446,7 +22446,7 @@ export const verifiedQuestions = [
  {
   "id": "1469",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva kalles blandingen av pollen og nektar som brukes som næring for bielarver?",
   "answer": "Bibrød",
   "options": [
@@ -22497,7 +22497,7 @@ export const verifiedQuestions = [
  {
   "id": "1472",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken dyrerekke tilhører blekkspruter?",
   "answer": "Bløtdyr",
   "options": [
@@ -22688,7 +22688,7 @@ export const verifiedQuestions = [
  {
   "id": "1483",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva bruker man tradisjonelt til å steke krumkaker?",
   "answer": "Et mønstret kakejern",
   "options": [
@@ -22705,7 +22705,7 @@ export const verifiedQuestions = [
  {
   "id": "1484",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken krem av bær og fløte kan serveres i krumkaker formet som små skåler?",
   "answer": "Moltekrem",
   "options": [
@@ -22757,7 +22757,7 @@ export const verifiedQuestions = [
  {
   "id": "1487",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles potteplanten ridderstjerne ofte i blomsterbutikkene ved juletider?",
   "answer": "Amaryllis",
   "options": [
@@ -22825,7 +22825,7 @@ export const verifiedQuestions = [
  {
   "id": "1491",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken stor fjellkjede strekker seg i en bue fra Rivieraen til Wien?",
   "answer": "Alpene",
   "options": [
@@ -22842,7 +22842,7 @@ export const verifiedQuestions = [
  {
   "id": "1492",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I det sørlige randområdet av hvilken fjellkjede ligger Gardasjøen?",
   "answer": "Alpene",
   "options": [
@@ -22859,7 +22859,7 @@ export const verifiedQuestions = [
  {
   "id": "1493",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken fjellkjede har elven Rhône sitt utspring?",
   "answer": "Alpene",
   "options": [
@@ -22893,7 +22893,7 @@ export const verifiedQuestions = [
  {
   "id": "1495",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken stor slette i Nord-Italia avgrenser Alpene i sør?",
   "answer": "Posletta",
   "options": [
@@ -22927,7 +22927,7 @@ export const verifiedQuestions = [
  {
   "id": "1497",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilken italiensk øy har størst areal i Middelhavet?",
   "answer": "Sicilia",
   "options": [
@@ -22944,7 +22944,7 @@ export const verifiedQuestions = [
  {
   "id": "1498",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken kanal knytter Middelhavet til Rødehavet?",
   "answer": "Suezkanalen",
   "options": [
@@ -22961,7 +22961,7 @@ export const verifiedQuestions = [
  {
   "id": "1499",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket større hav er Adriaterhavet en del av?",
   "answer": "Middelhavet",
   "options": [
@@ -22978,7 +22978,7 @@ export const verifiedQuestions = [
  {
   "id": "1500",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter den tredje største øya i Middelhavet, målt etter areal?",
   "answer": "Kypros",
   "options": [
@@ -23012,7 +23012,7 @@ export const verifiedQuestions = [
  {
   "id": "1502",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 1,
   "question": "Hvilket sund regnes som Middelhavets nordøstlige grense mot Marmarahavet ifølge IHO?",
   "answer": "Dardanellene",
   "options": [
@@ -23047,7 +23047,7 @@ export const verifiedQuestions = [
  {
   "id": "1504",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket europeisk språk er offisielt språk på Madagaskar ved siden av madagassisk?",
   "answer": "Fransk",
   "options": [
@@ -23064,7 +23064,7 @@ export const verifiedQuestions = [
  {
   "id": "1505",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter valutaen på Madagaskar?",
   "answer": "Ariary",
   "options": [
@@ -23098,7 +23098,7 @@ export const verifiedQuestions = [
  {
   "id": "1507",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken fransk konge var gift med Marie Antoinette?",
   "answer": "Ludvig XVI",
   "options": [
@@ -23234,7 +23234,7 @@ export const verifiedQuestions = [
  {
   "id": "1515",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem skrev bokserien om Lillebror og Knerten?",
   "answer": "Anne-Cath. Vestly",
   "options": [
@@ -23268,7 +23268,7 @@ export const verifiedQuestions = [
  {
   "id": "1517",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva het Anne-Cath. Vestlys første radiofortelling, sendt i 1952?",
   "answer": "Ole Aleksander Filibom-bom-bom",
   "options": [
@@ -23302,7 +23302,7 @@ export const verifiedQuestions = [
  {
   "id": "1519",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land kom kunstneren Frida Kahlo fra?",
   "answer": "Mexico",
   "options": [
@@ -23319,7 +23319,7 @@ export const verifiedQuestions = [
  {
   "id": "1520",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken type motiv er Frida Kahlo særlig kjent for i maleriene sine?",
   "answer": "Selvportretter",
   "options": [
@@ -23370,7 +23370,7 @@ export const verifiedQuestions = [
  {
   "id": "1523",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken amerikansk by har gitt navn til en tidlig og viktig jazzstil?",
   "answer": "New Orleans",
   "options": [
@@ -23421,7 +23421,7 @@ export const verifiedQuestions = [
  {
   "id": "1526",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket instrument spiller den norske jazzmusikeren Jan Garbarek?",
   "answer": "Saksofon",
   "options": [
@@ -23591,7 +23591,7 @@ export const verifiedQuestions = [
  {
   "id": "1536",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem regisserte den samiskspråklige filmen Veiviseren fra 1987?",
   "answer": "Nils Gaup",
   "options": [
@@ -23642,7 +23642,7 @@ export const verifiedQuestions = [
  {
   "id": "1539",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles et slag i baseball som gir friløp rundt basene?",
   "answer": "Home run",
   "options": [
@@ -23795,7 +23795,7 @@ export const verifiedQuestions = [
  {
   "id": "1548",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange poeng gir treff i den innerste sirkelen i standard dart?",
   "answer": "50",
   "options": [
@@ -23829,7 +23829,7 @@ export const verifiedQuestions = [
  {
   "id": "1550",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 1,
   "question": "Hvilket tall står øverst på en standard konkurranseskive i dart?",
   "answer": "20",
   "options": [
@@ -23897,7 +23897,7 @@ export const verifiedQuestions = [
  {
   "id": "1554",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilket land oppstod snooker blant britiske offiserer mot slutten av 1800-tallet?",
   "answer": "India",
   "options": [
@@ -23914,7 +23914,7 @@ export const verifiedQuestions = [
  {
   "id": "1555",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva kalles det biologiske riket som omfatter gjærsopp, muggsopp og matsopp?",
   "answer": "Soppriket",
   "options": [
@@ -23984,7 +23984,7 @@ export const verifiedQuestions = [
  {
   "id": "1559",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilken verdensdel har ingen naturlig forekomst av maur ifølge Store norske leksikon?",
   "answer": "Antarktis",
   "options": [
@@ -24001,7 +24001,7 @@ export const verifiedQuestions = [
  {
   "id": "1560",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke små insekter holdes og voktes av enkelte maurarter for å få tilgang til sukkerholdig næring?",
   "answer": "Bladlus",
   "options": [
@@ -24018,7 +24018,7 @@ export const verifiedQuestions = [
  {
   "id": "1561",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken insektorden hører maur til?",
   "answer": "Årevinger",
   "options": [
@@ -24052,7 +24052,7 @@ export const verifiedQuestions = [
  {
   "id": "1563",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilken fysisk prosess skaper et lyn?",
   "answer": "Elektrisk utladning",
   "options": [
@@ -24069,7 +24069,7 @@ export const verifiedQuestions = [
  {
   "id": "1564",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken amerikansk vitenskapsmann er kjent for å ha undersøkt lynets elektriske natur på 1700-tallet?",
   "answer": "Benjamin Franklin",
   "options": [
@@ -24086,7 +24086,7 @@ export const verifiedQuestions = [
  {
   "id": "1565",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter skytypen som vanligvis er forbundet med tordenvær og lyn?",
   "answer": "Cumulonimbus",
   "options": [
@@ -24137,7 +24137,7 @@ export const verifiedQuestions = [
  {
   "id": "1568",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange nålevende elefantarter finnes i Afrika?",
   "answer": "To",
   "options": [
@@ -24154,7 +24154,7 @@ export const verifiedQuestions = [
  {
   "id": "1569",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke tenner i elefantens overkjeve har utviklet seg til støttenner?",
   "answer": "Fortennene",
   "options": [
@@ -24273,7 +24273,7 @@ export const verifiedQuestions = [
  {
   "id": "1576",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilken finsk by erklæres julefreden ved middagstid på julaften?",
   "answer": "Turku",
   "options": [
@@ -24290,7 +24290,7 @@ export const verifiedQuestions = [
  {
   "id": "1577",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken finsk by har ifølge ThisisFINLAND tradisjon for å sende et juletre til Brussel, med oppstart i 1954?",
   "answer": "Helsinki",
   "options": [
@@ -24327,7 +24327,7 @@ export const verifiedQuestions = [
  {
   "id": "1579",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken verdensdel ligger Andesfjellene i?",
   "answer": "Sør-Amerika",
   "options": [
@@ -24396,7 +24396,7 @@ export const verifiedQuestions = [
  {
   "id": "1583",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter den nest største øya i Svalbardgruppen?",
   "answer": "Nordaustlandet",
   "options": [
@@ -24413,7 +24413,7 @@ export const verifiedQuestions = [
  {
   "id": "1584",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva betyr leddet bard i navnet Svalbard?",
   "answer": "Kant eller rand",
   "options": [
@@ -24431,7 +24431,7 @@ export const verifiedQuestions = [
  {
   "id": "1585",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter Slovakias hovedstad, som ligger ved Donau?",
   "answer": "Bratislava",
   "options": [
@@ -24448,7 +24448,7 @@ export const verifiedQuestions = [
  {
   "id": "1586",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 0,
   "question": "Hvilket sentraleuropeisk land med Budapest som hovedstad ligger helt innenfor Donaus nedbørfelt?",
   "answer": "Ungarn",
   "options": [
@@ -24465,7 +24465,7 @@ export const verifiedQuestions = [
  {
   "id": "1587",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken sørafrikansk leder mottok Nobels fredspris i 1993 for demokratiseringsarbeid?",
   "answer": "Nelson Mandela",
   "options": [
@@ -24533,7 +24533,7 @@ export const verifiedQuestions = [
  {
   "id": "1591",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken kvinnelig flypioner fløy som den første kvinnen alene over Atlanterhavet?",
   "answer": "Amelia Earhart",
   "options": [
@@ -24567,7 +24567,7 @@ export const verifiedQuestions = [
  {
   "id": "1593",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvor landet Amelia Earhart etter sin soloflyging fra Newfoundland i 1932?",
   "answer": "Londonderry i Nord-Irland",
   "options": [
@@ -24618,7 +24618,7 @@ export const verifiedQuestions = [
  {
   "id": "1596",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilket musikkinstrument spiller de dype tonene og har ofte en fremtredende melodisk rolle i reggaemusikk?",
   "answer": "Bass",
   "options": [
@@ -24635,7 +24635,7 @@ export const verifiedQuestions = [
  {
   "id": "1597",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva het sjangeren som utviklet seg fra ska før reggae oppstod?",
   "answer": "Rocksteady",
   "options": [
@@ -24652,7 +24652,7 @@ export const verifiedQuestions = [
  {
   "id": "1598",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Fra hvilket land kom reggaeartisten Lucky Dube?",
   "answer": "Sør-Afrika",
   "options": [
@@ -24669,7 +24669,7 @@ export const verifiedQuestions = [
  {
   "id": "1599",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvem regisserte filmen Psycho fra 1960?",
   "answer": "Alfred Hitchcock",
   "options": [
@@ -24737,7 +24737,7 @@ export const verifiedQuestions = [
  {
   "id": "1603",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mange spillere deltar i et vanlig parti backgammon?",
   "answer": "To",
   "options": [
@@ -24822,7 +24822,7 @@ export const verifiedQuestions = [
  {
   "id": "1608",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er høyest mulig poengsum i en vanlig serie med tikjeglers bowling?",
   "answer": "300",
   "options": [
@@ -24839,7 +24839,7 @@ export const verifiedQuestions = [
  {
   "id": "1609",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange påfølgende kast teller som bonus etter en strike i bowling?",
   "answer": "To",
   "options": [
@@ -24873,7 +24873,7 @@ export const verifiedQuestions = [
  {
   "id": "1611",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter den aktive vulkanen på Jan Mayen?",
   "answer": "Beerenberg",
   "options": [
@@ -24924,7 +24924,7 @@ export const verifiedQuestions = [
  {
   "id": "1614",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva heter plantevevet som transporterer vann og mineralnæring inn i bladet?",
   "answer": "Xylem",
   "options": [
@@ -25026,7 +25026,7 @@ export const verifiedQuestions = [
  {
   "id": "1620",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilket annet navn på lille julaften kommer fra den islandske biskopen Thorlák Thorhallson?",
   "answer": "Torlaksmesse",
   "options": [
@@ -25061,7 +25061,7 @@ export const verifiedQuestions = [
  {
   "id": "1622",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles den kalde juleretten laget av blant annet hodekjøtt eller buklist av svin, ofte brukt som pålegg?",
   "answer": "Sylte",
   "options": [
@@ -25095,7 +25095,7 @@ export const verifiedQuestions = [
  {
   "id": "1624",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilket brødslag bløtes tradisjonelt i kjøttkraft til julematretten kjøttmølje?",
   "answer": "Flatbrød",
   "options": [
@@ -25146,7 +25146,7 @@ export const verifiedQuestions = [
  {
   "id": "1627",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken amerikansk delstat ligger Grand Canyon?",
   "answer": "Arizona",
   "options": [
@@ -25163,7 +25163,7 @@ export const verifiedQuestions = [
  {
   "id": "1628",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken elv har skåret ut Grand Canyon sammen med sine sideelver?",
   "answer": "Coloradoelva",
   "options": [
@@ -25215,7 +25215,7 @@ export const verifiedQuestions = [
  {
   "id": "1631",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket land ligger Bajkalsjøen?",
   "answer": "Russland",
   "options": [
@@ -25284,7 +25284,7 @@ export const verifiedQuestions = [
  {
   "id": "1635",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket europeisk land kom oppdagelsesreisende Vasco da Gama fra?",
   "answer": "Portugal",
   "options": [
@@ -25318,7 +25318,7 @@ export const verifiedQuestions = [
  {
   "id": "1637",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken portugisisk konge sendte Vasco da Gama ut på oppdagelsesreise?",
   "answer": "Manuel 1.",
   "options": [
@@ -25352,7 +25352,7 @@ export const verifiedQuestions = [
  {
   "id": "1639",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken italiensk by skal Marco Polo ifølge den tradisjonelle oppfatningen ha blitt født?",
   "answer": "Venezia",
   "options": [
@@ -25369,7 +25369,7 @@ export const verifiedQuestions = [
  {
   "id": "1640",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket asiatisk land nådde Marco Polo via Silkeveien?",
   "answer": "Kina",
   "options": [
@@ -25386,7 +25386,7 @@ export const verifiedQuestions = [
  {
   "id": "1641",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilken rivaliserende italiensk by satt Marco Polo fengslet mot slutten av 1290-årene?",
   "answer": "Genova",
   "options": [
@@ -25488,7 +25488,7 @@ export const verifiedQuestions = [
  {
   "id": "1647",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land kommer animasjonsfilmregissøren Hayao Miyazaki fra?",
   "answer": "Japan",
   "options": [
@@ -25556,7 +25556,7 @@ export const verifiedQuestions = [
  {
   "id": "1651",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva er målet med å kaste kulene i det tradisjonelle kulespillet boccia?",
   "answer": "Komme nærmest den lille målkulen",
   "options": [
@@ -25573,7 +25573,7 @@ export const verifiedQuestions = [
  {
   "id": "1652",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket språk kommer navnet på spillet boccia fra?",
   "answer": "Italiensk",
   "options": [
@@ -25590,7 +25590,7 @@ export const verifiedQuestions = [
  {
   "id": "1653",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvordan får et lag poeng i boccia etter at alle kuler er spilt?",
   "answer": "Ett per kule nærmere målkulen enn motstanderens nærmeste",
   "options": [
@@ -25625,7 +25625,7 @@ export const verifiedQuestions = [
  {
   "id": "1655",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket materiale er konkurransekulene i pétanque vanligvis laget av?",
   "answer": "Metall",
   "options": [
@@ -25642,7 +25642,7 @@ export const verifiedQuestions = [
  {
   "id": "1656",
   "category": 4,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva kalles den lille målkulen i pétanque på norsk?",
   "answer": "Gris",
   "options": [
@@ -25693,7 +25693,7 @@ export const verifiedQuestions = [
  {
   "id": "1659",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket utviklingsstadium kommer mellom larve og voksen sommerfugl?",
   "answer": "Puppe",
   "options": [
@@ -25710,7 +25710,7 @@ export const verifiedQuestions = [
  {
   "id": "1660",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvordan oppbevarer mange sommerfugler sugesnabelen når den ikke er i bruk?",
   "answer": "Opprullet under hodet",
   "options": [
@@ -25761,7 +25761,7 @@ export const verifiedQuestions = [
  {
   "id": "1663",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva skjer når to like magnetpoler føres mot hverandre?",
   "answer": "De frastøter hverandre",
   "options": [
@@ -25778,7 +25778,7 @@ export const verifiedQuestions = [
  {
   "id": "1664",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva skjer med polene dersom en vanlig stavmagnet deles i to?",
   "answer": "Begge delene får en nordpol og en sørpol",
   "options": [
@@ -25795,7 +25795,7 @@ export const verifiedQuestions = [
  {
   "id": "1665",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvem utga boka De magnete i 1600?",
   "answer": "William Gilbert",
   "options": [
@@ -25829,7 +25829,7 @@ export const verifiedQuestions = [
  {
   "id": "1667",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva bruker den italienske julefiguren Befana tradisjonelt som fremkomstmiddel?",
   "answer": "Et kosteskaft",
   "options": [
@@ -25846,7 +25846,7 @@ export const verifiedQuestions = [
  {
   "id": "1668",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken italiensk by arrangeres et rokappløp på Canal Grande til ære for Befana?",
   "answer": "Venezia",
   "options": [
@@ -25863,7 +25863,7 @@ export const verifiedQuestions = [
  {
   "id": "1669",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilken italiensk by kan man besøke Befanas hus i det historiske sentrum?",
   "answer": "Urbania",
   "options": [
@@ -25897,7 +25897,7 @@ export const verifiedQuestions = [
  {
   "id": "1671",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken frukt spiser mange spanjoler til hvert klokkeslag ved midnatt på nyttårsaften?",
   "answer": "Druer",
   "options": [
@@ -26033,7 +26033,7 @@ export const verifiedQuestions = [
  {
   "id": "1679",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "På grensen mellom hvilke to land ligger toppen av Mount Everest?",
   "answer": "Nepal og Kina",
   "options": [
@@ -26173,7 +26173,7 @@ export const verifiedQuestions = [
  {
   "id": "1687",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken kjent sykepleier fikk tilnavnet Damen med lampen?",
   "answer": "Florence Nightingale",
   "options": [
@@ -26190,7 +26190,7 @@ export const verifiedQuestions = [
  {
   "id": "1688",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Under hvilken krig ble Florence Nightingale kjent for sitt sykepleierarbeid?",
   "answer": "Krimkrigen",
   "options": [
@@ -26207,7 +26207,7 @@ export const verifiedQuestions = [
  {
   "id": "1689",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilken bydel ved dagens Istanbul lå det britiske feltsykehuset Nightingale arbeidet ved?",
   "answer": "Üsküdar",
   "options": [
@@ -26309,7 +26309,7 @@ export const verifiedQuestions = [
  {
   "id": "1695",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken italiensk komponist skrev musikken til Den gode, den onde og den grusomme?",
   "answer": "Ennio Morricone",
   "options": [
@@ -26343,7 +26343,7 @@ export const verifiedQuestions = [
  {
   "id": "1697",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilket år kom filmen The Mission, med musikk av Ennio Morricone?",
   "answer": "1986",
   "options": [
@@ -26377,7 +26377,7 @@ export const verifiedQuestions = [
  {
   "id": "1699",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken gren i triatlon foregår i vann?",
   "answer": "Svømming",
   "options": [
@@ -26411,7 +26411,7 @@ export const verifiedQuestions = [
  {
   "id": "1701",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvor lang er svømmeetappen på sprintdistansen i triatlon?",
   "answer": "750 m",
   "options": [
@@ -26530,7 +26530,7 @@ export const verifiedQuestions = [
  {
   "id": "1708",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken synlig farge brytes mest når sollys går inn i en vanndråpe?",
   "answer": "Fiolett",
   "options": [
@@ -26600,7 +26600,7 @@ export const verifiedQuestions = [
  {
   "id": "1712",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken gruppe flygende pattedyr bruker ekko fra egne lyder til å orientere seg og jakte?",
   "answer": "Flaggermus",
   "options": [
@@ -26617,7 +26617,7 @@ export const verifiedQuestions = [
  {
   "id": "1713",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilken undersøkelsesmetode bruker lydekko til å lage bilder av innsiden av kroppen?",
   "answer": "Ultralyd",
   "options": [
@@ -26634,7 +26634,7 @@ export const verifiedQuestions = [
  {
   "id": "1714",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken nymfe i gresk mytologi har gitt navn til fenomenet ekko?",
   "answer": "Ekho",
   "options": [
@@ -26651,7 +26651,7 @@ export const verifiedQuestions = [
  {
   "id": "1715",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken form har tradisjonelle gorokaker vanligvis?",
   "answer": "Flate rektangler",
   "options": [
@@ -26668,7 +26668,7 @@ export const verifiedQuestions = [
  {
   "id": "1716",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva gjør man tradisjonelt med gorodeigen før den legges i jernet?",
   "answer": "Kjevler den tynt",
   "options": [
@@ -26685,7 +26685,7 @@ export const verifiedQuestions = [
  {
   "id": "1717",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva kalles goro på svensk?",
   "answer": "Gorån",
   "options": [
@@ -26787,7 +26787,7 @@ export const verifiedQuestions = [
  {
   "id": "1723",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken av New Zealands to hovedøyer har størst areal?",
   "answer": "Sørøya",
   "options": [
@@ -26821,7 +26821,7 @@ export const verifiedQuestions = [
  {
   "id": "1725",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter den store innsjøen nord for vulkanen Ruapehu?",
   "answer": "Taupo",
   "options": [
@@ -26855,7 +26855,7 @@ export const verifiedQuestions = [
  {
   "id": "1727",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken del av Storbritannia tilhører Orknøyene?",
   "answer": "Skottland",
   "options": [
@@ -26872,7 +26872,7 @@ export const verifiedQuestions = [
  {
   "id": "1728",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter administrasjonssenteret på Orknøyene?",
   "answer": "Kirkwall",
   "options": [
@@ -26923,7 +26923,7 @@ export const verifiedQuestions = [
  {
   "id": "1731",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land oppstod kunst- og designskolen Bauhaus i?",
   "answer": "Tyskland",
   "options": [
@@ -27026,7 +27026,7 @@ export const verifiedQuestions = [
  {
   "id": "1737",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken norsk komponist var Harriet Backers søster?",
   "answer": "Agathe Backer Grøndahl",
   "options": [
@@ -27060,7 +27060,7 @@ export const verifiedQuestions = [
  {
   "id": "1739",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken britisk artist fikk sin første store hit med Space Oddity i 1969?",
   "answer": "David Bowie",
   "options": [
@@ -27077,7 +27077,7 @@ export const verifiedQuestions = [
  {
   "id": "1740",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva het David Bowies glamrockfigur fra gjennombruddet i 1972?",
   "answer": "Ziggy Stardust",
   "options": [
@@ -27162,7 +27162,7 @@ export const verifiedQuestions = [
  {
   "id": "1745",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken tysk komponist skrev en opera basert på Peer Gynt i 1938?",
   "answer": "Werner Egk",
   "options": [
@@ -27196,7 +27196,7 @@ export const verifiedQuestions = [
  {
   "id": "1747",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken vegg må ballen slås mot i squash for å sprette tilbake i banen?",
   "answer": "Frontveggen",
   "options": [
@@ -27213,7 +27213,7 @@ export const verifiedQuestions = [
  {
   "id": "1748",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mange spillere deltar totalt i en doublekamp i squash?",
   "answer": "Fire",
   "options": [
@@ -27230,7 +27230,7 @@ export const verifiedQuestions = [
  {
   "id": "1749",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvor lang er en standard squashbane?",
   "answer": "9,75 meter",
   "options": [
@@ -27264,7 +27264,7 @@ export const verifiedQuestions = [
  {
   "id": "1751",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles klatring på lave vegger uten tau, vanligvis med matter på bakken?",
   "answer": "Buldring",
   "options": [
@@ -27298,7 +27298,7 @@ export const verifiedQuestions = [
  {
   "id": "1753",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilket år ble Mont Blanc besteget første gang?",
   "answer": "1786",
   "options": [
@@ -27332,7 +27332,7 @@ export const verifiedQuestions = [
  {
   "id": "1755",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange vinger har en voksen øyenstikker normalt?",
   "answer": "Fire",
   "options": [
@@ -27349,7 +27349,7 @@ export const verifiedQuestions = [
  {
   "id": "1756",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles øynene hos øyenstikkere, som består av mange små synsenheter?",
   "answer": "Fasettøyne",
   "options": [
@@ -27400,7 +27400,7 @@ export const verifiedQuestions = [
  {
   "id": "1759",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke to himmellegemer forårsaker i hovedsak tidevannet på jorden?",
   "answer": "Månen og sola",
   "options": [
@@ -27417,7 +27417,7 @@ export const verifiedQuestions = [
  {
   "id": "1760",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke værforhold kan få vannstanden til å avvike fra beregnet astronomisk tidevann?",
   "answer": "Vind og lufttrykk",
   "options": [
@@ -27537,7 +27537,7 @@ export const verifiedQuestions = [
  {
   "id": "1767",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land tilhører Galápagosøyene?",
   "answer": "Ecuador",
   "options": [
@@ -27554,7 +27554,7 @@ export const verifiedQuestions = [
  {
   "id": "1768",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket verdenshav ligger Galápagosøyene?",
   "answer": "Stillehavet",
   "options": [
@@ -27571,7 +27571,7 @@ export const verifiedQuestions = [
  {
   "id": "1769",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "På hvilken av Galápagosøyene ligger den administrative hovedstaden Puerto Baquerizo Moreno?",
   "answer": "San Cristóbal",
   "options": [
@@ -27623,7 +27623,7 @@ export const verifiedQuestions = [
  {
   "id": "1772",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilken svensk by ble kunstneren Hannah Ryggen født?",
   "answer": "Malmö",
   "options": [
@@ -27691,7 +27691,7 @@ export const verifiedQuestions = [
  {
   "id": "1776",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilket plateselskap fikk Aretha Franklin sitt gjennombrudd hos i 1967?",
   "answer": "Atlantic Records",
   "options": [
@@ -27742,7 +27742,7 @@ export const verifiedQuestions = [
  {
   "id": "1779",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva prøver en spiller å treffe med frisbeen i diskgolf?",
   "answer": "En metallkurv",
   "options": [
@@ -27811,7 +27811,7 @@ export const verifiedQuestions = [
  {
   "id": "1783",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket biologisk rike plasseres lav i?",
   "answer": "Soppriket",
   "options": [
@@ -27828,7 +27828,7 @@ export const verifiedQuestions = [
  {
   "id": "1784",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken prosess utfører algepartneren i lav for å danne organisk stoff?",
   "answer": "Fotosyntese",
   "options": [
@@ -27845,7 +27845,7 @@ export const verifiedQuestions = [
  {
   "id": "1785",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva kalles den fotosyntetiserende partneren i en lav?",
   "answer": "Fotobiont",
   "options": [
@@ -27879,7 +27879,7 @@ export const verifiedQuestions = [
  {
   "id": "1787",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva strøs tradisjonelt over berlinerkransene før steking?",
   "answer": "Perlesukker",
   "options": [
@@ -28016,7 +28016,7 @@ export const verifiedQuestions = [
  {
   "id": "1795",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken skotsk øygruppe er kjent for en svært liten hesterase?",
   "answer": "Shetland",
   "options": [
@@ -28033,7 +28033,7 @@ export const verifiedQuestions = [
  {
   "id": "1796",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter administrasjonssenteret på Shetland?",
   "answer": "Lerwick",
   "options": [
@@ -28050,7 +28050,7 @@ export const verifiedQuestions = [
  {
   "id": "1797",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken havstrøm bidrar til Shetlands milde maritime klima?",
   "answer": "Golfstrømmen",
   "options": [
@@ -28084,7 +28084,7 @@ export const verifiedQuestions = [
  {
   "id": "1799",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke to land deler landskapsregionen Patagonia?",
   "answer": "Argentina og Chile",
   "options": [
@@ -28101,7 +28101,7 @@ export const verifiedQuestions = [
  {
   "id": "1800",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken fjellkjede preger den vestlige delen av Patagonia?",
   "answer": "Andesfjellene",
   "options": [
@@ -28169,7 +28169,7 @@ export const verifiedQuestions = [
  {
   "id": "1804",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilken dansk by ble Sigrid Undset født?",
   "answer": "Kalundborg",
   "options": [
@@ -28186,7 +28186,7 @@ export const verifiedQuestions = [
  {
   "id": "1805",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter det andre bindet i trilogien om Kristin Lavransdatter?",
   "answer": "Husfrue",
   "options": [
@@ -28220,7 +28220,7 @@ export const verifiedQuestions = [
  {
   "id": "1807",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken norsk by hadde et viktig handelskontor for hanseatene?",
   "answer": "Bergen",
   "options": [
@@ -28254,7 +28254,7 @@ export const verifiedQuestions = [
  {
   "id": "1809",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken by var kjent for saltkildene som Lübeck delvis kontrollerte?",
   "answer": "Lüneburg",
   "options": [
@@ -28288,7 +28288,7 @@ export const verifiedQuestions = [
  {
   "id": "1811",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken instrumentgruppe tilhører klarinetten?",
   "answer": "Treblåsere",
   "options": [
@@ -28305,7 +28305,7 @@ export const verifiedQuestions = [
  {
   "id": "1812",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken eldre instrumenttype ble klarinetten utviklet fra?",
   "answer": "Chalumeau",
   "options": [
@@ -28322,7 +28322,7 @@ export const verifiedQuestions = [
  {
   "id": "1813",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken instrumentmaker regnes som klarinettens oppfinner omkring 1700?",
   "answer": "Johann Christoph Denner",
   "options": [
@@ -28356,7 +28356,7 @@ export const verifiedQuestions = [
  {
   "id": "1815",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem komponerte operaen Aida?",
   "answer": "Giuseppe Verdi",
   "options": [
@@ -28373,7 +28373,7 @@ export const verifiedQuestions = [
  {
   "id": "1816",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter operaen av Verdi fra 1851 som har en hoffnarr som tittelfigur?",
   "answer": "Rigoletto",
   "options": [
@@ -28390,7 +28390,7 @@ export const verifiedQuestions = [
  {
   "id": "1817",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken av Verdis operaer fra 1859 bygger på mordet på Gustav 3. av Sverige?",
   "answer": "Maskeradeballet",
   "options": [
@@ -28441,7 +28441,7 @@ export const verifiedQuestions = [
  {
   "id": "1820",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mange ruter er det i hver av de ni små blokkene i en vanlig sudoku?",
   "answer": "Ni",
   "options": [
@@ -28492,7 +28492,7 @@ export const verifiedQuestions = [
  {
   "id": "1823",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvor mange kort får hver spiller ved utdelingen i bridge?",
   "answer": "13",
   "options": [
@@ -28509,7 +28509,7 @@ export const verifiedQuestions = [
  {
   "id": "1824",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles spill uten trumf i bridge?",
   "answer": "Grand",
   "options": [
@@ -28577,7 +28577,7 @@ export const verifiedQuestions = [
  {
   "id": "1828",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken dyrerekke tilhører sjøstjernene?",
   "answer": "Pigghuder",
   "options": [
@@ -28645,7 +28645,7 @@ export const verifiedQuestions = [
  {
   "id": "1832",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket instrument registrerer bevegelsene under et jordskjelv?",
   "answer": "Seismograf",
   "options": [
@@ -28730,7 +28730,7 @@ export const verifiedQuestions = [
  {
   "id": "1837",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem var de offentlige juletrefestene i byene særlig ment å hjelpe i andre halvdel av 1800-tallet?",
   "answer": "Fattige barn",
   "options": [
@@ -28832,7 +28832,7 @@ export const verifiedQuestions = [
  {
   "id": "1843",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket fylke ligger Hardangerfjorden?",
   "answer": "Vestland",
   "options": [
@@ -28849,7 +28849,7 @@ export const verifiedQuestions = [
  {
   "id": "1844",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken by ligger innerst i Sørfjorden, en arm av Hardangerfjorden?",
   "answer": "Odda",
   "options": [
@@ -28900,7 +28900,7 @@ export const verifiedQuestions = [
  {
   "id": "1847",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land ligger havnebyen Dubrovnik i?",
   "answer": "Kroatia",
   "options": [
@@ -28934,7 +28934,7 @@ export const verifiedQuestions = [
  {
   "id": "1849",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter den kalde fallvinden som særlig blåser fra nordøst over Adriaterhavet om vinteren?",
   "answer": "Bora",
   "options": [
@@ -28968,7 +28968,7 @@ export const verifiedQuestions = [
  {
   "id": "1851",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem skrev romanserien Hellemyrsfolket?",
   "answer": "Amalie Skram",
   "options": [
@@ -29002,7 +29002,7 @@ export const verifiedQuestions = [
  {
   "id": "1853",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter Amalie Skrams debutroman fra 1885?",
   "answer": "Constance Ring",
   "options": [
@@ -29104,7 +29104,7 @@ export const verifiedQuestions = [
  {
   "id": "1859",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilken instrumentfamilie tilhører harpen?",
   "answer": "Strengeinstrumenter",
   "options": [
@@ -29121,7 +29121,7 @@ export const verifiedQuestions = [
  {
   "id": "1860",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket europeisk land har harpen vært regnet som nasjonalinstrument?",
   "answer": "Irland",
   "options": [
@@ -29172,7 +29172,7 @@ export const verifiedQuestions = [
  {
   "id": "1863",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket materiale er en vanlig saksofon hovedsakelig laget av?",
   "answer": "Messing",
   "options": [
@@ -29206,7 +29206,7 @@ export const verifiedQuestions = [
  {
   "id": "1865",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilken toneart er en vanlig altsaksofon stemt?",
   "answer": "Ess",
   "options": [
@@ -29276,7 +29276,7 @@ export const verifiedQuestions = [
  {
   "id": "1869",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva kalles den amerikanske krokketvarianten som ble utviklet på slutten av 1800-tallet?",
   "answer": "Roque",
   "options": [
@@ -29327,7 +29327,7 @@ export const verifiedQuestions = [
  {
   "id": "1872",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange spillere har et vanlig bandylag på banen inkludert målvakten?",
   "answer": "Elleve",
   "options": [
@@ -29378,7 +29378,7 @@ export const verifiedQuestions = [
  {
   "id": "1875",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken dyreklasse tilhører seler?",
   "answer": "Pattedyr",
   "options": [
@@ -29395,7 +29395,7 @@ export const verifiedQuestions = [
  {
   "id": "1876",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles den nyfødte grønlandsselen med hvit fosterpels?",
   "answer": "Kvitunge",
   "options": [
@@ -29446,7 +29446,7 @@ export const verifiedQuestions = [
  {
   "id": "1879",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken retning peker kometens hale i forhold til sola?",
   "answer": "Bort fra sola",
   "options": [
@@ -29497,7 +29497,7 @@ export const verifiedQuestions = [
  {
   "id": "1882",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken astronom ga navn til den antatte skyen av kometer ytterst i solsystemet?",
   "answer": "Jan Hendrik Oort",
   "options": [
@@ -29548,7 +29548,7 @@ export const verifiedQuestions = [
  {
   "id": "1885",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvordan er julekaktusens stengler utformet?",
   "answer": "Flate og leddelte",
   "options": [
@@ -29582,7 +29582,7 @@ export const verifiedQuestions = [
  {
   "id": "1887",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hvilken farge har den vanlige julerosens blomster?",
   "answer": "Hvit",
   "options": [
@@ -29650,7 +29650,7 @@ export const verifiedQuestions = [
  {
   "id": "1891",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket kongerike er Færøyene en selvstyrt del av?",
   "answer": "Danmark",
   "options": [
@@ -29667,7 +29667,7 @@ export const verifiedQuestions = [
  {
   "id": "1892",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Mellom hvilke to landområder ligger Færøyene på en undersjøisk fjellrygg?",
   "answer": "Skottland og Island",
   "options": [
@@ -29684,7 +29684,7 @@ export const verifiedQuestions = [
  {
   "id": "1893",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Omtrent hvor langt er det fra nord til sør på Færøyene?",
   "answer": "130 kilometer",
   "options": [
@@ -29719,7 +29719,7 @@ export const verifiedQuestions = [
  {
   "id": "1895",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilket land tilhører øya Gotland?",
   "answer": "Sverige",
   "options": [
@@ -29736,7 +29736,7 @@ export const verifiedQuestions = [
  {
   "id": "1896",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter administrasjonssenteret på Gotland?",
   "answer": "Visby",
   "options": [
@@ -29787,7 +29787,7 @@ export const verifiedQuestions = [
  {
   "id": "1899",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket transportmiddel forbindes med Rosa Parks' protest i 1955?",
   "answer": "Buss",
   "options": [
@@ -29821,7 +29821,7 @@ export const verifiedQuestions = [
  {
   "id": "1901",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Omtrent hvor lenge varte bussboikotten i Montgomery i Alabama, som startet i desember 1955?",
   "answer": "Litt over ett år",
   "options": [
@@ -29855,7 +29855,7 @@ export const verifiedQuestions = [
  {
   "id": "1903",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilken norsk helgen forbindes med gravstedet under Nidarosdomens høyalter?",
   "answer": "Olav den hellige",
   "options": [
@@ -29889,7 +29889,7 @@ export const verifiedQuestions = [
  {
   "id": "1905",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvor mange altere hadde Nidarosdomen i middelalderen?",
   "answer": "28",
   "options": [
@@ -29923,7 +29923,7 @@ export const verifiedQuestions = [
  {
   "id": "1907",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvem spilte tittelrollen i Dirty Harry fra 1971?",
   "answer": "Clint Eastwood",
   "options": [
@@ -29940,7 +29940,7 @@ export const verifiedQuestions = [
  {
   "id": "1908",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken skuespiller spilte mot Clint Eastwood i Broene i Madison County?",
   "answer": "Meryl Streep",
   "options": [
@@ -29957,7 +29957,7 @@ export const verifiedQuestions = [
  {
   "id": "1909",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken film fra 1971 var Clint Eastwoods regidebut?",
   "answer": "Play Misty for Me",
   "options": [
@@ -29974,7 +29974,7 @@ export const verifiedQuestions = [
  {
   "id": "1910",
   "category": 3,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "I hvilken californisk by var Clint Eastwood ordfører fra 1986 til 1988?",
   "answer": "Carmel",
   "options": [
@@ -29991,7 +29991,7 @@ export const verifiedQuestions = [
  {
   "id": "1911",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken instrumentgruppe tilhører trompeten?",
   "answer": "Messingblåsere",
   "options": [
@@ -30008,7 +30008,7 @@ export const verifiedQuestions = [
  {
   "id": "1912",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange ventiler har den vanligste moderne trompettypen?",
   "answer": "Tre",
   "options": [
@@ -30025,7 +30025,7 @@ export const verifiedQuestions = [
  {
   "id": "1913",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken egyptisk farao hadde to trompeter, en av sølv og en av bronse, i gravkammeret sitt?",
   "answer": "Tutankhamon",
   "options": [
@@ -30059,7 +30059,7 @@ export const verifiedQuestions = [
  {
   "id": "1915",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket underlag foretrekkes på en utendørs landhockeybane?",
   "answer": "Kunstgress",
   "options": [
@@ -30076,7 +30076,7 @@ export const verifiedQuestions = [
  {
   "id": "1916",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mange utespillere har et landhockeylag med elleve spillere inkludert målvakten?",
   "answer": "Ti",
   "options": [
@@ -30093,7 +30093,7 @@ export const verifiedQuestions = [
  {
   "id": "1917",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvor lang er en ordinær landhockeybane, oppgitt i meter?",
   "answer": "91,4",
   "options": [
@@ -30146,7 +30146,7 @@ export const verifiedQuestions = [
  {
   "id": "1920",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvor mange overs (kastserier) har hvert lag maksimalt i en ordinær omgang i cricketvarianten Twenty20?",
   "answer": "20",
   "options": [
@@ -30163,7 +30163,7 @@ export const verifiedQuestions = [
  {
   "id": "1921",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva kalles de to løse overliggerne på toppen av et cricketgjerde på engelsk?",
   "answer": "Bails",
   "options": [
@@ -30197,7 +30197,7 @@ export const verifiedQuestions = [
  {
   "id": "1923",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken farge har buken hos vanlige norske ekorn?",
   "answer": "Hvit",
   "options": [
@@ -30232,7 +30232,7 @@ export const verifiedQuestions = [
  {
   "id": "1925",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva kalles pelsverket av ekornets grå vinterpels?",
   "answer": "Gråverk",
   "options": [
@@ -30249,7 +30249,7 @@ export const verifiedQuestions = [
  {
   "id": "1926",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter ekornet som løper opp og ned Yggdrasil i norrøn mytologi?",
   "answer": "Ratatoskr",
   "options": [
@@ -30334,7 +30334,7 @@ export const verifiedQuestions = [
  {
   "id": "1931",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er et annet navn på juleblomsten svibel?",
   "answer": "Hyasint",
   "options": [
@@ -30420,7 +30420,7 @@ export const verifiedQuestions = [
  {
   "id": "1936",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvem malte Julegilde fra 1895–1896?",
   "answer": "Lars Jorde",
   "options": [
@@ -30473,7 +30473,7 @@ export const verifiedQuestions = [
  {
   "id": "1939",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken del av Asia ligger Borneo?",
   "answer": "Sørøst-Asia",
   "options": [
@@ -30507,7 +30507,7 @@ export const verifiedQuestions = [
  {
   "id": "1941",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hva heter Borneos høyeste fjell?",
   "answer": "Kinabalu",
   "options": [
@@ -30543,7 +30543,7 @@ export const verifiedQuestions = [
  {
   "id": "1943",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken klimatype kjennetegner Kreta?",
   "answer": "Middelhavsklima",
   "options": [
@@ -30560,7 +30560,7 @@ export const verifiedQuestions = [
  {
   "id": "1944",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Omtrent hvor lang er Kreta fra vest til øst?",
   "answer": "250 km",
   "options": [
@@ -30595,7 +30595,7 @@ export const verifiedQuestions = [
  {
   "id": "1946",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter øya utenfor Kreta som var leprakoloni fra 1903 til 1957?",
   "answer": "Spinalonga",
   "options": [
@@ -30612,7 +30612,7 @@ export const verifiedQuestions = [
  {
   "id": "1947",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken vitenskapsmann er særlig kjent for tre lover om planetbevegelse?",
   "answer": "Johannes Kepler",
   "options": [
@@ -30646,7 +30646,7 @@ export const verifiedQuestions = [
  {
   "id": "1949",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilken østerriksk by fikk Johannes Kepler en lærerstilling i 1594?",
   "answer": "Graz",
   "options": [
@@ -30680,7 +30680,7 @@ export const verifiedQuestions = [
  {
   "id": "1951",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land kom renessansedikteren Francesco Petrarca fra?",
   "answer": "Italia",
   "options": [
@@ -30697,7 +30697,7 @@ export const verifiedQuestions = [
  {
   "id": "1952",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilket fag studerte Petrarca etter farens ønske?",
   "answer": "Jus",
   "options": [
@@ -30749,7 +30749,7 @@ export const verifiedQuestions = [
  {
   "id": "1955",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "Hvilken fransk komponist skrev orkesterverket La Mer?",
   "answer": "Claude Debussy",
   "options": [
@@ -30783,7 +30783,7 @@ export const verifiedQuestions = [
  {
   "id": "1957",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken opera ga Debussy gjennombruddet i 1902?",
   "answer": "Pelléas et Mélisande",
   "options": [
@@ -30817,7 +30817,7 @@ export const verifiedQuestions = [
  {
   "id": "1959",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket visuelt trekk er typisk for klassisk film noir?",
   "answer": "Sterke lys- og skyggekontraster",
   "options": [
@@ -30834,7 +30834,7 @@ export const verifiedQuestions = [
  {
   "id": "1960",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken skuespiller spilte detektiven Sam Spade i The Maltese Falcon fra 1941?",
   "answer": "Humphrey Bogart",
   "options": [
@@ -30885,7 +30885,7 @@ export const verifiedQuestions = [
  {
   "id": "1963",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken lagidrett spilles med ball og målbur i et svømmebasseng?",
   "answer": "Vannpolo",
   "options": [
@@ -30902,7 +30902,7 @@ export const verifiedQuestions = [
  {
   "id": "1964",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange spillere har et vannpololag i vannet inkludert målvakt?",
   "answer": "Sju",
   "options": [
@@ -30953,7 +30953,7 @@ export const verifiedQuestions = [
  {
   "id": "1967",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvilket brettspill går ut på å hoppe over motstanderens brikker for å slå dem ut?",
   "answer": "Dam",
   "options": [
@@ -30970,7 +30970,7 @@ export const verifiedQuestions = [
  {
   "id": "1968",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken farge har feltene som brukes i vanlig dam på et sjakkbrett?",
   "answer": "Mørke",
   "options": [
@@ -30987,7 +30987,7 @@ export const verifiedQuestions = [
  {
   "id": "1969",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva blir en vanlig dambrikke omdannet til når den når motsatt enderad?",
   "answer": "En dam",
   "options": [
@@ -31021,7 +31021,7 @@ export const verifiedQuestions = [
  {
   "id": "1971",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken gruppe små pattedyr, som blant annet omfatter mus og lemen, er vanlig bytte for ugler?",
   "answer": "Smågnagere",
   "options": [
@@ -31038,7 +31038,7 @@ export const verifiedQuestions = [
  {
   "id": "1972",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket kjønn er vanligvis størst hos norske ugler?",
   "answer": "Hunnen",
   "options": [
@@ -31055,7 +31055,7 @@ export const verifiedQuestions = [
  {
   "id": "1973",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hvorfor må ugler dreie hodet for å flytte blikket?",
   "answer": "Øynene sitter fast i kraniet",
   "options": [
@@ -31089,7 +31089,7 @@ export const verifiedQuestions = [
  {
   "id": "1975",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken kvartsvariant har vanligvis fiolett farge?",
   "answer": "Ametyst",
   "options": [
@@ -31174,7 +31174,7 @@ export const verifiedQuestions = [
  {
   "id": "1980",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilket land ble juleglede først krysset frem?",
   "answer": "Frankrike",
   "options": [
@@ -31191,7 +31191,7 @@ export const verifiedQuestions = [
  {
   "id": "1981",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilket år ble juleglede første gang krysset frem?",
   "answer": "1891",
   "options": [
@@ -31293,7 +31293,7 @@ export const verifiedQuestions = [
  {
   "id": "1987",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken klimatype preger hele Grønland?",
   "answer": "Polarklima",
   "options": [
@@ -31362,7 +31362,7 @@ export const verifiedQuestions = [
  {
   "id": "1991",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke to tidligere fylker ble slått sammen til Agder i 2020?",
   "answer": "Aust-Agder og Vest-Agder",
   "options": [
@@ -31413,7 +31413,7 @@ export const verifiedQuestions = [
  {
   "id": "1994",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvem lanserte betegnelsen Sørlandet i 1902?",
   "answer": "Vilhelm Krag",
   "options": [
@@ -31430,7 +31430,7 @@ export const verifiedQuestions = [
  {
   "id": "1995",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket land kom pedagogen Maria Montessori fra?",
   "answer": "Italia",
   "options": [
@@ -31464,7 +31464,7 @@ export const verifiedQuestions = [
  {
   "id": "1997",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilken by åpnet Montessoris første Casa dei Bambini i 1907?",
   "answer": "Roma",
   "options": [
@@ -31532,7 +31532,7 @@ export const verifiedQuestions = [
  {
   "id": "2001",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva het Charles Babbages mekaniske datamaskin som Ada Lovelace skrev instruksjoner til?",
   "answer": "The Analytical Engine",
   "options": [
@@ -31566,7 +31566,7 @@ export const verifiedQuestions = [
  {
   "id": "2003",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem komponerte de seks Brandenburgerkonsertene?",
   "answer": "Johann Sebastian Bach",
   "options": [
@@ -31583,7 +31583,7 @@ export const verifiedQuestions = [
  {
   "id": "2004",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken musikalsk epoke forbindes Johann Sebastian Bach særlig med?",
   "answer": "Barokken",
   "options": [
@@ -31753,7 +31753,7 @@ export const verifiedQuestions = [
  {
   "id": "2014",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange blader har en vanlig åre for konkurransepadling i kano, i motsetning til en kajakkåre?",
   "answer": "Ett",
   "options": [
@@ -31770,7 +31770,7 @@ export const verifiedQuestions = [
  {
   "id": "2015",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er den maksimalt tillatte lengden på en K-4-kajakk i konkurransepadling?",
   "answer": "11 meter",
   "options": [
@@ -31787,7 +31787,7 @@ export const verifiedQuestions = [
  {
   "id": "2016",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken stilling har padlerne tradisjonelt i konkurransekano på bane?",
   "answer": "De står på kne",
   "options": [
@@ -31839,7 +31839,7 @@ export const verifiedQuestions = [
  {
   "id": "2019",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket metall dekker speilene i James Webb-romteleskopet?",
   "answer": "Gull",
   "options": [
@@ -31856,7 +31856,7 @@ export const verifiedQuestions = [
  {
   "id": "2020",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Fra hvilket latinsk ord kommer det kjemiske symbolet Au?",
   "answer": "Aurum",
   "options": [
@@ -31873,7 +31873,7 @@ export const verifiedQuestions = [
  {
   "id": "2021",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hva er omtrent massetettheten til rent gull?",
   "answer": "19,32 g/cm³",
   "options": [
@@ -31925,7 +31925,7 @@ export const verifiedQuestions = [
  {
   "id": "2024",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvorfor virker fordamping kjølende når det ikke tilføres energi utenfra?",
   "answer": "Energien tas fra stoffet som fordamper",
   "options": [
@@ -31942,7 +31942,7 @@ export const verifiedQuestions = [
  {
   "id": "2025",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva skjer med kokepunktet til en væske når trykket reduseres?",
   "answer": "Det synker",
   "options": [
@@ -32080,7 +32080,7 @@ export const verifiedQuestions = [
  {
   "id": "2033",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilket år ble julemerkets 50-årshistorie markert med en utstilling i Oslo?",
   "answer": "1955",
   "options": [
@@ -32114,7 +32114,7 @@ export const verifiedQuestions = [
  {
   "id": "2035",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva brukes tradisjonelt til å dekorere kransekakeringene?",
   "answer": "Melisglasur",
   "options": [
@@ -32148,7 +32148,7 @@ export const verifiedQuestions = [
  {
   "id": "2037",
   "category": 0,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken norsk kokebokforfatter beskrev kransekake på midten av 1800-tallet?",
   "answer": "Hanna Winsnes",
   "options": [
@@ -32182,7 +32182,7 @@ export const verifiedQuestions = [
  {
   "id": "2039",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "I hvilket land ligger Bretagne?",
   "answer": "Frankrike",
   "options": [
@@ -32233,7 +32233,7 @@ export const verifiedQuestions = [
  {
   "id": "2042",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken fransk region ligger departementet Finistère i?",
   "answer": "Bretagne",
   "options": [
@@ -32250,7 +32250,7 @@ export const verifiedQuestions = [
  {
   "id": "2043",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket land er Tasmania en delstat i?",
   "answer": "Australia",
   "options": [
@@ -32267,7 +32267,7 @@ export const verifiedQuestions = [
  {
   "id": "2044",
   "category": 1,
-  "difficulty": 3,
+  "difficulty": 1,
   "question": "Hva heter hovedstaden i Tasmania?",
   "answer": "Hobart",
   "options": [
@@ -32318,7 +32318,7 @@ export const verifiedQuestions = [
  {
   "id": "2047",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken elv er Frankrikes lengste?",
   "answer": "Loire",
   "options": [
@@ -32386,7 +32386,7 @@ export const verifiedQuestions = [
  {
   "id": "2051",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "I hvilken oldtidssivilisasjon var Hatshepsut hersker?",
   "answer": "Egypt",
   "options": [
@@ -32403,7 +32403,7 @@ export const verifiedQuestions = [
  {
   "id": "2052",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilket dynasti tilhørte farao Hatshepsut?",
   "answer": "Det 18. dynasti",
   "options": [
@@ -32420,7 +32420,7 @@ export const verifiedQuestions = [
  {
   "id": "2053",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Ved hvilket sted nær Teben ligger Hatshepsuts gravtempel?",
   "answer": "Deir el-Bahri",
   "options": [
@@ -32488,7 +32488,7 @@ export const verifiedQuestions = [
  {
   "id": "2057",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Til hvilken by flyttet Rosa Parks og ektemannen i 1957?",
   "answer": "Detroit",
   "options": [
@@ -32539,7 +32539,7 @@ export const verifiedQuestions = [
  {
   "id": "2060",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilket år reiste Mary Wollstonecraft i Skandinavia?",
   "answer": "1795",
   "options": [
@@ -32556,7 +32556,7 @@ export const verifiedQuestions = [
  {
   "id": "2061",
   "category": 2,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "Hvilken fransk-sveitsisk opplysningsfilosofs kvinnesyn kritiserte Mary Wollstonecraft i A Vindication of the Rights of Woman (1792)?",
   "answer": "Jean-Jacques Rousseau",
   "options": [
@@ -32573,7 +32573,7 @@ export const verifiedQuestions = [
  {
   "id": "2062",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken amerikansk filmkomponist bak musikken til blant annet Star Wars har vunnet fem Oscar-priser og ledet Boston Pops Orchestra?",
   "answer": "John Williams",
   "options": [
@@ -32590,7 +32590,7 @@ export const verifiedQuestions = [
  {
   "id": "2063",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilket orkester var John Williams sjefsdirigent for fra 1980 til 1993?",
   "answer": "Boston Pops Orchestra",
   "options": [
@@ -32607,7 +32607,7 @@ export const verifiedQuestions = [
  {
   "id": "2064",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken amerikansk poet skrev tekstene til John Williams' sangsyklus Seven for Luck?",
   "answer": "Rita Dove",
   "options": [
@@ -32641,7 +32641,7 @@ export const verifiedQuestions = [
  {
   "id": "2066",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken sanger portretterte Marion Cotillard i filmen La vie en rose?",
   "answer": "Édith Piaf",
   "options": [
@@ -32658,7 +32658,7 @@ export const verifiedQuestions = [
  {
   "id": "2067",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem regisserte Big Fish fra 2003, der Marion Cotillard medvirket?",
   "answer": "Tim Burton",
   "options": [
@@ -32692,7 +32692,7 @@ export const verifiedQuestions = [
  {
   "id": "2069",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles delen av et trekkspill som trekkes ut og presses sammen for å skape luftstrøm?",
   "answer": "Belg",
   "options": [
@@ -32709,7 +32709,7 @@ export const verifiedQuestions = [
  {
   "id": "2070",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "Hvilken type lydgivende element av metall brukes i trekkspill?",
   "answer": "Fritunger",
   "options": [
@@ -32778,7 +32778,7 @@ export const verifiedQuestions = [
  {
   "id": "2074",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilket land regnes go å ha oppstått?",
   "answer": "Kina",
   "options": [
@@ -32829,7 +32829,7 @@ export const verifiedQuestions = [
  {
   "id": "2077",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva kalles stupkonkurransen der to utøvere skal utføre stup samtidig?",
   "answer": "Synkronstup",
   "options": [
@@ -32846,7 +32846,7 @@ export const verifiedQuestions = [
  {
   "id": "2078",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Fra hvilken høyde konkurreres det i olympisk tårnstup?",
   "answer": "10 meter",
   "options": [
@@ -32882,7 +32882,7 @@ export const verifiedQuestions = [
  {
   "id": "2080",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva kalles svømmestilen som normalt brukes i frisvømming fordi den er raskest?",
   "answer": "Krål",
   "options": [
@@ -32916,7 +32916,7 @@ export const verifiedQuestions = [
  {
   "id": "2082",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilket år ble butterfly en egen olympisk svømmeøvelse?",
   "answer": "1956",
   "options": [
@@ -32950,7 +32950,7 @@ export const verifiedQuestions = [
  {
   "id": "2084",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken dyreklasse tilhører flaggermus?",
   "answer": "Pattedyr",
   "options": [
@@ -32985,7 +32985,7 @@ export const verifiedQuestions = [
  {
   "id": "2086",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken pattedyrorden har flere arter enn flaggermusene?",
   "answer": "Gnagere",
   "options": [
@@ -33036,7 +33036,7 @@ export const verifiedQuestions = [
  {
   "id": "2089",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles temperaturen en overflate må komme under for at vanndamp fra luften skal kondensere til dugg på overflaten?",
   "answer": "Duggpunktstemperaturen",
   "options": [
@@ -33053,7 +33053,7 @@ export const verifiedQuestions = [
  {
   "id": "2090",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke værforhold om natten gjør det særlig gunstig for at dugg dannes på bakken?",
   "answer": "Stille og klart vær",
   "options": [
@@ -33257,7 +33257,7 @@ export const verifiedQuestions = [
  {
   "id": "2102",
   "category": 3,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva slags fugl er Solan Gundersen i Flåklypa Grand Prix?",
   "answer": "Skjære",
   "options": [
@@ -33410,7 +33410,7 @@ export const verifiedQuestions = [
  {
   "id": "2111",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvor mange fylker har Norge hatt siden 1. januar 2024?",
   "answer": "15",
   "options": [
@@ -33580,7 +33580,7 @@ export const verifiedQuestions = [
  {
   "id": "2121",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket norsk fylke er samtidig en kommune?",
   "answer": "Oslo",
   "options": [
@@ -33597,7 +33597,7 @@ export const verifiedQuestions = [
  {
   "id": "2122",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles lederen av den statlige fylkesadministrasjonen?",
   "answer": "Statsforvalter",
   "options": [
@@ -33631,7 +33631,7 @@ export const verifiedQuestions = [
  {
   "id": "2124",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket forvaltningsnivå har ansvar for fylkesveiene?",
   "answer": "Fylkeskommunen",
   "options": [
@@ -33750,7 +33750,7 @@ export const verifiedQuestions = [
  {
   "id": "2131",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken idrett er Alexander Dale Oen kjent for?",
   "answer": "Svømming",
   "options": [
@@ -33767,7 +33767,7 @@ export const verifiedQuestions = [
  {
   "id": "2132",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken idrett er Olaf Tufte kjent for?",
   "answer": "Roing",
   "options": [
@@ -33937,7 +33937,7 @@ export const verifiedQuestions = [
  {
   "id": "2142",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva spiser brunbjørnen mest av, selv om den også kan spise kjøtt?",
   "answer": "Planter",
   "options": [
@@ -33989,7 +33989,7 @@ export const verifiedQuestions = [
  {
   "id": "2145",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken julefisk har tradisjonelt stått sterkt på Sørlandet og Sør-Vestlandet?",
   "answer": "Fersk torsk",
   "options": [
@@ -34057,7 +34057,7 @@ export const verifiedQuestions = [
  {
   "id": "2149",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Ved hvilken fjord ligger Vadsø?",
   "answer": "Varangerfjorden",
   "options": [
@@ -34074,7 +34074,7 @@ export const verifiedQuestions = [
  {
   "id": "2150",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "På hvilken halvøy ligger Vadsø kommune?",
   "answer": "Varangerhalvøya",
   "options": [
@@ -34125,7 +34125,7 @@ export const verifiedQuestions = [
  {
   "id": "2153",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken norsk by fant det første samiske landsmøtet sted i 1917?",
   "answer": "Trondheim",
   "options": [
@@ -34176,7 +34176,7 @@ export const verifiedQuestions = [
  {
   "id": "2156",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva heter gitaristen og vokalisten Lars som var med på å starte deLillos i 1984?",
   "answer": "Lars Lillo-Stenberg",
   "options": [
@@ -34193,7 +34193,7 @@ export const verifiedQuestions = [
  {
   "id": "2157",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter debutalbumet til deLillos fra 1986?",
   "answer": "Suser avgårde",
   "options": [
@@ -34210,7 +34210,7 @@ export const verifiedQuestions = [
  {
   "id": "2158",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken norsk by ble deLillos dannet?",
   "answer": "Oslo",
   "options": [
@@ -34244,7 +34244,7 @@ export const verifiedQuestions = [
  {
   "id": "2160",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken farge har fossekallen i strupeområdet?",
   "answer": "Hvit",
   "options": [
@@ -34261,7 +34261,7 @@ export const verifiedQuestions = [
  {
   "id": "2161",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken kroppsdel bruker fossekallen til å svømme under vann?",
   "answer": "Vingene",
   "options": [
@@ -34278,7 +34278,7 @@ export const verifiedQuestions = [
  {
   "id": "2162",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken farge har røyskattens vinterpels i Nord-Norge, bortsett fra halespissen?",
   "answer": "Hvit",
   "options": [
@@ -34295,7 +34295,7 @@ export const verifiedQuestions = [
  {
   "id": "2163",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles den hvite vinterpelsen til røyskatten?",
   "answer": "Hermelin",
   "options": [
@@ -34312,7 +34312,7 @@ export const verifiedQuestions = [
  {
   "id": "2164",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken dyrefamilie tilhører røyskatten?",
   "answer": "Mårfamilien",
   "options": [
@@ -34329,7 +34329,7 @@ export const verifiedQuestions = [
  {
   "id": "2165",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva slags smådyr jakter røyskatten særlig på?",
   "answer": "Smågnagere",
   "options": [
@@ -34363,7 +34363,7 @@ export const verifiedQuestions = [
  {
   "id": "2167",
   "category": 0,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken type skjegg hadde fjøsnissen gjerne i norsk folketro?",
   "answer": "Hvitt eller grått skjegg",
   "options": [
@@ -34380,7 +34380,7 @@ export const verifiedQuestions = [
  {
   "id": "2168",
   "category": 0,
-  "difficulty": 0,
+  "difficulty": 1,
   "question": "Hva håpet gårdsfolk at fjøsnissen skulle gjøre når han fikk julegrøt?",
   "answer": "Hjelpe til med gårdsarbeidet",
   "options": [
@@ -34431,7 +34431,7 @@ export const verifiedQuestions = [
  {
   "id": "2171",
   "category": 0,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken TV-kanal sendte Nissene på låven i 2001?",
   "answer": "TVNorge",
   "options": [
@@ -34499,7 +34499,7 @@ export const verifiedQuestions = [
  {
   "id": "2175",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem spilte Benny i de opprinnelige norske Olsenbanden-filmene?",
   "answer": "Sverre Holm",
   "options": [
@@ -34516,7 +34516,7 @@ export const verifiedQuestions = [
  {
   "id": "2176",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter sønnen til Kjell og Valborg i de fleste klassiske norske Olsenbanden-filmene?",
   "answer": "Basse",
   "options": [
@@ -34567,7 +34567,7 @@ export const verifiedQuestions = [
  {
   "id": "2179",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "I hvilken norsk by ble bandet Postgirobygget dannet?",
   "answer": "Trondheim",
   "options": [
@@ -34584,7 +34584,7 @@ export const verifiedQuestions = [
  {
   "id": "2180",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 0,
   "question": "Hva heter albumet fra 1996 med Postgirobyggets Idyll og En solskinnsdag?",
   "answer": "Melis",
   "options": [
@@ -34601,7 +34601,7 @@ export const verifiedQuestions = [
  {
   "id": "2181",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken type løping er Grete Waitz særlig kjent for?",
   "answer": "Langdistanseløping",
   "options": [
@@ -34635,7 +34635,7 @@ export const verifiedQuestions = [
  {
   "id": "2183",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken medalje tok Grete Waitz i maraton under OL i 1984?",
   "answer": "Sølv",
   "options": [
@@ -34669,7 +34669,7 @@ export const verifiedQuestions = [
  {
   "id": "2185",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange OL-gull vant Sonja Henie i kunstløp?",
   "answer": "Tre",
   "options": [
@@ -34754,7 +34754,7 @@ export const verifiedQuestions = [
  {
   "id": "2190",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "I hvilken måned holdes ordinært stortingsvalg i Norge?",
   "answer": "September",
   "options": [
@@ -34788,7 +34788,7 @@ export const verifiedQuestions = [
  {
   "id": "2192",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor høy oppslutning må et parti ha på landsbasis for å kunne få utjevningsmandater ved stortingsvalg?",
   "answer": "4 prosent",
   "options": [
@@ -34822,7 +34822,7 @@ export const verifiedQuestions = [
  {
   "id": "2194",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange år etter et ordinært stortingsvalg holdes ordinært kommunestyre- og fylkestingsvalg?",
   "answer": "To år",
   "options": [
@@ -34873,7 +34873,7 @@ export const verifiedQuestions = [
  {
   "id": "2197",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva kalles den som leder møtene i stortingssalen?",
   "answer": "Stortingspresidenten",
   "options": [
@@ -34890,7 +34890,7 @@ export const verifiedQuestions = [
  {
   "id": "2198",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilket offentlig forvaltningsnivå har hovedansvaret for videregående skoler i Norge?",
   "answer": "Fylkeskommunen",
   "options": [
@@ -34975,7 +34975,7 @@ export const verifiedQuestions = [
  {
   "id": "2203",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva kalles et dyr som både spiser planter og andre dyr, slik rødreven gjør?",
   "answer": "Alteter",
   "options": [
@@ -35043,7 +35043,7 @@ export const verifiedQuestions = [
  {
   "id": "2207",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles den lille tråden som henger ned fra underkjeven hos torsk?",
   "answer": "Skjeggtråd",
   "options": [
@@ -35077,7 +35077,7 @@ export const verifiedQuestions = [
  {
   "id": "2209",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva kalles unglaksen når den er klar til å vandre fra ferskvann ut i havet?",
   "answer": "Smolt",
   "options": [
@@ -35094,7 +35094,7 @@ export const verifiedQuestions = [
  {
   "id": "2210",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken familie av fisk tilhører atlantisk laks?",
   "answer": "Laksefamilien",
   "options": [
@@ -35111,7 +35111,7 @@ export const verifiedQuestions = [
  {
   "id": "2211",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken parasitt er en av de viktigste truslene mot norsk villaks?",
   "answer": "Lakselus",
   "options": [
@@ -35179,7 +35179,7 @@ export const verifiedQuestions = [
  {
   "id": "2215",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilket hav ligger nordøst for Fastlands-Norge?",
   "answer": "Barentshavet",
   "options": [
@@ -35196,7 +35196,7 @@ export const verifiedQuestions = [
  {
   "id": "2216",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva heter havområdet mellom Sørlandet og Danmark?",
   "answer": "Skagerrak",
   "options": [
@@ -35213,7 +35213,7 @@ export const verifiedQuestions = [
  {
   "id": "2217",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva heter havet vest for Trøndelag og Nordland?",
   "answer": "Norskehavet",
   "options": [
@@ -35230,7 +35230,7 @@ export const verifiedQuestions = [
  {
   "id": "2218",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter det nordligste punktet på det norske fastlandet, på Nordkinnhalvøya?",
   "answer": "Kinnarodden",
   "options": [
@@ -35247,7 +35247,7 @@ export const verifiedQuestions = [
  {
   "id": "2219",
   "category": 1,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva heter punktet på Magerøya som ligger enda lenger nord enn Nordkapp?",
   "answer": "Knivskjellodden",
   "options": [
@@ -35264,7 +35264,7 @@ export const verifiedQuestions = [
  {
   "id": "2220",
   "category": 1,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hva heter det sørligste punktet på Norges fastland?",
   "answer": "Lindesnes",
   "options": [
@@ -35298,7 +35298,7 @@ export const verifiedQuestions = [
  {
   "id": "2222",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "I hvilket år fikk Norge sitt eget universitet for første gang?",
   "answer": "1811",
   "options": [
@@ -35315,7 +35315,7 @@ export const verifiedQuestions = [
  {
   "id": "2223",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 3,
   "question": "I hvilket år ble det norske postvesenet opprettet?",
   "answer": "1647",
   "options": [
@@ -35332,7 +35332,7 @@ export const verifiedQuestions = [
  {
   "id": "2224",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilke to norske politiske partier ble organisert i 1884?",
   "answer": "Venstre og Høyre",
   "options": [
@@ -35349,7 +35349,7 @@ export const verifiedQuestions = [
  {
   "id": "2225",
   "category": 2,
-  "difficulty": 1,
+  "difficulty": 2,
   "question": "På hvilken dato i 1911 nådde Roald Amundsen og hans ekspedisjon Sydpolen?",
   "answer": "14. desember",
   "options": [
@@ -35383,7 +35383,7 @@ export const verifiedQuestions = [
  {
   "id": "2227",
   "category": 2,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva het identitetsdokumentet Fridtjof Nansen tok initiativ til for statsløse flyktninger?",
   "answer": "Nansenpasset",
   "options": [
@@ -35417,7 +35417,7 @@ export const verifiedQuestions = [
  {
   "id": "2229",
   "category": 3,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvilken a-ha-låt toppet den britiske singellisten som oppfølger til Take On Me?",
   "answer": "The Sun Always Shines on T.V.",
   "options": [
@@ -35553,7 +35553,7 @@ export const verifiedQuestions = [
  {
   "id": "2237",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken norsk skihopper vant kvinnenes VM-gull i stor bakke i Oberstdorf i 2021?",
   "answer": "Maren Lundby",
   "options": [
@@ -35570,7 +35570,7 @@ export const verifiedQuestions = [
  {
   "id": "2238",
   "category": 4,
-  "difficulty": 0,
+  "difficulty": 1,
   "question": "Mellom hvilke to steder går det norske skirennet Birkebeinerrennet?",
   "answer": "Rena og Lillehammer",
   "options": [
@@ -35587,7 +35587,7 @@ export const verifiedQuestions = [
  {
   "id": "2239",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken klassisk norsk skikonkurranse krever at alle utøverne bærer sekk til minne om en kongesønn?",
   "answer": "Birkebeinerrennet",
   "options": [
@@ -35604,7 +35604,7 @@ export const verifiedQuestions = [
  {
   "id": "2240",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvem var kongssønnen som inspirerte Birkebeinerrennet da han ble reddet over fjellet på ski i 1206?",
   "answer": "Håkon Håkonsson",
   "options": [
@@ -35621,7 +35621,7 @@ export const verifiedQuestions = [
  {
   "id": "2241",
   "category": 4,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken skiteknikk brukes i hovedrennet i Birkebeinerrennet?",
   "answer": "Klassisk stil",
   "options": [
@@ -35638,7 +35638,7 @@ export const verifiedQuestions = [
  {
   "id": "2242",
   "category": 4,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hvor mange kilometer er hovedrennet i Birkebeinerrennet?",
   "answer": "54 kilometer",
   "options": [
@@ -35706,7 +35706,7 @@ export const verifiedQuestions = [
  {
   "id": "2246",
   "category": 5,
-  "difficulty": 1,
+  "difficulty": 0,
   "question": "Hvilken skogtype dekker hoveddelen av Finlands landareal?",
   "answer": "Barskog",
   "options": [
@@ -35723,7 +35723,7 @@ export const verifiedQuestions = [
  {
   "id": "2247",
   "category": 5,
-  "difficulty": 2,
+  "difficulty": 1,
   "question": "Hva er Færøyenes nasjonalfugl?",
   "answer": "Tjeld",
   "options": [
@@ -35740,7 +35740,7 @@ export const verifiedQuestions = [
  {
   "id": "2248",
   "category": 5,
-  "difficulty": 3,
+  "difficulty": 2,
   "question": "På hvilken av Færøyene finnes den eneste hekkekolonien av havsule?",
   "answer": "Mykines",
   "options": [

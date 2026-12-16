@@ -54,13 +54,13 @@ test('representative sport questions explicitly name the sport or event',()=>{
 });
 
 test('family draw weights are 50/35/12/3 and respect available levels',()=>{const p=[0,1,2,3].map(difficulty=>({difficulty}));const counts=[0,0,0,0];for(let i=0;i<10000;i++)counts[pickBalanced(p,()=> (i+.5)/10000).difficulty]++;assert.deepEqual(counts,[5000,3500,1200,300]);const sub=[p[0],p[2]];for(const v of [0,.5,.99])assert.ok(sub.includes(pickBalanced(sub,()=>v)));});
-test('calibrated representative levels',()=>{for(const [id,d] of Object.entries({'144':0,'194':1,'556':3,'725':1,'833':2,'855':0,'930':2,'1212':3,'1562':3}))assert.equal(playableQuestions.find(q=>q.id===id).difficulty,d,id)});
+test('calibrated representative levels',()=>{for(const [id,d] of Object.entries({'144':0,'194':1,'556':2,'725':1,'833':1,'855':0,'930':2,'1212':3,'1562':3}))assert.equal(playableQuestions.find(q=>q.id===id).difficulty,d,id)});
 
 import {questionRegions} from '../public/question-regions.js';
 test('geographic weighting is 70/15/15 when all groups are available',()=>{const p=[{id:'182',difficulty:0},{id:'183',difficulty:0},{id:'186',difficulty:0}],n={norway:0,nordic:0,world:0};for(let i=0;i<10000;i++)n[questionRegions[pickBalanced(p,()=> (i+.5)/10000).id]]++;assert.deepEqual(n,{norway:7000,nordic:1500,world:1500});assert.equal(pickBalanced([p[2]],()=>0).id,'186')});
 test('all active questions have a geographic tag',()=>{for(const q of playableQuestions)assert.ok(['norway','nordic','world'].includes(questionRegions[q.id]),q.id)});
 
-test('second calibration preserves representative family quiz thresholds',()=>{for(const [id,d] of Object.entries({'144':0,'772':0,'754':0,'2159':0,'774':2,'483':1,'2024':2,'2144':3,'1580':3,'1370':3,'734':1}))assert.equal(playableQuestions.find(q=>q.id===id).difficulty,d,id)});
+test('recalibration preserves representative family quiz thresholds',()=>{for(const [id,d] of Object.entries({'144':0,'772':0,'754':0,'2159':0,'774':1,'483':1,'2024':1,'2144':3,'1580':3,'1370':3,'734':1}))assert.equal(playableQuestions.find(q=>q.id===id).difficulty,d,id)});
 
 test('football World Cup questions always identify the sport',()=>{
  const vague=/VM-finalen|finalen i VM|kvinne-VM/i;
@@ -110,4 +110,19 @@ test('reference italics distinguish corporate author from encyclopedia title',as
  const {sourceMarkup}=await import('../public/question-source-ui.js');
  const q=playableQuestions.find(q=>q.source==='tvjul24');
  assert.ok(q);assert.match(sourceMarkup(q),/Redaksjonen i Store norske leksikon\. \(.*I <i>Store norske leksikon<\/i>/);
+});
+
+import {readFileSync} from 'node:fs';
+test('difficulty audit covers every question with unique ID, correct level and clear evidence status',()=>{
+ const rows=readFileSync(new URL('../docs/difficulty-audit-2026-12-16.csv',import.meta.url),'utf8').trim().split('\n').slice(1).map(l=>l.split(','));
+ assert.equal(rows.length,verifiedQuestions.length);
+ const index=new Map(rows.map(r=>[r[0],r]));assert.equal(index.size,rows.length);
+ for(const q of verifiedQuestions){const r=index.get(q.id);assert.ok(r,q.id);assert.equal(+r[1],q.category);assert.equal(+r[3],q.difficulty);assert.ok(['0','1','2','3'].includes(r[2]));assert.equal(r[6],q.reserve?'yes':'no');if(r[5])assert.ok(+r[5]>=0&&+r[5]<=100);if(q.reserve)assert.equal(r[4],'reserve-excluded');}
+ assert.equal(rows.filter(r=>r[5]!=='').length,344);
+ assert.equal(rows.filter(r=>r[2]!==r[3]).length,775);
+});
+test('calibration separates familiar school knowledge from specialist recall',()=>{
+ const examples={'182':0,'184':0,'194':1,'248':3,'301':1,'312':2,'391':1,'425':3,'482':0,'511':0,'512':0,'538':3,'553':0,'578':1,'573':3,'589':3,'902':2,'1006':0,'1012':3,'1643':0,'1710':3,'2159':0};
+ for(const [id,d] of Object.entries(examples))assert.equal(verifiedQuestions.find(q=>q.id===id).difficulty,d,id);
+ for(const q of playableQuestions.filter(q=>q.source==='chem'&&/atomnummer/.test(q.question)))assert.equal(q.difficulty,3,q.id);
 });
