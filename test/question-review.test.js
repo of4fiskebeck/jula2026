@@ -1,4 +1,4 @@
-import {test} from 'node:test';import assert from 'node:assert/strict';import {questions,legacyQuestions,verifiedQuestions,playableQuestions} from '../public/questions.js';import {sources} from '../public/question-sources.js';import {isReviewed,pickBalanced,referenceFor} from '../public/question-review.js';
+import {test} from 'node:test';import assert from 'node:assert/strict';import {questions,legacyQuestions,verifiedQuestions,playableQuestions} from '../public/questions.js';import {sources} from '../public/question-sources.js';import {isReviewed,pickBalanced,referenceFor,hasValidReference} from '../public/question-review.js';
 test('every new playable question has a checked source, locator and four distinct options',()=>{assert.equal(playableQuestions.length,verifiedQuestions.filter(q=>!q.reserve).length);for(const q of playableQuestions){assert.ok(isReviewed(q));assert.ok(sources[q.source].url.startsWith('https://'));assert.ok(sources[q.source].apa);assert.ok(referenceFor(q).locator);assert.equal(new Set(q.options.map(s=>s.toLowerCase())).size,4);assert.ok(q.options.includes(q.answer));assert.ok(q.id.length<=4)}});
 test('question ids unique and legacy excluded from new draws',()=>{assert.equal(legacyQuestions.length,144);assert.equal(new Set(questions.map(q=>q.id)).size,questions.length);assert.ok(legacyQuestions.every(q=>!isReviewed(q)));assert.equal(new Set(verifiedQuestions.map(q=>q.question.toLowerCase())).size,verifiedQuestions.length)});
 test('all six categories contain all four difficulty levels',()=>{for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.ok(playableQuestions.some(q=>q.category===c&&q.difficulty===d))});
@@ -8,34 +8,34 @@ test('reserve IDs remain excluded',()=>assert.ok(verifiedQuestions.filter(q=>q.r
 
 test('1940 active questions remain in all six categories',()=>{assert.ok(playableQuestions.length>=1940);for(let c=0;c<6;c++)assert.ok(playableQuestions.filter(q=>q.category===c).length>=323)});
 
-test('batch 9 has three new questions in each category and difficulty with checked references',()=>{const added=playableQuestions.filter(q=>q.reviewBatch===9);assert.equal(added.length,72);for(const q of added){const s=referenceFor(q);assert.ok(s.metadataChecked);assert.ok(s.apa.includes('Hentet 15. desember 2026 fra'));assert.ok(s.url.startsWith('https://snl.no/'));assert.ok(s.locator)}});
+test('batch 9 has three new questions in each category and difficulty with checked references',()=>{const added=verifiedQuestions.filter(q=>q.reviewBatch===9);assert.equal(added.length,72);for(const q of added){const s=referenceFor(q);assert.ok(s.metadataChecked);assert.ok(s.apa.includes('Hentet 16. desember 2026 fra'));assert.ok(s.url.startsWith('https://snl.no/'));assert.ok(s.locator)}});
 
-test('batch 10 has two new questions per category and difficulty',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===10);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 10 has two new questions per category and difficulty',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===10);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
-test('batch 11 adds four questions per category and level, all with source metadata',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===11);assert.equal(a.length,96);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(referenceFor(q).apa);if(referenceFor(q).url.startsWith('https://snl.no/'))assert.ok(referenceFor(q).apa.includes('Hentet 15. desember 2026 fra'));assert.ok(q.locator)}});
+test('batch 11 adds four questions per category and level, all with source metadata',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===11);assert.equal(a.length,96);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(referenceFor(q).apa);if(referenceFor(q).url.startsWith('https://snl.no/'))assert.ok(referenceFor(q).apa.includes('Hentet 16. desember 2026 fra'));assert.ok(q.locator)}});
 
-test('batch 12 adds two questions per category and level, with reviewed references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===12);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 12 adds two questions per category and level, with reviewed references',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===12);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
-test('batch 13 adds two questions per category and level, with reviewed references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===13);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 13 adds two questions per category and level, with reviewed references',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===13);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
-test('batch 14 adds two questions per category and level, with reviewed references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===14);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 14 adds two questions per category and level, with reviewed references',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===14);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
-test('batch 15 adds two questions per category and level with source metadata and locator',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===15);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator);assert.ok(referenceFor(q).versionStatus)}});
+test('batch 15 adds two questions per category and level with source metadata and locator',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===15);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator);assert.ok(referenceFor(q).versionStatus)}});
 
-test('batch 16 adds one question per category and level with source metadata',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===16);assert.equal(a.length,24);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 16 adds one question per category and level with source metadata',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===16);assert.equal(a.length,24);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
-test('batch 17 includes two per category and level and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===17);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 17 includes two per category and level and references',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===17);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
-test('batch 18 includes two per category and level and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===18);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 18 includes two per category and level and references',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===18);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
-test('batch 19 includes two per category and level and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===19);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 19 includes two per category and level and references',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===19);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 test('active question IDs fit current history capacity',()=>assert.ok(questions.length<=8192));
 
-test('batch 20 includes two per category and level and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===20);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 20 includes two per category and level and references',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===20);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
-test('batch 21 includes two per category and level and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===21);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 21 includes two per category and level and references',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===21);assert.equal(a.length,48);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
-test('batch 22 completes interim bank with balanced levels and references',()=>{const a=playableQuestions.filter(q=>q.reviewBatch===22);assert.equal(a.length,68);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
+test('batch 22 completes interim bank with balanced levels and references',()=>{const a=verifiedQuestions.filter(q=>q.reviewBatch===22);assert.equal(a.length,68);for(const q of a){assert.ok(referenceFor(q).metadataChecked);assert.ok(q.locator)}});
 
 // The stem must stand on its own: do not refer to unspoken choices or unnamed sources.
 test('active questions avoid references to unspoken alternatives and unnamed articles',()=>{for(const q of playableQuestions)assert.ok(!/av (?:disse|følgende|alternativene)|\\b(?:ifølge|i) (?:artikkelen|leksikonet|tabellen|oversikten|listen|teksten)\\b/i.test(q.question),q.id+': '+q.question)});
@@ -76,4 +76,38 @@ test('revised factual and contextual questions retain a distinct correct answer'
    assert.equal(q.answer,a);
    assert.equal(q.options.filter(o=>o===a).length,1);
  }
+});
+
+test('APA 7 metadata, title to italicize and stable source location required',()=>{
+ for(const q of playableQuestions){assert.ok(hasValidReference(sources[q.source]),q.id);assert.ok(q.locator.trim(),q.id)}
+ assert.equal(hasValidReference({apa:'Text only',url:'https://example.org'}),false);
+});
+test('region is selected before difficulty even with disjoint difficulty pools',()=>{
+ const p=[{id:'182',difficulty:0},{id:'183',difficulty:2},{id:'186',difficulty:3}];
+ const n={norway:0,nordic:0,world:0};
+ for(let i=0;i<10000;i++)n[questionRegions[pickBalanced(p,()=> (i+.5)/10000).id]]++;
+ assert.deepEqual(n,{norway:7000,nordic:1500,world:1500});
+});
+test('where Nordic questions are unavailable, world retains 30% share',()=>{
+ const p=[{id:'182',difficulty:0},{id:'186',difficulty:3}];const n={norway:0,world:0};
+ for(let i=0;i<10000;i++)n[questionRegions[pickBalanced(p,()=> (i+.5)/10000).id]]++;
+ assert.deepEqual(n,{norway:7000,world:3000});
+});
+test('core question precedes specialist in the region; specialist remains accessible on exhaustion',()=>{
+ const special={id:'182',difficulty:1,specialist:true},core={id:'182',difficulty:0};
+ assert.equal(pickBalanced([special,core],()=>0),core);
+ assert.equal(pickBalanced([special],()=>0),special);
+});
+test('new Nordic and Norwegian questions have checked references and distinct answers',()=>{
+ const batch=playableQuestions.filter(q=>q.reviewBatch===25);
+ assert.equal(batch.length,50);assert.equal(batch.filter(q=>questionRegions[q.id]==='norway').length,45);
+ for(const q of batch){assert.ok(hasValidReference(referenceFor(q)));assert.ok(q.question.endsWith('?'));assert.ok(q.options.includes(q.answer));}
+});
+test('reserved ambiguous or source-specific questions cannot be freshly drawn',()=>{
+ for(const id of ['760','921','1243','1681','1682','1710','1866','1919','1942','2079'])assert.ok(!playableQuestions.some(q=>q.id===id),id);
+});
+test('reference italics distinguish corporate author from encyclopedia title',async()=>{
+ const {sourceMarkup}=await import('../public/question-source-ui.js');
+ const q=playableQuestions.find(q=>q.source==='tvjul24');
+ assert.ok(q);assert.match(sourceMarkup(q),/Redaksjonen i Store norske leksikon\. \(.*I <i>Store norske leksikon<\/i>/);
 });

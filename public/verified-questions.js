@@ -131,7 +131,7 @@ export const verifiedQuestions = [
   "id": "152",
   "category": 0,
   "difficulty": 0,
-  "question": "Hva plasseres ofte i toppen av et norsk juletre som symbol på Betlehemsstjernen?",
+  "question": "Hvilken figur plasseres tradisjonelt øverst på norske juletrær til minne om himmeltegnet i julefortellingen?",
   "answer": "En stjerne",
   "options": [
    "En stjerne",
@@ -141,7 +141,7 @@ export const verifiedQuestions = [
   ],
   "source": "tree",
   "locator": "Juletrepynt",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-16"
  },
  {
   "id": "153",
@@ -971,7 +971,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Ungarn",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "204",
@@ -987,7 +988,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Romania",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "205",
@@ -1035,7 +1037,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Estland",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "208",
@@ -1051,7 +1054,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Latvia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "209",
@@ -1067,7 +1071,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Bulgaria",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "210",
@@ -1083,7 +1088,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kroatia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "211",
@@ -1099,7 +1105,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Serbia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "212",
@@ -1179,7 +1186,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Cuba",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "217",
@@ -1211,7 +1219,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Colombia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "219",
@@ -1259,7 +1268,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Marokko",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "222",
@@ -1275,7 +1285,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Slovakia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "223",
@@ -1291,7 +1302,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Slovenia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "224",
@@ -1307,7 +1319,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Albania",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "225",
@@ -1323,7 +1336,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Montenegro",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "226",
@@ -1339,7 +1353,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Nord-Makedonia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "227",
@@ -1355,7 +1370,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Moldova",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "228",
@@ -1371,7 +1387,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Bosnia-Hercegovina",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "229",
@@ -1387,7 +1404,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Armenia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "230",
@@ -1403,7 +1421,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Aserbajdsjan",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "231",
@@ -1419,7 +1438,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kasakhstan",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "232",
@@ -1435,7 +1455,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Usbekistan",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "233",
@@ -1451,7 +1472,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Bangladesh",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "234",
@@ -1467,7 +1489,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Jordan",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "235",
@@ -1483,7 +1506,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Libanon",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "236",
@@ -1499,7 +1523,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Ecuador",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "237",
@@ -1515,7 +1540,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Uruguay",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "238",
@@ -1531,7 +1557,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Venezuela",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "239",
@@ -1547,7 +1574,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Costa Rica",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "240",
@@ -1563,7 +1591,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Etiopia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "241",
@@ -1579,7 +1608,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Nigeria",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "242",
@@ -1595,7 +1625,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Ghana",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "243",
@@ -1611,7 +1642,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Senegal",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "244",
@@ -1627,7 +1659,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tanzania",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "245",
@@ -1643,7 +1676,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Uganda",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "246",
@@ -1659,7 +1693,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Zambia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "247",
@@ -1675,7 +1710,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Zimbabwe",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "248",
@@ -1691,7 +1727,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Bhutan",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "249",
@@ -1707,7 +1744,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Brunei",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "250",
@@ -1723,7 +1761,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kirgisistan",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "251",
@@ -1739,7 +1778,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tadsjikistan",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "252",
@@ -1755,7 +1795,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Turkmenistan",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "253",
@@ -1771,7 +1812,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Laos",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "254",
@@ -1787,7 +1829,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Maldivene",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "255",
@@ -1803,7 +1846,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Bahrain",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "256",
@@ -1819,7 +1863,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Benin",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "257",
@@ -1835,7 +1880,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Burkina Faso",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "258",
@@ -1851,7 +1897,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Burundi",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "259",
@@ -1867,7 +1914,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kamerun",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "260",
@@ -1883,7 +1931,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kapp Verde",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "261",
@@ -1899,7 +1948,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tsjad",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "262",
@@ -1915,7 +1965,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Komorene",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "263",
@@ -1931,7 +1982,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Eritrea",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "264",
@@ -1947,7 +1999,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Gabon",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "265",
@@ -1963,7 +2016,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Gambia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "266",
@@ -1979,7 +2033,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Guinea",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "267",
@@ -1995,7 +2050,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Guinea-Bissau",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "268",
@@ -2011,7 +2067,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Lesotho",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "269",
@@ -2027,7 +2084,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Liberia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "270",
@@ -2043,7 +2101,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Madagaskar",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "271",
@@ -2059,7 +2118,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Malawi",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "272",
@@ -2075,7 +2135,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Mauritania",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "273",
@@ -2091,7 +2152,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Mauritius",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "274",
@@ -2107,7 +2169,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Mosambik",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "275",
@@ -2123,7 +2186,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Namibia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "276",
@@ -2139,7 +2203,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Niger",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "277",
@@ -2155,7 +2220,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Rwanda",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "278",
@@ -2171,7 +2237,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – São Tomé og Príncipe",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "279",
@@ -2187,7 +2254,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Seychellene",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "280",
@@ -2203,7 +2271,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Sierra Leone",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "281",
@@ -2219,7 +2288,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Somalia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "282",
@@ -2235,7 +2305,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Sør-Sudan",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "283",
@@ -2251,7 +2322,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Togo",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "284",
@@ -2267,7 +2339,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Surinam",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "285",
@@ -2283,7 +2356,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Guyana",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "286",
@@ -2299,7 +2373,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Dominica",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "287",
@@ -2315,7 +2390,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Saint Kitts og Nevis",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "288",
@@ -2331,7 +2407,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Saint Lucia",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "289",
@@ -2347,7 +2424,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Saint Vincent og Grenadinene",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "290",
@@ -2363,7 +2441,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Trinidad og Tobago",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "291",
@@ -2379,7 +2458,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Marshalløyene",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "292",
@@ -2395,7 +2475,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Papua Ny-Guinea",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "293",
@@ -2411,7 +2492,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Samoa",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "294",
@@ -2427,7 +2509,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Salomonøyene",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "295",
@@ -2443,7 +2526,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tonga",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "296",
@@ -2459,7 +2543,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tuvalu",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "297",
@@ -2475,7 +2560,8 @@ export const verifiedQuestions = [
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Vanuatu",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "298",
@@ -2571,7 +2657,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1907",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "304",
@@ -2587,7 +2674,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1925",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "305",
@@ -2603,7 +2691,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1929",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "306",
@@ -2619,7 +2708,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1946",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "307",
@@ -2635,7 +2725,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1949",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "308",
@@ -2651,7 +2742,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1950",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "309",
@@ -2667,7 +2759,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1964",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "310",
@@ -2683,7 +2776,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1971",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "311",
@@ -2699,7 +2793,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1982",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "312",
@@ -2731,7 +2826,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1901",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "314",
@@ -2747,7 +2843,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1902",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "315",
@@ -2763,7 +2860,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1913",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "316",
@@ -2779,7 +2877,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1923",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "317",
@@ -2795,7 +2894,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1930",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "318",
@@ -2811,7 +2911,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1936",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "319",
@@ -2827,7 +2928,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1938",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "320",
@@ -2843,7 +2945,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1945",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "321",
@@ -2859,7 +2962,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1948",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "322",
@@ -2875,7 +2979,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1969",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "323",
@@ -2891,7 +2996,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1970",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "324",
@@ -2907,7 +3013,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1998",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "325",
@@ -2923,7 +3030,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1999",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "326",
@@ -2939,7 +3047,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2005",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "327",
@@ -2955,7 +3064,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2006",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "328",
@@ -2971,7 +3081,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2007",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "329",
@@ -2987,7 +3098,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2010",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "330",
@@ -3003,7 +3115,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2013",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "331",
@@ -3019,7 +3132,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2017",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "332",
@@ -3035,7 +3149,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1905",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "333",
@@ -3051,7 +3166,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1906",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "334",
@@ -3067,7 +3183,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1908",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "335",
@@ -3083,7 +3200,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1910",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "336",
@@ -3099,7 +3217,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1911",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "337",
@@ -3115,7 +3234,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1912",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "338",
@@ -3131,7 +3251,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1915",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "339",
@@ -3163,7 +3284,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1919",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "341",
@@ -3179,7 +3301,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1921",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "342",
@@ -3195,7 +3318,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1922",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "343",
@@ -3211,7 +3335,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1924",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "344",
@@ -3227,7 +3352,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1926",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "345",
@@ -3243,7 +3369,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1927",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "346",
@@ -3275,7 +3402,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1932",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "348",
@@ -3291,7 +3419,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1933",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "349",
@@ -3307,7 +3436,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1934",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "350",
@@ -3323,7 +3453,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1937",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "351",
@@ -3355,7 +3486,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1944",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "353",
@@ -3371,7 +3503,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1947",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "354",
@@ -3403,7 +3536,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1967",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "356",
@@ -3419,7 +3553,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1968",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "357",
@@ -3435,7 +3570,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1972",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "358",
@@ -3451,7 +3587,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1973",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "359",
@@ -3467,7 +3604,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1975",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "360",
@@ -3483,7 +3621,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1976",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "361",
@@ -3499,7 +3638,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1977",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "362",
@@ -3515,7 +3655,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1978",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "363",
@@ -3531,7 +3672,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1979",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "364",
@@ -3547,7 +3689,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1980",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "365",
@@ -3563,7 +3706,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1981",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "366",
@@ -3579,7 +3723,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1983",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "367",
@@ -3595,7 +3740,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 1984",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "368",
@@ -3611,7 +3757,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2000",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "369",
@@ -3627,7 +3774,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2001",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "370",
@@ -3643,7 +3791,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2002",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "371",
@@ -3659,7 +3808,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2003",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "372",
@@ -3675,7 +3825,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2004",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "373",
@@ -3691,7 +3842,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2008",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "374",
@@ -3707,7 +3859,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2009",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "375",
@@ -3739,7 +3892,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2012",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "377",
@@ -3755,7 +3909,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2014",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "378",
@@ -3771,7 +3926,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2015",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "379",
@@ -3787,7 +3943,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2018",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "380",
@@ -3803,7 +3960,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2019",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "381",
@@ -3819,7 +3977,8 @@ export const verifiedQuestions = [
   ],
   "source": "nobel",
   "locator": "Prisvinnere – 2020",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "382",
@@ -3997,7 +4156,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1994",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "393",
@@ -4013,7 +4173,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2000",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "394",
@@ -4029,7 +4190,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1995",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "395",
@@ -4045,7 +4207,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1996",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "396",
@@ -4061,7 +4224,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2001",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "397",
@@ -4077,7 +4241,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2002",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "398",
@@ -4093,7 +4258,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2008",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "399",
@@ -4109,7 +4275,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2010",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "400",
@@ -4125,7 +4292,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2012",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "401",
@@ -4141,7 +4309,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2013",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "402",
@@ -4157,7 +4326,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1984",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "403",
@@ -4173,7 +4343,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1982",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "404",
@@ -4189,7 +4360,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1965",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "405",
@@ -4205,7 +4377,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1998",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "406",
@@ -4221,7 +4394,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1999",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "407",
@@ -4237,7 +4411,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2007",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "408",
@@ -4253,7 +4428,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2009",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "409",
@@ -4269,7 +4445,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 2011",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "410",
@@ -4285,7 +4462,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1980",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "411",
@@ -4301,7 +4479,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1981",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "412",
@@ -4317,7 +4496,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1983",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "413",
@@ -4333,7 +4513,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1985",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "414",
@@ -4349,7 +4530,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1986",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "415",
@@ -4365,7 +4547,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1987",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "416",
@@ -4381,7 +4564,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1988",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "417",
@@ -4397,7 +4581,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1989",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "418",
@@ -4413,7 +4598,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1962",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "419",
@@ -4429,7 +4615,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1964",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "420",
@@ -4445,7 +4632,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1968",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "421",
@@ -4461,7 +4649,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1969",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "422",
@@ -4477,7 +4666,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1970",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "423",
@@ -4493,7 +4683,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1971",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "424",
@@ -4509,7 +4700,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1943",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "425",
@@ -4525,7 +4717,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1942",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "426",
@@ -4541,7 +4734,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1944",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "427",
@@ -4557,7 +4751,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1945",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "428",
@@ -4573,7 +4768,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1946",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "429",
@@ -4589,7 +4785,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1947",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "430",
@@ -4605,7 +4802,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1948",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "431",
@@ -4621,7 +4819,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1949",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "432",
@@ -4637,7 +4836,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1950",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "433",
@@ -4653,7 +4853,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1951",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "434",
@@ -4669,7 +4870,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1963",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "435",
@@ -4685,7 +4887,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1966",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "436",
@@ -4701,7 +4904,8 @@ export const verifiedQuestions = [
   ],
   "source": "oscar",
   "locator": "Vinnerliste, filmår (utdeling nummeret etter årstallet) – 1967",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "437",
@@ -4733,7 +4937,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Puppet on a String",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "439",
@@ -4749,7 +4954,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Save Your Kisses for Me",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "440",
@@ -4765,7 +4971,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Refrain",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "441",
@@ -4781,7 +4988,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Ding-a-Dong",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "442",
@@ -4797,7 +5005,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Merci chérie",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "443",
@@ -4813,7 +5022,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Poupée de cire, poupée de son",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "444",
@@ -4829,7 +5039,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Net als toen",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "445",
@@ -4845,7 +5056,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Dors mon amour",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "446",
@@ -4861,7 +5073,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Een Beetje",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "447",
@@ -4877,7 +5090,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Tom Pillibi",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "448",
@@ -4893,7 +5107,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Nous les amoureux",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "449",
@@ -4909,7 +5124,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Un premier amour",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "450",
@@ -4925,7 +5141,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Dansevise",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "451",
@@ -4941,7 +5158,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Non ho l'eta",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "452",
@@ -4957,7 +5175,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – La, la, la",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "453",
@@ -4973,7 +5192,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – All Kinds of Everything",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "454",
@@ -4989,7 +5209,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Un banc, un arbre, une rue",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "455",
@@ -5005,7 +5226,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Après toi",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "456",
@@ -5021,7 +5243,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Tu te reconnaîtras",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "457",
@@ -5037,7 +5260,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – L'oiseau et l'enfant",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "458",
@@ -5053,7 +5277,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – A-Ba-Ni-Bi",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "459",
@@ -5069,7 +5294,8 @@ export const verifiedQuestions = [
   ],
   "source": "euro",
   "locator": "Vinnere – Hallelujah",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "460",
@@ -5533,7 +5759,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 2004",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "489",
@@ -5549,7 +5776,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1996",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "490",
@@ -5565,7 +5793,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1992",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "491",
@@ -5581,7 +5810,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1988",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "492",
@@ -5597,7 +5827,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1984",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "493",
@@ -5613,7 +5844,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1980",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "494",
@@ -5629,7 +5861,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1976",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "495",
@@ -5645,7 +5878,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1972",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "496",
@@ -5661,7 +5895,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1968",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "497",
@@ -5677,7 +5912,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1964",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "498",
@@ -5693,7 +5929,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1960",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "499",
@@ -5725,7 +5962,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1948",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "501",
@@ -5741,7 +5979,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1936",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "502",
@@ -5757,7 +5996,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1932",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "503",
@@ -5773,7 +6013,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1928",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "504",
@@ -5789,7 +6030,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1924",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "505",
@@ -5805,7 +6047,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1920",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "506",
@@ -5837,7 +6080,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1908",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "508",
@@ -5853,7 +6097,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1904",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "509",
@@ -5869,7 +6114,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1900",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "510",
@@ -5885,7 +6131,8 @@ export const verifiedQuestions = [
   ],
   "source": "summer",
   "locator": "List of Olympic Host Cities – 1896",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "511",
@@ -5949,7 +6196,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 2018",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "515",
@@ -5965,7 +6213,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 2014",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "516",
@@ -5981,7 +6230,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 2010",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "517",
@@ -5997,7 +6247,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 2006",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "518",
@@ -6013,7 +6264,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 2002",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "519",
@@ -6029,7 +6281,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1998",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "520",
@@ -6045,7 +6298,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1992",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "521",
@@ -6061,7 +6315,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1988",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "522",
@@ -6077,7 +6332,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1984",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "523",
@@ -6093,7 +6349,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1980",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "524",
@@ -6109,7 +6366,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1976",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "525",
@@ -6125,7 +6383,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1972",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "526",
@@ -6141,7 +6400,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1968",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "527",
@@ -6157,7 +6417,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1964",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "528",
@@ -6173,7 +6434,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1960",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "529",
@@ -6189,7 +6451,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1956",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "530",
@@ -6205,7 +6468,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1948",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "531",
@@ -6221,7 +6485,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1936",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "532",
@@ -6237,7 +6502,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1932",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "533",
@@ -6253,7 +6519,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1928",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "534",
@@ -6269,7 +6536,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities – 1924",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "535",
@@ -6301,7 +6569,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "Innledning",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "537",
@@ -6317,7 +6586,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities, 1940 og 1944",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "538",
@@ -6333,7 +6603,8 @@ export const verifiedQuestions = [
   ],
   "source": "winter",
   "locator": "List of Winter Olympic Games Host Cities, 1924",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "539",
@@ -6509,7 +6780,8 @@ export const verifiedQuestions = [
   ],
   "source": "planet",
   "locator": "Mars",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "550",
@@ -6525,7 +6797,8 @@ export const verifiedQuestions = [
   ],
   "source": "planet",
   "locator": "Jupiter",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "551",
@@ -6541,7 +6814,8 @@ export const verifiedQuestions = [
   ],
   "source": "planet",
   "locator": "Neptune",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "552",
@@ -6557,7 +6831,8 @@ export const verifiedQuestions = [
   ],
   "source": "planet",
   "locator": "Eris",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "553",
@@ -6605,7 +6880,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 3",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "556",
@@ -6621,7 +6897,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 4",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "557",
@@ -6637,7 +6914,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 5",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "558",
@@ -6701,7 +6979,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 9",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "562",
@@ -6717,7 +6996,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 10",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "563",
@@ -6845,7 +7125,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 18",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "571",
@@ -6893,7 +7174,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 21",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "574",
@@ -6909,7 +7191,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 22",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "575",
@@ -6925,7 +7208,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 23",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "576",
@@ -6941,7 +7225,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 24",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "577",
@@ -6957,7 +7242,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 25",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "578",
@@ -6989,7 +7275,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 27",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "580",
@@ -7005,7 +7292,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 28",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "581",
@@ -7053,7 +7341,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 31",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "584",
@@ -7069,7 +7358,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 32",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "585",
@@ -7085,7 +7375,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 33",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "586",
@@ -7101,7 +7392,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 34",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "587",
@@ -7117,7 +7409,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 35",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "588",
@@ -7133,7 +7426,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 36",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "589",
@@ -7149,7 +7443,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 37",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "590",
@@ -7165,7 +7460,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 38",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "591",
@@ -7181,7 +7477,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 39",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "592",
@@ -7197,7 +7494,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 40",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "593",
@@ -7213,7 +7511,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 41",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "594",
@@ -7229,7 +7528,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 42",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "595",
@@ -7245,7 +7545,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 43",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "596",
@@ -7261,7 +7562,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 44",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "597",
@@ -7277,7 +7579,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 45",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "598",
@@ -7293,7 +7596,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 46",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "599",
@@ -7325,7 +7629,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 48",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "601",
@@ -7341,7 +7646,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 49",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "602",
@@ -7373,7 +7679,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 51",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "604",
@@ -7389,7 +7696,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 52",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "605",
@@ -7421,7 +7729,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 54",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "607",
@@ -7437,7 +7746,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 55",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "608",
@@ -7453,7 +7763,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 56",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "609",
@@ -7469,7 +7780,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 57",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "610",
@@ -7485,7 +7797,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 58",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "611",
@@ -7501,7 +7814,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 59",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "612",
@@ -7517,7 +7831,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 60",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "613",
@@ -7533,7 +7848,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 61",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "614",
@@ -7549,7 +7865,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 62",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "615",
@@ -7565,7 +7882,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 63",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "616",
@@ -7581,7 +7899,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 64",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "617",
@@ -7597,7 +7916,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 65",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "618",
@@ -7613,7 +7933,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 66",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "619",
@@ -7629,7 +7950,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 67",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "620",
@@ -7645,7 +7967,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 68",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "621",
@@ -7661,7 +7984,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 69",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "622",
@@ -7677,7 +8001,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 70",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "623",
@@ -7693,7 +8018,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 71",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "624",
@@ -7709,7 +8035,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 72",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "625",
@@ -7725,7 +8052,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 73",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "626",
@@ -7741,7 +8069,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 74",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "627",
@@ -7757,7 +8086,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 75",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "628",
@@ -7773,7 +8103,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 76",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "629",
@@ -7789,7 +8120,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 77",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "630",
@@ -7805,7 +8137,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 78",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "631",
@@ -7853,7 +8186,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 81",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "634",
@@ -7885,7 +8219,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 83",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "636",
@@ -7901,7 +8236,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 84",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "637",
@@ -7917,7 +8253,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 85",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "638",
@@ -7933,7 +8270,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 86",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "639",
@@ -7949,7 +8287,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 87",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "640",
@@ -7965,7 +8304,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 88",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "641",
@@ -7981,7 +8321,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 89",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "642",
@@ -7997,7 +8338,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 90",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "643",
@@ -8013,7 +8355,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 91",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "644",
@@ -8045,7 +8388,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 93",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "646",
@@ -8061,7 +8405,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 94",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "647",
@@ -8077,7 +8422,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 95",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "648",
@@ -8093,7 +8439,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 96",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "649",
@@ -8109,7 +8456,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 97",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "650",
@@ -8125,7 +8473,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 98",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "651",
@@ -8141,7 +8490,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 99",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "652",
@@ -8157,7 +8507,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 100",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "653",
@@ -8173,7 +8524,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 101",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "654",
@@ -8189,7 +8541,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 102",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "655",
@@ -8205,7 +8558,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 103",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "656",
@@ -8221,7 +8575,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 104",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "657",
@@ -8237,7 +8592,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 105",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "658",
@@ -8253,7 +8609,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 106",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "659",
@@ -8269,7 +8626,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 107",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "660",
@@ -8285,7 +8643,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 108",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "661",
@@ -8301,7 +8660,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 109",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "662",
@@ -8317,7 +8677,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 110",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "663",
@@ -8333,7 +8694,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 111",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "664",
@@ -8349,7 +8711,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 112",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "665",
@@ -8365,7 +8728,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 113",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "666",
@@ -8381,7 +8745,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 114",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "667",
@@ -8397,7 +8762,8 @@ export const verifiedQuestions = [
   ],
   "source": "chem",
   "locator": "Tabell, Z = 115",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "668",
@@ -8471,7 +8837,7 @@ export const verifiedQuestions = [
   "id": "672",
   "category": 0,
   "difficulty": 2,
-  "question": "Hva kalles året for kirkens høytider og gudstjenester som begynner første søndag i advent?",
+  "question": "Hva kalles det kristne året for høytider og gudstjenester som begynner første søndag i advent i Den norske kirke?",
   "answer": "Kirkeåret",
   "options": [
    "Kirkeåret",
@@ -8481,7 +8847,7 @@ export const verifiedQuestions = [
   ],
   "source": "advent",
   "locator": "Innledning",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 2
  },
  {
@@ -8522,7 +8888,7 @@ export const verifiedQuestions = [
   "id": "675",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvor lenge varer adventstiden i den ortodokse kirken ifølge Store norske leksikon?",
+  "question": "Hvor mange dager varer den ortodokse kirkens adventsfaste før jul?",
   "answer": "40 dager",
   "options": [
    "40 dager",
@@ -8532,8 +8898,9 @@ export const verifiedQuestions = [
   ],
   "source": "advent",
   "locator": "Tidfesting",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewed": "2026-12-16",
+  "reviewBatch": 2,
+  "specialist": true
  },
  {
   "id": "676",
@@ -8590,7 +8957,7 @@ export const verifiedQuestions = [
   "id": "679",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilket annet navn har andre juledag i kirkelig tradisjon?",
+  "question": "Hva heter minnedagen for den kristne martyren Stefanus som markeres 26. desember?",
   "answer": "Stefanusdagen",
   "options": [
    "Stefanusdagen",
@@ -8600,7 +8967,7 @@ export const verifiedQuestions = [
   ],
   "source": "romjul",
   "locator": "Eldre festdager og helligdager",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 2
  },
  {
@@ -8968,7 +9335,7 @@ export const verifiedQuestions = [
   "id": "701",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken tørket frukt serveres ofte sammen med gløgg?",
+  "question": "Hvilken liten tørket drue serveres tradisjonelt som tilbehør til norsk julegløgg?",
   "answer": "Rosiner",
   "options": [
    "Rosiner",
@@ -8978,7 +9345,7 @@ export const verifiedQuestions = [
   ],
   "source": "glogg",
   "locator": "Innledning",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 2
  },
  {
@@ -9053,7 +9420,7 @@ export const verifiedQuestions = [
   "id": "706",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilken tørket frukt brukes ofte som pynt på lussekatter?",
+  "question": "Hvilken tørket frukt brukes som den mørke pynten i de gule lussekakene?",
   "answer": "Rosiner",
   "options": [
    "Rosiner",
@@ -9063,7 +9430,7 @@ export const verifiedQuestions = [
   ],
   "source": "lussekatter",
   "locator": "Innledning",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 2
  },
  {
@@ -9155,7 +9522,7 @@ export const verifiedQuestions = [
   "id": "712",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvem var landshøvding i Syria ifølge innledningen til juleevangeliet?",
+  "question": "Hva het den romerske landshøvdingen i Syria som nevnes i Lukasevangeliets julefortelling?",
   "answer": "Kvirinius",
   "options": [
    "Kvirinius",
@@ -9165,8 +9532,9 @@ export const verifiedQuestions = [
   ],
   "source": "gospel",
   "locator": "Lukas 2,1–20",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewed": "2026-12-16",
+  "reviewBatch": 2,
+  "specialist": true
  },
  {
   "id": "713",
@@ -9359,7 +9727,7 @@ export const verifiedQuestions = [
   "id": "724",
   "category": 3,
   "difficulty": 3,
-  "question": "Fra hvilket år har Sølvguttene sunget julen inn på NRK-TV ifølge Store norske leksikon?",
+  "question": "Fra hvilket år har guttekoret Sølvguttene medvirket i NRKs fjernsynssending på julaften for å synge julen inn?",
   "answer": "1966",
   "options": [
    "1966",
@@ -9369,8 +9737,9 @@ export const verifiedQuestions = [
   ],
   "source": "solvgutt",
   "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewed": "2026-12-16",
+  "reviewBatch": 2,
+  "specialist": true
  },
  {
   "id": "725",
@@ -9987,7 +10356,9 @@ export const verifiedQuestions = [
   "source": "handball",
   "locator": "Ball og bane",
   "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewBatch": 2,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "761",
@@ -10078,7 +10449,7 @@ export const verifiedQuestions = [
   "id": "766",
   "category": 4,
   "difficulty": 3,
-  "question": "Hva er den innvendige diameteren på en basketballkurv ifølge Store norske leksikon?",
+  "question": "Hva er den innvendige diameteren på en standard basketballkurv, målt i centimeter?",
   "answer": "45 cm",
   "options": [
    "45 cm",
@@ -10088,7 +10459,7 @@ export const verifiedQuestions = [
   ],
   "source": "basketball",
   "locator": "Banen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 2
  },
  {
@@ -10351,7 +10722,7 @@ export const verifiedQuestions = [
   "id": "782",
   "category": 5,
   "difficulty": 3,
-  "question": "Omtrent hvor gamle er isbjørnungene når de slutter å følge moren, ifølge Store norske leksikon?",
+  "question": "Omtrent hvor gamle er isbjørnunger vanligvis når de forlater moren?",
   "answer": "2,5 år",
   "options": [
    "2,5 år",
@@ -10361,8 +10732,9 @@ export const verifiedQuestions = [
   ],
   "source": "polar",
   "locator": "Forplantning og livsløp",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewed": "2026-12-16",
+  "reviewBatch": 2,
+  "specialist": true
  },
  {
   "id": "783",
@@ -10403,7 +10775,7 @@ export const verifiedQuestions = [
   "id": "785",
   "category": 5,
   "difficulty": 3,
-  "question": "Omtrent hvor lavt kan nordlys opptre ifølge Store norske leksikon?",
+  "question": "Ved omtrent hvilken minste høyde over bakken kan nordlys opptre?",
   "answer": "80 kilometer over bakken",
   "options": [
    "80 kilometer over bakken",
@@ -10413,8 +10785,9 @@ export const verifiedQuestions = [
   ],
   "source": "aurora",
   "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 2
+  "reviewed": "2026-12-16",
+  "reviewBatch": 2,
+  "specialist": true
  },
  {
   "id": "786",
@@ -10489,7 +10862,7 @@ export const verifiedQuestions = [
   "id": "790",
   "category": 0,
   "difficulty": 1,
-  "question": "Hva heter de vise menn ifølge den tradisjonelle navnelisten?",
+  "question": "Hva er de tre tradisjonelle navnene på de vise menn i julefortellingen, slik de brukes i vestlig kristendom?",
   "answer": "Kaspar, Melkior og Baltasar",
   "options": [
    "Kaspar, Melkior og Baltasar",
@@ -10499,7 +10872,7 @@ export const verifiedQuestions = [
   ],
   "source": "kings3",
   "locator": "Innledning",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 3
  },
  {
@@ -10585,7 +10958,8 @@ export const verifiedQuestions = [
   "source": "kings3",
   "locator": "De hellige tre konger i kunsten",
   "reviewed": "2026-12-15",
-  "reviewBatch": 3
+  "reviewBatch": 3,
+  "specialist": true
  },
  {
   "id": "796",
@@ -10959,7 +11333,8 @@ export const verifiedQuestions = [
   "source": "poinsettia",
   "locator": "Thormod Hegg",
   "reviewed": "2026-12-15",
-  "reviewBatch": 3
+  "reviewBatch": 3,
+  "specialist": true
  },
  {
   "id": "818",
@@ -10999,7 +11374,7 @@ export const verifiedQuestions = [
   "id": "820",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilken type mat var tillatt under den katolske førjulsfasten i Norge ifølge Store norske leksikon?",
+  "question": "Hvilken matvare fra havet var tillatt under den katolske førjulsfasten i Norge?",
   "answer": "Fisk",
   "options": [
    "Fisk",
@@ -11009,7 +11384,7 @@ export const verifiedQuestions = [
   ],
   "source": "food",
   "locator": "Historikk – Faste i advent",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 3
  },
  {
@@ -11133,7 +11508,8 @@ export const verifiedQuestions = [
   "locator": "Innledning",
   "reviewed": "2026-12-15",
   "reviewBatch": 3,
-  "fulltextChecked": "2026-12-15"
+  "fulltextChecked": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "828",
@@ -11219,7 +11595,8 @@ export const verifiedQuestions = [
   "source": "mistle",
   "locator": "Faktaboks",
   "reviewed": "2026-12-15",
-  "reviewBatch": 3
+  "reviewBatch": 3,
+  "specialist": true
  },
  {
   "id": "833",
@@ -12450,9 +12827,9 @@ export const verifiedQuestions = [
   "category": 5,
   "difficulty": 2,
   "question": "Hva kalles et skjelett som ligger utenpå kroppen hos et dyr?",
-  "answer": "Eksoskjelett",
+  "answer": "Eksoskjelett (ytre skjelett)",
   "options": [
-   "Eksoskjelett",
+   "Eksoskjelett (ytre skjelett)",
    "Endoskjelett",
    "Ryggsøyle",
    "Brystkasse"
@@ -12715,7 +13092,8 @@ export const verifiedQuestions = [
   "source": "newyear",
   "locator": "Historie",
   "reviewed": "2026-12-15",
-  "reviewBatch": 4
+  "reviewBatch": 4,
+  "specialist": true
  },
  {
   "id": "921",
@@ -12732,7 +13110,9 @@ export const verifiedQuestions = [
   "source": "newyear",
   "locator": "Nyttårsskikker i eldre norsk folketro",
   "reviewed": "2026-12-15",
-  "reviewBatch": 4
+  "reviewBatch": 4,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "922",
@@ -12800,7 +13180,9 @@ export const verifiedQuestions = [
   "source": "twelfth",
   "locator": "Varsler",
   "reviewed": "2026-12-15",
-  "reviewBatch": 4
+  "reviewBatch": 4,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "926",
@@ -13027,7 +13409,7 @@ export const verifiedQuestions = [
   "id": "939",
   "category": 1,
   "difficulty": 2,
-  "question": "Hvilken hovedklimasone ligger det meste av Europas areal i?",
+  "question": "Hvilken av de store klimasonene ligger mesteparten av Europa i?",
   "answer": "Temperert klima",
   "options": [
    "Temperert klima",
@@ -13037,7 +13419,7 @@ export const verifiedQuestions = [
   ],
   "source": "europe",
   "locator": "Klima – Generelt",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 4
  },
  {
@@ -13197,7 +13579,7 @@ export const verifiedQuestions = [
   "id": "949",
   "category": 2,
   "difficulty": 3,
-  "question": "Hvor langt er Gokstadskipet ifølge Store norske leksikon?",
+  "question": "Omtrent hvor langt er det norske vikingskipet Gokstadskipet?",
   "answer": "24 meter",
   "options": [
    "24 meter",
@@ -13207,8 +13589,9 @@ export const verifiedQuestions = [
   ],
   "source": "vikings",
   "locator": "Nettverk – bildebeskrivelse",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
+  "reviewed": "2026-12-16",
+  "reviewBatch": 4,
+  "specialist": true
  },
  {
   "id": "950",
@@ -13724,7 +14107,7 @@ export const verifiedQuestions = [
   "id": "980",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvor mange ordinære Oscar-priser og ærespriser vant Walt Disney til sammen ifølge Store norske leksikon?",
+  "question": "Hvor mange Oscar-priser, inkludert ærespriser, mottok Walt Disney til sammen?",
   "answer": "26",
   "options": [
    "26",
@@ -13734,8 +14117,9 @@ export const verifiedQuestions = [
   ],
   "source": "disney",
   "locator": "Innledning",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
+  "reviewed": "2026-12-16",
+  "reviewBatch": 4,
+  "specialist": true
  },
  {
   "id": "981",
@@ -13894,7 +14278,7 @@ export const verifiedQuestions = [
   "id": "990",
   "category": 4,
   "difficulty": 0,
-  "question": "Hvor mange ganger kan fjærballen sprette på gulvet før den må returneres under en badmintonballveksling?",
+  "question": "Hva er det maksimale antallet ganger en fjærball kan berøre gulvet før den returneres i badminton?",
   "answer": "Null",
   "options": [
    "Null",
@@ -13904,7 +14288,7 @@ export const verifiedQuestions = [
   ],
   "source": "badminton",
   "locator": "Innledning",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 4
  },
  {
@@ -13979,7 +14363,7 @@ export const verifiedQuestions = [
   "id": "995",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvilken form hadde badmintonbanen frem til 1901 ifølge Store norske leksikon?",
+  "question": "Hvilken geometrisk form hadde badmintonbanen før den rektangulære banen ble standard i 1901?",
   "answer": "Timeglassform",
   "options": [
    "Timeglassform",
@@ -13989,8 +14373,9 @@ export const verifiedQuestions = [
   ],
   "source": "badminton",
   "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 4
+  "reviewed": "2026-12-16",
+  "reviewBatch": 4,
+  "specialist": true
  },
  {
   "id": "996",
@@ -14523,7 +14908,7 @@ export const verifiedQuestions = [
   "id": "1027",
   "category": 0,
   "difficulty": 2,
-  "question": "Hvilke to typer brød dominerte julebaksten før midten av 1800-tallet?",
+  "question": "Hvilke to typer tradisjonelle flate brød preget norsk julebakst før midten av 1800-tallet?",
   "answer": "Lefse og flatbrød",
   "options": [
    "Lefse og flatbrød",
@@ -14533,7 +14918,7 @@ export const verifiedQuestions = [
   ],
   "source": "julestri",
   "locator": "Baking og matlaging",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 5
  },
  {
@@ -15435,7 +15820,8 @@ export const verifiedQuestions = [
   "source": "lungs",
   "locator": "Bronkialtreet – bildebeskrivelse",
   "reviewed": "2026-12-15",
-  "reviewBatch": 5
+  "reviewBatch": 5,
+  "specialist": true
  },
  {
   "id": "1081",
@@ -15452,7 +15838,8 @@ export const verifiedQuestions = [
   "source": "lungs",
   "locator": "Bronkialtreet – bildebeskrivelse",
   "reviewed": "2026-12-15",
-  "reviewBatch": 5
+  "reviewBatch": 5,
+  "specialist": true
  },
  {
   "id": "1082",
@@ -15492,7 +15879,7 @@ export const verifiedQuestions = [
   "id": "1084",
   "category": 0,
   "difficulty": 0,
-  "question": "Hva er den tradisjonelle premien til den som finner mandelen i grøten?",
+  "question": "Hva er den vanligste tradisjonelle premien i Norge til den som finner mandelen i julegrøten?",
   "answer": "En marsipangris",
   "options": [
    "En marsipangris",
@@ -15502,7 +15889,7 @@ export const verifiedQuestions = [
   ],
   "source": "julaften",
   "locator": "Mattradisjoner",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 6
  },
  {
@@ -15741,7 +16128,8 @@ export const verifiedQuestions = [
   "source": "julevask",
   "locator": "Julevask i dag",
   "reviewed": "2026-12-15",
-  "reviewBatch": 6
+  "reviewBatch": 6,
+  "specialist": true
  },
  {
   "id": "1099",
@@ -15764,7 +16152,7 @@ export const verifiedQuestions = [
   "id": "1100",
   "category": 2,
   "difficulty": 2,
-  "question": "Hvilket omtrentlig tidsrom regnes vanligvis som middelalderen i Europa?",
+  "question": "Hvilket omtrentlig tidsrom, angitt i årstall, regnes som den europeiske middelalderen?",
   "answer": "500–1500",
   "options": [
    "500–1500",
@@ -15774,7 +16162,7 @@ export const verifiedQuestions = [
   ],
   "source": "middelalderen",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 6
  },
  {
@@ -16064,7 +16452,8 @@ export const verifiedQuestions = [
   "source": "holly",
   "locator": "Beskriving, bilde av tre",
   "reviewed": "2026-12-15",
-  "reviewBatch": 7
+  "reviewBatch": 7,
+  "specialist": true
  },
  {
   "id": "1118",
@@ -16081,7 +16470,8 @@ export const verifiedQuestions = [
   "source": "holly",
   "locator": "Faktaboks, vitenskapelig navn",
   "reviewed": "2026-12-15",
-  "reviewBatch": 7
+  "reviewBatch": 7,
+  "specialist": true
  },
  {
   "id": "1119",
@@ -16336,7 +16726,8 @@ export const verifiedQuestions = [
   "source": "samerica",
   "locator": "Geografi",
   "reviewed": "2026-12-15",
-  "reviewBatch": 7
+  "reviewBatch": 7,
+  "specialist": true
  },
  {
   "id": "1134",
@@ -17464,7 +17855,7 @@ export const verifiedQuestions = [
   "id": "1200",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvor langt skal det totale spilleområdet minst være ved store internasjonale bordtenniskonkurranser ifølge Store norske leksikon?",
+  "question": "Hvor langt er minimumskravet til spilleområdet rundt bordet ved store internasjonale bordtenniskonkurranser?",
   "answer": "14 meter",
   "options": [
    "14 meter",
@@ -17474,8 +17865,9 @@ export const verifiedQuestions = [
   ],
   "source": "tableTennis",
   "locator": "Spillområdet",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 7
+  "reviewed": "2026-12-16",
+  "reviewBatch": 7,
+  "specialist": true
  },
  {
   "id": "1201",
@@ -17668,7 +18060,7 @@ export const verifiedQuestions = [
   "id": "1212",
   "category": 4,
   "difficulty": 3,
-  "question": "Hva er høyeste tillatte vekt på en golfball ifølge Store norske leksikon?",
+  "question": "Hva er den maksimalt tillatte vekten til en golfball, målt i gram?",
   "answer": "45,93 gram",
   "options": [
    "45,93 gram",
@@ -17678,8 +18070,9 @@ export const verifiedQuestions = [
   ],
   "source": "golf",
   "locator": "Ball og køller",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 7
+  "reviewed": "2026-12-16",
+  "reviewBatch": 7,
+  "specialist": true
  },
  {
   "id": "1213",
@@ -17866,7 +18259,8 @@ export const verifiedQuestions = [
   "source": "lungs",
   "locator": "Faktaboks",
   "reviewed": "2026-12-15",
-  "reviewBatch": 7
+  "reviewBatch": 7,
+  "specialist": true
  },
  {
   "id": "1224",
@@ -17991,7 +18385,7 @@ export const verifiedQuestions = [
   "id": "1231",
   "category": 0,
   "difficulty": 1,
-  "question": "Hva serveres ofte sammen med juleribbe?",
+  "question": "Hva kalles de stekte kakene av finmalt svinekjøtt og spekk som tradisjonelt serveres som tilbehør til norsk juleribbe?",
   "answer": "Medisterkaker",
   "options": [
    "Medisterkaker",
@@ -18001,14 +18395,14 @@ export const verifiedQuestions = [
   ],
   "source": "ribbe",
   "locator": "Tilbehør",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 8
  },
  {
   "id": "1232",
   "category": 0,
   "difficulty": 1,
-  "question": "Hvilken tradisjonell norsk julemiddag har ifølge Store norske leksikon kortere tradisjon enn både pinnekjøtt og lutefisk?",
+  "question": "Hvilken norsk julemiddag fikk vid utbredelse senere enn pinnekjøtt og lutefisk, blant annet fordi den krever en stekeovn?",
   "answer": "Ribbe",
   "options": [
    "Ribbe",
@@ -18018,14 +18412,14 @@ export const verifiedQuestions = [
   ],
   "source": "ribbe",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 8
  },
  {
   "id": "1233",
   "category": 0,
   "difficulty": 1,
-  "question": "I hvilken tilstand er svinekjøttet til tradisjonell norsk juleribbe vanligvis før tilberedning?",
+  "question": "Hvordan beskrives svinekjøttet til tradisjonell norsk juleribbe før det krydres og stekes, med tanke på om det er konservert?",
   "answer": "Ferskt",
   "options": [
    "Ferskt",
@@ -18035,7 +18429,7 @@ export const verifiedQuestions = [
   ],
   "source": "ribbe",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 8
  },
  {
@@ -18155,7 +18549,8 @@ export const verifiedQuestions = [
   "source": "christmasDay",
   "locator": "Faktaboks",
   "reviewed": "2026-12-15",
-  "reviewBatch": 8
+  "reviewBatch": 8,
+  "specialist": true
  },
  {
   "id": "1241",
@@ -18206,7 +18601,9 @@ export const verifiedQuestions = [
   "source": "tree",
   "locator": "Produksjon",
   "reviewed": "2026-12-15",
-  "reviewBatch": 8
+  "reviewBatch": 8,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1244",
@@ -18671,7 +19068,7 @@ export const verifiedQuestions = [
   "id": "1271",
   "category": 2,
   "difficulty": 0,
-  "question": "I hvilket Shakespeare-stykke finner vi Lady Macbeth?",
+  "question": "Hvilket Shakespeare-skuespill handler om en skotsk hærfører som, oppmuntret av sin kone, tilraner seg kongemakten?",
   "answer": "Macbeth",
   "options": [
    "Macbeth",
@@ -18681,7 +19078,7 @@ export const verifiedQuestions = [
   ],
   "source": "shakespeare",
   "locator": "Karakterer",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 8
  },
  {
@@ -19334,7 +19731,7 @@ export const verifiedQuestions = [
   "id": "1310",
   "category": 4,
   "difficulty": 2,
-  "question": "Hvor mange steiner setter hvert lag i én vanlig curlingomgang?",
+  "question": "Hvor mange steiner setter hvert firemannslag i én omgang i tradisjonell curling?",
   "answer": "Åtte",
   "options": [
    "Åtte",
@@ -19344,7 +19741,7 @@ export const verifiedQuestions = [
   ],
   "source": "curling",
   "locator": "Spillet",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 8
  },
  {
@@ -19379,7 +19776,8 @@ export const verifiedQuestions = [
   "source": "curling",
   "locator": "Bane",
   "reviewed": "2026-12-15",
-  "reviewBatch": 8
+  "reviewBatch": 8,
+  "specialist": true
  },
  {
   "id": "1313",
@@ -19685,7 +20083,8 @@ export const verifiedQuestions = [
   "source": "rowing",
   "locator": "Båttyper, tabell",
   "reviewed": "2026-12-15",
-  "reviewBatch": 8
+  "reviewBatch": 8,
+  "specialist": true
  },
  {
   "id": "1331",
@@ -19889,7 +20288,8 @@ export const verifiedQuestions = [
   "source": "ears",
   "locator": "Mellomøret",
   "reviewed": "2026-12-15",
-  "reviewBatch": 8
+  "reviewBatch": 8,
+  "specialist": true
  },
  {
   "id": "1343",
@@ -19997,7 +20397,7 @@ export const verifiedQuestions = [
   "id": "1349",
   "category": 5,
   "difficulty": 1,
-  "question": "Hvilken tilstand av vann har størst tetthet ved omtrent 0 °C under normalt trykk?",
+  "question": "Hvilken av vannets faser har størst tetthet ved 0 °C under normalt atmosfærisk trykk?",
   "answer": "Flytende vann",
   "options": [
    "Flytende vann",
@@ -20007,7 +20407,7 @@ export const verifiedQuestions = [
   ],
   "source": "water",
   "locator": "Strukturen til flytande vatn",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 8
  },
  {
@@ -20212,7 +20612,8 @@ export const verifiedQuestions = [
   "source": "boxingDay",
   "locator": "Bakgrunn, andre avsnitt",
   "reviewed": "2026-12-15",
-  "reviewBatch": 9
+  "reviewBatch": 9,
+  "specialist": true
  },
  {
   "id": "1362",
@@ -20235,7 +20636,7 @@ export const verifiedQuestions = [
   "id": "1363",
   "category": 0,
   "difficulty": 1,
-  "question": "Hva heter den gjerrige hovedpersonen i Charles Dickens' kjente julefortelling?",
+  "question": "Hva heter den gjerrige hovedpersonen i Charles Dickens' kortroman En julefortelling (A Christmas Carol)?",
   "answer": "Ebenezer Scrooge",
   "options": [
    "Ebenezer Scrooge",
@@ -20245,7 +20646,7 @@ export const verifiedQuestions = [
   ],
   "source": "dickens",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 9
  },
  {
@@ -20365,7 +20766,8 @@ export const verifiedQuestions = [
   "source": "finlandGeo",
   "locator": "Natur og klima, innsjøplatået",
   "reviewed": "2026-12-15",
-  "reviewBatch": 9
+  "reviewBatch": 9,
+  "specialist": true
  },
  {
   "id": "1371",
@@ -20490,7 +20892,7 @@ export const verifiedQuestions = [
   "id": "1378",
   "category": 1,
   "difficulty": 2,
-  "question": "Hvilken norsk nasjonalpark ble opprettet i 2009 og har ifølge Store norske leksikon 340 kvadratkilometer havareal?",
+  "question": "Hva heter den marine nasjonalparken ved Hvaler i Østfold som ble opprettet i 2009?",
   "answer": "Ytre Hvaler",
   "options": [
    "Ytre Hvaler",
@@ -20500,8 +20902,9 @@ export const verifiedQuestions = [
   ],
   "source": "parksNorway",
   "locator": "Nasjonalparker i Norge (fastlandet), Ytre Hvaler",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 9
+  "reviewed": "2026-12-16",
+  "reviewBatch": 9,
+  "specialist": true
  },
  {
   "id": "1379",
@@ -20592,7 +20995,7 @@ export const verifiedQuestions = [
   "id": "1384",
   "category": 2,
   "difficulty": 3,
-  "question": "I hvilket år gjennomførte Robert Fultons første brukbare dampskip sin prøvetur ifølge Store norske leksikon?",
+  "question": "I hvilket år gjennomførte Robert Fultons første kommersielt vellykkede dampskip sin prøvetur?",
   "answer": "1807",
   "options": [
    "1807",
@@ -20602,7 +21005,7 @@ export const verifiedQuestions = [
   ],
   "source": "industrialRev",
   "locator": "Den industrielle revolusjon i England – Teknologiske forutsetninger",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 9
  },
  {
@@ -21113,7 +21516,9 @@ export const verifiedQuestions = [
   "source": "skating",
   "locator": "Historikk",
   "reviewed": "2026-12-15",
-  "reviewBatch": 9
+  "reviewBatch": 9,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1415",
@@ -21249,7 +21654,8 @@ export const verifiedQuestions = [
   "source": "penguins",
   "locator": "Faktaboks, vitenskapelig navn",
   "reviewed": "2026-12-15",
-  "reviewBatch": 9
+  "reviewBatch": 9,
+  "specialist": true
  },
  {
   "id": "1423",
@@ -22160,7 +22566,7 @@ export const verifiedQuestions = [
   "id": "1476",
   "category": 0,
   "difficulty": 2,
-  "question": "Hva skulle skje med den som tok på seg nisseluen med vrangen ut, ifølge enkelte gamle fortellinger?",
+  "question": "Hva skulle skje med den som tok på seg nisseluen med vrangen ut i gammel norsk nissefolketro?",
   "answer": "Man ble usynlig",
   "options": [
    "Man ble usynlig",
@@ -22170,8 +22576,9 @@ export const verifiedQuestions = [
   ],
   "source": "nisseHat",
   "locator": "Nissens hodeplagg",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 11
+  "reviewed": "2026-12-16",
+  "reviewBatch": 11,
+  "specialist": true
  },
  {
   "id": "1477",
@@ -22245,7 +22652,7 @@ export const verifiedQuestions = [
   "id": "1481",
   "category": 0,
   "difficulty": 3,
-  "question": "Hva spiste man til dugurd på tjuendedagen i Østerdalen, ifølge den gamle skikken?",
+  "question": "Hva var det tradisjon å spise til formiddagsmåltidet på tjuendedagen, 13. januar, i Østerdalen?",
   "answer": "Rømmegrøt",
   "options": [
    "Rømmegrøt",
@@ -22255,8 +22662,9 @@ export const verifiedQuestions = [
   ],
   "source": "twentiethDay",
   "locator": "Tradisjoner og symboler",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 11
+  "reviewed": "2026-12-16",
+  "reviewBatch": 11,
+  "specialist": true
  },
  {
   "id": "1482",
@@ -22273,7 +22681,9 @@ export const verifiedQuestions = [
   "source": "twentiethDay",
   "locator": "Tradisjoner og symboler – siste avsnitt",
   "reviewed": "2026-12-15",
-  "reviewBatch": 11
+  "reviewBatch": 11,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1483",
@@ -22324,7 +22734,8 @@ export const verifiedQuestions = [
   "source": "krumkake",
   "locator": "Historikk",
   "reviewed": "2026-12-15",
-  "reviewBatch": 11
+  "reviewBatch": 11,
+  "specialist": true
  },
  {
   "id": "1486",
@@ -22613,7 +23024,8 @@ export const verifiedQuestions = [
   "source": "mediterranean",
   "locator": "Avgrensning og inndeling",
   "reviewed": "2026-12-15",
-  "reviewBatch": 11
+  "reviewBatch": 11,
+  "specialist": true
  },
  {
   "id": "1503",
@@ -23565,7 +23977,9 @@ export const verifiedQuestions = [
   "source": "fungi",
   "locator": "Innledningen",
   "reviewed": "2026-12-15",
-  "reviewBatch": 11
+  "reviewBatch": 11,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1559",
@@ -23741,17 +24155,17 @@ export const verifiedQuestions = [
   "id": "1569",
   "category": 5,
   "difficulty": 2,
-  "question": "Hvilke tenner er elefantens støttenner en forstørret utgave av?",
-  "answer": "Fortennene i overkjeven",
+  "question": "Hvilke tenner i elefantens overkjeve har utviklet seg til støttenner?",
+  "answer": "Fortennene",
   "options": [
-   "Fortennene i overkjeven",
+   "Fortennene",
    "Hjørnetennene",
    "Jekslene",
    "Visdomstennene"
   ],
   "source": "smithElephant",
   "locator": "Physical description – tusks",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 11
  },
  {
@@ -23888,7 +24302,8 @@ export const verifiedQuestions = [
   "source": "finnTrad",
   "locator": "Don't forget the tree",
   "reviewed": "2026-12-15",
-  "reviewBatch": 12
+  "reviewBatch": 12,
+  "specialist": true
  },
  {
   "id": "1578",
@@ -23905,7 +24320,9 @@ export const verifiedQuestions = [
   "source": "finnTrad",
   "locator": "Don't forget the tree",
   "reviewed": "2026-12-15",
-  "reviewBatch": 12
+  "reviewBatch": 12,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1579",
@@ -23939,7 +24356,8 @@ export const verifiedQuestions = [
   "source": "andes",
   "locator": "Et utvalg høye topper, Huascarán",
   "reviewed": "2026-12-15",
-  "reviewBatch": 12
+  "reviewBatch": 12,
+  "specialist": true
  },
  {
   "id": "1581",
@@ -24007,7 +24425,8 @@ export const verifiedQuestions = [
   "source": "svalbardGeo",
   "locator": "Faktaboks",
   "reviewed": "2026-12-15",
-  "reviewBatch": 12
+  "reviewBatch": 12,
+  "specialist": true
  },
  {
   "id": "1585",
@@ -24030,7 +24449,7 @@ export const verifiedQuestions = [
   "id": "1586",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvilket land ligger helt innenfor Donaus nedbørfelt ifølge Store norske leksikon?",
+  "question": "Hvilket sentraleuropeisk land med Budapest som hovedstad ligger helt innenfor Donaus nedbørfelt?",
   "answer": "Ungarn",
   "options": [
    "Ungarn",
@@ -24040,7 +24459,7 @@ export const verifiedQuestions = [
   ],
   "source": "danube",
   "locator": "Donau-land, tabellen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 12
  },
  {
@@ -24200,7 +24619,7 @@ export const verifiedQuestions = [
   "id": "1596",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilket musikkinstrument har ofte en særlig fremtredende melodisk rolle i reggae?",
+  "question": "Hvilket musikkinstrument spiller de dype tonene og har ofte en fremtredende melodisk rolle i reggaemusikk?",
   "answer": "Bass",
   "options": [
    "Bass",
@@ -24210,7 +24629,7 @@ export const verifiedQuestions = [
   ],
   "source": "reggae",
   "locator": "Stil og innhold",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 12
  },
  {
@@ -24540,7 +24959,7 @@ export const verifiedQuestions = [
   "id": "1616",
   "category": 5,
   "difficulty": 1,
-  "question": "Hvilken viktig funksjon har korallrev for et stort antall fiskearter og andre marine organismer?",
+  "question": "Hvilken økologisk funksjon har korallrev for fisk og andre marine organismer?",
   "answer": "De er leveområder",
   "options": [
    "De er leveområder",
@@ -24550,7 +24969,7 @@ export const verifiedQuestions = [
   ],
   "source": "coral",
   "locator": "Innledningen, korallrevenes betydning for artsmangfold",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 12
  },
  {
@@ -24636,7 +25055,8 @@ export const verifiedQuestions = [
   "source": "littleChristmas",
   "locator": "Tradisjoner",
   "reviewed": "2026-12-15",
-  "reviewBatch": 13
+  "reviewBatch": 13,
+  "specialist": true
  },
  {
   "id": "1622",
@@ -24761,7 +25181,7 @@ export const verifiedQuestions = [
   "id": "1629",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvor lang er Grand Canyon omtrent ifølge Store norske leksikon?",
+  "question": "Omtrent hvor lang er Grand Canyon i Arizona?",
   "answer": "450 kilometer",
   "options": [
    "450 kilometer",
@@ -24771,8 +25191,9 @@ export const verifiedQuestions = [
   ],
   "source": "grandCanyon",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 13
+  "reviewed": "2026-12-16",
+  "reviewBatch": 13,
+  "specialist": true
  },
  {
   "id": "1630",
@@ -24846,7 +25267,7 @@ export const verifiedQuestions = [
   "id": "1634",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvor høyt over havet ligger Bajkalsjøen ifølge Store norske leksikon?",
+  "question": "Omtrent hvor høyt over havet ligger Bajkalsjøen i Sibir?",
   "answer": "455 meter",
   "options": [
    "455 meter",
@@ -24856,8 +25277,9 @@ export const verifiedQuestions = [
   ],
   "source": "bajkal",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 13
+  "reviewed": "2026-12-16",
+  "reviewBatch": 13,
+  "specialist": true
  },
  {
   "id": "1635",
@@ -25135,7 +25557,7 @@ export const verifiedQuestions = [
   "id": "1651",
   "category": 4,
   "difficulty": 1,
-  "question": "Hva er målet i det tradisjonelle kulespillet boccia?",
+  "question": "Hva er målet med å kaste kulene i det tradisjonelle kulespillet boccia?",
   "answer": "Komme nærmest den lille målkulen",
   "options": [
    "Komme nærmest den lille målkulen",
@@ -25145,7 +25567,7 @@ export const verifiedQuestions = [
   ],
   "source": "boccia",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 13
  },
  {
@@ -25186,7 +25608,7 @@ export const verifiedQuestions = [
   "id": "1654",
   "category": 4,
   "difficulty": 3,
-  "question": "Fra hvilket år har det blitt arrangert VM i tradisjonell boccia ifølge Store norske leksikon?",
+  "question": "I hvilket år ble det første verdensmesterskapet i tradisjonell boccia arrangert?",
   "answer": "1951",
   "options": [
    "1951",
@@ -25196,8 +25618,9 @@ export const verifiedQuestions = [
   ],
   "source": "boccia",
   "locator": "Etter faktaboksen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 13
+  "reviewed": "2026-12-16",
+  "reviewBatch": 13,
+  "specialist": true
  },
  {
   "id": "1655",
@@ -25656,7 +26079,9 @@ export const verifiedQuestions = [
   "source": "everest",
   "locator": "Geologi",
   "reviewed": "2026-12-15",
-  "reviewBatch": 14
+  "reviewBatch": 14,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1682",
@@ -25673,7 +26098,9 @@ export const verifiedQuestions = [
   "source": "everest",
   "locator": "Geologi",
   "reviewed": "2026-12-15",
-  "reviewBatch": 14
+  "reviewBatch": 14,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1683",
@@ -25713,7 +26140,7 @@ export const verifiedQuestions = [
   "id": "1685",
   "category": 2,
   "difficulty": 3,
-  "question": "I hvilket år ble Pompeii gjenoppdaget ifølge Store norske leksikon?",
+  "question": "I hvilket år begynte utgravningene av den antikke byen Pompeii etter at den hadde ligget begravd under vulkansk aske?",
   "answer": "1748",
   "options": [
    "1748",
@@ -25723,7 +26150,7 @@ export const verifiedQuestions = [
   ],
   "source": "pompeii",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 14
  },
  {
@@ -26149,7 +26576,9 @@ export const verifiedQuestions = [
   "source": "rainbow",
   "locator": "Dobbel regnbue",
   "reviewed": "2026-12-15",
-  "reviewBatch": 14
+  "reviewBatch": 14,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1711",
@@ -26172,7 +26601,7 @@ export const verifiedQuestions = [
   "id": "1712",
   "category": 5,
   "difficulty": 1,
-  "question": "Hvilken dyregruppe bruker ofte ekko av egne lyder til å orientere seg og jakte?",
+  "question": "Hvilken gruppe flygende pattedyr bruker ekko fra egne lyder til å orientere seg og jakte?",
   "answer": "Flaggermus",
   "options": [
    "Flaggermus",
@@ -26182,7 +26611,7 @@ export const verifiedQuestions = [
   ],
   "source": "echo",
   "locator": "Bruk",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 14
  },
  {
@@ -26546,7 +26975,7 @@ export const verifiedQuestions = [
   "id": "1734",
   "category": 2,
   "difficulty": 3,
-  "question": "Hvem ledet Bauhaus-skolens veveriavdeling før Anni Albers ifølge Store norske leksikon?",
+  "question": "Hvem ledet veveriverkstedet ved den tyske designskolen Bauhaus før Anni Albers?",
   "answer": "Gunta Stölzl",
   "options": [
    "Gunta Stölzl",
@@ -26556,8 +26985,9 @@ export const verifiedQuestions = [
   ],
   "source": "bauhaus",
   "locator": "Skolens historie, veveriavdelingen",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 15
+  "reviewed": "2026-12-16",
+  "reviewBatch": 15,
+  "specialist": true
  },
  {
   "id": "1735",
@@ -27016,7 +27446,8 @@ export const verifiedQuestions = [
   "source": "tides",
   "locator": "Årsak, tidevannskomponenter",
   "reviewed": "2026-12-15",
-  "reviewBatch": 15
+  "reviewBatch": 15,
+  "specialist": true
  },
  {
   "id": "1762",
@@ -27158,7 +27589,7 @@ export const verifiedQuestions = [
   "id": "1770",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvilken biskop er ifølge Store norske leksikon den første som beskrev Galápagosøyene i 1535?",
+  "question": "Hvilken spansk biskop beskrev Galápagosøyene etter å ha kommet dit i 1535?",
   "answer": "Tomás de Berlanga",
   "options": [
    "Tomás de Berlanga",
@@ -27168,8 +27599,9 @@ export const verifiedQuestions = [
   ],
   "source": "galapagos",
   "locator": "Historie",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 16
+  "reviewed": "2026-12-16",
+  "reviewBatch": 16,
+  "specialist": true
  },
  {
   "id": "1771",
@@ -27345,7 +27777,7 @@ export const verifiedQuestions = [
   "id": "1781",
   "category": 4,
   "difficulty": 3,
-  "question": "Hvilket særforbund organiserer frisbeegolf i Norge ifølge Store norske leksikon?",
+  "question": "Hvilket norsk særforbund organiserte frisbeegolf i 2026?",
   "answer": "Norges Amerikanske Idretters Forbund",
   "options": [
    "Norges Amerikanske Idretters Forbund",
@@ -27355,8 +27787,9 @@ export const verifiedQuestions = [
   ],
   "source": "discGolf",
   "locator": "Profesjonelt",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 16
+  "reviewed": "2026-12-16",
+  "reviewBatch": 16,
+  "specialist": true
  },
  {
   "id": "1782",
@@ -27577,7 +28010,8 @@ export const verifiedQuestions = [
   "source": "smultring17",
   "locator": "Flytende røre",
   "reviewed": "2026-12-15",
-  "reviewBatch": 17
+  "reviewBatch": 17,
+  "specialist": true
  },
  {
   "id": "1795",
@@ -28246,7 +28680,7 @@ export const verifiedQuestions = [
   "id": "1834",
   "category": 5,
   "difficulty": 3,
-  "question": "Omtrent hvor mange ganger øker frigjort energi ved en økning på én magnitudenhet?",
+  "question": "Omtrent hvor mange ganger større er energien som frigjøres ved et jordskjelv når magnituden øker med én enhet?",
   "answer": "32 ganger",
   "options": [
    "32 ganger",
@@ -28256,7 +28690,7 @@ export const verifiedQuestions = [
   ],
   "source": "earthquake17",
   "locator": "Avsnitt om skalaer",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 17
  },
  {
@@ -28801,7 +29235,9 @@ export const verifiedQuestions = [
   "source": "sax18",
   "locator": "Innledningen, konstruksjon",
   "reviewed": "2026-12-15",
-  "reviewBatch": 18
+  "reviewBatch": 18,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1867",
@@ -29164,7 +29600,7 @@ export const verifiedQuestions = [
   "id": "1888",
   "category": 0,
   "difficulty": 3,
-  "question": "Når blomstrer julerosen ofte utendørs i Norge?",
+  "question": "I hvilke måneder blomstrer den vanlige julerosen ofte utendørs i Norge?",
   "answer": "Februar til april",
   "options": [
    "Februar til april",
@@ -29174,7 +29610,7 @@ export const verifiedQuestions = [
   ],
   "source": "rose19",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 19
  },
  {
@@ -29260,7 +29696,8 @@ export const verifiedQuestions = [
   "source": "faroe19",
   "locator": "Natur og klima",
   "reviewed": "2026-12-15",
-  "reviewBatch": 19
+  "reviewBatch": 19,
+  "specialist": true
  },
  {
   "id": "1894",
@@ -29589,17 +30026,17 @@ export const verifiedQuestions = [
   "id": "1913",
   "category": 3,
   "difficulty": 2,
-  "question": "I hvilken faraos grav ble det funnet to trompeter av henholdsvis sølv og bronse?",
-  "answer": "Tutankhamuns",
+  "question": "Hvilken egyptisk farao hadde to trompeter, en av sølv og en av bronse, i gravkammeret sitt?",
+  "answer": "Tutankhamon",
   "options": [
-   "Tutankhamuns",
+   "Tutankhamon",
    "Ramses IIs",
    "Akhenatons",
    "Keops'"
   ],
   "source": "trumpet19",
   "locator": "Historie",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 19
  },
  {
@@ -29702,7 +30139,9 @@ export const verifiedQuestions = [
   "source": "cricket19",
   "locator": "Innledningen",
   "reviewed": "2026-12-15",
-  "reviewBatch": 19
+  "reviewBatch": 19,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1920",
@@ -29787,7 +30226,8 @@ export const verifiedQuestions = [
   "source": "squirrel19",
   "locator": "Formering",
   "reviewed": "2026-12-15",
-  "reviewBatch": 19
+  "reviewBatch": 19,
+  "specialist": true
  },
  {
   "id": "1925",
@@ -30096,7 +30536,9 @@ export const verifiedQuestions = [
   "source": "borneo20",
   "locator": "Natur",
   "reviewed": "2026-12-15",
-  "reviewBatch": 20
+  "reviewBatch": 20,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "1943",
@@ -30130,7 +30572,8 @@ export const verifiedQuestions = [
   "source": "crete20",
   "locator": "Natur",
   "reviewed": "2026-12-15",
-  "reviewBatch": 20
+  "reviewBatch": 20,
+  "specialist": true
  },
  {
   "id": "1945",
@@ -30289,7 +30732,7 @@ export const verifiedQuestions = [
   "id": "1954",
   "category": 2,
   "difficulty": 3,
-  "question": "Hvor mange dikt omfatter Petrarcas Canzoniere ifølge Store norske leksikon?",
+  "question": "Hvor mange dikt inneholder Francesco Petrarcas diktsamling Canzoniere?",
   "answer": "366",
   "options": [
    "366",
@@ -30299,8 +30742,9 @@ export const verifiedQuestions = [
   ],
   "source": "petrarca20",
   "locator": "Forfatter",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 20
+  "reviewed": "2026-12-16",
+  "reviewBatch": 20,
+  "specialist": true
  },
  {
   "id": "1955",
@@ -30782,7 +31226,7 @@ export const verifiedQuestions = [
   "id": "1983",
   "category": 0,
   "difficulty": 0,
-  "question": "Hvilke instrumenter viser verbet kimer til i tittelen på julesalmen Det kimer nå til julefest?",
+  "question": "Hvilke instrumenter er det som kimer i tittelen på julesalmen Det kimer nå til julefest?",
   "answer": "Kirkeklokker",
   "options": [
    "Kirkeklokker",
@@ -30792,7 +31236,7 @@ export const verifiedQuestions = [
   ],
   "source": "chimes21",
   "locator": "Teksten",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 21
  },
  {
@@ -30878,7 +31322,8 @@ export const verifiedQuestions = [
   "source": "greenland21",
   "locator": "Innledningen",
   "reviewed": "2026-12-15",
-  "reviewBatch": 21
+  "reviewBatch": 21,
+  "specialist": true
  },
  {
   "id": "1989",
@@ -31156,7 +31601,7 @@ export const verifiedQuestions = [
   "id": "2005",
   "category": 3,
   "difficulty": 2,
-  "question": "Hvilket Bach-verk fra 1742 består av variasjoner og har navn etter Goldberg?",
+  "question": "Hva heter Johann Sebastian Bachs klaververk med en arie og 30 variasjoner, utgitt på begynnelsen av 1740-tallet?",
   "answer": "Goldbergvariasjonene",
   "options": [
    "Goldbergvariasjonene",
@@ -31166,7 +31611,7 @@ export const verifiedQuestions = [
   ],
   "source": "bach21",
   "locator": "Hovudverk, Klaver",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 21
  },
  {
@@ -31377,7 +31822,7 @@ export const verifiedQuestions = [
   "id": "2018",
   "category": 4,
   "difficulty": 3,
-  "question": "Hva er lengden på en C-4-kano i konkurransepadling ifølge Store norske leksikon?",
+  "question": "Hvor lang er en firemanns konkurransekano i klassen C-4?",
   "answer": "9 meter",
   "options": [
    "9 meter",
@@ -31387,8 +31832,9 @@ export const verifiedQuestions = [
   ],
   "source": "paddling21",
   "locator": "Konkurransebåter, kanotabell",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 21
+  "reviewed": "2026-12-16",
+  "reviewBatch": 21,
+  "specialist": true
  },
  {
   "id": "2019",
@@ -31439,7 +31885,8 @@ export const verifiedQuestions = [
   "source": "gold21",
   "locator": "Faktaboks",
   "reviewed": "2026-12-15",
-  "reviewBatch": 21
+  "reviewBatch": 21,
+  "specialist": true
  },
  {
   "id": "2022",
@@ -31575,7 +32022,9 @@ export const verifiedQuestions = [
   "source": "clementine22",
   "locator": "Innledningen, norsk import",
   "reviewed": "2026-12-15",
-  "reviewBatch": 22
+  "reviewBatch": 22,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "2030",
@@ -32108,7 +32557,7 @@ export const verifiedQuestions = [
   "id": "2061",
   "category": 2,
   "difficulty": 3,
-  "question": "Hvilken opplysningsfilosofs kvinnesyn kritiserte Wollstonecraft spesielt i sitt hovedverk?",
+  "question": "Hvilken fransk-sveitsisk opplysningsfilosofs kvinnesyn kritiserte Mary Wollstonecraft i A Vindication of the Rights of Woman (1792)?",
   "answer": "Jean-Jacques Rousseau",
   "options": [
    "Jean-Jacques Rousseau",
@@ -32118,7 +32567,7 @@ export const verifiedQuestions = [
   ],
   "source": "wollstonecraft22",
   "locator": "Feministiske idéer",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 22
  },
  {
@@ -32295,7 +32744,7 @@ export const verifiedQuestions = [
   "id": "2072",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvem konstruerte et tidlig trekkspill i Berlin i 1822 ifølge Store norske leksikon?",
+  "question": "Hvem konstruerte et tidlig trekkspill i Berlin i 1822?",
   "answer": "Christian Friedrich Ludwig Buschmann",
   "options": [
    "Christian Friedrich Ludwig Buschmann",
@@ -32305,8 +32754,9 @@ export const verifiedQuestions = [
   ],
   "source": "accordion22",
   "locator": "Historikk",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 22
+  "reviewed": "2026-12-16",
+  "reviewBatch": 22,
+  "specialist": true
  },
  {
   "id": "2073",
@@ -32425,7 +32875,9 @@ export const verifiedQuestions = [
   "source": "diving22",
   "locator": "Bedømming",
   "reviewed": "2026-12-15",
-  "reviewBatch": 22
+  "reviewBatch": 22,
+  "reserve": true,
+  "reserveReason": "Krever mer presis eller uavhengig faktakontroll før ny trekning."
  },
  {
   "id": "2080",
@@ -32516,7 +32968,7 @@ export const verifiedQuestions = [
   "id": "2085",
   "category": 5,
   "difficulty": 3,
-  "question": "Hva er et annet norsk navn på flaggermus ifølge Store norske leksikon?",
+  "question": "Hvilket gammelt norsk navn på flaggermus betyr omtrent skinnvinge?",
   "answer": "Skinnvenge",
   "options": [
    "Skinnvenge",
@@ -32526,14 +32978,15 @@ export const verifiedQuestions = [
   ],
   "source": "bats22",
   "locator": "Faktaboks",
-  "reviewed": "2026-12-15",
-  "reviewBatch": 22
+  "reviewed": "2026-12-16",
+  "reviewBatch": 22,
+  "specialist": true
  },
  {
   "id": "2086",
   "category": 5,
   "difficulty": 2,
-  "question": "Hvilken pattedyrorden har flere kjente arter enn flaggermus?",
+  "question": "Hvilken pattedyrorden har flere arter enn flaggermusene?",
   "answer": "Gnagere",
   "options": [
    "Gnagere",
@@ -32543,7 +32996,7 @@ export const verifiedQuestions = [
   ],
   "source": "bats22",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 22
  },
  {
@@ -32584,7 +33037,7 @@ export const verifiedQuestions = [
   "id": "2089",
   "category": 5,
   "difficulty": 2,
-  "question": "Hvilken temperatur må en overflate være kaldere enn for at dugg skal dannes på den?",
+  "question": "Hva kalles temperaturen en overflate må komme under for at vanndamp fra luften skal kondensere til dugg på overflaten?",
   "answer": "Duggpunktstemperaturen",
   "options": [
    "Duggpunktstemperaturen",
@@ -32594,14 +33047,14 @@ export const verifiedQuestions = [
   ],
   "source": "dew22",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 22
  },
  {
   "id": "2090",
   "category": 5,
   "difficulty": 2,
-  "question": "Hvilket vær fremmer særlig dannelsen av dugg om natten?",
+  "question": "Hvilke værforhold om natten gjør det særlig gunstig for at dugg dannes på bakken?",
   "answer": "Stille og klart vær",
   "options": [
    "Stille og klart vær",
@@ -32611,7 +33064,7 @@ export const verifiedQuestions = [
   ],
   "source": "dew22",
   "locator": "Innledningen, nattlig utstråling",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 22
  },
  {
@@ -33530,7 +33983,8 @@ export const verifiedQuestions = [
   "source": "norBear",
   "locator": "Vintersøvn",
   "reviewed": "2026-12-15",
-  "fulltextChecked": "2026-12-15"
+  "fulltextChecked": "2026-12-15",
+  "specialist": true
  },
  {
   "id": "2145",
@@ -34449,5 +34903,855 @@ export const verifiedQuestions = [
   "locator": "Lokalvalg",
   "reviewed": "2026-12-15",
   "fulltextChecked": "2026-12-15"
+ },
+ {
+  "id": "2199",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles hunnen hos reinsdyr?",
+  "answer": "Simle",
+  "options": [
+   "Simle",
+   "Bukk",
+   "Binne",
+   "Søye"
+  ],
+  "source": "rein",
+  "locator": "Familiegrupper og sosial struktur",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2200",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles hannen hos reinsdyr?",
+  "answer": "Bukk",
+  "options": [
+   "Bukk",
+   "Okse",
+   "Vær",
+   "Hingst"
+  ],
+  "source": "rein",
+  "locator": "Familiegrupper og sosial struktur",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2201",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilket særtrekk ved geviret skiller reinsdyr fra andre norske hjortedyr?",
+  "answer": "Også hunnene har normalt gevir",
+  "options": [
+   "Også hunnene har normalt gevir",
+   "De har aldri gevir",
+   "Gevir vokser bare på kalver",
+   "Gevir beholdes hele livet"
+  ],
+  "source": "rein",
+  "locator": "Gevirutvikling",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2202",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken dyrefamilie tilhører rødreven?",
+  "answer": "Hundefamilien",
+  "options": [
+   "Hundefamilien",
+   "Kattefamilien",
+   "Mårfamilien",
+   "Bjørnefamilien"
+  ],
+  "source": "rodrev",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2203",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hva kalles et dyr som både spiser planter og andre dyr, slik rødreven gjør?",
+  "answer": "Alteter",
+  "options": [
+   "Alteter",
+   "Planteeter",
+   "Insekteter",
+   "Drøvtygger"
+  ],
+  "source": "rodrev",
+  "locator": "Innledning / føde",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2204",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles den vandrende torsken som kommer inn til norskekysten for å gyte?",
+  "answer": "Skrei",
+  "options": [
+   "Skrei",
+   "Sei",
+   "Lyr",
+   "Hyse"
+  ],
+  "source": "torsk",
+  "locator": "Utbredelse og bestander",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2205",
+  "category": 5,
+  "difficulty": 1,
+  "question": "I hvilket hav vokser den norsk-arktiske torsken som kalles skrei opp?",
+  "answer": "Barentshavet",
+  "options": [
+   "Barentshavet",
+   "Østersjøen",
+   "Middelhavet",
+   "Nordsjøen"
+  ],
+  "source": "torsk",
+  "locator": "Utbredelse og bestander",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2206",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvor mange ryggfinner har vanlig torsk?",
+  "answer": "Tre",
+  "options": [
+   "Tre",
+   "Én",
+   "To",
+   "Fire"
+  ],
+  "source": "torsk",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2207",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles den lille tråden som henger ned fra underkjeven hos torsk?",
+  "answer": "Skjeggtråd",
+  "options": [
+   "Skjeggtråd",
+   "Sidelinje",
+   "Gjellebue",
+   "Brystfinne"
+  ],
+  "source": "torsk",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2208",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvor i naturen gyter atlantisk laks vanligvis etter å ha levd i havet?",
+  "answer": "Opp i elver",
+  "options": [
+   "Opp i elver",
+   "Ned på dyphavet",
+   "Ut til korallrev",
+   "Til åpne havområder"
+  ],
+  "source": "laks",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2209",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva kalles unglaksen når den er klar til å vandre fra ferskvann ut i havet?",
+  "answer": "Smolt",
+  "options": [
+   "Smolt",
+   "Rogn",
+   "Skrei",
+   "Sild"
+  ],
+  "source": "laks",
+  "locator": "Oppdrett / livssyklus",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2210",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken familie av fisk tilhører atlantisk laks?",
+  "answer": "Laksefamilien",
+  "options": [
+   "Laksefamilien",
+   "Torskefamilien",
+   "Sildefamilien",
+   "Flyndrefamilien"
+  ],
+  "source": "laks",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2211",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken parasitt er en av de viktigste truslene mot norsk villaks?",
+  "answer": "Lakselus",
+  "options": [
+   "Lakselus",
+   "Flått",
+   "Bendelorm",
+   "Midd"
+  ],
+  "source": "laks",
+  "locator": "Årsaker til synkende laksebestand",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2212",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken plantefamilie tilhører vanlig norsk gran?",
+  "answer": "Furufamilien",
+  "options": [
+   "Furufamilien",
+   "Bjørkefamilien",
+   "Rosefamilien",
+   "Pilefamilien"
+  ],
+  "source": "gran",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2213",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva kalles de frøbærende, skjellaktige strukturene som vokser på grantrær?",
+  "answer": "Kongler",
+  "options": [
+   "Kongler",
+   "Nøtter",
+   "Belger",
+   "Rakler"
+  ],
+  "source": "gran",
+  "locator": "Kongler og frø",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2214",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilke tre land har Norge landegrense mot?",
+  "answer": "Sverige, Finland og Russland",
+  "options": [
+   "Sverige, Finland og Russland",
+   "Sverige, Danmark og Finland",
+   "Finland, Russland og Island",
+   "Sverige, Russland og Tyskland"
+  ],
+  "source": "norgegeo",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2215",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket hav ligger nordøst for Fastlands-Norge?",
+  "answer": "Barentshavet",
+  "options": [
+   "Barentshavet",
+   "Østersjøen",
+   "Irskesjøen",
+   "Middelhavet"
+  ],
+  "source": "norgegeo",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2216",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter havområdet mellom Sørlandet og Danmark?",
+  "answer": "Skagerrak",
+  "options": [
+   "Skagerrak",
+   "Kattegat",
+   "Øresund",
+   "Storebælt"
+  ],
+  "source": "norgegeo",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2217",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter havet vest for Trøndelag og Nordland?",
+  "answer": "Norskehavet",
+  "options": [
+   "Norskehavet",
+   "Østersjøen",
+   "Middelhavet",
+   "Kattegat"
+  ],
+  "source": "norgegeo",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2218",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter det nordligste punktet på det norske fastlandet, på Nordkinnhalvøya?",
+  "answer": "Kinnarodden",
+  "options": [
+   "Kinnarodden",
+   "Nordkapp",
+   "Knivskjellodden",
+   "Lindesnes"
+  ],
+  "source": "norgegeo",
+  "locator": "Norges ytterpunkter",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2219",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hva heter punktet på Magerøya som ligger enda lenger nord enn Nordkapp?",
+  "answer": "Knivskjellodden",
+  "options": [
+   "Knivskjellodden",
+   "Kinnarodden",
+   "Kibergneset",
+   "Vardetangen"
+  ],
+  "source": "norgegeo",
+  "locator": "Norges ytterpunkter",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2220",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter det sørligste punktet på Norges fastland?",
+  "answer": "Lindesnes",
+  "options": [
+   "Lindesnes",
+   "Pysen",
+   "Lista",
+   "Jomfruland"
+  ],
+  "source": "norgegeo",
+  "locator": "Norges ytterpunkter",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2221",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken øy øst for Vardø er det østligste punktet i Fastlands-Norge med kystøyene?",
+  "answer": "Hornøya",
+  "options": [
+   "Hornøya",
+   "Magerøya",
+   "Hinnøya",
+   "Barentsøya"
+  ],
+  "source": "norgegeo",
+  "locator": "Norges ytterpunkter",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2222",
+  "category": 2,
+  "difficulty": 1,
+  "question": "I hvilket år fikk Norge sitt eget universitet for første gang?",
+  "answer": "1811",
+  "options": [
+   "1811",
+   "1750",
+   "1814",
+   "1905"
+  ],
+  "source": "timeline",
+  "locator": "Årstall 1811",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2223",
+  "category": 2,
+  "difficulty": 2,
+  "question": "I hvilket år ble det norske postvesenet opprettet?",
+  "answer": "1647",
+  "options": [
+   "1647",
+   "1624",
+   "1700",
+   "1814"
+  ],
+  "source": "timeline",
+  "locator": "Årstall 1647",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2224",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilke to norske politiske partier ble organisert i 1884?",
+  "answer": "Venstre og Høyre",
+  "options": [
+   "Venstre og Høyre",
+   "Arbeiderpartiet og Høyre",
+   "Venstre og Senterpartiet",
+   "Høyre og Fremskrittspartiet"
+  ],
+  "source": "timeline",
+  "locator": "Årstall 1884",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2225",
+  "category": 2,
+  "difficulty": 1,
+  "question": "På hvilken dato i 1911 nådde Roald Amundsen og hans ekspedisjon Sydpolen?",
+  "answer": "14. desember",
+  "options": [
+   "14. desember",
+   "17. mai",
+   "9. april",
+   "7. juni"
+  ],
+  "source": "amundsen",
+  "locator": "Ekspedisjonen til Sydpolen med Fram",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2226",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken britisk polarfarer kom til Sydpolen om lag fem uker etter Roald Amundsen i 1911–1912?",
+  "answer": "Robert Falcon Scott",
+  "options": [
+   "Robert Falcon Scott",
+   "Ernest Shackleton",
+   "James Cook",
+   "Edmund Hillary"
+  ],
+  "source": "amundsen",
+  "locator": "Ekspedisjonen til Sydpolen med Fram",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2227",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva het identitetsdokumentet Fridtjof Nansen tok initiativ til for statsløse flyktninger?",
+  "answer": "Nansenpasset",
+  "options": [
+   "Nansenpasset",
+   "Schengenpasset",
+   "Frampasset",
+   "Polpasset"
+  ],
+  "source": "nansen",
+  "locator": "Humanitært arbeid / flyktninger",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2228",
+  "category": 3,
+  "difficulty": 1,
+  "question": "I hvilket år gikk a-has Take On Me til førsteplass på den amerikanske Billboard-listen?",
+  "answer": "1985",
+  "options": [
+   "1985",
+   "1979",
+   "1991",
+   "2000"
+  ],
+  "source": "aha",
+  "locator": "Gjennombrudd",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2229",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken a-ha-låt toppet den britiske singellisten som oppfølger til Take On Me?",
+  "answer": "The Sun Always Shines on T.V.",
+  "options": [
+   "The Sun Always Shines on T.V.",
+   "Take On Me",
+   "Hunting High and Low",
+   "Stay on These Roads"
+  ],
+  "source": "aha",
+  "locator": "Etter Take On Me",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2230",
+  "category": 3,
+  "difficulty": 0,
+  "question": "I hvilken norsk by ligger Edvard Griegs hjem Troldhaugen?",
+  "answer": "Bergen",
+  "options": [
+   "Bergen",
+   "Oslo",
+   "Trondheim",
+   "Stavanger"
+  ],
+  "source": "grieg",
+  "locator": "Innledning / biografi",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2231",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva het Edvard Griegs kone, som var utdannet sanger?",
+  "answer": "Nina Grieg",
+  "options": [
+   "Nina Grieg",
+   "Camilla Collett",
+   "Harriet Backer",
+   "Sigrid Undset"
+  ],
+  "source": "grieg",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2232",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hva heter serien av Edvard Munchs malerier som blant annet omfatter Skrik, Aske og Livets dans?",
+  "answer": "Livsfrisen",
+  "options": [
+   "Livsfrisen",
+   "Historiefrisen",
+   "Nasjonalromantikken",
+   "Lyriske stykker"
+  ],
+  "source": "munch",
+  "locator": "Livsfrisen",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2233",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken friidrettsøvelse vant Karsten Warholm OL-gull i Tokyo i 2021?",
+  "answer": "400 meter hekk",
+  "options": [
+   "400 meter hekk",
+   "100 meter",
+   "110 meter hekk",
+   "400 meter flatt"
+  ],
+  "source": "olmed",
+  "locator": "Innledning / OL 2021",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2234",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken norsk kajakkpadler tok gull på både 500 og 1000 meter i OL i Sydney i 2000?",
+  "answer": "Knut Holmann",
+  "options": [
+   "Knut Holmann",
+   "Olaf Tufte",
+   "Eirik Verås Larsen",
+   "Andreas Thorkildsen"
+  ],
+  "source": "olmed",
+  "locator": "Innledning / Sydney 2000",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2235",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken norsk roer vant OL-gull i singlesculler i Athen i 2004?",
+  "answer": "Olaf Tufte",
+  "options": [
+   "Olaf Tufte",
+   "Knut Holmann",
+   "Eirik Verås Larsen",
+   "Tore Brovold"
+  ],
+  "source": "olmed",
+  "locator": "Innledning / Athen 2004",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2236",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken belgisk by arrangerte sommer-OL i 1920, da Norge tok 31 medaljer?",
+  "answer": "Antwerpen",
+  "options": [
+   "Antwerpen",
+   "Brussel",
+   "Gent",
+   "Brugge"
+  ],
+  "source": "olmed",
+  "locator": "Sommer-OL 1920",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2237",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken norsk skihopper vant kvinnenes VM-gull i stor bakke i Oberstdorf i 2021?",
+  "answer": "Maren Lundby",
+  "options": [
+   "Maren Lundby",
+   "Silje Opseth",
+   "Anna Odine Strøm",
+   "Anette Sagen"
+  ],
+  "source": "ski",
+  "locator": "Norske mestere i hopp, VM 2021",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2238",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Mellom hvilke to steder går det norske skirennet Birkebeinerrennet?",
+  "answer": "Rena og Lillehammer",
+  "options": [
+   "Rena og Lillehammer",
+   "Hamar og Elverum",
+   "Gjøvik og Lillehammer",
+   "Røros og Trondheim"
+  ],
+  "source": "birke",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2239",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken klassisk norsk skikonkurranse krever at alle utøverne bærer sekk til minne om en kongesønn?",
+  "answer": "Birkebeinerrennet",
+  "options": [
+   "Birkebeinerrennet",
+   "Vasaloppet",
+   "Holmenkollstafetten",
+   "Grenaderen"
+  ],
+  "source": "birke",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2240",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvem var kongssønnen som inspirerte Birkebeinerrennet da han ble reddet over fjellet på ski i 1206?",
+  "answer": "Håkon Håkonsson",
+  "options": [
+   "Håkon Håkonsson",
+   "Harald Hårfagre",
+   "Olav Tryggvason",
+   "Magnus Lagabøte"
+  ],
+  "source": "birke",
+  "locator": "Historikk",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2241",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken skiteknikk brukes i hovedrennet i Birkebeinerrennet?",
+  "answer": "Klassisk stil",
+  "options": [
+   "Klassisk stil",
+   "Skøyting",
+   "Telemark",
+   "Utfor"
+  ],
+  "source": "birke",
+  "locator": "Gjennomføring",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2242",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvor mange kilometer er hovedrennet i Birkebeinerrennet?",
+  "answer": "54 kilometer",
+  "options": [
+   "54 kilometer",
+   "30 kilometer",
+   "70 kilometer",
+   "90 kilometer"
+  ],
+  "source": "birke",
+  "locator": "Gjennomføring",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2243",
+  "category": 4,
+  "difficulty": 2,
+  "question": "I hvilket år ble Birkebeinerrennet arrangert for første gang?",
+  "answer": "1932",
+  "options": [
+   "1932",
+   "1905",
+   "1924",
+   "1952"
+  ],
+  "source": "birke",
+  "locator": "Historikk",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2244",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken geologisk prosess skapte den islandske øya Surtsey i 1963?",
+  "answer": "Et vulkanutbrudd",
+  "options": [
+   "Et vulkanutbrudd",
+   "Et jordskred",
+   "En tsunami",
+   "Et meteornedslag"
+  ],
+  "source": "icelandGeo",
+  "locator": "Natur / geologi",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2245",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilke to kontinentalplater glir fra hverandre under Island?",
+  "answer": "Den nordamerikanske og den eurasiske",
+  "options": [
+   "Den nordamerikanske og den eurasiske",
+   "Den afrikanske og den eurasiske",
+   "Den søramerikanske og den afrikanske",
+   "Stillehavsplaten og den antarktiske"
+  ],
+  "source": "icelandGeo",
+  "locator": "Natur / geologi",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2246",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken skogtype dekker hoveddelen av Finlands landareal?",
+  "answer": "Barskog",
+  "options": [
+   "Barskog",
+   "Regnskog",
+   "Mangroveskog",
+   "Løvskog"
+  ],
+  "source": "finlandGeo",
+  "locator": "Plante- og dyreliv",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2247",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva er Færøyenes nasjonalfugl?",
+  "answer": "Tjeld",
+  "options": [
+   "Tjeld",
+   "Lunde",
+   "Krykkje",
+   "Fossekall"
+  ],
+  "source": "faroe19",
+  "locator": "Dyreliv",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
+ },
+ {
+  "id": "2248",
+  "category": 5,
+  "difficulty": 3,
+  "question": "På hvilken av Færøyene finnes den eneste hekkekolonien av havsule?",
+  "answer": "Mykines",
+  "options": [
+   "Mykines",
+   "Streymoy",
+   "Eysturoy",
+   "Suðuroy"
+  ],
+  "source": "faroe19",
+  "locator": "Dyreliv",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 25
  }
 ];
