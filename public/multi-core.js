@@ -28,6 +28,13 @@ export function reorder(r,uid,index,delta){
  if(uid!==r.host||r.phase!=='lobby')throw Error('Bare verten kan endre rekkefølgen.');
  const order=[...r.order],j=index+delta;if(j<0||j>=order.length)return r;[order[index],order[j]]=[order[j],order[index]];return {...r,round:r.round+1,order};
 }
+export const isRoomClosed=r=>r?.phase==='finished'||r?.phase==='cancelled';
+export const canEndRoom=(r,uid)=>!!(uid&&r&&r.host===uid&&r.winner==null&&['lobby','move','choose','question','feedback'].includes(r.phase));
+export function endRoom(r,uid,now=Date.now()){
+ if(!canEndRoom(r,uid))throw Error('Bare verten kan avslutte et pågående spill uten avgjort vinner.');
+ if(!Number.isInteger(now)||now<=0)throw Error('Ugyldig tidspunkt for avslutning.');
+ return {...r,phase:'cancelled',round:r.round+1,paused:false,question:null,category:null,feedback:null,markedAt:null,optionsRequested:false,winner:null,finishedAt:now};
+}
 export function startRoom(r,uid){if(uid!==r.host||r.phase!=='lobby'||r.order.length!==r.count)throw Error('Alle må være med før start.');return {...r,phase:'move',round:r.round+1}}
 export function moveOne(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet er på pause.');
  if(r.phase!=='move'||role(r,uid)!=='answer')throw Error('Det er ikke din tur til å flytte.');
@@ -69,6 +76,6 @@ export function undoMark(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet 
  return {...r,round:r.round+1,scores:{...r.scores,[r.feedback.id]:r.feedback.before},phase:'question',feedback:null,markedAt:null,winner:null,finishedAt:null};
 }
 export function nextTurn(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet er på pause.');if(r.phase!=='feedback'||role(r,uid)!=='answer')throw Error('Vent på spilleren som svarte.');if(undoRemaining(r,now)>0)throw Error('Vent til angrefristen er ute.');return {...r,round:r.round+1,phase:r.winner?'finished':r.feedback.ok?'choose':'move',turn:r.winner||r.feedback.ok?r.turn:(r.turn+1)%r.order.length,question:null,category:null,feedback:null,optionsRequested:false,markedAt:null}}
-export function matchResult(r,name){if(!r.winner||!r.finishedAt||!validName(name))return null;return {type:'match',name:name.trim(),winner:r.winner,finishedAt:r.finishedAt,players:Object.fromEntries(r.order.map(id=>[id,{name:r.names[id],position:r.scores[id].pos,categories:r.scores[id].earned.length,...(scoreStats(r.scores[id])?{stats:scoreStats(r.scores[id])}:{}),...(categoryCounts(r.scores[id])?{categoryStats:categoryCounts(r.scores[id])}:{})}]))}}
+export function matchResult(r,name){if(r.phase==='cancelled'||!r.winner||!r.finishedAt||!validName(name))return null;return {type:'match',name:name.trim(),winner:r.winner,finishedAt:r.finishedAt,players:Object.fromEntries(r.order.map(id=>[id,{name:r.names[id],position:r.scores[id].pos,categories:r.scores[id].earned.length,...(scoreStats(r.scores[id])?{stats:scoreStats(r.scores[id])}:{}),...(categoryCounts(r.scores[id])?{categoryStats:categoryCounts(r.scores[id])}:{})}]))}}
 
 export function pauseRoom(r,uid,value){if(uid!==r.host||typeof value!=='boolean'||!['move','choose','question'].includes(r.phase))throw Error('Bare verten kan pause mellom registrerte svar.');if(Boolean(r.paused)===value)return r;return {...r,paused:value,round:r.round+1}}

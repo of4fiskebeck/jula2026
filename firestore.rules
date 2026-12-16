@@ -1,6 +1,9 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    // quizRooms: shared game state for members; host creates and controls lifecycle.
+    // quizUsers: account-scoped profile, active-room index, seen questions and results.
+    // questionAttempts: immutable completed-round observations, not cancellation events.
     function owns(uid) { return request.auth != null && request.auth.uid == uid; }
     function validName(n) { return n is string && n.size() >= 2 && n.size() <= 60; }
     function letter(l) { return l in ['J','E','P','I']; }
@@ -162,6 +165,16 @@ service cloud.firestore {
         && request.resource.data.winner == null && request.resource.data.finishedAt == null && request.resource.data.used == []
         && request.resource.data.get('optionsRequested',false) == false && request.resource.data.get('paused',false) == false && request.resource.data.createdAt is int && request.resource.data.get('markedAt',null) == null
         && request.resource.data.get('history',[]).toSet() == ownHistory();
+      // Host-only terminal transition; preserve all player scores, identities and history.
+      function cancelValid(old,d) {
+        return member(old) && request.auth.uid == old.host
+          && old.phase in ['lobby','move','choose','question','feedback'] && old.winner == null
+          && changes(['phase','round','paused','question','category','feedback','markedAt','optionsRequested','winner','finishedAt'])
+          && d.phase == 'cancelled' && d.get('paused',false) == false
+          && d.question == null && d.category == null && d.feedback == null
+          && d.get('markedAt',null) == null && d.get('optionsRequested',false) == false
+          && d.winner == null && d.finishedAt is int && d.finishedAt > 0;
+      }
       // Dispatch on the existing room phase before evaluating phase-specific fields.
       function phaseUpdate(old,d) {
         return old.phase == 'lobby' ? (joinValid(old,d) || (member(old) && !old.get('paused',false) && hostAction(old,d))) :
@@ -181,7 +194,7 @@ service cloud.firestore {
         && scoreValid(resource.data,request.resource.data);
       allow update: if signed() && !isMark(resource.data,request.resource.data)
         && basic(request.resource.data) && request.resource.data.round == resource.data.round + 1
-        && phaseUpdate(resource.data,request.resource.data);
+        && (cancelValid(resource.data,request.resource.data) || phaseUpdate(resource.data,request.resource.data));
     }
     // Immutable per-round observation; no names or account IDs in the event payload.
     match /quizRooms/{code}/questionAttempts/{roundId} {
@@ -214,6 +227,7 @@ service cloud.firestore {
           && request.resource.data.keys().hasOnly(['code'])
           && request.resource.data.code == code
           && existsAfter(roomPath())
+          && getAfter(roomPath()).data.phase in ['lobby','move','choose','question','feedback']
           && uid in getAfter(roomPath()).data.members.values();
         allow delete: if owns(uid);
       }

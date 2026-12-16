@@ -85,3 +85,9 @@ body.jula-app{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 5
 
 /* In-game controls share the header; wrap cleanly on narrow devices. */
 .jula-app .header-pause-button{display:inline-grid;place-items:center;min-width:38px;min-height:38px;padding:6px;color:#f2dca5;border-color:#b69b5c;flex-shrink:0}.jula-app .header-pause-button svg{display:block}.jula-app .header-menu-button{white-space:nowrap;min-height:38px}.jula-app .account-actions:has(.header-menu-button){flex-wrap:wrap;justify-content:flex-end}.jula-app .header-inner:has(.header-menu-button){flex-wrap:wrap}.jula-app .header-inner:has(.header-menu-button) #account{flex:1 1 auto}@media(max-width:480px){.jula-app .header-inner:has(.header-menu-button) #account{flex-basis:100%}.jula-app .header-inner:has(.header-menu-button) .account{width:100%;flex-direction:row;justify-content:flex-end;align-items:center}.jula-app .header-pause-button,.jula-app .header-menu-button{min-height:34px}.jula-app .header-pause-button{min-width:34px}}
+
+/* A destructive host action is distinct from navigation and pause. */
+.jula-app .header-end-button{white-space:nowrap;min-height:38px;border-color:#e5a0a2;background:#682e2e;color:#fff0eb}
+.jula-app .header-end-button:hover:not(:disabled){background:#81383b}
+.jula-app .cancelled-screen{text-align:center}
+@media(max-width:480px){.jula-app .header-end-button{min-height:34px}}
