@@ -2221,5 +2221,17 @@ export const sources = {
     "url": "https://snl.no/gran",
     "italic": "Store norske leksikon",
     "metadataChecked": "2026-12-16"
+  },
+  "beninFinal": {
+    "apa": "Kielland, A., & Lundbo, S. (2026, 24. juli). Benin. I Store norske leksikon. Hentet 16. desember 2026 fra",
+    "url": "https://snl.no/Benin",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-16"
+  },
+  "huascaranFinal": {
+    "apa": "Skatvik, F. (2025, 22. august). Huascarán. I Store norske leksikon. Hentet 16. desember 2026 fra",
+    "url": "https://snl.no/Huascar%C3%A1n",
+    "italic": "Store norske leksikon",
+    "metadataChecked": "2026-12-16"
   }
 };

@@ -1,0 +1,1146 @@
+{
+  "date": "2026-12-16",
+  "newlyReserved": {
+    "153": "Duplikat av 1479, som har en mer direkte kilde.",
+    "267": "Hele fasiten inngår i landsnavnet i spørsmålet.",
+    "278": "Hele fasiten inngår i landsnavnet i spørsmålet.",
+    "853": "Duplikat av 2222, som har en tydeligere formulering.",
+    "1098": "Svært kildespesifikt surveyresultat, ikke egnet som selvstendig muntlig familiequiz.",
+    "1133": "Påstanden om størst reservoar er kilde- og måleavhengig; avventer uavhengig avklaring.",
+    "1763": "Duplikat av 687, som presiserer smultstekt julekake.",
+    "1900": "Duplikat av 2056: Montgomery i Alabama.",
+    "1902": "Duplikat av 2058, som avgrenser ansettelsesperioden."
+  },
+  "reworded": [
+    "256",
+    "548",
+    "549",
+    "550",
+    "552",
+    "920",
+    "1117",
+    "1240",
+    "1312",
+    "1330",
+    "1485",
+    "1502",
+    "1559",
+    "1577",
+    "1580",
+    "1794",
+    "1817"
+  ],
+  "capitalOptionsChanged": [
+    "183",
+    "184",
+    "185",
+    "186",
+    "187",
+    "188",
+    "189",
+    "190",
+    "191",
+    "192",
+    "193",
+    "194",
+    "195",
+    "196",
+    "197",
+    "198",
+    "199",
+    "200",
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "215",
+    "216",
+    "217",
+    "218",
+    "219",
+    "220",
+    "221",
+    "222",
+    "223",
+    "224",
+    "225",
+    "226",
+    "227",
+    "228",
+    "229",
+    "230",
+    "231",
+    "232",
+    "233",
+    "234",
+    "235",
+    "236",
+    "237",
+    "238",
+    "239",
+    "240",
+    "241",
+    "242",
+    "243",
+    "244",
+    "245",
+    "246",
+    "247",
+    "248",
+    "249",
+    "250",
+    "251",
+    "252",
+    "253",
+    "254",
+    "255",
+    "256",
+    "257",
+    "258",
+    "259",
+    "260",
+    "261",
+    "262",
+    "263",
+    "264",
+    "265",
+    "266",
+    "268",
+    "269",
+    "270",
+    "271",
+    "272",
+    "273",
+    "274",
+    "275",
+    "276",
+    "277",
+    "279",
+    "280",
+    "281",
+    "282",
+    "283",
+    "284",
+    "285",
+    "286",
+    "287",
+    "288",
+    "289",
+    "290",
+    "291",
+    "292",
+    "293",
+    "294",
+    "295",
+    "296",
+    "297"
+  ],
+  "changes": [
+    {
+      "id": "153",
+      "fields": [
+        "reserve"
+      ],
+      "reason": "Duplikat av 1479, som har en mer direkte kilde."
+    },
+    {
+      "id": "183",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "184",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "185",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "186",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "187",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "188",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "189",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "190",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "191",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "192",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "193",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "194",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "195",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "196",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "197",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "198",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "199",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "200",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "201",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "202",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "203",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "204",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "205",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "206",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "207",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "208",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "209",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "210",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "211",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "212",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "213",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "214",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "215",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "216",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "217",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "218",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "219",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "220",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "221",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "222",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "223",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "224",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "225",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "226",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "227",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "228",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "229",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "230",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "231",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "232",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "233",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "234",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "235",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "236",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "237",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "238",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "239",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "240",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "241",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "242",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "243",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "244",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "245",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "246",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "247",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "248",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "249",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "250",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "251",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "252",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "253",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "254",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "255",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "256",
+      "fields": [
+        "question",
+        "options",
+        "source",
+        "locator",
+        "reviewed"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "257",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "258",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "259",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "260",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "261",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "262",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "263",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "264",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "265",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "266",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "267",
+      "fields": [
+        "reserve"
+      ],
+      "reason": "Hele fasiten inngår i landsnavnet i spørsmålet."
+    },
+    {
+      "id": "268",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "269",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "270",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "271",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "272",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "273",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "274",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "275",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "276",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "277",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "278",
+      "fields": [
+        "reserve"
+      ],
+      "reason": "Hele fasiten inngår i landsnavnet i spørsmålet."
+    },
+    {
+      "id": "279",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "280",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "281",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "282",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "283",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "284",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "285",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "286",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "287",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "288",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "289",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "290",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "291",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "292",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "293",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "294",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "295",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "296",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "297",
+      "fields": [
+        "options"
+      ],
+      "reason": "Relevante geografiske svaralternativer."
+    },
+    {
+      "id": "548",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "549",
+      "fields": [
+        "question",
+        "answer",
+        "options",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "550",
+      "fields": [
+        "question",
+        "answer",
+        "options",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "552",
+      "fields": [
+        "question",
+        "answer",
+        "options",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "853",
+      "fields": [
+        "reserve"
+      ],
+      "reason": "Duplikat av 2222, som har en tydeligere formulering."
+    },
+    {
+      "id": "920",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1098",
+      "fields": [
+        "reserve"
+      ],
+      "reason": "Svært kildespesifikt surveyresultat, ikke egnet som selvstendig muntlig familiequiz."
+    },
+    {
+      "id": "1117",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1133",
+      "fields": [
+        "reserve"
+      ],
+      "reason": "Påstanden om størst reservoar er kilde- og måleavhengig; avventer uavhengig avklaring."
+    },
+    {
+      "id": "1240",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1312",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1330",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1485",
+      "fields": [
+        "question",
+        "answer",
+        "options",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1502",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1559",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1577",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1580",
+      "fields": [
+        "question",
+        "source",
+        "locator",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1763",
+      "fields": [
+        "reserve"
+      ],
+      "reason": "Duplikat av 687, som presiserer smultstekt julekake."
+    },
+    {
+      "id": "1794",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1817",
+      "fields": [
+        "question",
+        "reviewed"
+      ],
+      "reason": "Selvstendig og presis spørsmålsform, med kildekontroll."
+    },
+    {
+      "id": "1900",
+      "fields": [
+        "reserve"
+      ],
+      "reason": "Duplikat av 2056: Montgomery i Alabama."
+    },
+    {
+      "id": "1902",
+      "fields": [
+        "reserve"
+      ],
+      "reason": "Duplikat av 2058, som avgrenser ansettelsesperioden."
+    }
+  ]
+}

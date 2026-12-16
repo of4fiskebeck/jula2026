@@ -157,7 +157,8 @@ export const verifiedQuestions = [
   ],
   "source": "tree",
   "locator": "Å ta ned juletreet",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-15",
+  "reserve": true
  },
  {
   "id": "154",
@@ -645,9 +646,9 @@ export const verifiedQuestions = [
   "answer": "Stockholm",
   "options": [
    "Stockholm",
-   "Paris",
-   "Berlin",
-   "Roma"
+   "København",
+   "Helsingfors",
+   "Reykjavík"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Sverige",
@@ -661,9 +662,9 @@ export const verifiedQuestions = [
   "answer": "København",
   "options": [
    "København",
-   "Madrid",
-   "London",
-   "Athen"
+   "Helsingfors",
+   "Reykjavík",
+   "Oslo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Danmark",
@@ -677,9 +678,9 @@ export const verifiedQuestions = [
   "answer": "Helsingfors",
   "options": [
    "Helsingfors",
-   "Reykjavík",
-   "Tokyo",
-   "Canberra"
+   "Stockholm",
+   "København",
+   "Oslo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Finland",
@@ -693,9 +694,9 @@ export const verifiedQuestions = [
   "answer": "Paris",
   "options": [
    "Paris",
-   "Ottawa",
-   "Washington, D.C.",
-   "Lisboa"
+   "Lyon",
+   "Marseille",
+   "Bordeaux"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Frankrike",
@@ -709,9 +710,9 @@ export const verifiedQuestions = [
   "answer": "Berlin",
   "options": [
    "Berlin",
-   "Dublin",
-   "Brussel",
-   "Wien"
+   "Hamburg",
+   "München",
+   "Frankfurt"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tyskland",
@@ -725,9 +726,9 @@ export const verifiedQuestions = [
   "answer": "Roma",
   "options": [
    "Roma",
-   "Warszawa",
-   "Praha",
-   "Budapest"
+   "Milano",
+   "Napoli",
+   "Firenze"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Italia",
@@ -741,9 +742,9 @@ export const verifiedQuestions = [
   "answer": "Madrid",
   "options": [
    "Madrid",
-   "București",
-   "Kyiv",
-   "Amsterdam"
+   "Barcelona",
+   "Sevilla",
+   "Valencia"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Spania",
@@ -757,9 +758,9 @@ export const verifiedQuestions = [
   "answer": "London",
   "options": [
    "London",
-   "Tallinn",
-   "Riga",
-   "Sofia"
+   "Manchester",
+   "Birmingham",
+   "Liverpool"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Storbritannia",
@@ -773,9 +774,9 @@ export const verifiedQuestions = [
   "answer": "Athen",
   "options": [
    "Athen",
-   "Zagreb",
-   "Beograd",
-   "Bangkok"
+   "Warszawa",
+   "Praha",
+   "Budapest"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Hellas",
@@ -789,9 +790,9 @@ export const verifiedQuestions = [
   "answer": "Reykjavík",
   "options": [
    "Reykjavík",
-   "Seoul",
-   "Hanoi",
-   "Brasília"
+   "Oslo",
+   "Stockholm",
+   "København"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Island",
@@ -805,9 +806,9 @@ export const verifiedQuestions = [
   "answer": "Tokyo",
   "options": [
    "Tokyo",
-   "Havanna",
-   "Santiago",
-   "Bogotá"
+   "Kyoto",
+   "Osaka",
+   "Yokohama"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Japan",
@@ -821,9 +822,9 @@ export const verifiedQuestions = [
   "answer": "Canberra",
   "options": [
    "Canberra",
-   "Kairo",
-   "Nairobi",
-   "Rabat"
+   "Sydney",
+   "Melbourne",
+   "Perth"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Australia",
@@ -837,9 +838,9 @@ export const verifiedQuestions = [
   "answer": "Ottawa",
   "options": [
    "Ottawa",
-   "Bratislava",
-   "Ljubljana",
-   "Tirana"
+   "Toronto",
+   "Vancouver",
+   "Montréal"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Canada",
@@ -853,9 +854,9 @@ export const verifiedQuestions = [
   "answer": "Washington, D.C.",
   "options": [
    "Washington, D.C.",
-   "Podgorica",
-   "Skopje",
-   "Chișinău"
+   "New York",
+   "Boston",
+   "Philadelphia"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – USA",
@@ -869,9 +870,9 @@ export const verifiedQuestions = [
   "answer": "Lisboa",
   "options": [
    "Lisboa",
-   "Sarajevo",
-   "Jerevan",
-   "Baku"
+   "Dublin",
+   "Brussel",
+   "Wien"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Portugal",
@@ -885,9 +886,9 @@ export const verifiedQuestions = [
   "answer": "Dublin",
   "options": [
    "Dublin",
-   "Astana",
-   "Tasjkent",
-   "Dhaka"
+   "Cork",
+   "Galway",
+   "Limerick"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Irland",
@@ -901,9 +902,9 @@ export const verifiedQuestions = [
   "answer": "Brussel",
   "options": [
    "Brussel",
-   "Amman",
-   "Beirut",
-   "Quito"
+   "Antwerpen",
+   "Gent",
+   "Brugge"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Belgia",
@@ -917,9 +918,9 @@ export const verifiedQuestions = [
   "answer": "Wien",
   "options": [
    "Wien",
-   "Montevideo",
-   "Caracas",
-   "San José"
+   "Amsterdam",
+   "Paris",
+   "Berlin"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Østerrike",
@@ -933,9 +934,9 @@ export const verifiedQuestions = [
   "answer": "Warszawa",
   "options": [
    "Warszawa",
-   "Addis Abeba",
-   "Abuja",
-   "Accra"
+   "Kraków",
+   "Gdańsk",
+   "Wrocław"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Polen",
@@ -949,9 +950,9 @@ export const verifiedQuestions = [
   "answer": "Praha",
   "options": [
    "Praha",
-   "Dakar",
-   "Dodoma",
-   "Kampala"
+   "Budapest",
+   "București",
+   "Kyiv"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tsjekkia",
@@ -965,9 +966,9 @@ export const verifiedQuestions = [
   "answer": "Budapest",
   "options": [
    "Budapest",
-   "Lusaka",
-   "Harare",
-   "Thimphu"
+   "București",
+   "Kyiv",
+   "Tallinn"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Ungarn",
@@ -982,9 +983,9 @@ export const verifiedQuestions = [
   "answer": "București",
   "options": [
    "București",
-   "Bandar Seri Begawan",
-   "Bisjkek",
-   "Dusjanbe"
+   "Kyiv",
+   "Tallinn",
+   "Riga"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Romania",
@@ -999,9 +1000,9 @@ export const verifiedQuestions = [
   "answer": "Kyiv",
   "options": [
    "Kyiv",
-   "Asjkhabad",
-   "Vientiane",
-   "Malé"
+   "Lviv",
+   "Odesa",
+   "Kharkiv"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Ukraina",
@@ -1015,9 +1016,9 @@ export const verifiedQuestions = [
   "answer": "Amsterdam",
   "options": [
    "Amsterdam",
-   "Manama",
-   "Porto-Novo",
-   "Ouagadougou"
+   "Rotterdam",
+   "Haag",
+   "Utrecht"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Nederland",
@@ -1031,9 +1032,9 @@ export const verifiedQuestions = [
   "answer": "Tallinn",
   "options": [
    "Tallinn",
-   "Gitega",
-   "Yaoundé",
-   "Praia"
+   "Riga",
+   "Sofia",
+   "Zagreb"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Estland",
@@ -1048,9 +1049,9 @@ export const verifiedQuestions = [
   "answer": "Riga",
   "options": [
    "Riga",
-   "N'Djamena",
-   "Moroni",
-   "Asmara"
+   "Sofia",
+   "Zagreb",
+   "Beograd"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Latvia",
@@ -1065,9 +1066,9 @@ export const verifiedQuestions = [
   "answer": "Sofia",
   "options": [
    "Sofia",
-   "Libreville",
-   "Banjul",
-   "Conakry"
+   "Zagreb",
+   "Beograd",
+   "Bratislava"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Bulgaria",
@@ -1082,9 +1083,9 @@ export const verifiedQuestions = [
   "answer": "Zagreb",
   "options": [
    "Zagreb",
-   "Bissau",
-   "Maseru",
-   "Monrovia"
+   "Beograd",
+   "Bratislava",
+   "Ljubljana"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kroatia",
@@ -1099,9 +1100,9 @@ export const verifiedQuestions = [
   "answer": "Beograd",
   "options": [
    "Beograd",
-   "Antananarivo",
-   "Lilongwe",
-   "Nouakchott"
+   "Bratislava",
+   "Ljubljana",
+   "Tirana"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Serbia",
@@ -1116,9 +1117,9 @@ export const verifiedQuestions = [
   "answer": "Bangkok",
   "options": [
    "Bangkok",
-   "Port Louis",
-   "Maputo",
-   "Windhoek"
+   "Chiang Mai",
+   "Phuket",
+   "Pattaya"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Thailand",
@@ -1132,9 +1133,9 @@ export const verifiedQuestions = [
   "answer": "Seoul",
   "options": [
    "Seoul",
-   "Niamey",
-   "Kigali",
-   "São Tomé"
+   "Busan",
+   "Incheon",
+   "Daegu"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Sør-Korea",
@@ -1148,9 +1149,9 @@ export const verifiedQuestions = [
   "answer": "Hanoi",
   "options": [
    "Hanoi",
-   "Victoria",
-   "Freetown",
-   "Mogadishu"
+   "Ho Chi Minh-byen",
+   "Da Nang",
+   "Huế"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Vietnam",
@@ -1164,9 +1165,9 @@ export const verifiedQuestions = [
   "answer": "Brasília",
   "options": [
    "Brasília",
-   "Juba",
-   "Lomé",
-   "Paramaribo"
+   "Rio de Janeiro",
+   "São Paulo",
+   "Salvador"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Brasil",
@@ -1180,9 +1181,9 @@ export const verifiedQuestions = [
   "answer": "Havanna",
   "options": [
    "Havanna",
-   "Georgetown",
-   "Roseau",
-   "Basseterre"
+   "Santiago de Cuba",
+   "Camagüey",
+   "Santa Clara"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Cuba",
@@ -1197,9 +1198,9 @@ export const verifiedQuestions = [
   "answer": "Santiago",
   "options": [
    "Santiago",
-   "Castries",
-   "Kingstown",
-   "Port of Spain"
+   "Bogotá",
+   "Quito",
+   "Montevideo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Chile",
@@ -1213,9 +1214,9 @@ export const verifiedQuestions = [
   "answer": "Bogotá",
   "options": [
    "Bogotá",
-   "Majuro",
-   "Port Moresby",
-   "Apia"
+   "Quito",
+   "Montevideo",
+   "Caracas"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Colombia",
@@ -1230,9 +1231,9 @@ export const verifiedQuestions = [
   "answer": "Kairo",
   "options": [
    "Kairo",
-   "Honiara",
-   "Nukuʻalofa",
-   "Funafuti"
+   "Alexandria",
+   "Luxor",
+   "Giza"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Egypt",
@@ -1246,9 +1247,9 @@ export const verifiedQuestions = [
   "answer": "Nairobi",
   "options": [
    "Nairobi",
-   "Warszawa",
-   "Praha",
-   "Budapest"
+   "Addis Abeba",
+   "Kampala",
+   "Asmara"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kenya",
@@ -1262,9 +1263,9 @@ export const verifiedQuestions = [
   "answer": "Rabat",
   "options": [
    "Rabat",
-   "București",
-   "Kyiv",
-   "Amsterdam"
+   "Abuja",
+   "Accra",
+   "Dakar"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Marokko",
@@ -1279,9 +1280,9 @@ export const verifiedQuestions = [
   "answer": "Bratislava",
   "options": [
    "Bratislava",
-   "Baku",
-   "Astana",
-   "Tasjkent"
+   "Ljubljana",
+   "Tirana",
+   "Podgorica"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Slovakia",
@@ -1296,9 +1297,9 @@ export const verifiedQuestions = [
   "answer": "Ljubljana",
   "options": [
    "Ljubljana",
-   "Dhaka",
-   "Amman",
-   "Beirut"
+   "Tirana",
+   "Podgorica",
+   "Skopje"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Slovenia",
@@ -1313,9 +1314,9 @@ export const verifiedQuestions = [
   "answer": "Tirana",
   "options": [
    "Tirana",
-   "Quito",
-   "Montevideo",
-   "Caracas"
+   "Podgorica",
+   "Skopje",
+   "Chișinău"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Albania",
@@ -1330,9 +1331,9 @@ export const verifiedQuestions = [
   "answer": "Podgorica",
   "options": [
    "Podgorica",
-   "San José",
-   "Addis Abeba",
-   "Abuja"
+   "Skopje",
+   "Chișinău",
+   "Sarajevo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Montenegro",
@@ -1347,9 +1348,9 @@ export const verifiedQuestions = [
   "answer": "Skopje",
   "options": [
    "Skopje",
-   "Accra",
-   "Dakar",
-   "Dodoma"
+   "Chișinău",
+   "Sarajevo",
+   "Athen"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Nord-Makedonia",
@@ -1364,9 +1365,9 @@ export const verifiedQuestions = [
   "answer": "Chișinău",
   "options": [
    "Chișinău",
-   "Kampala",
-   "Lusaka",
-   "Harare"
+   "Sarajevo",
+   "Athen",
+   "Warszawa"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Moldova",
@@ -1381,7 +1382,7 @@ export const verifiedQuestions = [
   "answer": "Sarajevo",
   "options": [
    "Sarajevo",
-   "Wien",
+   "Athen",
    "Warszawa",
    "Praha"
   ],
@@ -1398,9 +1399,9 @@ export const verifiedQuestions = [
   "answer": "Jerevan",
   "options": [
    "Jerevan",
-   "Budapest",
-   "București",
-   "Kyiv"
+   "Baku",
+   "Astana",
+   "Tasjkent"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Armenia",
@@ -1415,9 +1416,9 @@ export const verifiedQuestions = [
   "answer": "Baku",
   "options": [
    "Baku",
-   "Amsterdam",
-   "Tallinn",
-   "Riga"
+   "Astana",
+   "Tasjkent",
+   "Bisjkek"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Aserbajdsjan",
@@ -1432,9 +1433,9 @@ export const verifiedQuestions = [
   "answer": "Astana",
   "options": [
    "Astana",
-   "Sofia",
-   "Zagreb",
-   "Beograd"
+   "Tasjkent",
+   "Bisjkek",
+   "Dusjanbe"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kasakhstan",
@@ -1449,9 +1450,9 @@ export const verifiedQuestions = [
   "answer": "Tasjkent",
   "options": [
    "Tasjkent",
-   "Bangkok",
-   "Seoul",
-   "Hanoi"
+   "Bisjkek",
+   "Dusjanbe",
+   "Asjkhabad"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Usbekistan",
@@ -1466,9 +1467,9 @@ export const verifiedQuestions = [
   "answer": "Dhaka",
   "options": [
    "Dhaka",
-   "Brasília",
-   "Havanna",
-   "Santiago"
+   "Thimphu",
+   "Malé",
+   "Bangkok"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Bangladesh",
@@ -1483,9 +1484,9 @@ export const verifiedQuestions = [
   "answer": "Amman",
   "options": [
    "Amman",
-   "Bogotá",
-   "Kairo",
-   "Nairobi"
+   "Beirut",
+   "Manama",
+   "Kairo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Jordan",
@@ -1500,9 +1501,9 @@ export const verifiedQuestions = [
   "answer": "Beirut",
   "options": [
    "Beirut",
-   "Rabat",
-   "Thimphu",
-   "Bandar Seri Begawan"
+   "Manama",
+   "Kairo",
+   "Amman"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Libanon",
@@ -1517,9 +1518,9 @@ export const verifiedQuestions = [
   "answer": "Quito",
   "options": [
    "Quito",
-   "Bisjkek",
-   "Dusjanbe",
-   "Asjkhabad"
+   "Montevideo",
+   "Caracas",
+   "Paramaribo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Ecuador",
@@ -1534,9 +1535,9 @@ export const verifiedQuestions = [
   "answer": "Montevideo",
   "options": [
    "Montevideo",
-   "Vientiane",
-   "Malé",
-   "Manama"
+   "Caracas",
+   "Paramaribo",
+   "Georgetown"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Uruguay",
@@ -1551,9 +1552,9 @@ export const verifiedQuestions = [
   "answer": "Caracas",
   "options": [
    "Caracas",
-   "Porto-Novo",
-   "Ouagadougou",
-   "Gitega"
+   "Paramaribo",
+   "Georgetown",
+   "Brasília"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Venezuela",
@@ -1568,9 +1569,9 @@ export const verifiedQuestions = [
   "answer": "San José",
   "options": [
    "San José",
-   "Yaoundé",
-   "Praia",
-   "N'Djamena"
+   "Roseau",
+   "Basseterre",
+   "Castries"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Costa Rica",
@@ -1585,9 +1586,9 @@ export const verifiedQuestions = [
   "answer": "Addis Abeba",
   "options": [
    "Addis Abeba",
-   "Moroni",
+   "Kampala",
    "Asmara",
-   "Libreville"
+   "Mogadishu"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Etiopia",
@@ -1602,9 +1603,9 @@ export const verifiedQuestions = [
   "answer": "Abuja",
   "options": [
    "Abuja",
-   "Banjul",
-   "Conakry",
-   "Bissau"
+   "Accra",
+   "Dakar",
+   "Porto-Novo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Nigeria",
@@ -1619,9 +1620,9 @@ export const verifiedQuestions = [
   "answer": "Accra",
   "options": [
    "Accra",
-   "Maseru",
-   "Monrovia",
-   "Antananarivo"
+   "Dakar",
+   "Porto-Novo",
+   "Ouagadougou"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Ghana",
@@ -1636,9 +1637,9 @@ export const verifiedQuestions = [
   "answer": "Dakar",
   "options": [
    "Dakar",
-   "Lilongwe",
-   "Nouakchott",
-   "Port Louis"
+   "Porto-Novo",
+   "Ouagadougou",
+   "Yaoundé"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Senegal",
@@ -1653,9 +1654,9 @@ export const verifiedQuestions = [
   "answer": "Dodoma",
   "options": [
    "Dodoma",
-   "Maputo",
-   "Windhoek",
-   "Niamey"
+   "Lusaka",
+   "Harare",
+   "Gitega"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tanzania",
@@ -1670,9 +1671,9 @@ export const verifiedQuestions = [
   "answer": "Kampala",
   "options": [
    "Kampala",
-   "Kigali",
-   "São Tomé",
-   "Victoria"
+   "Asmara",
+   "Mogadishu",
+   "Juba"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Uganda",
@@ -1687,9 +1688,9 @@ export const verifiedQuestions = [
   "answer": "Lusaka",
   "options": [
    "Lusaka",
-   "Freetown",
-   "Mogadishu",
-   "Juba"
+   "Harare",
+   "Gitega",
+   "Maseru"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Zambia",
@@ -1704,9 +1705,9 @@ export const verifiedQuestions = [
   "answer": "Harare",
   "options": [
    "Harare",
-   "Lomé",
-   "Paramaribo",
-   "Georgetown"
+   "Gitega",
+   "Maseru",
+   "Antananarivo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Zimbabwe",
@@ -1721,9 +1722,9 @@ export const verifiedQuestions = [
   "answer": "Thimphu",
   "options": [
    "Thimphu",
-   "Zagreb",
-   "Beograd",
-   "Bangkok"
+   "Malé",
+   "Bangkok",
+   "Hanoi"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Bhutan",
@@ -1738,9 +1739,9 @@ export const verifiedQuestions = [
   "answer": "Bandar Seri Begawan",
   "options": [
    "Bandar Seri Begawan",
-   "Seoul",
-   "Hanoi",
-   "Brasília"
+   "Vientiane",
+   "Tokyo",
+   "Bangkok"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Brunei",
@@ -1755,9 +1756,9 @@ export const verifiedQuestions = [
   "answer": "Bisjkek",
   "options": [
    "Bisjkek",
-   "Havanna",
-   "Santiago",
-   "Bogotá"
+   "Dusjanbe",
+   "Asjkhabad",
+   "Jerevan"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kirgisistan",
@@ -1772,9 +1773,9 @@ export const verifiedQuestions = [
   "answer": "Dusjanbe",
   "options": [
    "Dusjanbe",
-   "Kairo",
-   "Nairobi",
-   "Rabat"
+   "Asjkhabad",
+   "Jerevan",
+   "Baku"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tadsjikistan",
@@ -1789,9 +1790,9 @@ export const verifiedQuestions = [
   "answer": "Asjkhabad",
   "options": [
    "Asjkhabad",
-   "Oslo",
-   "Stockholm",
-   "København"
+   "Jerevan",
+   "Baku",
+   "Astana"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Turkmenistan",
@@ -1806,9 +1807,9 @@ export const verifiedQuestions = [
   "answer": "Vientiane",
   "options": [
    "Vientiane",
-   "Helsingfors",
-   "Paris",
-   "Berlin"
+   "Tokyo",
+   "Bangkok",
+   "Seoul"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Laos",
@@ -1823,9 +1824,9 @@ export const verifiedQuestions = [
   "answer": "Malé",
   "options": [
    "Malé",
-   "Roma",
-   "Madrid",
-   "London"
+   "Bangkok",
+   "Hanoi",
+   "Dhaka"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Maldivene",
@@ -1840,9 +1841,9 @@ export const verifiedQuestions = [
   "answer": "Manama",
   "options": [
    "Manama",
-   "Athen",
-   "Reykjavík",
-   "Tokyo"
+   "Kairo",
+   "Amman",
+   "Beirut"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Bahrain",
@@ -1853,17 +1854,17 @@ export const verifiedQuestions = [
   "id": "256",
   "category": 1,
   "difficulty": 3,
-  "question": "Hva er hovedstaden i Benin?",
+  "question": "Hva er Benins formelle hovedstad?",
   "answer": "Porto-Novo",
   "options": [
    "Porto-Novo",
-   "Canberra",
-   "Ottawa",
-   "Washington, D.C."
+   "Lomé",
+   "Accra",
+   "Ouagadougou"
   ],
-  "source": "capital",
-  "locator": "Tabell over hovedsteder – Benin",
-  "reviewed": "2026-12-15",
+  "source": "beninFinal",
+  "locator": "Faktaboks – Hovedstad",
+  "reviewed": "2026-12-16",
   "specialist": true
  },
  {
@@ -1874,9 +1875,9 @@ export const verifiedQuestions = [
   "answer": "Ouagadougou",
   "options": [
    "Ouagadougou",
-   "Lisboa",
-   "Dublin",
-   "Brussel"
+   "Yaoundé",
+   "Praia",
+   "N'Djamena"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Burkina Faso",
@@ -1891,9 +1892,9 @@ export const verifiedQuestions = [
   "answer": "Gitega",
   "options": [
    "Gitega",
-   "Bisjkek",
-   "Dusjanbe",
-   "Asjkhabad"
+   "Maseru",
+   "Antananarivo",
+   "Lilongwe"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Burundi",
@@ -1908,9 +1909,9 @@ export const verifiedQuestions = [
   "answer": "Yaoundé",
   "options": [
    "Yaoundé",
-   "Vientiane",
-   "Malé",
-   "Manama"
+   "Praia",
+   "N'Djamena",
+   "Libreville"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kamerun",
@@ -1925,9 +1926,9 @@ export const verifiedQuestions = [
   "answer": "Praia",
   "options": [
    "Praia",
-   "Porto-Novo",
-   "Ouagadougou",
-   "Gitega"
+   "N'Djamena",
+   "Libreville",
+   "Banjul"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Kapp Verde",
@@ -1942,9 +1943,9 @@ export const verifiedQuestions = [
   "answer": "N'Djamena",
   "options": [
    "N'Djamena",
-   "Yaoundé",
-   "Praia",
-   "Moroni"
+   "Libreville",
+   "Banjul",
+   "Conakry"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tsjad",
@@ -1959,9 +1960,9 @@ export const verifiedQuestions = [
   "answer": "Moroni",
   "options": [
    "Moroni",
-   "Asmara",
-   "Libreville",
-   "Banjul"
+   "Dodoma",
+   "Lusaka",
+   "Harare"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Komorene",
@@ -1976,9 +1977,9 @@ export const verifiedQuestions = [
   "answer": "Asmara",
   "options": [
    "Asmara",
-   "Conakry",
-   "Bissau",
-   "Maseru"
+   "Mogadishu",
+   "Juba",
+   "Kairo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Eritrea",
@@ -1993,9 +1994,9 @@ export const verifiedQuestions = [
   "answer": "Libreville",
   "options": [
    "Libreville",
-   "Monrovia",
-   "Antananarivo",
-   "Lilongwe"
+   "Banjul",
+   "Conakry",
+   "Monrovia"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Gabon",
@@ -2010,9 +2011,9 @@ export const verifiedQuestions = [
   "answer": "Banjul",
   "options": [
    "Banjul",
-   "Nouakchott",
-   "Port Louis",
-   "Maputo"
+   "Conakry",
+   "Monrovia",
+   "Nouakchott"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Gambia",
@@ -2027,9 +2028,9 @@ export const verifiedQuestions = [
   "answer": "Conakry",
   "options": [
    "Conakry",
-   "Windhoek",
-   "Niamey",
-   "Kigali"
+   "Monrovia",
+   "Nouakchott",
+   "Niamey"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Guinea",
@@ -2051,7 +2052,8 @@ export const verifiedQuestions = [
   "source": "capital",
   "locator": "Tabell over hovedsteder – Guinea-Bissau",
   "reviewed": "2026-12-15",
-  "specialist": true
+  "specialist": true,
+  "reserve": true
  },
  {
   "id": "268",
@@ -2061,9 +2063,9 @@ export const verifiedQuestions = [
   "answer": "Maseru",
   "options": [
    "Maseru",
-   "Mogadishu",
-   "Juba",
-   "Lomé"
+   "Antananarivo",
+   "Lilongwe",
+   "Port Louis"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Lesotho",
@@ -2078,9 +2080,9 @@ export const verifiedQuestions = [
   "answer": "Monrovia",
   "options": [
    "Monrovia",
-   "Paramaribo",
-   "Georgetown",
-   "Roseau"
+   "Nouakchott",
+   "Niamey",
+   "Freetown"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Liberia",
@@ -2095,9 +2097,9 @@ export const verifiedQuestions = [
   "answer": "Antananarivo",
   "options": [
    "Antananarivo",
-   "Basseterre",
-   "Castries",
-   "Kingstown"
+   "Lilongwe",
+   "Port Louis",
+   "Maputo"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Madagaskar",
@@ -2112,9 +2114,9 @@ export const verifiedQuestions = [
   "answer": "Lilongwe",
   "options": [
    "Lilongwe",
-   "Port of Spain",
-   "Majuro",
-   "Port Moresby"
+   "Port Louis",
+   "Maputo",
+   "Windhoek"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Malawi",
@@ -2129,9 +2131,9 @@ export const verifiedQuestions = [
   "answer": "Nouakchott",
   "options": [
    "Nouakchott",
-   "Apia",
-   "Honiara",
-   "Nukuʻalofa"
+   "Niamey",
+   "Freetown",
+   "Lomé"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Mauritania",
@@ -2146,9 +2148,9 @@ export const verifiedQuestions = [
   "answer": "Port Louis",
   "options": [
    "Port Louis",
-   "Funafuti",
-   "Port Vila",
-   "Bratislava"
+   "Maputo",
+   "Windhoek",
+   "Kigali"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Mauritius",
@@ -2163,9 +2165,9 @@ export const verifiedQuestions = [
   "answer": "Maputo",
   "options": [
    "Maputo",
-   "Ljubljana",
-   "Tirana",
-   "Podgorica"
+   "Windhoek",
+   "Kigali",
+   "Victoria"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Mosambik",
@@ -2180,9 +2182,9 @@ export const verifiedQuestions = [
   "answer": "Windhoek",
   "options": [
    "Windhoek",
-   "Skopje",
-   "Chișinău",
-   "Sarajevo"
+   "Kigali",
+   "Victoria",
+   "Moroni"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Namibia",
@@ -2197,9 +2199,9 @@ export const verifiedQuestions = [
   "answer": "Niamey",
   "options": [
    "Niamey",
-   "Jerevan",
-   "Baku",
-   "Astana"
+   "Freetown",
+   "Lomé",
+   "Rabat"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Niger",
@@ -2214,9 +2216,9 @@ export const verifiedQuestions = [
   "answer": "Kigali",
   "options": [
    "Kigali",
-   "Tasjkent",
-   "Dhaka",
-   "Amman"
+   "Victoria",
+   "Moroni",
+   "Dodoma"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Rwanda",
@@ -2238,7 +2240,8 @@ export const verifiedQuestions = [
   "source": "capital",
   "locator": "Tabell over hovedsteder – São Tomé og Príncipe",
   "reviewed": "2026-12-15",
-  "specialist": true
+  "specialist": true,
+  "reserve": true
  },
  {
   "id": "279",
@@ -2248,9 +2251,9 @@ export const verifiedQuestions = [
   "answer": "Victoria",
   "options": [
    "Victoria",
-   "Caracas",
-   "San José",
-   "Addis Abeba"
+   "Moroni",
+   "Dodoma",
+   "Lusaka"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Seychellene",
@@ -2265,9 +2268,9 @@ export const verifiedQuestions = [
   "answer": "Freetown",
   "options": [
    "Freetown",
-   "Abuja",
-   "Accra",
-   "Dakar"
+   "Lomé",
+   "Rabat",
+   "Abuja"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Sierra Leone",
@@ -2282,9 +2285,9 @@ export const verifiedQuestions = [
   "answer": "Mogadishu",
   "options": [
    "Mogadishu",
-   "Dodoma",
-   "Kampala",
-   "Lusaka"
+   "Juba",
+   "Kairo",
+   "Nairobi"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Somalia",
@@ -2299,9 +2302,9 @@ export const verifiedQuestions = [
   "answer": "Juba",
   "options": [
    "Juba",
-   "Harare",
-   "Wien",
-   "Warszawa"
+   "Kairo",
+   "Nairobi",
+   "Addis Abeba"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Sør-Sudan",
@@ -2316,9 +2319,9 @@ export const verifiedQuestions = [
   "answer": "Lomé",
   "options": [
    "Lomé",
-   "Praha",
-   "Budapest",
-   "București"
+   "Rabat",
+   "Abuja",
+   "Accra"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Togo",
@@ -2333,9 +2336,9 @@ export const verifiedQuestions = [
   "answer": "Paramaribo",
   "options": [
    "Paramaribo",
-   "Kyiv",
-   "Amsterdam",
-   "Tallinn"
+   "Georgetown",
+   "Brasília",
+   "Santiago"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Surinam",
@@ -2350,9 +2353,9 @@ export const verifiedQuestions = [
   "answer": "Georgetown",
   "options": [
    "Georgetown",
-   "Riga",
-   "Sofia",
-   "Zagreb"
+   "Brasília",
+   "Santiago",
+   "Bogotá"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Guyana",
@@ -2367,9 +2370,9 @@ export const verifiedQuestions = [
   "answer": "Roseau",
   "options": [
    "Roseau",
-   "Beograd",
-   "Bangkok",
-   "Seoul"
+   "Basseterre",
+   "Castries",
+   "Kingstown"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Dominica",
@@ -2384,9 +2387,9 @@ export const verifiedQuestions = [
   "answer": "Basseterre",
   "options": [
    "Basseterre",
-   "Hanoi",
-   "Brasília",
-   "Havanna"
+   "Castries",
+   "Kingstown",
+   "Port of Spain"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Saint Kitts og Nevis",
@@ -2401,9 +2404,9 @@ export const verifiedQuestions = [
   "answer": "Castries",
   "options": [
    "Castries",
-   "Santiago",
-   "Bogotá",
-   "Kairo"
+   "Kingstown",
+   "Port of Spain",
+   "Havanna"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Saint Lucia",
@@ -2418,9 +2421,9 @@ export const verifiedQuestions = [
   "answer": "Kingstown",
   "options": [
    "Kingstown",
-   "Nairobi",
-   "Rabat",
-   "Oslo"
+   "Port of Spain",
+   "Havanna",
+   "San José"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Saint Vincent og Grenadinene",
@@ -2435,9 +2438,9 @@ export const verifiedQuestions = [
   "answer": "Port of Spain",
   "options": [
    "Port of Spain",
-   "Stockholm",
-   "København",
-   "Helsingfors"
+   "Havanna",
+   "San José",
+   "Roseau"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Trinidad og Tobago",
@@ -2452,9 +2455,9 @@ export const verifiedQuestions = [
   "answer": "Majuro",
   "options": [
    "Majuro",
-   "Paris",
-   "Berlin",
-   "Roma"
+   "Port Moresby",
+   "Apia",
+   "Honiara"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Marshalløyene",
@@ -2469,9 +2472,9 @@ export const verifiedQuestions = [
   "answer": "Port Moresby",
   "options": [
    "Port Moresby",
-   "Madrid",
-   "London",
-   "Athen"
+   "Apia",
+   "Honiara",
+   "Nukuʻalofa"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Papua Ny-Guinea",
@@ -2486,9 +2489,9 @@ export const verifiedQuestions = [
   "answer": "Apia",
   "options": [
    "Apia",
-   "Reykjavík",
-   "Tokyo",
-   "Canberra"
+   "Honiara",
+   "Nukuʻalofa",
+   "Funafuti"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Samoa",
@@ -2503,9 +2506,9 @@ export const verifiedQuestions = [
   "answer": "Honiara",
   "options": [
    "Honiara",
-   "Ottawa",
-   "Washington, D.C.",
-   "Lisboa"
+   "Nukuʻalofa",
+   "Funafuti",
+   "Port Vila"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Salomonøyene",
@@ -2520,9 +2523,9 @@ export const verifiedQuestions = [
   "answer": "Nukuʻalofa",
   "options": [
    "Nukuʻalofa",
-   "Thimphu",
-   "Bandar Seri Begawan",
-   "Bisjkek"
+   "Funafuti",
+   "Port Vila",
+   "Canberra"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tonga",
@@ -2537,9 +2540,9 @@ export const verifiedQuestions = [
   "answer": "Funafuti",
   "options": [
    "Funafuti",
-   "Dusjanbe",
-   "Asjkhabad",
-   "Vientiane"
+   "Port Vila",
+   "Canberra",
+   "Majuro"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Tuvalu",
@@ -2554,9 +2557,9 @@ export const verifiedQuestions = [
   "answer": "Port Vila",
   "options": [
    "Port Vila",
-   "Malé",
-   "Manama",
-   "Porto-Novo"
+   "Canberra",
+   "Majuro",
+   "Port Moresby"
   ],
   "source": "capital",
   "locator": "Tabell over hovedsteder – Vanuatu",
@@ -6754,7 +6757,7 @@ export const verifiedQuestions = [
   "id": "548",
   "category": 5,
   "difficulty": 1,
-  "question": "Hvilken dvergplanet har ifølge NASA størst diameter?",
+  "question": "Hvilken dvergplanet i solsystemet har størst ekvatordiameter?",
   "answer": "Pluto",
   "options": [
    "Pluto",
@@ -6764,40 +6767,40 @@ export const verifiedQuestions = [
   ],
   "source": "planet",
   "locator": "Pluto",
-  "reviewed": "2026-12-15"
+  "reviewed": "2026-12-16"
  },
  {
   "id": "549",
   "category": 5,
   "difficulty": 3,
-  "question": "Omtrent hvor stor er diameteren til Mars ved ekvator?",
-  "answer": "6 792 km",
+  "question": "Omtrent hvor stor er Mars’ ekvatordiameter, avrundet til nærmeste hundre kilometer?",
+  "answer": "6 800 km",
   "options": [
-   "6 792 km",
-   "4 880 km",
-   "12 756 km",
-   "51 118 km"
+   "6 800 km",
+   "4 900 km",
+   "12 800 km",
+   "51 100 km"
   ],
   "source": "planet",
   "locator": "Mars",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "specialist": true
  },
  {
   "id": "550",
   "category": 5,
   "difficulty": 3,
-  "question": "Omtrent hvor stor er Jupiters diameter ved ekvator ifølge NASA?",
-  "answer": "142 984 km",
+  "question": "Hvor stor er Jupiters diameter ved ekvator, avrundet til nærmeste tusen kilometer?",
+  "answer": "143 000 km",
   "options": [
-   "142 984 km",
-   "120 536 km",
-   "49 528 km",
-   "51 118 km"
+   "143 000 km",
+   "121 000 km",
+   "50 000 km",
+   "51 000 km"
   ],
   "source": "planet",
   "locator": "Jupiter",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "specialist": true
  },
  {
@@ -6821,17 +6824,17 @@ export const verifiedQuestions = [
   "id": "552",
   "category": 5,
   "difficulty": 3,
-  "question": "Omtrent hvor stor er Eris' ekvatordiameter?",
-  "answer": "2 326 km",
+  "question": "Hvor stor er ekvatordiameteren til dvergplaneten Eris, avrundet til nærmeste hundre kilometer?",
+  "answer": "2 300 km",
   "options": [
-   "2 326 km",
-   "4 880 km",
-   "6 792 km",
-   "12 104 km"
+   "2 300 km",
+   "4 900 km",
+   "6 800 km",
+   "12 100 km"
   ],
   "source": "planet",
   "locator": "Eris",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "specialist": true
  },
  {
@@ -11953,7 +11956,8 @@ export const verifiedQuestions = [
   "source": "timeline",
   "locator": "1811",
   "reviewed": "2026-12-15",
-  "reviewBatch": 3
+  "reviewBatch": 3,
+  "reserve": true
  },
  {
   "id": "854",
@@ -13081,7 +13085,7 @@ export const verifiedQuestions = [
   "id": "920",
   "category": 0,
   "difficulty": 3,
-  "question": "Frem til hvilket år fortsatte England ifølge Store norske leksikon å regne nyttår fra mars?",
+  "question": "Hvilket år var det siste der England regnet starten på året fra mars i den gamle kalenderordningen?",
   "answer": "1751",
   "options": [
    "1751",
@@ -13091,7 +13095,7 @@ export const verifiedQuestions = [
   ],
   "source": "newyear",
   "locator": "Historie",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 4,
   "specialist": true
  },
@@ -16129,7 +16133,8 @@ export const verifiedQuestions = [
   "locator": "Julevask i dag",
   "reviewed": "2026-12-15",
   "reviewBatch": 6,
-  "specialist": true
+  "specialist": true,
+  "reserve": true
  },
  {
   "id": "1099",
@@ -16441,7 +16446,7 @@ export const verifiedQuestions = [
   "id": "1117",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvor høyt blir et kristtorntre vanligvis ifølge Store norske leksikon?",
+  "question": "Hva er det vanlige høydeintervallet for kristtorntre i Norge, angitt i meter?",
   "answer": "2–5 meter",
   "options": [
    "2–5 meter",
@@ -16451,7 +16456,7 @@ export const verifiedQuestions = [
   ],
   "source": "holly",
   "locator": "Beskriving, bilde av tre",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 7,
   "specialist": true
  },
@@ -16727,7 +16732,8 @@ export const verifiedQuestions = [
   "locator": "Geografi",
   "reviewed": "2026-12-15",
   "reviewBatch": 7,
-  "specialist": true
+  "specialist": true,
+  "reserve": true
  },
  {
   "id": "1134",
@@ -18538,7 +18544,7 @@ export const verifiedQuestions = [
   "id": "1240",
   "category": 0,
   "difficulty": 3,
-  "question": "Hva er det latinske navnet på første juledag ifølge Store norske leksikon?",
+  "question": "Hva heter den kristne høytiden første juledag på latin?",
   "answer": "Nativitas domini",
   "options": [
    "Nativitas domini",
@@ -18548,7 +18554,7 @@ export const verifiedQuestions = [
   ],
   "source": "christmasDay",
   "locator": "Faktaboks",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 8,
   "specialist": true
  },
@@ -19765,7 +19771,7 @@ export const verifiedQuestions = [
   "id": "1312",
   "category": 4,
   "difficulty": 3,
-  "question": "Hva er diameteren på huset i curling ifølge Store norske leksikon?",
+  "question": "Hva er diameteren til den ytterste ringen i curlingens målområde, kalt huset?",
   "answer": "3,66 meter",
   "options": [
    "3,66 meter",
@@ -19775,7 +19781,7 @@ export const verifiedQuestions = [
   ],
   "source": "curling",
   "locator": "Bane",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 8,
   "specialist": true
  },
@@ -20072,7 +20078,7 @@ export const verifiedQuestions = [
   "id": "1330",
   "category": 4,
   "difficulty": 3,
-  "question": "Hva er minstevekten på en singlesculler ifølge Store norske leksikon?",
+  "question": "Hva er minstevekten på en konkurransebåt av typen singlesculler i roing?",
   "answer": "14 kilo",
   "options": [
    "14 kilo",
@@ -20082,7 +20088,7 @@ export const verifiedQuestions = [
   ],
   "source": "rowing",
   "locator": "Båttyper, tabell",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 8,
   "specialist": true
  },
@@ -22723,17 +22729,17 @@ export const verifiedQuestions = [
   "id": "1485",
   "category": 0,
   "difficulty": 3,
-  "question": "Fra hvilket land kom de første kakejernene til Norge på 1600-tallet ifølge Store norske leksikon?",
-  "answer": "Nederland",
+  "question": "Fra hvilket land kom de første kakejernene til Norge på 1600-tallet?",
+  "answer": "Nederland (Holland)",
   "options": [
-   "Nederland",
+   "Nederland (Holland)",
    "Portugal",
    "Hellas",
    "Irland"
   ],
   "source": "krumkake",
   "locator": "Historikk",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 11,
   "specialist": true
  },
@@ -23013,7 +23019,7 @@ export const verifiedQuestions = [
   "id": "1502",
   "category": 1,
   "difficulty": 1,
-  "question": "Hvilket sund regnes som Middelhavets nordøstlige grense mot Marmarahavet ifølge IHO?",
+  "question": "Hva heter sundet mellom Egeerhavet og Marmarahavet?",
   "answer": "Dardanellene",
   "options": [
    "Dardanellene",
@@ -23023,7 +23029,7 @@ export const verifiedQuestions = [
   ],
   "source": "mediterranean",
   "locator": "Avgrensning og inndeling",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 11,
   "specialist": true
  },
@@ -23985,7 +23991,7 @@ export const verifiedQuestions = [
   "id": "1559",
   "category": 5,
   "difficulty": 0,
-  "question": "Hvilken verdensdel har ingen naturlig forekomst av maur ifølge Store norske leksikon?",
+  "question": "På hvilket kontinent finnes det ingen naturlige bestander av maur?",
   "answer": "Antarktis",
   "options": [
    "Antarktis",
@@ -23995,7 +24001,7 @@ export const verifiedQuestions = [
   ],
   "source": "ants",
   "locator": "Innledningen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 11
  },
  {
@@ -24291,7 +24297,7 @@ export const verifiedQuestions = [
   "id": "1577",
   "category": 0,
   "difficulty": 3,
-  "question": "Hvilken finsk by har ifølge ThisisFINLAND tradisjon for å sende et juletre til Brussel, med oppstart i 1954?",
+  "question": "Hvilken finsk by startet i 1954 tradisjonen med å gi et juletre til Brussel?",
   "answer": "Helsinki",
   "options": [
    "Helsinki",
@@ -24301,7 +24307,7 @@ export const verifiedQuestions = [
   ],
   "source": "finnTrad",
   "locator": "Don't forget the tree",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 12,
   "specialist": true
  },
@@ -24345,7 +24351,7 @@ export const verifiedQuestions = [
   "id": "1580",
   "category": 1,
   "difficulty": 3,
-  "question": "Hvilken fjelltopp i Peru oppgis til 6768 meter over havet i Store norske leksikons oversikt over Andesfjellene?",
+  "question": "Hva heter Perus høyeste fjell?",
   "answer": "Huascarán",
   "options": [
    "Huascarán",
@@ -24353,9 +24359,9 @@ export const verifiedQuestions = [
    "Cotopaxi",
    "Chimborazo"
   ],
-  "source": "andes",
-  "locator": "Et utvalg høye topper, Huascarán",
-  "reviewed": "2026-12-15",
+  "source": "huascaranFinal",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-16",
   "reviewBatch": 12,
   "specialist": true
  },
@@ -27481,7 +27487,8 @@ export const verifiedQuestions = [
   "source": "fattigmann16",
   "locator": "Innledningen",
   "reviewed": "2026-12-15",
-  "reviewBatch": 16
+  "reviewBatch": 16,
+  "reserve": true
  },
  {
   "id": "1764",
@@ -27999,7 +28006,7 @@ export const verifiedQuestions = [
   "id": "1794",
   "category": 0,
   "difficulty": 3,
-  "question": "I hvilket tiår kom smultringmaskinen for flytende røre på markedet ifølge Store norske leksikon?",
+  "question": "I hvilket tiår kom det håndholdte redskapet som lager smultringer av flytende røre, på markedet?",
   "answer": "1950-årene",
   "options": [
    "1950-årene",
@@ -28009,7 +28016,7 @@ export const verifiedQuestions = [
   ],
   "source": "smultring17",
   "locator": "Flytende røre",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 17,
   "specialist": true
  },
@@ -28391,7 +28398,7 @@ export const verifiedQuestions = [
   "id": "1817",
   "category": 3,
   "difficulty": 3,
-  "question": "Hvilken av Verdis operaer fra 1859 bygger på mordet på Gustav 3. av Sverige?",
+  "question": "Hva heter Verdis opera fra 1859 som bygger på mordet på den svenske kong Gustav III?",
   "answer": "Maskeradeballet",
   "options": [
    "Maskeradeballet",
@@ -28401,7 +28408,7 @@ export const verifiedQuestions = [
   ],
   "source": "verdi17",
   "locator": "Komponist, bonde og mesen",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "reviewBatch": 17
  },
  {
@@ -29816,7 +29823,8 @@ export const verifiedQuestions = [
   "source": "parks19",
   "locator": "Bussboikotten i Montgomery",
   "reviewed": "2026-12-15",
-  "reviewBatch": 19
+  "reviewBatch": 19,
+  "reserve": true
  },
  {
   "id": "1901",
@@ -29850,7 +29858,8 @@ export const verifiedQuestions = [
   "source": "parks19",
   "locator": "Politikk og aktivisme",
   "reviewed": "2026-12-15",
-  "reviewBatch": 19
+  "reviewBatch": 19,
+  "reserve": true
  },
  {
   "id": "1903",

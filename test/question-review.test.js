@@ -113,11 +113,13 @@ test('reference italics distinguish corporate author from encyclopedia title',as
 });
 
 import {readFileSync} from 'node:fs';
+const finalAudit=JSON.parse(readFileSync(new URL('../docs/question-final-changes-2026-12-16.json',import.meta.url),'utf8'));
+const newlyReserved=new Set(Object.keys(finalAudit.newlyReserved));
 test('difficulty audit covers every question with unique ID, correct level and clear evidence status',()=>{
  const rows=readFileSync(new URL('../docs/difficulty-audit-2026-12-16.csv',import.meta.url),'utf8').trim().split('\n').slice(1).map(l=>l.split(','));
  assert.equal(rows.length,verifiedQuestions.length);
  const index=new Map(rows.map(r=>[r[0],r]));assert.equal(index.size,rows.length);
- for(const q of verifiedQuestions){const r=index.get(q.id);assert.ok(r,q.id);assert.equal(+r[1],q.category);assert.equal(+r[3],q.difficulty);assert.ok(['0','1','2','3'].includes(r[2]));assert.equal(r[6],q.reserve?'yes':'no');if(r[5])assert.ok(+r[5]>=0&&+r[5]<=100);if(q.reserve)assert.equal(r[4],'reserve-excluded');}
+ for(const q of verifiedQuestions){const r=index.get(q.id);assert.ok(r,q.id);assert.equal(+r[1],q.category);assert.equal(+r[3],q.difficulty);assert.ok(['0','1','2','3'].includes(r[2]));assert.equal(q.reserve===true,r[6]==='yes'||newlyReserved.has(q.id),q.id);if(r[5])assert.ok(+r[5]>=0&&+r[5]<=100);if(r[6]==='yes')assert.equal(r[4],'reserve-excluded');}
  assert.equal(rows.filter(r=>r[5]!=='').length,344);
  assert.equal(rows.filter(r=>r[2]!==r[3]).length,775);
 });
@@ -125,4 +127,49 @@ test('calibration separates familiar school knowledge from specialist recall',()
  const examples={'182':0,'184':0,'194':1,'248':3,'301':1,'312':2,'391':1,'425':3,'482':0,'511':0,'512':0,'538':3,'553':0,'578':1,'573':3,'589':3,'902':2,'1006':0,'1012':3,'1643':0,'1710':3,'2159':0};
  for(const [id,d] of Object.entries(examples))assert.equal(verifiedQuestions.find(q=>q.id===id).difficulty,d,id);
  for(const q of playableQuestions.filter(q=>q.source==='chem'&&/atomnummer/.test(q.question)))assert.equal(q.difficulty,3,q.id);
+});
+
+test('final audit excludes duplicates and weak questions without losing historical IDs',()=>{
+ assert.equal(verifiedQuestions.length,2105);
+ assert.equal(playableQuestions.length,2069);
+ assert.equal(verifiedQuestions.filter(q=>q.reserve).length,36);
+ for (const id of newlyReserved){
+  assert.ok(questions.some(q=>q.id===id&&q.reserve),id);
+  assert.ok(!playableQuestions.some(q=>q.id===id),id);
+ }
+ for(const id of ['1479','2222','687','2056','2058'])assert.ok(playableQuestions.some(q=>q.id===id),id);
+});
+test('final active question options are unique after normalization and no complete answer is disclosed in the stem',()=>{
+ const n=s=>s.normalize('NFKD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+ const words=s=>s.normalize('NFKD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ for(const q of playableQuestions){
+  assert.equal(new Set(q.options.map(n)).size,4,q.id);
+  const answer=words(q.answer);
+  if(answer.length>=4)assert.ok(!(' '+words(q.question)+' ').includes(' '+answer+' '),q.id);
+  assert.ok(!/ifølge (?:Store norske leksikon|NASA|ThisisFINLAND|IHO)|Store norske leksikons (?:oversikt|artikkel)/i.test(q.question),q.id);
+ }
+});
+test('final questions explicitly distinguish the formal capital of Benin and highest peak of Peru',()=>{
+ const b=playableQuestions.find(q=>q.id==='256'),h=playableQuestions.find(q=>q.id==='1580');
+ assert.match(b.question,/formelle hovedstad/); assert.equal(referenceFor(b).url,'https://snl.no/Benin');assert.equal(b.answer,'Porto-Novo');
+ assert.match(h.question,/Perus høyeste fjell/);assert.equal(h.answer,'Huascarán');assert.match(referenceFor(h).url,/Huascar/);
+});
+test('rounded astronomy values are consistent with precision requested',()=>{
+ const required={'549':'6 800 km','550':'143 000 km','552':'2 300 km'};
+ for(const [id,answer] of Object.entries(required)){const q=playableQuestions.find(q=>q.id===id);assert.equal(q.answer,answer);assert.match(q.question,/avrundet til nærmeste/);}
+});
+test('all active references render as APA sources and no normalized choices overlap',async()=>{
+ const {sourceMarkup}=await import('../public/question-source-ui.js');
+ const norm=s=>s.normalize('NFKD').toLowerCase().replace(/\p{Diacritic}/gu,'').replace(/[^\p{L}\p{N}]/gu,'');
+ for(const q of playableQuestions){
+  const markup=sourceMarkup(q),ref=referenceFor(q);
+  assert.ok(hasValidReference(ref),q.id);
+  assert.match(markup,/APA 7/);
+  assert.match(markup,/<i>[^<]+<\/i>/);
+  assert.ok(markup.includes('Kildeplassering:'),q.id);
+  assert.equal(new Set(q.options.map(norm)).size,4,q.id);
+ }
+});
+test('all six categories contain non-specialist active questions at every level',()=>{
+ for(let c=0;c<6;c++)for(let d=0;d<4;d++)assert.ok(playableQuestions.some(q=>q.category===c&&q.difficulty===d&&!q.specialist),c+':'+d);
 });
