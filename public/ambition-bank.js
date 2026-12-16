@@ -9332,8 +9332,417 @@ export const ambitionQuestions = [
   "locator": "Innledning",
   "reviewed": "2026-12-16",
   "reviewBatch": 29
+ },
+ {
+  "id": "2798",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva kalles juletradisjonen der utkledde barn går fra hus til hus og synger for å få godteri?",
+  "answer": "Julebukk",
+  "options": [
+   "Julebukk",
+   "Luciatog",
+   "Juletregang",
+   "Stjernespill"
+  ],
+  "source": "bukk",
+  "locator": "Julebukk i nyere tid",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2799",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilket treslag var juletregaven fra Oslo til London i 2026?",
+  "answer": "Gran",
+  "options": [
+   "Furu",
+   "Gran",
+   "Edelgran",
+   "Lerk"
+  ],
+  "source": "amb32_2",
+  "locator": "Om årets juletre",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2800",
+  "category": 0,
+  "difficulty": 2,
+  "question": "Hva het NRKs julekalender som ble sendt i 1987 og 1990?",
+  "answer": "Portveiens julekalender",
+  "options": [
+   "Vertshuset den gyldne hale",
+   "Jul i Skomakergata",
+   "Portveiens julekalender",
+   "Teodors julekalender"
+  ],
+  "source": "tvjul24",
+  "locator": "Oversikten over NRKs julekalendere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2801",
+  "category": 0,
+  "difficulty": 3,
+  "question": "Hvem tegnet de første Smørbukk-tegneseriene i 1938?",
+  "answer": "Jens R. Nilssen",
+  "options": [
+   "Håkon Aasnes",
+   "Solveig Muren Sanden",
+   "Ivar Mauritz-Hansen",
+   "Jens R. Nilssen"
+  ],
+  "source": "amb32_4",
+  "locator": "Innledningen og historikken",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2802",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken norsk by er nordlig endestasjon for Nordlandsbanen?",
+  "answer": "Bodø",
+  "options": [
+   "Bodø",
+   "Narvik",
+   "Mo i Rana",
+   "Fauske"
+  ],
+  "source": "amb32_5",
+  "locator": "Banestrekningen",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2803",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter jernbanen mellom Myrdal og Flåm?",
+  "answer": "Flåmsbana",
+  "options": [
+   "Raumabanen",
+   "Flåmsbana",
+   "Bergensbanen",
+   "Randsfjordbanen"
+  ],
+  "source": "amb32_6",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2804",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hva heter den tradisjonelle kystruten mellom Bergen og Kirkenes?",
+  "answer": "Hurtigruten",
+  "options": [
+   "Kystekspressen",
+   "Nordlandsruta",
+   "Hurtigruten",
+   "Fjordekspressen"
+  ],
+  "source": "amb32_7",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2805",
+  "category": 1,
+  "difficulty": 2,
+  "question": "Hvilken fjordmunning krysser Atlanterhavsvegen?",
+  "answer": "Kornstadfjorden",
+  "options": [
+   "Romsdalsfjorden",
+   "Tingvollfjorden",
+   "Freifjorden",
+   "Kornstadfjorden"
+  ],
+  "source": "amb26_28",
+  "locator": "Veistrekningen",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2806",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hvilket selskap etablerte fabrikk for kunstgjødsel på Notodden i 1905?",
+  "answer": "Norsk Hydro",
+  "options": [
+   "Norsk Hydro",
+   "Elkem",
+   "Borregaard",
+   "Orkla"
+  ],
+  "source": "amb32_9",
+  "locator": "Industrihistorien",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2807",
+  "category": 2,
+  "difficulty": 2,
+  "question": "Hva heter stavkirken i Lærdal som regnes som den best bevarte av de norske stavkirkene?",
+  "answer": "Borgund stavkirke",
+  "options": [
+   "Urnes stavkirke",
+   "Borgund stavkirke",
+   "Hopperstad stavkirke",
+   "Heddal stavkirke"
+  ],
+  "source": "amb32_10",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2808",
+  "category": 2,
+  "difficulty": 3,
+  "question": "Ved hvilken elv lå Kistefos Træsliberi, som produserte tremasse fra 1889 til 1955?",
+  "answer": "Randselva",
+  "options": [
+   "Drammenselva",
+   "Begna",
+   "Randselva",
+   "Glomma"
+  ],
+  "source": "amb32_11",
+  "locator": "Innledningen og etableringen",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2809",
+  "category": 2,
+  "difficulty": 3,
+  "question": "I hvilken norsk by ble Saugbrugsforeningen dannet av sagbrukseiere i 1859?",
+  "answer": "Halden",
+  "options": [
+   "Drammen",
+   "Fredrikstad",
+   "Skien",
+   "Halden"
+  ],
+  "source": "amb32_12",
+  "locator": "Historikk",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2810",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem var vokalist i den norske musikkgruppen Bel Canto, etablert i Tromsø i 1985?",
+  "answer": "Anneli Drecker",
+  "options": [
+   "Anneli Drecker",
+   "Kari Bremnes",
+   "Mari Boine",
+   "Sissel Kyrkjebø"
+  ],
+  "source": "amb32_13",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2811",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvem regisserte den norske spillefilmen Orions belte fra 1985?",
+  "answer": "Ola Solum",
+  "options": [
+   "Nils Gaup",
+   "Ola Solum",
+   "Anja Breien",
+   "Erik Gustavson"
+  ],
+  "source": "amb32_14",
+  "locator": "Filmopplysninger",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2812",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken norsk artist ga ut albumet Svarta Bjørn i 1998?",
+  "answer": "Kari Bremnes",
+  "options": [
+   "Anne Grete Preus",
+   "Mari Boine",
+   "Kari Bremnes",
+   "Herborg Kråkevik"
+  ],
+  "source": "amb32_15",
+  "locator": "Albumutgivelser",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2813",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hvilken norsk artist ga ut albumene The Brothel i 2010 og Ten Love Songs i 2015?",
+  "answer": "Susanne Sundfør",
+  "options": [
+   "Ane Brun",
+   "Sigrid",
+   "Aurora",
+   "Susanne Sundfør"
+  ],
+  "source": "amb32_16",
+  "locator": "Diskografi",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2814",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken norsk løper vant VM-gull på 10 000 meter i Roma i 1987?",
+  "answer": "Ingrid Kristiansen",
+  "options": [
+   "Ingrid Kristiansen",
+   "Grete Waitz",
+   "Bente Moe",
+   "Kjersti Plätzer"
+  ],
+  "source": "amb32_17",
+  "locator": "Meritter",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2815",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken norsk friidrettsutøver vant VM-gull i høydehopp i 1997?",
+  "answer": "Hanne Haugland",
+  "options": [
+   "Tonje Angelsen",
+   "Hanne Haugland",
+   "Anne Gerd Eieland",
+   "Sigrid Borge"
+  ],
+  "source": "amb32_18",
+  "locator": "Meritter",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2816",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken norsk skøyteløper vant OL-gull på 500 meter i Pyeongchang i 2018?",
+  "answer": "Håvard Holmefjord Lorentzen",
+  "options": [
+   "Håvard Bøkko",
+   "Espen Aarnes Hvammen",
+   "Håvard Holmefjord Lorentzen",
+   "Henrik Fagerli Rukke"
+  ],
+  "source": "amb32_19",
+  "locator": "Olympiske meritter",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2817",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken norsk håndballmålvakt ble kåret til verdens beste kvinnelige håndballspiller i 2001?",
+  "answer": "Cecilie Leganger",
+  "options": [
+   "Katrine Lunde",
+   "Heidi Tjugum",
+   "Kari Aalvik Grimsbø",
+   "Cecilie Leganger"
+  ],
+  "source": "amb32_20",
+  "locator": "Utmerkelser",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2818",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken bergart ble kåret til Norges nasjonalbergart i 2008?",
+  "answer": "Larvikitt",
+  "options": [
+   "Larvikitt",
+   "Gneis",
+   "Kleberstein",
+   "Eklogitt"
+  ],
+  "source": "amb32_21",
+  "locator": "Nasjonalbergart",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2819",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter den eneste torskefisken som lever i ferskvann?",
+  "answer": "Lake",
+  "options": [
+   "Harr",
+   "Lake",
+   "Sik",
+   "Gjørs"
+  ],
+  "source": "amb32_22",
+  "locator": "Innledningen",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2820",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hvilken fjellplante i Norge har hvite blomster med vanligvis åtte kronblader og blader som ligner små eikeblader?",
+  "answer": "Reinrose",
+  "options": [
+   "Issoleie",
+   "Fjellsmelle",
+   "Reinrose",
+   "Fjellvalmue"
+  ],
+  "source": "amb32_23",
+  "locator": "Kjennetegn",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
+ },
+ {
+  "id": "2821",
+  "category": 5,
+  "difficulty": 3,
+  "question": "Hvilken vadefugl i Norge samles i mai og juni på spillplasser i fjellet og lager kneppelyder med nebbet?",
+  "answer": "Dobbeltbekkasin",
+  "options": [
+   "Enkeltbekkasin",
+   "Kvartbekkasin",
+   "Brushane",
+   "Dobbeltbekkasin"
+  ],
+  "source": "amb32_24",
+  "locator": "Paringsspill",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 32
  }
 ];
+
 export const ambitionSources = {
  "amb26_0": {
   "apa": "Larsen, S. E. L., & Bikset, L. (2026, 20. november). Grethe Kausland. I Store norske leksikon. Hentet 16. desember 2026 fra",
@@ -11231,8 +11640,135 @@ export const ambitionSources = {
   "italic": "Store norske leksikon",
   "url": "https://snl.no/Halvdan_Sivertsen",
   "metadataChecked": "2026-12-16"
+ },
+ "amb32_2": {
+  "apa": "Bystyrets sekretariat (2026, 13. november). Juletregaven til London. Oslo kommune. Hentet 16. desember 2026 fra",
+  "italic": "Oslo kommune",
+  "url": "https://aktuelt.oslo.kommune.no/juletreet-til-london",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_4": {
+  "apa": "Helleve, E. (2024, 25. november). Smørbukk – teikneserie. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Sm%C3%B8rbukk_-_teikneserie",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_5": {
+  "apa": "Wisting, T. (2026, 5. april). Nordlandsbanen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Nordlandsbanen",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_6": {
+  "apa": "Thorsnæs, G., Wisting, T., & Aspenberg, N. C. (2025, 19. juni). Flåmsbana. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Fl%C3%A5msbana",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_7": {
+  "apa": "Bakka, D., & Rabbevåg, F. (2024, 25. november). Hurtigruta. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Hurtigruta",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_9": {
+  "apa": "Mæhlum, L. (2026, 27. april). Rjukan-Notodden industriarv. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Rjukan-Notodden_industriarv",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_10": {
+  "apa": "Anker, L. (2026, 12. januar). Borgund stavkirke. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Borgund_stavkirke",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_11": {
+  "apa": "Nilsson, C. (2026, 14. juni). Kistefos Træsliberi. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Kistefos_Tr%C3%A6sliberi",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_12": {
+  "apa": "Brekke, S., Fageraas, K. B., & Bryhn, R. (2025, 23. september). Norske Skog Saugbrugs. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Norske_Skog_Saugbrugs",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_13": {
+  "apa": "Bergan, J. V. (2026, 23. juni). Bel Canto. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Bel_Canto",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_14": {
+  "apa": "Svendsen, T. O., & Tørre, D. A. (2026, 1. oktober). Orions belte – film. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Orions_belte_-_film",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_15": {
+  "apa": "Bergan, J. V., & Kjelen, H. (2026, 26. november). Kari Bremnes. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Kari_Bremnes",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_16": {
+  "apa": "Bergan, J. V. (2026, 8. november). Susanne Sundfør. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Susanne_Sundf%C3%B8r",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_17": {
+  "apa": "Jorsett, P., Bryhn, R., & Kalleberg, J. E. (2026, 24. juni). Ingrid Kristiansen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Ingrid_Kristiansen",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_18": {
+  "apa": "Fretland, F., Tørre, D. A., & Sundby, J. (2025, 10. juni). Hanne Haugland. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Hanne_Haugland",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_19": {
+  "apa": "Bryhn, R., & Mæhlum, L. (2023, 21. april). Håvard Holmefjord Lorentzen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/H%C3%A5vard_Holmefjord_Lorentzen",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_20": {
+  "apa": "Bryhn, R., & Aune, T. (2024, 26. november). Cecilie Leganger. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/Cecilie_Leganger",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_21": {
+  "apa": "Gvein, Ø., Rui, I. J., & Dahl, R. M. (2026, 1. juli). Larvikitt. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/larvikitt",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_22": {
+  "apa": "Vøllestad, L. A. (2026, 2. mai). Lake – fiskeart. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/lake_-_fiskeart",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_23": {
+  "apa": "Vik, U. (2026, 7. november). Reinrose. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/reinrose",
+  "metadataChecked": "2026-12-16"
+ },
+ "amb32_24": {
+  "apa": "Østnes, J. E., & Mehlum, F. (2026, 3. august). Dobbeltbekkasin. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "italic": "Store norske leksikon",
+  "url": "https://snl.no/dobbeltbekkasin",
+  "metadataChecked": "2026-12-16"
  }
 };
+
 export const ambitionRegions = {
  "145": "world",
  "146": "world",
@@ -11822,8 +12358,33 @@ export const ambitionRegions = {
  "2794": "norway",
  "2795": "norway",
  "2796": "norway",
- "2797": "norway"
+ "2797": "norway",
+ "2798": "norway",
+ "2799": "norway",
+ "2800": "norway",
+ "2801": "norway",
+ "2802": "norway",
+ "2803": "norway",
+ "2804": "norway",
+ "2805": "norway",
+ "2806": "norway",
+ "2807": "norway",
+ "2808": "norway",
+ "2809": "norway",
+ "2810": "norway",
+ "2811": "norway",
+ "2812": "norway",
+ "2813": "norway",
+ "2814": "norway",
+ "2815": "norway",
+ "2816": "norway",
+ "2817": "norway",
+ "2818": "norway",
+ "2819": "norway",
+ "2820": "norway",
+ "2821": "norway"
 };
+
 export const ambitionReserve = [
  "203",
  "204",
@@ -12342,5 +12903,29 @@ export const ambitionReserve = [
  "756",
  "757",
  "758",
- "2016"
+ "2016",
+ "678",
+ "1791",
+ "917",
+ "819",
+ "197",
+ "198",
+ "199",
+ "237",
+ "306",
+ "307",
+ "363",
+ "367",
+ "409",
+ "414",
+ "416",
+ "418",
+ "496",
+ "498",
+ "531",
+ "898",
+ "575",
+ "579",
+ "587",
+ "602"
 ];
