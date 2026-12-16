@@ -6,6 +6,9 @@ import {verifiedQuestions,playableQuestions} from '../public/questions.js';
 import {questionRegions} from '../public/question-regions.js';
 import {referenceFor,hasValidReference} from '../public/question-review.js';
 
+import {revisedStems} from '../public/question-calibration-round30.js';
+import {round31Options} from '../public/question-calibration-round31.js';
+
 test('replacement bank contains exactly 350 active questions per category',()=>{
   assert.equal(playableQuestions.length,2100);
   for(let c=0;c<6;c++)assert.equal(playableQuestions.filter(q=>q.category===c).length,350);
@@ -14,7 +17,9 @@ test('historical IDs and original facts remain readable, and reserves are exclud
   const current=new Map(verifiedQuestions.map(q=>[q.id,q]));
   for(const q of baseline){
     const item=current.get(q.id);assert.ok(item,q.id);
-    assert.equal(item.question,q.question,q.id);
+    assert.equal(item.question,revisedStems[q.id]??q.question,q.id);
+    assert.deepEqual(item.options,round31Options[q.id]??q.options,q.id);
+    assert.equal(item.options.indexOf(item.answer),q.options.indexOf(q.answer),q.id);
     assert.equal(item.answer,q.answer,q.id);
     if(q.reserve)assert.ok(item.reserve,q.id);
   }
