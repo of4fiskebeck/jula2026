@@ -246,6 +246,60 @@ service cloud.firestore {
         allow create: if validAppend([]);
         allow update: if validAppend(resource.data.seen);
       }
+      // soloGames/current: private single-player progress, separate from multiplayer.
+      // revision is a monotonic concurrency token; updatedAt is server-generated.
+      // seen is a bounded comma-separated list of numeric question IDs.
+      // Private scores are client-computed, never used as multiplayer rankings.
+      match /soloGames/current {
+        function count(n) { return n is int && n >= 0 && n <= 100000; }
+        function fourCounts(a) {
+          return a is list && a.size() == 4 && count(a[0]) && count(a[1]) && count(a[2]) && count(a[3]);
+        }
+        function validSolo(d) {
+          return d.keys().hasOnly(['version','revision','difficulty','pos','earned','seen','current','order','picked','phase','draws','right','wrong','streak','best','categoryRight','categoryWrong','levelRight','levelWrong','record','completed','updatedAt'])
+            && d.version == 1 && d.revision is int && d.revision > 0 && d.revision <= 1000000
+            && d.difficulty in ['mixed','easy','medium','easy+medium','hard','easy+hard','medium+hard','easy+medium+hard','expert','easy+expert','medium+expert','easy+medium+expert','hard+expert','easy+hard+expert','medium+hard+expert']
+            && d.pos is int && d.pos >= 1 && d.pos <= 24
+            && d.earned is list && d.earned.size() <= 6 && d.earned.hasOnly([0,1,2,3,4,5]) && d.earned.toSet().size() == d.earned.size()
+            && (d.pos < 24 || d.earned.size() == 6)
+            && d.seen is string && d.seen.size() <= 15000 && d.seen.matches('^[0-9]{1,4}(,[0-9]{1,4})*$')
+            && d.current is string && d.current.matches('^[0-9]{1,4}$')
+            && d.order is list && d.order.size() == 4 && d.order.toSet() == [0,1,2,3].toSet()
+            && d.picked is int && d.picked >= -1 && d.picked <= 3
+            && d.phase in ['question','feedback','finished']
+            && (d.phase == 'question' ? d.picked == -1 && d.pos < 24 : d.picked >= 0)
+            && (d.phase != 'finished' || d.pos == 24)
+            && count(d.draws) && count(d.right) && count(d.wrong) && d.draws == d.right + d.wrong
+            && count(d.streak) && count(d.best) && d.streak <= d.best && d.best <= d.right
+            && validCountList(d.categoryRight) && validCountList(d.categoryWrong)
+            && fourCounts(d.levelRight) && fourCounts(d.levelWrong)
+            && count(d.record) && count(d.completed) && d.updatedAt == request.time;
+        }
+        function newGame(d) {
+          return d.phase == 'question' && d.pos == 1 && d.earned == [] && d.draws == 0
+            && d.streak == 0 && d.best == 0 && d.categoryRight == [0,0,0,0,0,0]
+            && d.categoryWrong == [0,0,0,0,0,0] && d.levelRight == [0,0,0,0] && d.levelWrong == [0,0,0,0];
+        }
+        function transition(old,d) {
+          return d.revision == old.revision + 1 &&
+            (newGame(d) && d.record == old.record && d.completed == old.completed ||
+              d.difficulty == old.difficulty &&
+              (old.phase == 'question' && d.phase == 'feedback' && d.current == old.current && d.order == old.order
+                && d.seen == old.seen && d.draws == old.draws + 1 && d.record == old.record && d.completed == old.completed
+                && ((d.right == old.right + 1 && d.wrong == old.wrong && d.pos >= old.pos && d.pos <= old.pos + 2 && d.earned.hasAll(old.earned) && d.earned.size() <= old.earned.size()+1)
+                  || (d.right == old.right && d.wrong == old.wrong + 1 && d.pos == old.pos && d.earned == old.earned))
+              || old.phase == 'feedback' && d.phase in ['question','finished'] && d.draws == old.draws
+                && d.right == old.right && d.wrong == old.wrong && d.earned == old.earned && d.pos >= old.pos && d.pos <= old.pos + 1
+                && d.streak == old.streak && d.best == old.best && d.categoryRight == old.categoryRight && d.categoryWrong == old.categoryWrong
+                && d.levelRight == old.levelRight && d.levelWrong == old.levelWrong
+                && (d.phase == 'finished' ? d.completed == old.completed + 1 && d.record == (old.record == 0 || old.record > d.draws ? d.draws : old.record)
+                  : d.completed == old.completed && d.record == old.record)));
+        }
+        allow get: if owns(uid);
+        allow create: if owns(uid) && validSolo(request.resource.data) && newGame(request.resource.data)
+          && request.resource.data.revision == 1 && request.resource.data.completed == 0 && request.resource.data.record == 0;
+        allow update: if owns(uid) && validSolo(request.resource.data) && transition(resource.data,request.resource.data);
+      }
       match /results/{gameId} {
         allow get, list: if owns(uid);
         allow create, update: if owns(uid) && exists(/databases/$(database)/documents/quizUsers/$(uid))
