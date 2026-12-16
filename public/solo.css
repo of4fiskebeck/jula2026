@@ -1,0 +1,18 @@
+.jula-app .solo-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.jula-app .solo-options{display:grid;gap:10px;margin:18px 0}
+.jula-app .solo-options button{width:100%;text-align:left;min-height:58px;white-space:normal;font-size:1.05rem;line-height:1.35;display:flex;align-items:center;gap:10px}
+.jula-app .solo-options button:disabled{opacity:1;cursor:default}
+.jula-app .solo-options .solo-letter{font-weight:800;color:#edd39a;flex:none}
+.jula-app .solo-options .solo-miss{background:#743e43;border-color:#e59c9c}
+.jula-app .solo-options .correct{background:#355a40;border-color:#aee0aa}
+.jula-app .solo-board{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin:14px 0}
+.jula-app .solo-cell{border:1px solid #71836a;border-radius:8px;min-height:34px;display:grid;place-items:center;color:#fff3d3}
+.jula-app .solo-cell.past{background:#345847}.jula-app .solo-cell.here{background:#dfc07b;color:#17382d;font-weight:800;outline:2px solid #f8e4b6}
+.jula-app .solo-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}
+.jula-app .solo-cat{border:1px solid #71836a;border-radius:10px;padding:8px;text-align:center;font-size:.76rem;opacity:.62}
+.jula-app .solo-cat.earned{opacity:1;background:#355a40;border-color:#dfc07b}.jula-app .solo-cat span{display:block;font-size:1.3rem}
+.jula-app .solo-stat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.jula-app .solo-stat div{border:1px solid #71836a;border-radius:10px;padding:10px;text-align:center}
+.jula-app .solo-stat strong{display:block;font-size:1.4rem;color:#f4d89c}
+.jula-app .solo-feedback{margin:10px 0;padding:14px;border-radius:10px;background:#284b39}.jula-app .solo-feedback.wrong{background:#683a3e}
+.jula-app .solo-question{font-size:clamp(1.25rem,4.4vw,1.65rem);line-height:1.4;font-weight:650}
+.jula-app .solo-reveal{animation:soloReveal .45s ease both}@keyframes soloReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.jula-app .solo-reveal{animation:none}}

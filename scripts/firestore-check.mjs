@@ -3,6 +3,8 @@ import {readFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 import {initializeTestEnvironment,assertSucceeds,assertFails} from '@firebase/rules-unit-testing';
 import {doc,setDoc,getDoc,serverTimestamp,Timestamp,runTransaction,collection,getDocs,deleteDoc} from 'firebase/firestore';
+import {startSolo,answerSolo,nextSolo} from '../public/solo-core.js';
+import {playableQuestions} from '../public/questions.js';
 import {newRoom,joinRoom,startRoom,moveOne,mark,undoMark,nextTurn,answerSeat} from '../public/multi-core.js';
 if(!process.env.FIRESTORE_EMULATOR_HOST)throw Error('Start Firestore-emulatoren først.');
 const env=await initializeTestEnvironment({projectId:'demo-jula2026',firestore:{rules:readFileSync(new URL('../firestore.rules',import.meta.url),'utf8')}});
@@ -14,6 +16,29 @@ function room(n,legacy=false){let r=newRoom('host','Espen',n,123,[],'mixed');for
 async function markAs(db,uid,ok){return runTransaction(db,async tx=>{const snap=await tx.get(ref(db));const next=mark(snap.data(),uid,ok);tx.set(ref(db),{...next,markedAt:serverTimestamp()});return next})}
 let checks=0;
 try{
+ // Solo storage: owner-only access, exact schema, revision and transition validation.
+ const soloDb=as('soloOwner'),soloRef=db=>doc(db,'quizUsers','soloOwner','soloGames','current');
+ const solo=startSolo(null,'easy',playableQuestions,()=>0);
+ const payload=s=>({...s,updatedAt:serverTimestamp()});
+ await assertFails(setDoc(soloRef(as('stranger')),payload(solo)));
+ await assertFails(setDoc(soloRef(env.unauthenticatedContext().firestore()),payload(solo)));
+ await assertFails(setDoc(soloRef(soloDb),payload({...solo,pos:24})));
+ await assertFails(setDoc(soloRef(soloDb),payload({...solo,order:[0,0,1,2]})));
+ await assertSucceeds(setDoc(soloRef(soloDb),payload(solo)));
+ await assertSucceeds(getDoc(soloRef(soloDb)));
+ await assertFails(getDoc(soloRef(as('stranger'))));
+ await assertFails(getDocs(collection(env.unauthenticatedContext().firestore(),'quizUsers','soloOwner','soloGames')));
+ await assertFails(deleteDoc(soloRef(soloDb)));
+ const question=playableQuestions.find(q=>q.id===solo.current);
+ const scored=answerSolo(solo,solo.order.indexOf(question.options.indexOf(question.answer)),playableQuestions);
+ for(const invalid of [{...scored,revision:99},{...scored,extra:true},{...scored,seen:'x'.repeat(15001)},{...scored,right:-1},{...scored,phase:'finished'},{...scored,updatedAt:'bad'},{...scored,categoryRight:[0,0,0,0,0,'bad']}])
+   await assertFails(setDoc(soloRef(soloDb),{...payload(invalid),...(invalid.updatedAt?{updatedAt:invalid.updatedAt}:{})}));
+ await assertSucceeds(setDoc(soloRef(soloDb),payload(scored)));
+ await assertFails(setDoc(soloRef(soloDb),payload(scored)));
+ const continued=nextSolo(scored,playableQuestions,()=>0);
+ await assertSucceeds(setDoc(soloRef(soloDb),payload(continued)));
+ await assertFails(setDoc(soloRef(as('stranger')),payload({...continued,revision:continued.revision+1})));
+ console.log('Bestått: énspillermodus, isolasjon, validering og revisjonslås.');
  // Mixed difficulty subsets are valid persisted room settings.
  const subsetDb=as('subsetHost'),subsetRef=doc(subsetDb,'quizRooms','ABCDEF0123456789');
  await assertSucceeds(setDoc(subsetRef,newRoom('subsetHost','Test',2,123,[],'easy+hard')));
