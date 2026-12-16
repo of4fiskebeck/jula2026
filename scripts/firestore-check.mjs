@@ -117,5 +117,45 @@ try{
  await assertSucceeds(setDoc(ref(ghost),valid));
  console.log('Bestått: vekslende kategoritrekk på dag '+pos+' og angre.');
  }
+
+ // Team game: create, roster and capacity, roles, exact score/option transition, resume and isolation.
+ {
+ const {newTeamRoom,joinTeam,startTeam,reorderTeams,moveOne:teamMove,drawCategory:teamDraw,requestOptions:teamOptions,mark:teamMark,undoMark:teamUndo,nextTurn:teamNext}=await import('../public/team-core.js');
+ const tc='AABBCCDDEEFF0011',tr=db=>doc(db,'teamRooms',tc),ti=(db,uid)=>doc(db,'quizUsers',uid,'teamRooms',tc);
+ const h=as('teamHost'),n=as('teamMate'),s=as('teamReader'),s2=as('teamOther'),x=as('teamOutsider'),anon=env.unauthenticatedContext().firestore();
+ let t=newTeamRoom('teamHost','Espen',[{name:'Nord',limit:2},{name:'Sør',limit:2}]);
+ await assertFails(setDoc(tr(x),t));
+ await assertFails(setDoc(tr(h),{...t,limits:{...t.limits,E:7}}));
+ await assertFails(setDoc(tr(h),{...t,scores:{...t.scores,E:{...t.scores.E,pos:23}}}));
+ await assertFails(setDoc(tr(h),{...t,extra:true}));
+ await assertSucceeds(runTransaction(h,async tx=>{tx.set(tr(h),t);tx.set(ti(h,'teamHost'),{code:tc})}));
+ await assertFails(getDoc(tr(anon)));await assertFails(getDocs(collection(x,'teamRooms')));
+ await assertFails(setDoc(ti(x,'teamOutsider'),{code:tc}));
+ const joined=joinTeam(t,'teamMate','Inger-Johanne','J');
+ await assertFails(setDoc(tr(n),{...joined,members:{...joined.members,J:'teamMate'}}));
+ await assertFails(setDoc(tr(n),{...joined,host:'teamMate'}));
+ await assertFails(setDoc(tr(n),{...joined,roster:{...joined.roster,extra:{name:'Fake',team:'E'}}}));
+ await assertSucceeds(runTransaction(n,async tx=>{tx.set(tr(n),joined);tx.set(ti(n,'teamMate'),{code:tc})}));t=joined;
+ let r=joinTeam(t,'teamReader','Per-Einar','E');await assertSucceeds(setDoc(tr(s),r));t=r;
+ r=joinTeam(t,'teamOther','Juho','E');await assertSucceeds(setDoc(tr(s2),r));t=r;
+ await assertFails(setDoc(tr(x),{...t,round:t.round+1,roster:{...t.roster,teamOutsider:{name:'Ekstra',team:'E'}},sizes:{...t.sizes,E:3}}));
+ await assertFails(setDoc(tr(n),startTeam(t,'teamHost')));
+ r=startTeam(t,'teamHost');await assertSucceeds(setDoc(tr(h),r));t=r;
+ await assertFails(getDoc(tr(x)));await assertSucceeds(getDoc(tr(n)));await assertFails(getDoc(ti(x,'teamHost')));
+ r=teamMove(t,'teamHost');await assertFails(setDoc(tr(n),r));await assertSucceeds(setDoc(tr(h),r));t=r;
+ r=teamDraw(t,'teamHost',playableQuestions,()=>0);await assertFails(setDoc(tr(n),r));await assertSucceeds(setDoc(tr(h),r));t=r;
+ assert.equal((await getDoc(tr(n))).data().question,t.question);
+ r=teamOptions(t,'teamReader');await assertFails(setDoc(tr(s2),r));await assertSucceeds(setDoc(tr(s),r));t=r;
+ r=teamMark(t,'teamReader',true);await assertFails(setDoc(tr(n),{...r,markedAt:serverTimestamp()}));
+ await assertFails(setDoc(tr(s),{...r,markedAt:serverTimestamp(),scores:{...r.scores,J:{...r.scores.J,pos:23}}}));
+ await assertSucceeds(setDoc(tr(s),{...r,markedAt:serverTimestamp()}));
+ let actual=(await getDoc(tr(n))).data();assert.equal(actual.scores.J.pos,2);assert.equal(actual.scores.J.right,1);assert.equal(actual.scores.E.right,0);
+ await assertSucceeds(setDoc(tr(s),teamUndo(actual,'teamReader',Date.now())));
+ actual=(await getDoc(tr(h))).data();r=teamMark(actual,'teamReader',false);await assertSucceeds(setDoc(tr(s),{...r,markedAt:serverTimestamp()}));
+ actual=(await getDoc(tr(h))).data();
+ await env.withSecurityRulesDisabled(async ctx=>setDoc(tr(ctx.firestore()),{...actual,markedAt:Timestamp.fromMillis(Date.now()-20000)}));
+ actual=(await getDoc(tr(h))).data();r=teamNext(actual,'teamHost');await assertFails(setDoc(tr(n),r));await assertSucceeds(setDoc(tr(h),r));assert.equal(r.turn,1);
+ await assertFails(deleteDoc(tr(h)));console.log('Bestått: lagspill, 24-spillergrense, romisolasjon, lagkaptein, felles spørsmål, alternativer, poeng og angre.');
+ }
  console.log('Bestått: '+checks+' scenarier for svarregistrering, autorisasjon, angre og videre spill.');
 }finally{await env.cleanup()}
