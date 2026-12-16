@@ -6221,6 +6221,1893 @@ export const ambitionQuestions = [
   "locator": "Karriere",
   "reviewed": "2026-12-16",
   "reviewBatch": 27
+ },
+ {
+  "id": "2615",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva heter NRKs julekalender fra 2006 der Linus og vennene hans feirer desember i ei lita bygd?",
+  "answer": "Jul i Svingen",
+  "options": [
+   "Jul i Svingen",
+   "Amalies jul",
+   "Snøfall",
+   "Jul i Skomakergata"
+  ],
+  "source": "amb28_0",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2616",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva heter NRKs julekalender fra 2002 der rødnisser og blånisser er uenige om hvem som eier et fjell?",
+  "answer": "Jul på Månetoppen",
+  "options": [
+   "Jul på Månetoppen",
+   "Jul i Svingen",
+   "Jul på Sesam stasjon",
+   "Amalies jul"
+  ],
+  "source": "amb28_1",
+  "locator": "Om serien",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2617",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva heter blånissegutten som Frank Jørstad spiller i Jul på Månetoppen?",
+  "answer": "Storm",
+  "options": [
+   "Storm",
+   "Linus",
+   "Teodor",
+   "Tord"
+  ],
+  "source": "amb28_1",
+  "locator": "Om serien",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2618",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken norsk by har siden 1991 stilt ut en stor pepperkakeby som bygges med bidrag fra skoler og privatpersoner?",
+  "answer": "Bergen",
+  "options": [
+   "Bergen",
+   "Oslo",
+   "Kristiansand",
+   "Trondheim"
+  ],
+  "source": "amb28_2",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2619",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken norsk fugl med svart hodehette og rødt bryst hos hannen forbindes ofte med jul og vinter?",
+  "answer": "Dompap",
+  "options": [
+   "Dompap",
+   "Rødstrupe",
+   "Bokfink",
+   "Rødvingetrost"
+  ],
+  "source": "amb28_3",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2620",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken farge har kjolen til den som går fremst i et luciatog på norske skoler og i barnehager?",
+  "answer": "Hvit",
+  "options": [
+   "Hvit",
+   "Rød",
+   "Grønn",
+   "Lilla"
+  ],
+  "source": "lucia",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2621",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva bærer den som forestiller Lucia tradisjonelt på hodet under et luciatog?",
+  "answer": "En lyskrans",
+  "options": [
+   "En lyskrans",
+   "En blomsterbukett",
+   "En nisselue",
+   "En gullstjerne"
+  ],
+  "source": "lucia",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2622",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva kalles julenissen på finsk?",
+  "answer": "Joulupukki",
+  "options": [
+   "Joulupukki",
+   "Jultomten",
+   "Julemanden",
+   "Jólasveinninn"
+  ],
+  "source": "familySanta",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2623",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken Disney-figur er kjent som Kalle Anka i den svenske TV-tradisjonen på julaften?",
+  "answer": "Donald Duck",
+  "options": [
+   "Donald Duck",
+   "Mikke Mus",
+   "Langbein",
+   "Pluto"
+  ],
+  "source": "amb28_4",
+  "locator": "Christmas Eve – the highlight of the season",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2624",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva kalles den mørke brusdrikken som er tradisjonell til svensk julemat?",
+  "answer": "Julmust",
+  "options": [
+   "Julmust",
+   "Gløgg",
+   "Juleøl",
+   "Svagdricka"
+  ],
+  "source": "amb28_4",
+  "locator": "Christmas Eve – the highlight of the season",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2625",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hvilken kjøttrett kalles julskinka på svenske julebord?",
+  "answer": "Juleskinke",
+  "options": [
+   "Juleskinke",
+   "Pinnekjøtt",
+   "Lutefisk",
+   "Medisterpølse"
+  ],
+  "source": "amb28_4",
+  "locator": "Christmas Eve – the highlight of the season",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2626",
+  "category": 0,
+  "difficulty": 1,
+  "question": "Hva heter den danske juledesserten av risgrøt, krem og mandler som gjerne serveres med kirsebærsaus?",
+  "answer": "Risalamande",
+  "options": [
+   "Risalamande",
+   "Kransekage",
+   "Æbleskiver",
+   "Klejner"
+  ],
+  "source": "amb28_5",
+  "locator": "Did you know",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2627",
+  "category": 0,
+  "difficulty": 1,
+  "question": "I hvilken finsk by blir julefreden tradisjonelt erklært klokken tolv på julaften?",
+  "answer": "Åbo (Turku)",
+  "options": [
+   "Åbo (Turku)",
+   "Helsingfors",
+   "Tammerfors",
+   "Rovaniemi"
+  ],
+  "source": "finnTrad",
+  "locator": "Christmas Eve and Christmas Day",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2628",
+  "category": 0,
+  "difficulty": 0,
+  "question": "Hva setter islandske barn tradisjonelt i vinduskarmen i håp om å få små gaver fra julesveinene?",
+  "answer": "En sko",
+  "options": [
+   "En sko",
+   "En skål",
+   "En sokk",
+   "En lue"
+  ],
+  "source": "icelandYule",
+  "locator": "The 13 Yule Lads and their tricks and treats",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2629",
+  "category": 0,
+  "difficulty": 2,
+  "question": "På hvilken dato i desember kommer den første av Islands tretten julesveiner?",
+  "answer": "12. desember",
+  "options": [
+   "12. desember",
+   "1. desember",
+   "6. desember",
+   "13. desember"
+  ],
+  "source": "icelandYule",
+  "locator": "The 13 Yule Lads and their tricks and treats",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2630",
+  "category": 1,
+  "difficulty": 0,
+  "question": "På hvilken side av Mjøsa ligger Gjøvik by?",
+  "answer": "Vestsiden",
+  "options": [
+   "Vestsiden",
+   "Østsiden",
+   "Nordenden",
+   "Sørenden"
+  ],
+  "source": "amb28_6",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2631",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilken kommune ligger Trondheim lufthavn Værnes?",
+  "answer": "Stjørdal",
+  "options": [
+   "Stjørdal",
+   "Malvik",
+   "Trondheim",
+   "Levanger"
+  ],
+  "source": "amb28_7",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2632",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken by er fylkeshovedstad i Trøndelag fylke?",
+  "answer": "Steinkjer",
+  "options": [
+   "Steinkjer",
+   "Namsos",
+   "Stjørdal",
+   "Levanger"
+  ],
+  "source": "amb28_8",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2633",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken norsk by i en trang dal har Gaustatoppen ruvende ovenfor seg?",
+  "answer": "Rjukan",
+  "options": [
+   "Rjukan",
+   "Notodden",
+   "Kongsberg",
+   "Dalen"
+  ],
+  "source": "amb28_9",
+  "locator": "Innledning og bildetekst",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2634",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilket tettsted i Møre og Romsdal er endestasjon for Raumabanen?",
+  "answer": "Åndalsnes",
+  "options": [
+   "Åndalsnes",
+   "Molde",
+   "Ålesund",
+   "Kristiansund"
+  ],
+  "source": "amb28_10",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2635",
+  "category": 1,
+  "difficulty": 1,
+  "question": "I hvilken vestlandskommune ligger turiststedet Flåm?",
+  "answer": "Aurland",
+  "options": [
+   "Aurland",
+   "Voss",
+   "Lærdal",
+   "Sogndal"
+  ],
+  "source": "amb28_11",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2636",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Egersund?",
+  "answer": "Rogaland",
+  "options": [
+   "Rogaland",
+   "Agder",
+   "Vestland",
+   "Telemark"
+  ],
+  "source": "amb28_12",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2637",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken by i Troms er administrasjonssenter i Senja kommune?",
+  "answer": "Finnsnes",
+  "options": [
+   "Finnsnes",
+   "Bardufoss",
+   "Sjøvegan",
+   "Harstad"
+  ],
+  "source": "amb28_13",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2638",
+  "category": 1,
+  "difficulty": 0,
+  "question": "Hvilken svensk by er landets nest største og ligger ved utløpet av Göta älv?",
+  "answer": "Göteborg",
+  "options": [
+   "Göteborg",
+   "Malmö",
+   "Stockholm",
+   "Uppsala"
+  ],
+  "source": "amb28_14",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2639",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket svensk landskap ligger Malmö?",
+  "answer": "Skåne",
+  "options": [
+   "Skåne",
+   "Halland",
+   "Dalarna",
+   "Småland"
+  ],
+  "source": "amb28_15",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2640",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken dansk øy ligger byen Odense på?",
+  "answer": "Fyn",
+  "options": [
+   "Fyn",
+   "Sjælland",
+   "Bornholm",
+   "Lolland"
+  ],
+  "source": "amb28_16",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2641",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter den historiske finske byen Åbo på finsk?",
+  "answer": "Turku",
+  "options": [
+   "Turku",
+   "Tampere",
+   "Oulu",
+   "Espoo"
+  ],
+  "source": "amb28_17",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2642",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hva heter den finske byen Tampere på svensk, en navneform som også tradisjonelt brukes på norsk?",
+  "answer": "Tammerfors",
+  "options": [
+   "Tammerfors",
+   "Åbo",
+   "Vasa",
+   "Uleåborg"
+  ],
+  "source": "amb28_18",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2643",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken islandsk by er den største utenfor hovedstadsregionen rundt Reykjavík?",
+  "answer": "Akureyri",
+  "options": [
+   "Akureyri",
+   "Selfoss",
+   "Höfn",
+   "Keflavík"
+  ],
+  "source": "amb28_19",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2644",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken tidligere norsk statsminister var NATOs generalsekretær fra 2014 til 2024?",
+  "answer": "Jens Stoltenberg",
+  "options": [
+   "Jens Stoltenberg",
+   "Kjell Magne Bondevik",
+   "Thorbjørn Jagland",
+   "Erna Solberg"
+  ],
+  "source": "amb28_20",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2645",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken norsk statsminister etter andre verdenskrig ble kjent under tilnavnet Landsfaderen?",
+  "answer": "Einar Gerhardsen",
+  "options": [
+   "Einar Gerhardsen",
+   "Johan Nygaardsvold",
+   "Oscar Torp",
+   "Per Borten"
+  ],
+  "source": "amb28_21",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2646",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvem var Norges statsminister da unionen med Sverige ble oppløst i 1905?",
+  "answer": "Christian Michelsen",
+  "options": [
+   "Christian Michelsen",
+   "Gunnar Knudsen",
+   "Jørgen Løvland",
+   "Francis Hagerup"
+  ],
+  "source": "amb28_22",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2647",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken nordmann ble FNs aller første generalsekretær i 1946?",
+  "answer": "Trygve Lie",
+  "options": [
+   "Trygve Lie",
+   "Fridtjof Nansen",
+   "Halvard Lange",
+   "Johan Jørgen Holst"
+  ],
+  "source": "amb28_23",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2648",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva var dronning Sonjas etternavn før hun giftet seg med kronprins Harald i 1968?",
+  "answer": "Haraldsen",
+  "options": [
+   "Haraldsen",
+   "Andersen",
+   "Hansen",
+   "Johansen"
+  ],
+  "source": "amb28_24",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2649",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken norsk kunstner er kjent for maleriet Vinternatt i Rondane?",
+  "answer": "Harald Sohlberg",
+  "options": [
+   "Harald Sohlberg",
+   "Edvard Munch",
+   "Christian Krohg",
+   "Nikolai Astrup"
+  ],
+  "source": "amb28_25",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2650",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hva er dagens grønlandske navn på byen Godthåb, som ble grunnlagt av Hans Egede?",
+  "answer": "Nuuk",
+  "options": [
+   "Nuuk",
+   "Sisimiut",
+   "Ilulissat",
+   "Qaqortoq"
+  ],
+  "source": "amb28_26",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2651",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvilken norsk forfatter fikk sitt store gjennombrudd med romanen Beatles i 1984?",
+  "answer": "Lars Saabye Christensen",
+  "options": [
+   "Lars Saabye Christensen",
+   "Ingvar Ambjørnsen",
+   "Kjell Askildsen",
+   "Erik Fosnes Hansen"
+  ],
+  "source": "amb28_27",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2652",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken norsk bergstad ble et UNESCO-verdensarvsted i 1980 og forbindes med forfatteren Johan Falkberget?",
+  "answer": "Røros",
+  "options": [
+   "Røros",
+   "Kongsberg",
+   "Løkken Verk",
+   "Folldal"
+  ],
+  "source": "amb26_20",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2653",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket yrke var musikeren Bjørn Eidsvåg utdannet til i 1980?",
+  "answer": "Prest",
+  "options": [
+   "Prest",
+   "Lege",
+   "Lærer",
+   "Jurist"
+  ],
+  "source": "amb28_28",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2654",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken nordisk dronning regnes som grunnlegger av Kalmarunionen i 1397?",
+  "answer": "Margrete I",
+  "options": [
+   "Margrete I",
+   "Kristina",
+   "Sophie Amalie",
+   "Dorothea"
+  ],
+  "source": "amb28_29",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2655",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hvem ble konge av Sverige i 1973 etter sin farfar Gustav VI Adolf?",
+  "answer": "Carl XVI Gustaf",
+  "options": [
+   "Carl XVI Gustaf",
+   "Gustaf VI Adolf",
+   "Carl XIV Johan",
+   "Gustaf V"
+  ],
+  "source": "amb28_30",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2656",
+  "category": 2,
+  "difficulty": 0,
+  "question": "Hva heter den svenske kronprinsessen, som er eldste barn av kong Carl XVI Gustaf?",
+  "answer": "Victoria",
+  "options": [
+   "Victoria",
+   "Madeleine",
+   "Sofia",
+   "Estelle"
+  ],
+  "source": "amb28_30",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2657",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken islandsk sagaforfatter skrev Heimskringla, samlingen av norske kongesagaer?",
+  "answer": "Snorre Sturlason",
+  "options": [
+   "Snorre Sturlason",
+   "Egil Skallagrimsson",
+   "Leiv Eiriksson",
+   "Saxo Grammaticus"
+  ],
+  "source": "amb28_31",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2658",
+  "category": 2,
+  "difficulty": 1,
+  "question": "Hvilken finsk by var landets hovedstad fram til 1812?",
+  "answer": "Åbo (Turku)",
+  "options": [
+   "Åbo (Turku)",
+   "Helsingfors",
+   "Tammerfors",
+   "Vasa"
+  ],
+  "source": "amb28_17",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2659",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk artist er kjent for sangen Eg ser fra albumet Passe gal?",
+  "answer": "Bjørn Eidsvåg",
+  "options": [
+   "Bjørn Eidsvåg",
+   "Odd Nordstoga",
+   "Kurt Nilsen",
+   "Åge Aleksandersen"
+  ],
+  "source": "amb28_28",
+  "locator": "Gjennombrudd",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2660",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken norsk artist debuterte som soloartist med albumet Fullmåne i 1988?",
+  "answer": "Anne Grete Preus",
+  "options": [
+   "Anne Grete Preus",
+   "Marit Larsen",
+   "Sissel Kyrkjebø",
+   "Anita Skorgan"
+  ],
+  "source": "amb28_32",
+  "locator": "Solokarriere",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2661",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken norsk visesanger var kulturminister fra 1990 til 1996?",
+  "answer": "Åse Kleveland",
+  "options": [
+   "Åse Kleveland",
+   "Wenche Myhre",
+   "Inger Lise Rypdal",
+   "Herborg Kråkevik"
+  ],
+  "source": "amb28_33",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2662",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk popsanger slo gjennom med Unforgivable Sinner i 1998?",
+  "answer": "Lene Marlin",
+  "options": [
+   "Lene Marlin",
+   "Maria Mena",
+   "Marit Larsen",
+   "Sigrid"
+  ],
+  "source": "amb28_34",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2663",
+  "category": 3,
+  "difficulty": 2,
+  "question": "Hva heter Lene Marlins debutalbum fra 1999, som inneholder Sitting Down Here?",
+  "answer": "Playing My Game",
+  "options": [
+   "Playing My Game",
+   "Another Day",
+   "Lost in a Moment",
+   "Twist the Truth"
+  ],
+  "source": "amb28_34",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2664",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket norsk rockeband er Sivert Høyem kjent som vokalist i?",
+  "answer": "Madrugada",
+  "options": [
+   "Madrugada",
+   "Bigbang",
+   "Seigmen",
+   "DumDum Boys"
+  ],
+  "source": "amb28_35",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2665",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilket norsk rockeband ga ut debutalbumet Industrial Silence i 1999?",
+  "answer": "Madrugada",
+  "options": [
+   "Madrugada",
+   "Kaizers Orchestra",
+   "Bigbang",
+   "Seigmen"
+  ],
+  "source": "amb28_35",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2666",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket Stavanger-band står bak sangen Tore Tang fra 1981?",
+  "answer": "Mods",
+  "options": [
+   "Mods",
+   "The September When",
+   "Vamp",
+   "DumDum Boys"
+  ],
+  "source": "amb28_36",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2667",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk sanger var vokalist i bandene Mods og The September When?",
+  "answer": "Morten Abel",
+  "options": [
+   "Morten Abel",
+   "Sivert Høyem",
+   "Janove Ottesen",
+   "Åge Aleksandersen"
+  ],
+  "source": "amb28_36",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2668",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken norsk skuespiller spilte hovedrollen som Max Manus i filmen fra 2008?",
+  "answer": "Aksel Hennie",
+  "options": [
+   "Aksel Hennie",
+   "Kristoffer Joner",
+   "Anders Baasmo",
+   "Pål Sverre Hagen"
+  ],
+  "source": "amb28_37",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2669",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem regisserte og spilte hovedrollen som David i den norske filmen Uno fra 2004?",
+  "answer": "Aksel Hennie",
+  "options": [
+   "Aksel Hennie",
+   "Morten Tyldum",
+   "Nils Gaup",
+   "Erik Poppe"
+  ],
+  "source": "amb28_37",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2670",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken norsk skuespiller spilte tittelrollen i Gymnaslærer Pedersen fra 2006?",
+  "answer": "Kristoffer Joner",
+  "options": [
+   "Kristoffer Joner",
+   "Aksel Hennie",
+   "Bjørn Sundquist",
+   "Dennis Storhøi"
+  ],
+  "source": "amb28_38",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2671",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken norsk skuespiller spilte Knut Haugland i den Oscar-nominerte filmen Kon-Tiki fra 2012?",
+  "answer": "Tobias Santelmann",
+  "options": [
+   "Tobias Santelmann",
+   "Pål Sverre Hagen",
+   "Anders Baasmo",
+   "Aksel Hennie"
+  ],
+  "source": "amb28_39",
+  "locator": "Film og TV",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2672",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvem spilte rollefiguren Kjell i de klassiske norske Olsenbanden-filmene?",
+  "answer": "Carsten Byhring",
+  "options": [
+   "Carsten Byhring",
+   "Sverre Holm",
+   "Arve Opsahl",
+   "Aud Schønemann"
+  ],
+  "source": "olsen24",
+  "locator": "Innledning og bilde",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2673",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilken musikksjanger er Kirsten Flagstad særlig kjent for å ha sunget internasjonalt?",
+  "answer": "Opera",
+  "options": [
+   "Opera",
+   "Jazz",
+   "Rock",
+   "Folkemusikk"
+  ],
+  "source": "amb28_40",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2674",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hva heter den norske vokalisten som sang i den dansk-norske gruppa Aqua?",
+  "answer": "Lene Nystrøm",
+  "options": [
+   "Lene Nystrøm",
+   "Lene Marlin",
+   "Annie",
+   "Maria Mena"
+  ],
+  "source": "amb28_41",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2675",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket dansk-norsk popband hadde en verdenshit med Barbie Girl i 1997?",
+  "answer": "Aqua",
+  "options": [
+   "Aqua",
+   "Roxette",
+   "Ace of Base",
+   "ABBA"
+  ],
+  "source": "amb28_41",
+  "locator": "Liv og virke",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2676",
+  "category": 3,
+  "difficulty": 1,
+  "question": "Hvilken svensk låtskriver og produsent har laget store hits for artister som Britney Spears og Taylor Swift?",
+  "answer": "Max Martin",
+  "options": [
+   "Max Martin",
+   "Per Gessle",
+   "Benny Andersson",
+   "Avicii"
+  ],
+  "source": "amb28_42",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2677",
+  "category": 3,
+  "difficulty": 0,
+  "question": "Hvilket nordisk land stammer filmserien om Olsenbanden opprinnelig fra?",
+  "answer": "Danmark",
+  "options": [
+   "Danmark",
+   "Sverige",
+   "Finland",
+   "Island"
+  ],
+  "source": "olsen24",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2678",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett har brødrene Tarjei Bø og Johannes Thingnes Bø begge vunnet OL-medaljer i?",
+  "answer": "Skiskyting",
+  "options": [
+   "Skiskyting",
+   "Langrenn",
+   "Kombinert",
+   "Alpint"
+  ],
+  "source": "amb28_43",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2679",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Fra hvilken kommune i Vestland kommer skiskytterbrødrene Bø?",
+  "answer": "Stryn",
+  "options": [
+   "Stryn",
+   "Voss",
+   "Sogndal",
+   "Sunnfjord"
+  ],
+  "source": "amb28_44",
+  "locator": "Faktaboks",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2680",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken idrett tok Tiril Eckhoff åtte olympiske medaljer?",
+  "answer": "Skiskyting",
+  "options": [
+   "Skiskyting",
+   "Langrenn",
+   "Skøyter",
+   "Hopp"
+  ],
+  "source": "amb28_45",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2681",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken øvelse vant Aksel Lund Svindal OL-gull i under vinterlekene i Pyeongchang i 2018?",
+  "answer": "Utfor",
+  "options": [
+   "Utfor",
+   "Slalåm",
+   "Storslalåm",
+   "Kombinasjon"
+  ],
+  "source": "amb28_46",
+  "locator": "Bildetekst",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2682",
+  "category": 4,
+  "difficulty": 2,
+  "question": "Hvilken norsk alpinist representerte Peer Gynt Alpinklubb og vant fem OL-medaljer?",
+  "answer": "Kjetil Jansrud",
+  "options": [
+   "Kjetil Jansrud",
+   "Aksel Lund Svindal",
+   "Lasse Kjus",
+   "Kjetil André Aamodt"
+  ],
+  "source": "amb28_47",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2683",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett konkurrerer Henrik Kristoffersen i?",
+  "answer": "Alpint",
+  "options": [
+   "Alpint",
+   "Langrenn",
+   "Snøbrett",
+   "Skihopp"
+  ],
+  "source": "amb28_48",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2684",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken norsk alpinist vant verdenscupen sammenlagt i sesongen 2019/2020?",
+  "answer": "Aleksander Aamodt Kilde",
+  "options": [
+   "Aleksander Aamodt Kilde",
+   "Aksel Lund Svindal",
+   "Kjetil Jansrud",
+   "Henrik Kristoffersen"
+  ],
+  "source": "amb28_49",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2685",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken norsk syklist vant klassikerrittet Milano–Sanremo i 2014 og Flandern rundt i 2015?",
+  "answer": "Alexander Kristoff",
+  "options": [
+   "Alexander Kristoff",
+   "Thor Hushovd",
+   "Edvald Boasson Hagen",
+   "Dag Otto Lauritzen"
+  ],
+  "source": "amb28_50",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2686",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken norsk syklist ble verdensmester i landeveisritt i Australia i 2010?",
+  "answer": "Thor Hushovd",
+  "options": [
+   "Thor Hushovd",
+   "Alexander Kristoff",
+   "Edvald Boasson Hagen",
+   "Dag Otto Lauritzen"
+  ],
+  "source": "amb28_51",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2687",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken lagidrett har Mats Zuccarello spilt i den nordamerikanske ligaen NHL?",
+  "answer": "Ishockey",
+  "options": [
+   "Ishockey",
+   "Basketball",
+   "Fotball",
+   "Baseball"
+  ],
+  "source": "amb28_52",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2688",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilket NHL-lag debuterte Mats Zuccarello for i 2010?",
+  "answer": "New York Rangers",
+  "options": [
+   "New York Rangers",
+   "Minnesota Wild",
+   "Tampa Bay Lightning",
+   "Dallas Stars"
+  ],
+  "source": "amb28_52",
+  "locator": "NHL-karrieren",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2689",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken norsk fotballspiller scoret seiersmålet for Manchester United i Mesterliga-finalen i 1999?",
+  "answer": "Ole Gunnar Solskjær",
+  "options": [
+   "Ole Gunnar Solskjær",
+   "John Carew",
+   "Tore André Flo",
+   "Henning Berg"
+  ],
+  "source": "amb28_53",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2690",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken norsk fotballspiller vant Mesterligaen med Liverpool i 2005?",
+  "answer": "John Arne Riise",
+  "options": [
+   "John Arne Riise",
+   "Ole Gunnar Solskjær",
+   "John Carew",
+   "Steffen Iversen"
+  ],
+  "source": "amb28_54",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2691",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken norsk kvinnelig fotballspiller har vunnet Mesterligaen flere ganger med FC Barcelona?",
+  "answer": "Caroline Graham Hansen",
+  "options": [
+   "Caroline Graham Hansen",
+   "Ada Hegerberg",
+   "Guro Reiten",
+   "Frida Maanum"
+  ],
+  "source": "amb28_55",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2692",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken idrett har Nora Mørk blitt olympisk mester og verdensmester i?",
+  "answer": "Håndball",
+  "options": [
+   "Håndball",
+   "Fotball",
+   "Volleyball",
+   "Basketball"
+  ],
+  "source": "amb28_56",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2693",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken posisjon var Heidi Løke kjent for på det norske kvinnelandslaget i håndball?",
+  "answer": "Strekspiller",
+  "options": [
+   "Strekspiller",
+   "Målvakt",
+   "Kantspiller",
+   "Bakspiller"
+  ],
+  "source": "amb28_57",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2694",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken norsk håndballspiller var landslagskaptein ved EM-gullene i 2004 og 2006 og vant OL-gull i 2008?",
+  "answer": "Gro Hammerseng-Edin",
+  "options": [
+   "Gro Hammerseng-Edin",
+   "Heidi Løke",
+   "Nora Mørk",
+   "Kari Aalvik Grimsbø"
+  ],
+  "source": "amb28_58",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2695",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hva er etternavnet til den svenske fotballstjernen som er kjent under fornavnet Zlatan?",
+  "answer": "Ibrahimovic",
+  "options": [
+   "Ibrahimovic",
+   "Larsson",
+   "Ljungberg",
+   "Isak"
+  ],
+  "source": "amb28_59",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2696",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken posisjon hadde den danske fotballstjernen Peter Schmeichel?",
+  "answer": "Målvakt",
+  "options": [
+   "Målvakt",
+   "Spiss",
+   "Midtstopper",
+   "Kantspiller"
+  ],
+  "source": "amb28_60",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2697",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken dansk målvakt er sønn av Peter Schmeichel og vant Premier League med Leicester City?",
+  "answer": "Kasper Schmeichel",
+  "options": [
+   "Kasper Schmeichel",
+   "Thomas Sørensen",
+   "Anders Lindegaard",
+   "Jesper Christiansen"
+  ],
+  "source": "amb28_61",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2698",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken idrett ble svenske Sarah Sjöström olympisk mester i Rio i 2016?",
+  "answer": "Svømming",
+  "options": [
+   "Svømming",
+   "Friidrett",
+   "Sykling",
+   "Gymnastikk"
+  ],
+  "source": "amb28_62",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2699",
+  "category": 4,
+  "difficulty": 1,
+  "question": "Hvilken finsk Formel 1-fører ble verdensmester for Ferrari i 2007?",
+  "answer": "Kimi Räikkönen",
+  "options": [
+   "Kimi Räikkönen",
+   "Mika Häkkinen",
+   "Valtteri Bottas",
+   "Keke Rosberg"
+  ],
+  "source": "amb28_63",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2700",
+  "category": 4,
+  "difficulty": 0,
+  "question": "I hvilken idrett ble svenske Jan-Ove Waldner olympisk mester i Barcelona i 1992?",
+  "answer": "Bordtennis",
+  "options": [
+   "Bordtennis",
+   "Tennis",
+   "Badminton",
+   "Squash"
+  ],
+  "source": "amb28_64",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2701",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken norsk gnager klatrer i trær, har buskete hale og typiske dusker på ørene?",
+  "answer": "Ekorn",
+  "options": [
+   "Ekorn",
+   "Bever",
+   "Lemen",
+   "Mus"
+  ],
+  "source": "squirrel19",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2702",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken farge får haren vanligvis om vinteren i det meste av Norge?",
+  "answer": "Hvit",
+  "options": [
+   "Hvit",
+   "Rødbrun",
+   "Svart",
+   "Gul"
+  ],
+  "source": "amb28_65",
+  "locator": "Utseende",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2703",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket norsk rovpattedyr er den største arten i hundefamilien?",
+  "answer": "Ulv",
+  "options": [
+   "Ulv",
+   "Rødrev",
+   "Fjellrev",
+   "Mårhund"
+  ],
+  "source": "amb28_66",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2704",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter Norges og Europas største ugleart?",
+  "answer": "Hubro",
+  "options": [
+   "Hubro",
+   "Kattugle",
+   "Perleugle",
+   "Spurveugle"
+  ],
+  "source": "amb28_67",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2705",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken vanlig norsk fugl er svart og hvit med svært lang stjert med metallglans?",
+  "answer": "Skjære",
+  "options": [
+   "Skjære",
+   "Kråke",
+   "Ravn",
+   "Nøtteskrike"
+  ],
+  "source": "amb28_68",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2706",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken helsvart fugl er den største kråkefuglen i Norge?",
+  "answer": "Ravn",
+  "options": [
+   "Ravn",
+   "Kråke",
+   "Kaie",
+   "Kornkråke"
+  ],
+  "source": "amb28_69",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2707",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken vanlig norsk kråkefugl har grå kropp med svart hode, bryst, vinger og stjert?",
+  "answer": "Kråke (gråkråke)",
+  "options": [
+   "Kråke (gråkråke)",
+   "Ravn",
+   "Skjære",
+   "Kaie"
+  ],
+  "source": "amb28_70",
+  "locator": "Utseende",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2708",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken vanlig norsk and har hann med grønt hode, gult nebb og hvit halsring i praktdrakten?",
+  "answer": "Stokkand",
+  "options": [
+   "Stokkand",
+   "Ærfugl",
+   "Kvinand",
+   "Krikkand"
+  ],
+  "source": "amb28_71",
+  "locator": "Utseende",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2709",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken norsk sjøfugl har fått tilnavnet sjøpapegøye på grunn av sitt store, flerfargede nebb?",
+  "answer": "Lunde (lundefugl)",
+  "options": [
+   "Lunde (lundefugl)",
+   "Alke",
+   "Lomvi",
+   "Havhest"
+  ],
+  "source": "amb28_72",
+  "locator": "Utseende",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2710",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter det når tidevannet langs norskekysten er på sitt høyeste?",
+  "answer": "Flo",
+  "options": [
+   "Flo",
+   "Fjære",
+   "Strøm",
+   "Bølge"
+  ],
+  "source": "tides",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2711",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hva heter det når tidevannet langs norskekysten er på sitt laveste?",
+  "answer": "Fjære",
+  "options": [
+   "Fjære",
+   "Flo",
+   "Springflo",
+   "Høyvann"
+  ],
+  "source": "tides",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2712",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Omtrent hvor mange timer går det vanligvis mellom to floer langs norskekysten, avrundet til nærmeste hele time?",
+  "answer": "12 timer",
+  "options": [
+   "12 timer",
+   "6 timer",
+   "24 timer",
+   "48 timer"
+  ],
+  "source": "tides",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2713",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket norsk løvtre er kjent for at de runde bladene rasler selv i svært svak vind?",
+  "answer": "Osp",
+  "options": [
+   "Osp",
+   "Eik",
+   "Bjørk",
+   "Hassel"
+  ],
+  "source": "amb28_73",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2714",
+  "category": 5,
+  "difficulty": 2,
+  "question": "Hva heter de to eikeartene som naturlig forekommer i Norge?",
+  "answer": "Sommereik og vintereik",
+  "options": [
+   "Sommereik og vintereik",
+   "Rødeik og hviteik",
+   "Dvergeik og hengeeik",
+   "Steineik og korkeik"
+  ],
+  "source": "amb28_74",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2715",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilken vanlig norsk bærtype består av mange små frukter samlet i ett bær og blir vanligvis rød når den er moden?",
+  "answer": "Bringebær",
+  "options": [
+   "Bringebær",
+   "Blåbær",
+   "Tyttebær",
+   "Rips"
+  ],
+  "source": "amb28_75",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2716",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Fra hvilket nordisk land kom forskeren som har gitt navn til Celsius-skalaen?",
+  "answer": "Sverige",
+  "options": [
+   "Sverige",
+   "Danmark",
+   "Finland",
+   "Island"
+  ],
+  "source": "amb28_76",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2717",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken dansk astronom er kjent for sine nøyaktige observasjoner av planetene før teleskopet ble oppfunnet?",
+  "answer": "Tycho Brahe",
+  "options": [
+   "Tycho Brahe",
+   "Ole Rømer",
+   "Niels Bohr",
+   "Hans Christian Ørsted"
+  ],
+  "source": "amb28_77",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2718",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken dansk forsker oppdaget i 1820 at elektrisk strøm påvirker en magnetnål?",
+  "answer": "Hans Christian Ørsted",
+  "options": [
+   "Hans Christian Ørsted",
+   "Tycho Brahe",
+   "Niels Bohr",
+   "Ole Rømer"
+  ],
+  "source": "amb28_78",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2719",
+  "category": 5,
+  "difficulty": 1,
+  "question": "Hvilken dansk astronom viste ved målinger at lyset har en endelig hastighet?",
+  "answer": "Ole Rømer",
+  "options": [
+   "Ole Rømer",
+   "Tycho Brahe",
+   "Hans Christian Ørsted",
+   "Niels Bohr"
+  ],
+  "source": "amb28_79",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2720",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket norsk pattedyr i mårfamilien har hvitt hode med en bred svart stripe på hver side og lever blant annet av meitemark?",
+  "answer": "Grevling",
+  "options": [
+   "Grevling",
+   "Mår",
+   "Røyskatt",
+   "Mink"
+  ],
+  "source": "amb28_80",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2721",
+  "category": 5,
+  "difficulty": 0,
+  "question": "Hvilket norsk skogsbær er rødt og syrlig og vokser på lave lyngbusker med vintergrønne blader?",
+  "answer": "Tyttebær",
+  "options": [
+   "Tyttebær",
+   "Blåbær",
+   "Molte",
+   "Markjordbær"
+  ],
+  "source": "amb28_81",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2722",
+  "category": 5,
+  "difficulty": 1,
+  "question": "I hvilket år av en vanlig toårig vekstsyklus bærer nye bringebærskudd normalt frukt?",
+  "answer": "Andre året",
+  "options": [
+   "Andre året",
+   "Første året",
+   "Tredje året",
+   "Fjerde året"
+  ],
+  "source": "amb28_75",
+  "locator": "Beskrivelse",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2723",
+  "category": 1,
+  "difficulty": 1,
+  "question": "Hvilken by ved Mjøsa er sete for fylkesadministrasjonen i Innlandet?",
+  "answer": "Hamar",
+  "options": [
+   "Hamar",
+   "Gjøvik",
+   "Lillehammer",
+   "Kongsvinger"
+  ],
+  "source": "amb28_82",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2724",
+  "category": 1,
+  "difficulty": 0,
+  "question": "I hvilket fylke ligger Notodden?",
+  "answer": "Telemark",
+  "options": [
+   "Telemark",
+   "Vestfold",
+   "Buskerud",
+   "Agder"
+  ],
+  "source": "amb28_83",
+  "locator": "Innledning",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
+ },
+ {
+  "id": "2725",
+  "category": 4,
+  "difficulty": 0,
+  "question": "Hvilken nordmann ble verdensmester i langsjakk for første gang i 2013?",
+  "answer": "Magnus Carlsen",
+  "options": [
+   "Magnus Carlsen",
+   "Simen Agdestein",
+   "Jon Ludvig Hammer",
+   "Aryan Tari"
+  ],
+  "source": "amb28_84",
+  "locator": "Verdensmesterskapet i 2013",
+  "reviewed": "2026-12-16",
+  "reviewBatch": 28
  }
 ];
 export const ambitionSources = {
@@ -7315,6 +9202,601 @@ export const ambitionSources = {
   "italic": "Store norske leksikon",
   "metadataChecked": "2026-12-16",
   "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_0": {
+  "apa": "NRK. (2014, 5. mars). Total forvirring. Hentet 16. desember 2026 fra",
+  "url": "https://arkiv.nrk.no/programoversikt/avansert/index574c.html",
+  "italic": "Total forvirring",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_1": {
+  "apa": "NRK. (2014, 5. mars). Månetoppen er vår! Hentet 16. desember 2026 fra",
+  "url": "https://arkiv.nrk.no/programoversikt/avansert/indexd441.html",
+  "italic": "Månetoppen er vår!",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_2": {
+  "apa": "Bergen Sentrum AS. (u.å.). Pepperkakebyen. Hentet 16. desember 2026 fra",
+  "url": "https://www.bergensentrum.no/bedrift/pepperkakebyen/",
+  "italic": "Pepperkakebyen",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_3": {
+  "apa": "Mehlum, F., & Schandy, T. (2026, 11. desember). Dompap. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/dompap",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_4": {
+  "apa": "Visit Sweden. (2026, 5. november). How to celebrate Christmas in Sweden – a guide to traditions and activities. Hentet 16. desember 2026 fra",
+  "url": "https://visitsweden.com/what-to-do/culture-history-and-art/swedish-traditions/christmas/swedish-christmas-best-holiday-season/",
+  "italic": "How to celebrate Christmas in Sweden – a guide to traditions and activities",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_5": {
+  "apa": "Ministry of Foreign Affairs of Denmark. (u.å.). Risalamande – Danish rice pudding. Hentet 16. desember 2026 fra",
+  "url": "https://denmark.dk/people-and-culture/christmas-recipes/risalamande",
+  "italic": "Risalamande – Danish rice pudding",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_6": {
+  "apa": "Mæhlum, L. (2026, 27. april). Gjøvik. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Gj%C3%B8vik",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_7": {
+  "apa": "Haugen, M. O. (2026, 14. juli). Stjørdal. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Stj%C3%B8rdal",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_8": {
+  "apa": "Rosvold, K. A. (2026, 17. november). Steinkjer. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Steinkjer",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_9": {
+  "apa": "Moe, K., & Thorsnæs, G. (2026, 2. mars). Rjukan. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Rjukan",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_10": {
+  "apa": "Thorsnæs, G. (2026, 12. mars). Åndalsnes. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/%C3%85ndalsnes",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_11": {
+  "apa": "Flåm. (2026, 2. mars). I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Fl%C3%A5m",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_12": {
+  "apa": "Thorsnæs, G., & Lauritzen, P. R. (2026, 14. mars). Egersund. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Egersund",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_13": {
+  "apa": "Thorsnæs, G., & Mæhlum, L. (2026, 2. mars). Finnsnes. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Finnsnes",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_14": {
+  "apa": "Mæhlum, L. (2026, 24. oktober). Göteborg. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/G%C3%B6teborg",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_15": {
+  "apa": "Mæhlum, L. (2026, 3. november). Malmö. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Malm%C3%B6",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_16": {
+  "apa": "Pihl, R., & Arntzen, J. G. (2025, 26. mai). Odense. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Odense",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_17": {
+  "apa": "Pihl, R. (2026, 12. juni). Åbo. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/%C3%85bo",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_18": {
+  "apa": "Pihl, R. (2024, 22. november). Tammerfors. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Tammerfors",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_19": {
+  "apa": "Pihl, R., & Mæhlum, L. (2026, 10. mai). Akureyri. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Akureyri",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_20": {
+  "apa": "Bonde, A., & Tvedt, K. A. (2025, 1. oktober). Jens Stoltenberg. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Jens_Stoltenberg",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_21": {
+  "apa": "Kjølås, H. (2025, 25. mars). Einar Gerhardsen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Einar_Gerhardsen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_22": {
+  "apa": "Thowsen, A., & Mardal, M. A. (2026, 3. september). Christian Michelsen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Christian_Michelsen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_23": {
+  "apa": "Hjeltnes, G., Tvedt, K. A., & Ravndal, E. J. (2025, 25. mars). Trygve Lie. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Trygve_Lie",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_24": {
+  "apa": "Langslet, L. R., & Bratberg, T. (2026, 28. september). Sonja - dronning. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Sonja_-_dronning",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_25": {
+  "apa": "Kirkholt, T. (2025, 25. mars). Harald Sohlberg. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Harald_Sohlberg",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_26": {
+  "apa": "Jørgensen, T., & Weihe, H.-J. W. (2026, 31. august). Hans Egede. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Hans_Egede",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_27": {
+  "apa": "Drangsholt, J. S. (2026, 6. juni). Lars Saabye Christensen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Lars_Saabye_Christensen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_28": {
+  "apa": "Buset, I. (2026, 14. september). Bjørn Eidsvåg. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Bj%C3%B8rn_Eidsv%C3%A5g",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_29": {
+  "apa": "Bjørkvik, H., Opsahl, E., & Norseng, P. G. (2026, 10. februar). Margrete 1. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Margrete_1.",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_30": {
+  "apa": "Carl 16. Gustaf. (2026, 1. oktober). I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Carl_16._Gustaf",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_31": {
+  "apa": "Wærdahl, R. B., & Forr, G. (2025, 13. oktober). Snorre Sturlason. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Snorre_Sturlason",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_32": {
+  "apa": "Nedland, S., & Bergan, J. V. (2026, 13. desember). Anne Grete Preus. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Anne_Grete_Preus",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_33": {
+  "apa": "Eide, H. (2026, 27. juni). Åse Kleveland. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/%C3%85se_Kleveland",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_34": {
+  "apa": "Rønsen, A., & Bergan, J. V. (2026, 5. juli). Lene Marlin. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Lene_Marlin",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_35": {
+  "apa": "Bergan, J. V. (2026, 3. juli). Madrugada. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Madrugada",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_36": {
+  "apa": "Bergan, J. V. (2026, 3. juli). Morten Abel. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Morten_Abel",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_37": {
+  "apa": "Bikset, L. (2024, 25. november). Aksel Hennie. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Aksel_Hennie",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_38": {
+  "apa": "Bikset, L. (2024, 26. november). Kristoffer Joner. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kristoffer_Joner",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_39": {
+  "apa": "Bikset, L. (2026, 13. april). Tobias Santelmann. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Tobias_Santelmann",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_40": {
+  "apa": "Svendsen, T. O. (2026, 24. november). Kirsten Flagstad. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kirsten_Flagstad",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_41": {
+  "apa": "Bergan, J. V. (2026, 10. juli). Lene Nystrøm. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Lene_Nystr%C3%B8m",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_42": {
+  "apa": "Bergan, J. V. (2025, 5. oktober). Max Martin. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Max_Martin",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_43": {
+  "apa": "Bolme, M., & Bryhn, R. (2026, 20. mars). Tarjei Bø. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Tarjei_B%C3%B8",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_44": {
+  "apa": "Bolme, M. (2026, 20. mars). Johannes Thingnes Bø. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Johannes_Thingnes_B%C3%B8",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_45": {
+  "apa": "Bolme, M., Bryhn, R., & Askheim, S. (2026, 18. november). Tiril Eckhoff. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Tiril_Eckhoff",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_46": {
+  "apa": "Bryhn, R., & Jørgensen, H. J. (2026, 30. oktober). Aksel Lund Svindal. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Aksel_Lund_Svindal",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_47": {
+  "apa": "Bryhn, R., & Jørgensen, H. J. (2026, 30. mars). Kjetil Jansrud. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kjetil_Jansrud",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_48": {
+  "apa": "Bryhn, R., Jørgensen, H. J., & Askheim, S. (2026, 18. februar). Henrik Kristoffersen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Henrik_Kristoffersen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_49": {
+  "apa": "Bryhn, R., & Jørgensen, H. J. (2024, 12. desember). Aleksander Aamodt Kilde. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Aleksander_Aamodt_Kilde",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_50": {
+  "apa": "Solheim, T. H., Jørgensen, H. J., & Askheim, S. (2026, 10. april). Alexander Kristoff. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Alexander_Kristoff",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_51": {
+  "apa": "Jørgensen, H. J., & Bryhn, R. (2024, 26. november). Thor Hushovd. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Thor_Hushovd",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_52": {
+  "apa": "Mikkelsen, M. N., & Askheim, S. (2026, 6. desember). Mats Zuccarello. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Mats_Zuccarello",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_53": {
+  "apa": "Bolme, M., & Holm, J. (2025, 29. august). Ole Gunnar Solskjær. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Ole_Gunnar_Solskj%C3%A6r",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_54": {
+  "apa": "Holm, J. (2024, 26. november). John Arne Riise. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/John_Arne_Riise",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_55": {
+  "apa": "Holm, J. (2026, 4. oktober). Caroline Graham Hansen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Caroline_Graham_Hansen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_56": {
+  "apa": "Bryhn, R., & Aune, T. (2025, 17. desember). Nora Mørk. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Nora_M%C3%B8rk",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_57": {
+  "apa": "Bryhn, R., & Aune, T. (2024, 26. november). Heidi Løke. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Heidi_L%C3%B8ke",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_58": {
+  "apa": "Bryhn, R., & Aune, T. (2024, 26. november). Gro Hammerseng-Edin. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Gro_Hammerseng-Edin",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_59": {
+  "apa": "Lübeck, E. (2024, 25. november). Zlatan Ibrahimovic. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Zlatan_Ibrahimovic",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_60": {
+  "apa": "Lübeck, E. (2024, 25. november). Peter Schmeichel. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Peter_Schmeichel",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_61": {
+  "apa": "Lübeck, E., & Mikkelsen, M. N. (2026, 10. september). Kasper Schmeichel. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kasper_Schmeichel",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_62": {
+  "apa": "Askheim, S. (2023, 13. oktober). Sarah Sjöström. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Sarah_Sj%C3%B6str%C3%B6m",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_63": {
+  "apa": "Hansen, F. N. (2024, 26. november). Kimi Räikkönen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Kimi_R%C3%A4ikk%C3%B6nen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_64": {
+  "apa": "Bryhn, R. (2024, 25. november). Jan-Ove Waldner. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Jan-Ove_Waldner",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_65": {
+  "apa": "Frafjord, K. (2026, 6. november). Hare. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/hare",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_66": {
+  "apa": "Zimmermann, B. (2026, 15. november). Ulv. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/ulv",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_67": {
+  "apa": "Kroglund, R. T. (2026, 3. august). Hubro. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/hubro",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_68": {
+  "apa": "Hogstad, O., & Husby, M. (2026, 17. november). Skjære. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/skj%C3%A6re",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_69": {
+  "apa": "Hogstad, O., & Husby, M. (2026, 12. oktober). Ravn. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/ravn",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_70": {
+  "apa": "Hogstad, O., & Husby, M. (2026, 7. oktober). Kråke. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/kr%C3%A5ke",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_71": {
+  "apa": "Kroglund, R. T. (2026, 8. november). Stokkand. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/stokkand",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_72": {
+  "apa": "Barth, E. K., Mehlum, F., Syvertsen, P. O., & Helberg, M. (2026, 4. august). Lunde. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/lunde",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_73": {
+  "apa": "Grindeland, J. M., & Larsen, Ø. S. (2026, 9. desember). Osp. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/osp",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_74": {
+  "apa": "Grindeland, J. M., Sunding, P., Foslie, M., & Larsen, Ø. S. (2026, 4. november). Eik. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/eik",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_75": {
+  "apa": "Vik, U., & Solberg, S. Ø. (2026, 15. november). Bringebær. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/bringeb%C3%A6r",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_76": {
+  "apa": "Mæhlum, L., & Hammerstrøm, M. (2025, 24. februar). Anders Celsius. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Anders_Celsius",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_77": {
+  "apa": "Ringnes, T., & Hammerstrøm, M. (2025, 15. desember). Tycho Brahe. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Tycho_Brahe",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_78": {
+  "apa": "Hans Christian Ørsted. (2024, 27. november). I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Hans_Christian_%C3%98rsted",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_79": {
+  "apa": "Ole Rømer. (2026, 9. november). I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Ole_R%C3%B8mer",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_80": {
+  "apa": "Østbye, E., & Rueness, E. K. (2026, 6. november). Grevling. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/grevling",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_81": {
+  "apa": "Vik, U. (2026, 15. november). Tyttebær. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/tytteb%C3%A6r",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_82": {
+  "apa": "Svendsen, T. O., Mæhlum, L., & Lauritzen, P. R. (2026, 26. juli). Hamar. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Hamar",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_83": {
+  "apa": "Nilsen, J. E., Lundbo, S., & Selland, S.-G. (2026, 17. november). Notodden. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Notodden",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
+ },
+ "amb28_84": {
+  "apa": "Grønn, A., Briseid, H. M., & Stanford, S. (2025, 31. desember). Magnus Carlsen. I Store norske leksikon. Hentet 16. desember 2026 fra",
+  "url": "https://snl.no/Magnus_Carlsen",
+  "italic": "Store norske leksikon",
+  "metadataChecked": "2026-12-16",
+  "versionStatus": "Lest i nettutgaven 16. desember 2026."
  }
 };
 export const ambitionRegions = {
@@ -7723,7 +10205,118 @@ export const ambitionRegions = {
  "2611": "nordic",
  "2612": "nordic",
  "2613": "nordic",
- "2614": "nordic"
+ "2614": "nordic",
+ "2615": "norway",
+ "2616": "norway",
+ "2617": "norway",
+ "2618": "norway",
+ "2619": "norway",
+ "2620": "norway",
+ "2621": "norway",
+ "2622": "nordic",
+ "2623": "nordic",
+ "2624": "nordic",
+ "2625": "nordic",
+ "2626": "nordic",
+ "2627": "nordic",
+ "2628": "nordic",
+ "2629": "nordic",
+ "2630": "norway",
+ "2631": "norway",
+ "2632": "norway",
+ "2633": "norway",
+ "2634": "norway",
+ "2635": "norway",
+ "2636": "norway",
+ "2637": "norway",
+ "2638": "nordic",
+ "2639": "nordic",
+ "2640": "nordic",
+ "2641": "nordic",
+ "2642": "nordic",
+ "2643": "nordic",
+ "2644": "norway",
+ "2645": "norway",
+ "2646": "norway",
+ "2647": "norway",
+ "2648": "norway",
+ "2649": "norway",
+ "2650": "nordic",
+ "2651": "norway",
+ "2652": "norway",
+ "2653": "norway",
+ "2654": "nordic",
+ "2655": "nordic",
+ "2656": "nordic",
+ "2657": "nordic",
+ "2658": "nordic",
+ "2659": "norway",
+ "2660": "norway",
+ "2661": "norway",
+ "2662": "norway",
+ "2663": "norway",
+ "2664": "norway",
+ "2665": "norway",
+ "2666": "norway",
+ "2667": "norway",
+ "2668": "norway",
+ "2669": "norway",
+ "2670": "norway",
+ "2671": "norway",
+ "2672": "norway",
+ "2673": "norway",
+ "2674": "norway",
+ "2675": "nordic",
+ "2676": "nordic",
+ "2677": "nordic",
+ "2678": "norway",
+ "2679": "norway",
+ "2680": "norway",
+ "2681": "norway",
+ "2682": "norway",
+ "2683": "norway",
+ "2684": "norway",
+ "2685": "norway",
+ "2686": "norway",
+ "2687": "norway",
+ "2688": "norway",
+ "2689": "norway",
+ "2690": "norway",
+ "2691": "norway",
+ "2692": "norway",
+ "2693": "norway",
+ "2694": "norway",
+ "2695": "nordic",
+ "2696": "nordic",
+ "2697": "nordic",
+ "2698": "nordic",
+ "2699": "nordic",
+ "2700": "nordic",
+ "2701": "norway",
+ "2702": "norway",
+ "2703": "norway",
+ "2704": "norway",
+ "2705": "norway",
+ "2706": "norway",
+ "2707": "norway",
+ "2708": "norway",
+ "2709": "norway",
+ "2710": "norway",
+ "2711": "norway",
+ "2712": "norway",
+ "2713": "norway",
+ "2714": "norway",
+ "2715": "norway",
+ "2716": "nordic",
+ "2717": "nordic",
+ "2718": "nordic",
+ "2719": "nordic",
+ "2720": "norway",
+ "2721": "norway",
+ "2722": "norway",
+ "2723": "norway",
+ "2724": "norway",
+ "2725": "norway"
 };
 export const ambitionReserve = [
  "203",
@@ -8060,5 +10653,116 @@ export const ambitionReserve = [
  "610",
  "611",
  "612",
- "613"
+ "613",
+ "149",
+ "674",
+ "794",
+ "1110",
+ "151",
+ "166",
+ "676",
+ "919",
+ "1112",
+ "677",
+ "694",
+ "681",
+ "695",
+ "922",
+ "1360",
+ "1042",
+ "1130",
+ "1131",
+ "931",
+ "1248",
+ "932",
+ "1250",
+ "1254",
+ "1120",
+ "1251",
+ "1256",
+ "260",
+ "233",
+ "937",
+ "1629",
+ "234",
+ "344",
+ "345",
+ "347",
+ "348",
+ "349",
+ "350",
+ "352",
+ "353",
+ "355",
+ "356",
+ "357",
+ "358",
+ "359",
+ "360",
+ "400",
+ "1529",
+ "401",
+ "1533",
+ "402",
+ "715",
+ "403",
+ "1171",
+ "404",
+ "392",
+ "1396",
+ "405",
+ "393",
+ "1401",
+ "406",
+ "865",
+ "1534",
+ "407",
+ "1056",
+ "1538",
+ "488",
+ "518",
+ "490",
+ "519",
+ "514",
+ "1075",
+ "491",
+ "515",
+ "1202",
+ "492",
+ "516",
+ "1542",
+ "493",
+ "484",
+ "1546",
+ "520",
+ "485",
+ "1553",
+ "521",
+ "486",
+ "1610",
+ "522",
+ "513",
+ "1701",
+ "614",
+ "615",
+ "616",
+ "617",
+ "618",
+ "619",
+ "620",
+ "621",
+ "622",
+ "623",
+ "624",
+ "625",
+ "626",
+ "627",
+ "628",
+ "629",
+ "630",
+ "633",
+ "635",
+ "636",
+ "637",
+ "638"
 ];
