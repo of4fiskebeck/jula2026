@@ -118,6 +118,52 @@ try{
  console.log('Bestått: vekslende kategoritrekk på dag '+pos+' og angre.');
  }
 
+ // Turn rule is set on creation and never mutable; enforce the exact next turn for
+ // both individual and team rooms, including pre-existing rooms without the field.
+ {
+ const {newTeamRoom,joinTeam,startTeam}=await import('../public/team-core.js');
+ for(const team of [false,true]){
+   const hUid='turnHost'+Number(team),rUid='turnReader'+Number(team),h=as(hUid),reader=as(rUid),outsider=as('turnOutsider');
+   const path=team?'teamRooms':'quizRooms';
+   const refAt=(db,c)=>doc(db,path,c);
+   const make=mode=>team?newTeamRoom(hUid,'Vert',[{name:'Nord',limit:1},{name:'Sør',limit:1}],'mixed',123,[],mode):newRoom(hUid,'Vert',2,123,[],'mixed',mode);
+   const join=r=>team?joinTeam(r,rUid,'Leser','E'):joinRoom(r,rUid,'Leser');
+   const start=r=>team?startTeam(r,hUid):startRoom(r,hUid);
+   const badCode='ABCDEF0000000099';
+   for(const invalid of ['bad',null,1,{},'x'.repeat(1000)])
+     await assertFails(setDoc(refAt(h,badCode),{...make('single'),turnMode:invalid}));
+   for(const [i,mode] of ['single','untilWrong',undefined].entries())for(const ok of [true,false]){
+     const c='ABCDEF00000000'+i+Number(ok),at=db=>refAt(db,c);
+     let r=make(mode);
+     if(mode===undefined)delete r.turnMode;
+     await assertSucceeds(setDoc(at(h),r));
+     const joined=join(r);
+     await assertFails(setDoc(at(reader),{...joined,turnMode:mode==='single'?'untilWrong':'single'}));
+     await assertSucceeds(setDoc(at(reader),joined));
+     r=start(joined);
+     await assertFails(setDoc(at(h),{...r,turnMode:mode==='single'?'untilWrong':'single'}));
+     await assertSucceeds(setDoc(at(h),r));
+     r=moveOne(r,hUid);await assertSucceeds(setDoc(at(h),r));
+     // Seed only the question to isolate the new transition from question selection.
+     r={...r,phase:'question',round:r.round+1,question:'1352',category:5,used:['1352'],history:['1352']};
+     await env.withSecurityRulesDisabled(ctx=>setDoc(at(ctx.firestore()),r));
+     const marked=mark(r,rUid,ok);
+     await assertFails(setDoc(at(reader),{...marked,turnMode:mode==='single'?'untilWrong':'single',markedAt:serverTimestamp()}));
+     await assertSucceeds(setDoc(at(reader),{...marked,markedAt:serverTimestamp()}));
+     const expired={...marked,markedAt:Timestamp.fromMillis(Date.now()-20000)};
+     await env.withSecurityRulesDisabled(ctx=>setDoc(at(ctx.firestore()),expired));
+     const next=nextTurn(expired,hUid);
+     const wrong=next.phase==='choose'?{...next,phase:'move',turn:1}:{...next,phase:'choose',turn:0};
+     await assertFails(setDoc(at(h),wrong));
+     await assertFails(setDoc(at(outsider),next));
+     await assertFails(setDoc(at(h),{...next,turnMode:mode==='single'?'untilWrong':'single'}));
+     await assertSucceeds(setDoc(at(h),next));
+     assert.equal((await getDoc(at(h))).data().phase,ok&&mode!=='single'?'choose':'move');
+   }
+ }
+ console.log('Bestått: begge turregler, gamle rom, uforanderlig valg og autoriserte turskift for spillere og lag.');
+ }
+
  // Team game: create, roster and capacity, roles, exact score/option transition, resume and isolation.
  {
  const {newTeamRoom,joinTeam,startTeam,reorderTeams,moveOne:teamMove,drawCategory:teamDraw,requestOptions:teamOptions,mark:teamMark,undoMark:teamUndo,nextTurn:teamNext}=await import('../public/team-core.js');

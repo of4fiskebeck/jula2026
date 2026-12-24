@@ -27,7 +27,7 @@ jobs:
       - name: Verify manually published Firestore rules version
         shell: bash
         run: |
-          expected="956bab95a5f91137ff89276e655586462bffb268"
+          expected="3bdd2c03260b8ead9a031c492f6deb56c7049856"
           actual="$(git hash-object firestore.rules)"
           if [ "$actual" != "$expected" ]; then
             echo "::error::Firestore rules have changed. Publish and verify them in Firebase before updating the workflow fingerprint."

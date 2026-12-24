@@ -1,3 +1,4 @@
+import {defaultTurnMode,validTurnMode,keepsTurn} from './turn-mode.js';
 import {zeroCategories,categoryCounts,countCategory} from './category-stats.js';
 import {validMode,levelPool} from './difficulty.js';
 import {pickBalanced} from './question-review.js';
@@ -9,10 +10,10 @@ export function standings(r){const rows=r.order.map(id=>({id,name:r.names[id],po
 export const mergeSeen=(...lists)=>[...new Set(lists.flat().filter(x=>typeof x==='string'))];
 export const millis=v=>typeof v==='number'?v:v?.toMillis?.()??0;
 export const undoRemaining=(r,now=Date.now())=>r.phase==='feedback'&&r.feedback?.before&&r.markedAt?Math.max(0,millis(r.markedAt)+3000-now):0;
-export function newRoom(uid,name,count,now=Date.now(),seen=[],difficulty='mixed'){
- if(![2,3,4].includes(count)||!validName(name)||!validMode(difficulty))throw Error('Velg antall spillere og navn.');
+export function newRoom(uid,name,count,now=Date.now(),seen=[],difficulty='mixed',turnMode=defaultTurnMode){
+ if(![2,3,4].includes(count)||!validName(name)||!validMode(difficulty)||!validTurnMode(turnMode))throw Error('Velg antall spillere og navn.');
  const id=ids.includes(name.trim()[0].toUpperCase())?name.trim()[0].toUpperCase():ids[0];
- return {host:uid,count,difficulty,paused:false,order:[id],members:{[id]:uid},names:{[id]:name.trim()},scores:{[id]:emptyScore()},phase:'lobby',turn:0,round:0,question:null,category:null,feedback:null,winner:null,used:[],history:mergeSeen(seen),markedAt:null,createdAt:now,finishedAt:null};
+ return {host:uid,count,difficulty,turnMode,paused:false,order:[id],members:{[id]:uid},names:{[id]:name.trim()},scores:{[id]:emptyScore()},phase:'lobby',turn:0,round:0,question:null,category:null,feedback:null,winner:null,used:[],history:mergeSeen(seen),markedAt:null,createdAt:now,finishedAt:null};
 }
 export const mySeat=(r,uid)=>r.order.find(id=>r.members[id]===uid);
 export const answerSeat=r=>r.order[r.turn];
@@ -75,7 +76,7 @@ export function undoMark(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet 
  if(r.phase!=='feedback'||role(r,uid)!=='read'||undoRemaining(r,now)<=0)throw Error('Angrefristen er utløpt eller du er ikke leseren.');
  return {...r,round:r.round+1,scores:{...r.scores,[r.feedback.id]:r.feedback.before},phase:'question',feedback:null,markedAt:null,winner:null,finishedAt:null};
 }
-export function nextTurn(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet er på pause.');if(r.phase!=='feedback'||role(r,uid)!=='answer')throw Error('Vent på spilleren som svarte.');if(undoRemaining(r,now)>0)throw Error('Vent til angrefristen er ute.');return {...r,round:r.round+1,phase:r.winner?'finished':r.feedback.ok?'choose':'move',turn:r.winner||r.feedback.ok?r.turn:(r.turn+1)%r.order.length,question:null,category:null,feedback:null,optionsRequested:false,markedAt:null}}
+export function nextTurn(r,uid,now=Date.now()){if(r.paused)throw Error('Spillet er på pause.');if(r.phase!=='feedback'||role(r,uid)!=='answer')throw Error('Vent på spilleren som svarte.');if(undoRemaining(r,now)>0)throw Error('Vent til angrefristen er ute.');const keep=keepsTurn(r.turnMode,r.feedback.ok);return {...r,round:r.round+1,phase:r.winner?'finished':keep?'choose':'move',turn:r.winner||keep?r.turn:(r.turn+1)%r.order.length,question:null,category:null,feedback:null,optionsRequested:false,markedAt:null}}
 export function matchResult(r,name){if(r.phase==='cancelled'||!r.winner||!r.finishedAt||!validName(name))return null;return {type:'match',name:name.trim(),winner:r.winner,finishedAt:r.finishedAt,players:Object.fromEntries(r.order.map(id=>[id,{name:r.names[id],position:r.scores[id].pos,categories:r.scores[id].earned.length,...(scoreStats(r.scores[id])?{stats:scoreStats(r.scores[id])}:{}),...(categoryCounts(r.scores[id])?{categoryStats:categoryCounts(r.scores[id])}:{})}]))}}
 
 export function pauseRoom(r,uid,value){if(uid!==r.host||typeof value!=='boolean'||!['move','choose','question'].includes(r.phase))throw Error('Bare verten kan pause mellom registrerte svar.');if(Boolean(r.paused)===value)return r;return {...r,paused:value,round:r.round+1}}
