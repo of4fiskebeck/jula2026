@@ -157,5 +157,33 @@ try{
  actual=(await getDoc(tr(h))).data();r=teamNext(actual,'teamHost');await assertFails(setDoc(tr(n),r));await assertSucceeds(setDoc(tr(h),r));assert.equal(r.turn,1);
  await assertFails(deleteDoc(tr(h)));console.log('Bestått: lagspill, 24-spillergrense, romisolasjon, lagkaptein, felles spørsmål, alternativer, poeng og angre.');
  }
+
+ // New room turn mode: exact transition and immutable selection in both room types.
+ {
+ const {newTeamRoom,joinTeam,startTeam}=await import('../public/team-core.js');
+ for(const team of [false,true]){
+  const h=as('host'),g=as('reader1'),c=team?'AABBCCDDEEFF0022':'1234567890ABCDE0';
+  const rr=db=>doc(db,team?'teamRooms':'quizRooms',c);
+  let r=team?newTeamRoom('host','Espen',[{name:'Nord',limit:2},{name:'Sør',limit:2}],'mixed',123,[],'single'):newRoom('host','Espen',2,123,[],'mixed','single');
+  await assertFails(setDoc(rr(h),{...r,turnMode:'invalid'}));
+  await assertSucceeds(setDoc(rr(h),r));
+  let j=team?joinTeam(r,'reader1','Joho','E'):joinRoom(r,'reader1','Joho');
+  await assertFails(setDoc(rr(g),{...j,turnMode:'streak'}));
+  await assertSucceeds(setDoc(rr(g),j));
+  r=team?startTeam(j,'host'):startRoom(j,'host');
+  await assertFails(setDoc(rr(h),{...r,turnMode:'streak'}));await assertSucceeds(setDoc(rr(h),r));
+  r=moveOne(r,'host');await assertSucceeds(setDoc(rr(h),r));
+  r={...r,phase:'question',question:'1352',category:5,round:r.round+1,used:['1352'],history:['1352'],optionsRequested:false};
+  await assertSucceeds(setDoc(rr(h),r));
+  r=mark(r,'reader1',true);await assertSucceeds(setDoc(rr(g),{...r,markedAt:serverTimestamp()}));
+  await env.withSecurityRulesDisabled(async ctx=>setDoc(rr(ctx.firestore()),{...r,markedAt:Timestamp.fromMillis(Date.now()-20000)}));
+  r=(await getDoc(rr(h))).data();const next=nextTurn(r,'host');
+  assert.equal(next.turn,1);assert.equal(next.phase,'move');assert.equal(next.scores[r.order[0]].pos,3);
+  await assertFails(setDoc(rr(h),{...next,turn:0,phase:'choose'}));
+  await assertFails(setDoc(rr(h),{...next,turnMode:'streak'}));
+  await assertSucceeds(setDoc(rr(h),next));
+ }
+ console.log('Bestått: valgfri runderegel, korrekt turbytte og uforanderlig rominnstilling.');
+ }
  console.log('Bestått: '+checks+' scenarier for svarregistrering, autorisasjon, angre og videre spill.');
 }finally{await env.cleanup()}
