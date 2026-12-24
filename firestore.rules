@@ -2,6 +2,8 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     // quizRooms: shared game state for members; host creates and controls lifecycle.
+    // quizRooms and teamRooms: optional immutable turnMode ('untilWrong' or 'single');
+    // legacy rooms without it keep the 'untilWrong' rule.
     // quizUsers: account-scoped profile, active-room index, seen questions and results.
     // questionAttempts: immutable completed-round observations, not cancellation events.
     function owns(uid) { return request.auth != null && request.auth.uid == uid; }
@@ -45,7 +47,8 @@ service cloud.firestore {
       function reader(d) { return d.order[(d.turn + 1) % d.order.size()]; }
       function changes(keys) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys); }
       function basic(d) {
-        return d.keys().hasOnly(['host','count','order','members','names','scores','phase','turn','round','question','category','feedback','winner','used','history','markedAt','createdAt','finishedAt','difficulty','paused','optionsRequested']) && d.get('optionsRequested',false) is bool
+        return d.keys().hasOnly(['host','count','order','members','names','scores','phase','turn','round','question','category','feedback','winner','used','history','markedAt','createdAt','finishedAt','difficulty','turnMode','paused','optionsRequested']) && d.get('optionsRequested',false) is bool
+          && d.get('turnMode','untilWrong') in ['untilWrong','single']
           && d.get('difficulty','mixed') in ['mixed','easy','medium','easy+medium','hard','easy+hard','medium+hard','easy+medium+hard','expert','easy+expert','medium+expert','easy+medium+expert','hard+expert','easy+hard+expert','medium+hard+expert'] && d.get('paused',false) is bool
           && d.count in [2,3,4] && d.order is list && d.order.size() >= 1 && d.order.size() <= d.count
           && d.order.toSet().size() == d.order.size() && d.order.hasOnly(['J','E','P','I'])
@@ -154,7 +157,7 @@ service cloud.firestore {
       function nextValid(old,d) {
         return old.phase == 'feedback' && ownSeat(old,answer(old)) && (old.get('markedAt',null) == null || request.time >= old.markedAt + duration.value(3,'s')) && changes(['phase','turn','question','category','feedback','round','markedAt','optionsRequested']) && d.get('optionsRequested',false) == false && d.get('markedAt',null) == null
           && d.question == null && d.category == null && d.feedback == null
-          && (old.winner != null ? (d.phase == 'finished' && d.turn == old.turn) : (old.feedback.ok ? (d.phase == 'choose' && d.turn == old.turn) : (d.phase == 'move' && d.turn == (old.turn + 1) % old.order.size())));
+          && (old.winner != null ? (d.phase == 'finished' && d.turn == old.turn) : ((old.feedback.ok && old.get('turnMode','untilWrong') == 'untilWrong') ? (d.phase == 'choose' && d.turn == old.turn) : (d.phase == 'move' && d.turn == (old.turn + 1) % old.order.size())));
       }
       allow get: if signed() && (resource == null || resource.data.phase == 'lobby' || member(resource.data));
       allow create: if signed() && code.matches('^[A-F0-9]{16}$') && basic(request.resource.data)
@@ -207,7 +210,8 @@ service cloud.firestore {
       function reader(d) { return d.order[(d.turn + 1) % d.order.size()]; }
       function changes(keys) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys); }
       function basic(d) {
-        return d.keys().hasOnly(['host','count','order','members','names','scores','phase','turn','round','question','category','feedback','winner','used','history','markedAt','createdAt','finishedAt','difficulty','paused','optionsRequested','roster','limits','sizes']) && d.get('optionsRequested',false) is bool
+        return d.keys().hasOnly(['host','count','order','members','names','scores','phase','turn','round','question','category','feedback','winner','used','history','markedAt','createdAt','finishedAt','difficulty','turnMode','paused','optionsRequested','roster','limits','sizes']) && d.get('optionsRequested',false) is bool
+          && d.get('turnMode','untilWrong') in ['untilWrong','single']
           && d.get('difficulty','mixed') in ['mixed','easy','medium','easy+medium','hard','easy+hard','medium+hard','easy+medium+hard','expert','easy+expert','medium+expert','easy+medium+expert','hard+expert','easy+hard+expert','medium+hard+expert'] && d.get('paused',false) is bool
           && d.count in [2,3,4] && d.order is list && d.order.size() == d.count
           && d.order.toSet().size() == d.order.size() && d.order.hasOnly(['J','E','P','I'])
@@ -322,7 +326,7 @@ service cloud.firestore {
       function nextValid(old,d) {
         return old.phase == 'feedback' && ownSeat(old,answer(old)) && (old.get('markedAt',null) == null || request.time >= old.markedAt + duration.value(3,'s')) && changes(['phase','turn','question','category','feedback','round','markedAt','optionsRequested']) && d.get('optionsRequested',false) == false && d.get('markedAt',null) == null
           && d.question == null && d.category == null && d.feedback == null
-          && (old.winner != null ? (d.phase == 'finished' && d.turn == old.turn) : (old.feedback.ok ? (d.phase == 'choose' && d.turn == old.turn) : (d.phase == 'move' && d.turn == (old.turn + 1) % old.order.size())));
+          && (old.winner != null ? (d.phase == 'finished' && d.turn == old.turn) : ((old.feedback.ok && old.get('turnMode','untilWrong') == 'untilWrong') ? (d.phase == 'choose' && d.turn == old.turn) : (d.phase == 'move' && d.turn == (old.turn + 1) % old.order.size())));
       }
       // Invitation codes are unguessable; only authenticated invitees may inspect a lobby. No contact data is stored.
       allow get: if signed() && (resource == null || resource.data.phase == 'lobby' || member(resource.data));

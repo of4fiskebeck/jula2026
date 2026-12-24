@@ -1,16 +1,17 @@
+import {defaultTurnMode,validTurnMode} from './turn-mode.js';
 import {ids} from './game.js';
 import {validName} from './results.js';
 import {validMode} from './difficulty.js';
 import {emptyScore,mergeSeen,startRoom,moveOne,drawCategory,requestOptions,mark,undoMark,nextTurn,pauseRoom,endRoom,answerSeat,readSeat,undoRemaining,standings} from './multi-core.js';
 
 export const maxTeams=4,maxMembers=6;
-export function newTeamRoom(uid,name,teams,difficulty='mixed',now=Date.now(),seen=[]){
- if(!uid||!validName(name)||!Array.isArray(teams)||teams.length<2||teams.length>maxTeams||!validMode(difficulty)||teams.some(t=>!validName(t.name)||!Number.isInteger(t.limit)||t.limit<1||t.limit>maxMembers)||new Set(teams.map(t=>t.name.trim().toLowerCase())).size!==teams.length)throw Error('Velg 2–4 ulike lagnavn og 1–6 spillere per lag.');
+export function newTeamRoom(uid,name,teams,difficulty='mixed',now=Date.now(),seen=[],turnMode=defaultTurnMode){
+ if(!uid||!validName(name)||!Array.isArray(teams)||teams.length<2||teams.length>maxTeams||!validMode(difficulty)||!validTurnMode(turnMode)||teams.some(t=>!validName(t.name)||!Number.isInteger(t.limit)||t.limit<1||t.limit>maxMembers)||new Set(teams.map(t=>t.name.trim().toLowerCase())).size!==teams.length)throw Error('Velg 2–4 ulike lagnavn og 1–6 spillere per lag.');
  const order=ids.slice(0,teams.length),first=order[0];
  const names=Object.fromEntries(order.map((id,i)=>[id,teams[i].name.trim()]));
  const limits=Object.fromEntries(order.map((id,i)=>[id,teams[i].limit]));
  const sizes=Object.fromEntries(order.map(id=>[id,Number(id===first)]));
- return {host:uid,count:order.length,difficulty,paused:false,order,members:{[first]:uid},names,limits,sizes,roster:{[uid]:{name:name.trim(),team:first}},scores:Object.fromEntries(order.map(id=>[id,emptyScore()])),phase:'lobby',turn:0,round:0,question:null,category:null,feedback:null,winner:null,used:[],history:mergeSeen(seen),markedAt:null,createdAt:now,finishedAt:null,optionsRequested:false};
+ return {host:uid,count:order.length,difficulty,turnMode,paused:false,order,members:{[first]:uid},names,limits,sizes,roster:{[uid]:{name:name.trim(),team:first}},scores:Object.fromEntries(order.map(id=>[id,emptyScore()])),phase:'lobby',turn:0,round:0,question:null,category:null,feedback:null,winner:null,used:[],history:mergeSeen(seen),markedAt:null,createdAt:now,finishedAt:null,optionsRequested:false};
 }
 export const teamOf=(r,uid)=>r?.roster?.[uid]?.team;
 export const isCaptain=(r,uid)=>!!teamOf(r,uid)&&r.members[teamOf(r,uid)]===uid;
