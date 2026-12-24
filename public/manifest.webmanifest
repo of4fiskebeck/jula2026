@@ -7,17 +7,17 @@
   "start_url": "/multi.html",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f4f0e5",
-  "theme_color": "#163d32",
+  "background_color": "#0B1830",
+  "theme_color": "#0B1830",
   "icons": [
     {
-      "src": "/icons/espen-quiz-192.png",
+      "src": "/icons/espen-quiz-blue-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/espen-quiz-512.png",
+      "src": "/icons/espen-quiz-blue-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
