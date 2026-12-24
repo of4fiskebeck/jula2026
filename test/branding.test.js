@@ -33,3 +33,30 @@ test('app branding, invites, offline screen and installation help agree',()=>{
  assert.ok(read('multi.js').includes('jula2026-room:'));
  assert.ok(read('solo.js').includes('jula2026-solo-v1:'));
 });
+
+test('year-round quiz logo is used by all entry pages and the installed app',()=>{
+ for(const file of ['index.html','multi.html','single.html','solo.html','team.html']){
+  const html=read(file);
+  assert.ok(html.includes('/icons/espen-quiz-192.png'),file);
+  assert.ok(html.includes('/icons/espen-quiz-180.png'),file);
+  assert.doesNotMatch(html,/\/icons\/jula-\d+\.png/);
+ }
+ const manifest=JSON.parse(read('manifest.webmanifest'));
+ for(const size of [180,192,512]){
+  const path='icons/espen-quiz-'+size+'.png';
+  const image=readFileSync(new URL('../public/'+path,import.meta.url));
+  assert.equal(image.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
+  assert.equal(image.readUInt32BE(16),size);
+  assert.equal(image.readUInt32BE(20),size);
+  if(size!==180) assert.ok(manifest.icons.some(i=>i.src==='/'+path&&i.sizes===size+'x'+size));
+ }
+ assert.doesNotMatch(read('multi.js'),/\/icons\/jula-\d+\.png/);
+});
+
+test('all game screens and instructions use numbered lukes rather than December dates',()=>{
+ for(const file of ['calendar-ui.js','app.js','intro.js','multi.js','team.js','solo.js','surprise.js']){
+  const source=read(file);
+  assert.doesNotMatch(source,/desember|julaften|MÅLDATO/i,file);
+ }
+ assert.match(read('statistics-ui.js'),/1\. desember 2026–6\. januar 2027/);
+});
