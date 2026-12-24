@@ -26,7 +26,7 @@ export function createRoomScanner({onCode}){
  function close(){const s=session;if(!s)return;session=null;stopCamera(s);s.dialog.remove();if(s.previous?.isConnected)s.previous.focus();}
  const current=s=>session===s;
  function status(s,message){if(current(s))s.status.textContent=message}
- function accept(s,value){if(!current(s))return false;const c=parseRoomQR(value);if(!c){status(s,'Dette er ikke en gyldig QR-kode for Jula 2026. Prøv en annen kode.');return false}close();onCode(c);return true;}
+ function accept(s,value){if(!current(s))return false;const c=parseRoomQR(value);if(!c){status(s,'Dette er ikke en gyldig QR-kode for Espen Quiz 2027. Prøv en annen kode.');return false}close();onCode(c);return true;}
  function decode(s,source,w,h,max=1280){if(!w||!h)return null;const scale=Math.min(1,max/Math.max(w,h));s.canvas.width=Math.max(1,Math.round(w*scale));s.canvas.height=Math.max(1,Math.round(h*scale));s.ctx.drawImage(source,0,0,s.canvas.width,s.canvas.height);const frame=s.ctx.getImageData(0,0,s.canvas.width,s.canvas.height);return s.decoder(frame.data,frame.width,frame.height,{inversionAttempts:'attemptBoth'})?.data||null;}
  async function camera(s){
   if(!current(s))return;stopCamera(s);const generation=s.cameraGeneration;const alive=()=>current(s)&&generation===s.cameraGeneration;
@@ -55,7 +55,7 @@ export function createRoomScanner({onCode}){
  }
  function open(){
   close();const dialog=document.createElement('dialog');dialog.className='room-scanner';dialog.setAttribute('aria-label','Skann QR-kode');
-  dialog.innerHTML='<div class="scanner-panel"><h2>Skann QR-kode</h2><p>Skann invitasjonen til Jula 2026.</p><video playsinline muted autoplay hidden aria-label="Kameraforhåndsvisning"></video><p class="scanner-status" role="status" aria-live="polite"></p><button class="primary wide" type="button" data-scan="camera">Åpne kamera</button><label class="scanner-file">Velg QR-kode fra bilder<input type="file" accept="image/*" aria-label="Velg QR-kode fra bilder"></label><button class="wide" type="button" data-scan="close">Avbryt – skriv inn kode</button></div>';
+  dialog.innerHTML='<div class="scanner-panel"><h2>Skann QR-kode</h2><p>Skann invitasjonen til Espen Quiz 2027.</p><video playsinline muted autoplay hidden aria-label="Kameraforhåndsvisning"></video><p class="scanner-status" role="status" aria-live="polite"></p><button class="primary wide" type="button" data-scan="camera">Åpne kamera</button><label class="scanner-file">Velg QR-kode fra bilder<input type="file" accept="image/*" aria-label="Velg QR-kode fra bilder"></label><button class="wide" type="button" data-scan="close">Avbryt – skriv inn kode</button></div>';
   const canvas=document.createElement('canvas'),s={dialog,video:dialog.querySelector('video'),status:dialog.querySelector('.scanner-status'),canvas,ctx:canvas.getContext('2d',{willReadFrequently:true}),previous:document.activeElement,cameraGeneration:0,raf:0,stream:null,decoder:null};session=s;document.body.append(dialog);
   dialog.addEventListener('cancel',e=>{e.preventDefault();close()});dialog.addEventListener('close',()=>{if(current(s))close()});
   dialog.querySelector('[data-scan="close"]').addEventListener('click',close);dialog.querySelector('[data-scan="camera"]').addEventListener('click',()=>camera(s));

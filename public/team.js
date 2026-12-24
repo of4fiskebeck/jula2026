@@ -45,11 +45,11 @@ function play(){const me=teamOf(room,user.uid),answer=answerSeat(room),reader=re
  return panel(content)+panel(title('Status','Lagene')+rows(room));
 }
 function finish(){return panel(title(room.phase==='cancelled'?'Spill avsluttet':'🏆 Resultatseremoni',room.winner?room.names[room.winner]+' vant!':'Lagspillet er avsluttet')+teamStandings(room).map(p=>'<article class="team-row"><div><strong>'+p.rank+'. '+esc(p.name)+'</strong><p>'+p.members.map(x=>esc(x.name)).join(' · ')+'</p><p>'+p.pos+'. desember · '+p.categories+'/6 kategorier · '+(p.stats?.right??0)+' riktige · '+(p.stats?.accuracy??0)+' % treff · beste rekke '+(p.stats?.best??0)+'</p></div></article>').join('')+btn('home','Tilbake til lagspill',true))}
-function home(){return panel(title('Jula 2026','Lagspill')+'<p>2–4 lag · 1–6 deltakere per lag · én brikke per lag</p>'+btn('create-form','Opprett lagspill',true)+btn('join-form','Bli med i lagspill')+btn('active','Mine lagspill')+'<a class="wide team-link" href="/">Til hovedmenyen</a>')}
+function home(){return panel(title('Espen Quiz 2027','Lagspill')+'<p>2–4 lag · 1–6 deltakere per lag · én brikke per lag</p>'+btn('create-form','Opprett lagspill',true)+btn('join-form','Bli med i lagspill')+btn('active','Mine lagspill')+'<a class="wide team-link" href="/">Til hovedmenyen</a>')}
 function list(){return panel(title('Dine lagspill','Fortsett eller se tidligere resultater')+(rooms.length?rooms.map(({code:c,r})=>'<article class="team-row"><div><strong>'+esc(r.order.map(id=>r.names[id]).join(' mot '))+'</strong><p>'+ (r.phase==='finished'?'Ferdig':r.phase==='cancelled'?'Avsluttet':r.phase==='lobby'?'Venter på spillere':'Pågår')+'</p></div>'+btn('open','Åpne',true,false,'data-code="'+c+'"')+'</article>').join(''):'<p>Ingen lagspill ennå.</p>')+btn('home','Tilbake'))}
 function render(){
  account.innerHTML=user?'<button data-action="logout">Logg ut</button>':'';
- let out=loading?panel('<p>Kobler til Jula 2026 …</p>'):!user?panel(title('Jula 2026','Spill på lag')+'<p>Logg inn med Google for å opprette eller bli med.</p>'+btn('login','Logg inn med Google',true,!auth)+'<a href="/">Til hovedmenyen</a>'):room? (room.phase==='lobby'?lobby():['finished','cancelled'].includes(room.phase)?finish():play())+(!['finished','cancelled'].includes(room.phase)?panel((room.host===user.uid?((['move','choose','question'].includes(room.phase)&&!room.paused)?btn('pause','Pause'):'')+btn('cancel','Avslutt lagspill',false,!!room.winner):'')+btn('home','Til lagmenyen')):''):view==='create'?draftForm():view==='join'?joinForm():view==='preview'&&preview?previewForm():view==='active'?list():home();
+ let out=loading?panel('<p>Kobler til Espen Quiz 2027 …</p>'):!user?panel(title('Espen Quiz 2027','Spill på lag')+'<p>Logg inn med Google for å opprette eller bli med.</p>'+btn('login','Logg inn med Google',true,!auth)+'<a href="/">Til hovedmenyen</a>'):room? (room.phase==='lobby'?lobby():['finished','cancelled'].includes(room.phase)?finish():play())+(!['finished','cancelled'].includes(room.phase)?panel((room.host===user.uid?((['move','choose','question'].includes(room.phase)&&!room.paused)?btn('pause','Pause'):'')+btn('cancel','Avslutt lagspill',false,!!room.winner):'')+btn('home','Til lagmenyen')):''):view==='create'?draftForm():view==='join'?joinForm():view==='preview'&&preview?previewForm():view==='active'?list():home();
  root.innerHTML=(error?'<p class="room-error" role="alert">'+esc(error)+'</p>':'')+out;
 }
 function detach(){epoch++;if(unsub)unsub();unsub=null;clearTimeout(timer);timer=null;room=null;preview=null;code='';}
@@ -75,7 +75,7 @@ async function click(e){const b=e.target.closest('[data-action]');if(!b||busy)re
  else if(a==='join')await join(b.dataset.team);
  else if(a==='active')await active();
  else if(a==='open')await lookup(b.dataset.code);
- else if(a==='share'){let url=invite(code);if(navigator.share)await navigator.share({title:'Jula 2026 – Lagspill',url});else if(navigator.clipboard)await navigator.clipboard.writeText(url);else throw Error('Kopier spillkoden manuelt.')}
+ else if(a==='share'){let url=invite(code);if(navigator.share)await navigator.share({title:'Espen Quiz 2027 – Lagspill',url});else if(navigator.clipboard)await navigator.clipboard.writeText(url);else throw Error('Kopier spillkoden manuelt.')}
  else if(a==='start')await change(startTeam);
  else if(a==='reorder')await change((r,uid)=>reorderTeams(r,uid,b.dataset.team,Number(b.dataset.delta)));
  else if(a==='move')await change(moveOne);

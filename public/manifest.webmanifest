@@ -1,8 +1,8 @@
 {
   "id": "/multi.html",
-  "name": "Jula 2026 – Familiens julespill",
-  "short_name": "Jula 2026",
-  "description": "Familiens julequiz – 24 ruter, seks kategorier og spill på hver sin mobil.",
+  "name": "Espen Quiz 2027",
+  "short_name": "Espen Quiz 2027",
+  "description": "Familiens quiz – 24 ruter, seks kategorier og spill på hver sin mobil.",
   "lang": "nb",
   "start_url": "/multi.html",
   "scope": "/",
