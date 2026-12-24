@@ -97,8 +97,8 @@ Revisjon 21: 48 nye spørsmål, 1872 aktive, 78 per kategori/nivå. 68 gjenstår
 
 Revisjon 22: 68 nye spørsmål. Delmålet på 1940 aktive spørsmål er nådd. 485 på hvert nivå, 323–324 per kategori. 18 nye kildeoppføringer. Videre utvidelse krever vurdering av Firestore-historikkgrensen; ingen regelendring.
 
-## Digital desemberfremdrift
-Begge spillmoduser viser hver spillers lagrede posisjon som desemberdato. Start er før 1. desember. Turstart og bonus viser nøyaktig måldato, og bonusflytting avventes i angrefristen. Ved 23. desember vises de manglende kategoriene; siste kategori åpner 24. desember. Annenhver trekning blant manglende kategorier gjelder på hele brettet. Det eksisterende feltet gateDraws teller registrerte svar per spiller og bevares ved oppdatering.
+## Digital lukefremdrift
+Begge spillmoduser viser hver spillers lagrede posisjon som en luke. Start er før Luke 1. Turstart og bonus viser nøyaktig målluke, og bonusflytting avventes i angrefristen. Ved Luke 23 vises de manglende kategoriene; siste kategori åpner Luke 24. Annenhver trekning blant manglende kategorier gjelder på hele brettet. Det eksisterende feltet gateDraws teller registrerte svar per spiller og bevares ved oppdatering.
 
 ## Privat juleoverraskelse
 Et humoristisk bonusinnslag utenfor spørsmålsbanken kan vises ved første kategoritrekk for en matchende spiller. Ingen poeng, historie eller kategorier endres. Én-mobil-modus lagrer fremdrift i det lokale spillet; flerspillermodus bruker lokal lagring avgrenset til rom og konto, ikke Firestore. Ved enhetsbytte før første ordinære svar kan innslaget gjentas. Redusert bevegelse respekteres.
